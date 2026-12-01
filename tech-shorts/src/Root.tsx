@@ -1,0 +1,27 @@
+import React from "react";
+import { Composition } from "remotion";
+import { episodes } from "./ep";
+import scriptsJson from "./scripts.json";
+import { EpisodeVideo, Sheet, durationOf, sheetSize } from "./kit/Episode";
+
+// Props must stay JSON (Remotion serializes them), so compositions get the episode id and look it up here.
+const Video: React.FC<{ ep: string }> = ({ ep }) => <EpisodeVideo def={episodes[ep]} />;
+const SheetOf: React.FC<{ ep: string; count: number }> = ({ ep, count }) => <Sheet def={episodes[ep]} count={count} />;
+
+const scripts = scriptsJson as Record<string, { slug: string; title: string; lines: string[] }>;
+export const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "") || "untitled";
+
+// Composition ids: "<ep>-<slug>" (the video, 1080x1920 @ 60fps) and "sheet-<ep>" (contact sheet).
+export const Root: React.FC = () => (
+  <>
+    {Object.values(episodes).map((def) => (
+      <React.Fragment key={def.id}>
+        <Composition id={`${def.id}-${slugify(scripts[def.id]?.slug ?? "untitled")}`} component={Video}
+          durationInFrames={durationOf(def.timing)} fps={60} width={1080} height={1920} defaultProps={{ ep: def.id }} />
+        <Composition id={`sheet-${def.id}`} component={SheetOf} durationInFrames={durationOf(def.timing)} fps={60} {...sheetSize(36)}
+          defaultProps={{ ep: def.id, count: 36 }}
+          calculateMetadata={({ props }) => sheetSize(props.count)} />
+      </React.Fragment>
+    ))}
+  </>
+);

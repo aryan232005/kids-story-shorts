@@ -1,0 +1,68 @@
+{
+ "channel": "CHANGE ME",
+ "_channel": "Your channel name exactly as on YouTube",
+ "myChannel": "",
+ "_myChannel": "Your @handle once the channel has a few Shorts, e.g. \"@whyitworks\". Empty = research skips our own stats.",
+ "niche": "short animated stories with a gentle lesson (sharing, honesty, kindness, bravery) starring a recurring cast of cute animal friends",
+ "audience": "kids aged 6-10, and the parents who choose what they watch",
+
+ "research": {
+  "mode": "browser",
+  "_mode": "browser = Claude opens YouTube in Chrome and reads the pages (no key). api = YouTube Data API (needs YT_API_KEY).",
+  "showBrowser": false,
+  "_showBrowser": "true = you see the Chrome window while it researches",
+  "_note": "Channels to always check. Leave empty and the agent discovers channels from the searches (saved in data/discovered-channels.json).",
+  "channels": [],
+  "searches": ["animated moral story for kids", "kids story sharing lesson animation", "short bedtime story animation for kids", "animal friends cartoon story kids", "aesop fable animated kids"],
+  "maxDiscover": 4,
+  "maxPages": 14,
+  "lastN": 30,
+  "shortsOnly": true,
+  "maxSeconds": 180,
+  "outlierMultiple": 3
+ },
+
+ "script": { "targetSeconds": 50, "minWords": 100, "maxWords": 150, "maxRewrites": 2 },
+
+ "styles": [
+  { "name": "storybook bright", "flags": {} },
+  { "name": "storybook pastel", "flags": { "pastel": true } },
+  { "name": "storybook chapters", "flags": { "progress": true, "chapters": true } }
+ ],
+
+ "video": {
+  "project": "../tech-shorts",
+  "voice": "af_heart",
+  "_voice": "Narrator voice. Character voices live in ../tech-shorts/src/cast.json",
+  "maxFixRounds": 2
+ },
+
+ "publish": {
+  "platforms": ["youtube"],
+  "postTime": "19:00",
+  "notBefore": "",
+  "_notBefore": "Optional YYYY-MM-DD: first day the agent may schedule. Each new video takes the next free day.",
+  "_postTime": "Local time (your PC clock) the video goes public. 19:00 IST is a good start; after a few weeks check YouTube Studio > Analytics > Audience > When your viewers are on YouTube.",
+  "madeForKids": true,
+  "_madeForKids": "Required by law (COPPA) for content aimed at kids. Turns off comments, notifications and personalised ads on these videos.",
+  "requireApproval": true
+ },
+
+ "reply": {
+  "autoPost": false,
+  "_autoPost": "false = replies are drafted into data/reply-drafts.json for you to check; true = posted automatically",
+  "guideKeyword": "AGENT",
+  "guideLink": "",
+  "voiceSample": "Friendly, short, warm. Never salesy. Max 2 sentences.",
+  "_note": "Made-for-kids videos have comments turned off, so the reply agent is skipped while publish.madeForKids is true."
+ },
+
+ "analytics": {
+  "checkAfterDays": 3,
+  "normalOverLast": 10,
+  "hitMultiple": 3,
+  "flopMultiple": 0.5
+ },
+
+ "models": { "text": "sonnet", "video": "opus" }
+}

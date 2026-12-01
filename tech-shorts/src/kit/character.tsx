@@ -1,0 +1,145 @@
+// Animated cast members (src/cast.json). Drawn in code, so they are 100% original and consistent.
+//   <Character id="pip" x={360} y={1250} mood="happy" pose="wave" />
+// x, y = where the FEET stand (ground is usually y≈1250). size 1 ≈ 700 px tall incl. ears, ~520 px wide.
+// The mouth moves automatically while the character's own line is being spoken.
+import React, { useContext } from "react";
+import { useCurrentFrame, useVideoConfig } from "remotion";
+import castJson from "../cast.json";
+import { LineContext } from "./timing";
+import { springIn, ease } from "./motion";
+import { ICONS } from "./icons";
+import { shade } from "./theme";
+
+type CastMember = { name: string; species?: string; color: string; voice: string };
+export const CAST = castJson as unknown as Record<string, CastMember>;
+
+export type Mood = "happy" | "sad" | "surprised" | "angry" | "worried" | "sleepy" | "excited" | "thinking" | "neutral";
+export type Pose = "idle" | "wave" | "cheer" | "point" | "shrug" | "open" | "hold" | "think" | "cover";
+
+const ARMS: Record<Pose, [number, number]> = { // degrees, 0 = hanging down, + = outward
+  idle: [16, 16], wave: [18, 150], cheer: [150, 150], point: [16, 95], shrug: [115, 115], open: [70, 70], hold: [16, 60], think: [16, 135], cover: [160, 160],
+};
+
+export const Character: React.FC<{
+  id: string; x: number; y: number; size?: number; mood?: Mood; pose?: Pose; face?: "left" | "right";
+  holding?: string; look?: [number, number]; walk?: boolean; talk?: boolean; at?: number; out?: number; jump?: number;
+}> = ({ id, x, y, size = 1, mood = "happy", pose = "idle", face = "right", holding, look = [0, 0], walk, talk, at, out, jump }) => {
+  const f = useCurrentFrame(); const { fps } = useVideoConfig(); const ctx = useContext(LineContext);
+  const c = CAST[id]; if (!c) return <div style={{ position: "absolute", left: x - 150, top: y - 200, color: "red", fontSize: 50 }}>no cast "{id}"</div>;
+  const species = c.species ?? "bunny", col = c.color, dark = shade(col, -0.35), light = shade(col, 0.55);
+
+  // entrance / exit
+  const p = at === undefined ? 1 : f < at ? 0 : springIn(f, fps, at, 160);
+  const o = (at === undefined ? 1 : Math.min(1, (f - at) / 4)) * (out === undefined ? 1 : 1 - ease(f, out, 8));
+  if (o <= 0) return null;
+
+  // talking: open the mouth during this character's words (or forced with talk)
+  let mouth = 0;
+  if (ctx) {
+    const now = (ctx.from + f) / fps;
+    const mine = talk || (ctx.line as { speaker?: string }).speaker === id;
+    if (mine) for (const w of ctx.line.words) if (now >= w.s && now <= w.e) { mouth = 0.35 + 0.65 * Math.abs(Math.sin(((now - w.s) / Math.max(0.08, w.e - w.s)) * Math.PI * 1.6)); break; }
+  }
+  // blink every ~3 s, offset per character
+  const seed = id.split("").reduce((a, ch) => a + ch.charCodeAt(0), 0);
+  const cyc = (f + seed * 7) % (170 + (seed % 40));
+  const blink = mood === "sleepy" ? 1 : cyc < 5 ? 1 - Math.abs(cyc - 2.5) / 2.5 : 0;
+  // body motion
+  const breathe = 1 + Math.sin((f + seed) / 16) * 0.012;
+  const bob = walk ? -Math.abs(Math.sin(f / 7)) * 18 : mouth > 0 ? -mouth * 5 : 0;
+  const hop = jump !== undefined && f >= jump && f < jump + 24 ? -Math.sin(((f - jump) / 24) * Math.PI) * 120 : 0;
+  const step = walk ? Math.sin(f / 7) * 9 : 0;
+  const [la, ra0] = ARMS[pose]; const ra = pose === "wave" ? ra0 + Math.sin(f / 5) * 18 : ra0;
+
+  const W = 200 * 2.6 * size, H = 270 * 2.6 * size;
+  const [lx, ly] = look;
+  const eye = (cx: number) => (
+    <g>
+      <ellipse cx={cx} cy={102} rx={15} ry={17 * (1 - blink * 0.92)} fill="white" stroke="#1e293b" strokeWidth={3} />
+      {blink < 0.5 && <>
+        <circle cx={cx + 3 + lx * 5} cy={104 + ly * 5} r={mood === "surprised" ? 7 : 9} fill="#1e293b" />
+        <circle cx={cx + 6 + lx * 5} cy={99 + ly * 5} r={3.2} fill="white" />
+      </>}
+    </g>
+  );
+  const brow = (cx: number, side: -1 | 1) => {
+    const tilt = { angry: 18, sad: -16, worried: -20, surprised: 0, thinking: side === 1 ? -14 : 6 } as Record<string, number>;
+    const t = tilt[mood]; if (t === undefined) return null;
+    const lift = mood === "surprised" ? -10 : 0;
+    return <line x1={cx - 13} y1={80 + lift} x2={cx + 13} y2={80 + lift} stroke="#1e293b" strokeWidth={5} strokeLinecap="round" transform={`rotate(${t * -side} ${cx} ${80 + lift})`} />;
+  };
+  const mouthEl = () => {
+    if (mouth > 0) return <g><ellipse cx={100} cy={132} rx={13} ry={4 + 12 * mouth} fill="#7f1d1d" /><ellipse cx={100} cy={136 + 6 * mouth} rx={8} ry={3 + 3 * mouth} fill="#fb7185" /></g>;
+    switch (mood) {
+      case "sad": case "worried": return <path d="M86 138 Q100 126 114 138" fill="none" stroke="#1e293b" strokeWidth={4.5} strokeLinecap="round" />;
+      case "surprised": return <ellipse cx={100} cy={134} rx={9} ry={12} fill="#7f1d1d" />;
+      case "angry": return <path d="M88 134 H112" stroke="#1e293b" strokeWidth={5} strokeLinecap="round" />;
+      case "excited": return <path d="M82 126 Q100 152 118 126 Z" fill="#7f1d1d" stroke="#1e293b" strokeWidth={3} strokeLinejoin="round" />;
+      case "sleepy": case "neutral": case "thinking": return <path d="M90 132 Q100 137 110 132" fill="none" stroke="#1e293b" strokeWidth={4.5} strokeLinecap="round" />;
+      default: return <path d="M84 128 Q100 146 116 128" fill="none" stroke="#1e293b" strokeWidth={4.5} strokeLinecap="round" />;
+    }
+  };
+  const arm = (sx: number, ang: number, side: -1 | 1) => (
+    <g transform={`rotate(${ang * -side} ${sx} 172)`}>
+      <rect x={sx - 11} y={168} width={22} height={58} rx={11} fill={col} stroke={dark} strokeWidth={3} />
+      {side === 1 && holding && ICONS[holding] && <g transform={`translate(${sx - 24} ${214}) scale(0.48)`}>{ICONS[holding]({ c: colorFor(holding), d: shade(colorFor(holding), -0.42), l: shade(colorFor(holding), 0.78) })}</g>}
+    </g>
+  );
+
+  const ears = () => {
+    switch (species) {
+      case "bunny": return <g>{[74, 126].map((ex, i) => <g key={ex} transform={`rotate(${(i ? 1 : -1) * (8 + Math.sin(f / 20 + i) * 3)} ${ex} 60)`}><ellipse cx={ex} cy={18} rx={17} ry={48} fill={col} stroke={dark} strokeWidth={3} /><ellipse cx={ex} cy={22} rx={8} ry={34} fill="#fecdd3" /></g>)}</g>;
+      case "bear": return <g>{[48, 152].map((ex) => <g key={ex}><circle cx={ex} cy={56} r={22} fill={col} stroke={dark} strokeWidth={3} /><circle cx={ex} cy={56} r={11} fill={light} /></g>)}</g>;
+      case "fox": return <g>{[56, 144].map((ex, i) => <path key={ex} d={i ? "M124 62 L156 14 L166 74 Z" : "M76 62 L44 14 L34 74 Z"} fill={col} stroke={dark} strokeWidth={3} strokeLinejoin="round" />)}</g>;
+      case "cat": return <g>{[0, 1].map((i) => <g key={i}><path d={i ? "M126 58 L152 26 L160 76 Z" : "M74 58 L48 26 L40 76 Z"} fill={col} stroke={dark} strokeWidth={3} strokeLinejoin="round" /><path d={i ? "M132 60 L148 40 L152 70 Z" : "M68 60 L52 40 L48 70 Z"} fill="#fecdd3" /></g>)}</g>;
+      default: return null;
+    }
+  };
+  const tail = () => {
+    const sw = Math.sin(f / 14) * 6;
+    if (species === "fox") return <g transform={`rotate(${sw} 140 220)`}><path d="M140 222 C190 220 205 160 182 140 C176 176 160 196 136 200 Z" fill={col} stroke={dark} strokeWidth={3} /><path d="M182 140 C192 150 192 164 186 172 C180 160 178 150 182 140 Z" fill="white" /></g>;
+    if (species === "cat") return <path d={`M142 226 C178 226 176 ${176 + sw} 188 ${150 + sw}`} fill="none" stroke={dark} strokeWidth={13} strokeLinecap="round" />;
+    if (species === "bunny") return <circle cx={152} cy={222} r={14} fill="white" stroke={dark} strokeWidth={2} />;
+    return null;
+  };
+  const bodyEl = species === "turtle"
+    ? <g><ellipse cx={100} cy={204} rx={70} ry={50} fill="#a16207" stroke="#713f12" strokeWidth={4} />
+        <path d="M60 196 L80 176 H120 L140 196 L120 216 H80 Z" fill="#ca8a04" stroke="#713f12" strokeWidth={3} />
+        <ellipse cx={100} cy={240} rx={60} ry={14} fill={light} /></g>
+    : <g><ellipse cx={100} cy={200} rx={56} ry={56} fill={col} stroke={dark} strokeWidth={3} /><ellipse cx={100} cy={212} rx={34} ry={36} fill={light} /></g>;
+
+  return (
+    <div style={{ position: "absolute", left: x - W / 2, top: y - H + 10 * size, width: W, height: H, opacity: o,
+      transform: `translateY(${(bob + hop) * size}px) scale(${0.3 + 0.7 * p})`, transformOrigin: "50% 100%" }}>
+      <svg width={W} height={H} viewBox="0 0 200 270" style={{ overflow: "visible", transform: face === "left" ? "scaleX(-1)" : undefined }}>
+        <ellipse cx={100} cy={262} rx={62} ry={9} fill="rgba(30,41,59,0.18)" transform={`scale(${1 - hop / 400} 1)`} style={{ transformOrigin: "100px 262px" }} />
+        {tail()}
+        <ellipse cx={76 - step} cy={252} rx={22} ry={12} fill={dark} />
+        <ellipse cx={124 + step} cy={252} rx={22} ry={12} fill={dark} />
+        <g transform={`scale(1 ${breathe})`} style={{ transformOrigin: "100px 260px" }}>
+          {arm(50, la, -1)}
+          {bodyEl}
+          {arm(150, ra, 1)}
+          <g transform={pose === "think" ? "rotate(-6 100 110)" : undefined}>
+            {ears()}
+            <circle cx={100} cy={102} r={62} fill={species === "turtle" ? col : col} stroke={dark} strokeWidth={3} />
+            {species === "fox" && <path d="M64 118 Q100 168 136 118 Q118 104 100 116 Q82 104 64 118 Z" fill="white" />}
+            {species === "bear" && <ellipse cx={100} cy={128} rx={28} ry={20} fill={light} />}
+            {species === "cat" && <g stroke="#1e293b" strokeWidth={2.4} strokeLinecap="round">{[-1, 1].map((s) => <g key={s}><line x1={100 + s * 22} y1={124} x2={100 + s * 56} y2={116} /><line x1={100 + s * 22} y1={130} x2={100 + s * 56} y2={134} /></g>)}</g>}
+            {eye(78)}{eye(122)}
+            {brow(78, -1)}{brow(122, 1)}
+            <circle cx={62} cy={124} r={10} fill="#fb7185" opacity={0.38} />
+            <circle cx={138} cy={124} r={10} fill="#fb7185" opacity={0.38} />
+            <ellipse cx={100} cy={118} rx={species === "bear" ? 9 : 6} ry={species === "bear" ? 6 : 4.5} fill="#1e293b" />
+            {mouthEl()}
+            {mood === "sleepy" && <text x={150} y={40} fontSize={30} fontWeight={900} fill="#64748b" fontFamily="Rubik">z</text>}
+          </g>
+        </g>
+      </svg>
+    </div>
+  );
+};
+
+const PROP_COLORS: Record<string, string> = { strawberry: "#ef4444", apple: "#ef4444", carrot: "#f97316", honey: "#f59e0b", cookie: "#d97706", cake: "#f472b6", ball: "#3b82f6",
+  balloon: "#ec4899", flower: "#f472b6", star: "#facc15", gift: "#a855f7", book: "#3b82f6", kite: "#14b8a6", umbrella: "#6366f1", heart: "#f43f5e", key: "#eab308", acorn: "#a16207" };
+export const colorFor = (name: string) => PROP_COLORS[name] ?? "#3b82f6";

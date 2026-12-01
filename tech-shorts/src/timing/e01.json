@@ -1,0 +1,874 @@
+{
+ "episode": "e01",
+ "fps": 60,
+ "total": 41.355,
+ "voice": "voice/e01.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "narrator",
+   "s": 0,
+   "e": 2.69,
+   "shown": "Pip found the very last strawberry in the whole meadow!",
+   "spoken": "Pip found the very last strawberry in the whole meadow!",
+   "words": [
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 0.03,
+     "e": 0.233
+    },
+    {
+     "shown": "found",
+     "spoken": "found",
+     "s": 0.233,
+     "e": 0.436
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 0.436,
+     "e": 0.639
+    },
+    {
+     "shown": "very",
+     "spoken": "very",
+     "s": 0.639,
+     "e": 0.992
+    },
+    {
+     "shown": "last",
+     "spoken": "last",
+     "s": 0.992,
+     "e": 1.195
+    },
+    {
+     "shown": "strawberry",
+     "spoken": "strawberry",
+     "s": 1.195,
+     "e": 1.698
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 1.698,
+     "e": 1.901
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 1.901,
+     "e": 2.104
+    },
+    {
+     "shown": "whole",
+     "spoken": "whole",
+     "s": 2.104,
+     "e": 2.307
+    },
+    {
+     "shown": "meadow!",
+     "spoken": "meadow!",
+     "s": 2.307,
+     "e": 2.66
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "pip",
+   "s": 2.99,
+   "e": 4.68,
+   "shown": "It's mine! All mine!",
+   "spoken": "It's mine! All mine!",
+   "words": [
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "s": 3.02,
+     "e": 3.415
+    },
+    {
+     "shown": "mine!",
+     "spoken": "mine!",
+     "s": 3.415,
+     "e": 3.81
+    },
+    {
+     "shown": "All",
+     "spoken": "All",
+     "s": 3.94,
+     "e": 4.295
+    },
+    {
+     "shown": "mine!",
+     "spoken": "mine!",
+     "s": 4.295,
+     "e": 4.65
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 4.98,
+   "e": 7.34,
+   "shown": "But then, Pip heard a loud tummy rumble.",
+   "spoken": "But then, Pip heard a loud tummy rumble.",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 5.01,
+     "e": 5.23
+    },
+    {
+     "shown": "then,",
+     "spoken": "then,",
+     "s": 5.23,
+     "e": 5.45
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 5.61,
+     "e": 5.862
+    },
+    {
+     "shown": "heard",
+     "spoken": "heard",
+     "s": 5.862,
+     "e": 6.114
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 6.114,
+     "e": 6.367
+    },
+    {
+     "shown": "loud",
+     "spoken": "loud",
+     "s": 6.367,
+     "e": 6.619
+    },
+    {
+     "shown": "tummy",
+     "spoken": "tummy",
+     "s": 6.619,
+     "e": 7.058
+    },
+    {
+     "shown": "rumble.",
+     "spoken": "rumble.",
+     "s": 7.058,
+     "e": 7.31
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 7.64,
+   "e": 10.32,
+   "shown": "It was Bobo the bear. He hadn't eaten all day.",
+   "spoken": "It was Bobo the bear. He hadn't eaten all day.",
+   "words": [
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 7.67,
+     "e": 7.865
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 7.865,
+     "e": 8.06
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 8.06,
+     "e": 8.4
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 8.4,
+     "e": 8.595
+    },
+    {
+     "shown": "bear.",
+     "spoken": "bear.",
+     "s": 8.595,
+     "e": 8.79
+    },
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 9.09,
+     "e": 9.299
+    },
+    {
+     "shown": "hadn't",
+     "spoken": "hadn't",
+     "s": 9.299,
+     "e": 9.508
+    },
+    {
+     "shown": "eaten",
+     "spoken": "eaten",
+     "s": 9.508,
+     "e": 9.872
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 9.872,
+     "e": 10.081
+    },
+    {
+     "shown": "day.",
+     "spoken": "day.",
+     "s": 10.081,
+     "e": 10.29
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "bobo",
+   "s": 10.62,
+   "e": 12.9,
+   "shown": "Wow. That strawberry looks so yummy.",
+   "spoken": "Wow. That strawberry looks so yummy.",
+   "words": [
+    {
+     "shown": "Wow.",
+     "spoken": "Wow.",
+     "s": 10.65,
+     "e": 10.92
+    },
+    {
+     "shown": "That",
+     "spoken": "That",
+     "s": 10.92,
+     "e": 11.19
+    },
+    {
+     "shown": "strawberry",
+     "spoken": "strawberry",
+     "s": 11.19,
+     "e": 11.86
+    },
+    {
+     "shown": "looks",
+     "spoken": "looks",
+     "s": 11.86,
+     "e": 12.13
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 12.13,
+     "e": 12.4
+    },
+    {
+     "shown": "yummy.",
+     "spoken": "yummy.",
+     "s": 12.4,
+     "e": 12.87
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "pip",
+   "s": 13.2,
+   "e": 15.41,
+   "shown": "If I share it, I'll only get half.",
+   "spoken": "If I share it, I'll only get half.",
+   "words": [
+    {
+     "shown": "If",
+     "spoken": "If",
+     "s": 13.23,
+     "e": 13.455
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 13.455,
+     "e": 13.68
+    },
+    {
+     "shown": "share",
+     "spoken": "share",
+     "s": 13.68,
+     "e": 13.905
+    },
+    {
+     "shown": "it,",
+     "spoken": "it,",
+     "s": 13.905,
+     "e": 14.13
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 14.35,
+     "e": 14.567
+    },
+    {
+     "shown": "only",
+     "spoken": "only",
+     "s": 14.567,
+     "e": 14.945
+    },
+    {
+     "shown": "get",
+     "spoken": "get",
+     "s": 14.945,
+     "e": 15.163
+    },
+    {
+     "shown": "half.",
+     "spoken": "half.",
+     "s": 15.163,
+     "e": 15.38
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 15.71,
+   "e": 18.889,
+   "shown": "Pip looked at the strawberry. Then at Bobo's sad face.",
+   "spoken": "Pip looked at the strawberry. Then at Bobo's sad face.",
+   "words": [
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 15.74,
+     "e": 15.906
+    },
+    {
+     "shown": "looked",
+     "spoken": "looked",
+     "s": 15.906,
+     "e": 16.195
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 16.195,
+     "e": 16.362
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 16.362,
+     "e": 16.528
+    },
+    {
+     "shown": "strawberry.",
+     "spoken": "strawberry.",
+     "s": 16.528,
+     "e": 16.94
+    },
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 17.3,
+     "e": 17.577
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 17.577,
+     "e": 17.853
+    },
+    {
+     "shown": "Bobo's",
+     "spoken": "Bobo's",
+     "s": 17.853,
+     "e": 18.335
+    },
+    {
+     "shown": "sad",
+     "spoken": "sad",
+     "s": 18.335,
+     "e": 18.612
+    },
+    {
+     "shown": "face.",
+     "spoken": "face.",
+     "s": 18.612,
+     "e": 18.889
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 19.189,
+   "e": 21.469,
+   "shown": "Pip took a big breath, and broke it in two.",
+   "spoken": "Pip took a big breath, and broke it in two.",
+   "words": [
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 19.219,
+     "e": 19.443
+    },
+    {
+     "shown": "took",
+     "spoken": "took",
+     "s": 19.443,
+     "e": 19.667
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 19.667,
+     "e": 19.891
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 19.891,
+     "e": 20.115
+    },
+    {
+     "shown": "breath,",
+     "spoken": "breath,",
+     "s": 20.115,
+     "e": 20.339
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 20.439,
+     "e": 20.639
+    },
+    {
+     "shown": "broke",
+     "spoken": "broke",
+     "s": 20.639,
+     "e": 20.839
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 20.839,
+     "e": 21.039
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 21.039,
+     "e": 21.239
+    },
+    {
+     "shown": "two.",
+     "spoken": "two.",
+     "s": 21.239,
+     "e": 21.439
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "pip",
+   "s": 21.769,
+   "e": 23.639,
+   "shown": "Here, Bobo! Half for you!",
+   "spoken": "Here, Bobo! Half for you!",
+   "words": [
+    {
+     "shown": "Here,",
+     "spoken": "Here,",
+     "s": 21.799,
+     "e": 22.114
+    },
+    {
+     "shown": "Bobo!",
+     "spoken": "Bobo!",
+     "s": 22.114,
+     "e": 22.663
+    },
+    {
+     "shown": "Half",
+     "spoken": "Half",
+     "s": 22.663,
+     "e": 22.978
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 22.978,
+     "e": 23.293
+    },
+    {
+     "shown": "you!",
+     "spoken": "you!",
+     "s": 23.293,
+     "e": 23.609
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 23.939,
+   "e": 26.969,
+   "shown": "Bobo smiled so big, his whole face glowed.",
+   "spoken": "Bobo smiled so big, his whole face glowed.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 23.969,
+     "e": 24.432
+    },
+    {
+     "shown": "smiled",
+     "spoken": "smiled",
+     "s": 24.432,
+     "e": 24.896
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 24.896,
+     "e": 25.162
+    },
+    {
+     "shown": "big,",
+     "spoken": "big,",
+     "s": 25.162,
+     "e": 25.429
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 25.729,
+     "e": 25.984
+    },
+    {
+     "shown": "whole",
+     "spoken": "whole",
+     "s": 25.984,
+     "e": 26.239
+    },
+    {
+     "shown": "face",
+     "spoken": "face",
+     "s": 26.239,
+     "e": 26.494
+    },
+    {
+     "shown": "glowed.",
+     "spoken": "glowed.",
+     "s": 26.494,
+     "e": 26.939
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "bobo",
+   "s": 27.269,
+   "e": 30.739,
+   "shown": "Thank you, Pip! Want to see my secret berry bush?",
+   "spoken": "Thank you, Pip! Want to see my secret berry bush?",
+   "words": [
+    {
+     "shown": "Thank",
+     "spoken": "Thank",
+     "s": 27.299,
+     "e": 27.714
+    },
+    {
+     "shown": "you,",
+     "spoken": "you,",
+     "s": 27.714,
+     "e": 28.129
+    },
+    {
+     "shown": "Pip!",
+     "spoken": "Pip!",
+     "s": 28.219,
+     "e": 28.229
+    },
+    {
+     "shown": "Want",
+     "spoken": "Want",
+     "s": 28.659,
+     "e": 28.9
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 28.9,
+     "e": 29.142
+    },
+    {
+     "shown": "see",
+     "spoken": "see",
+     "s": 29.142,
+     "e": 29.384
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 29.384,
+     "e": 29.625
+    },
+    {
+     "shown": "secret",
+     "spoken": "secret",
+     "s": 29.625,
+     "e": 30.046
+    },
+    {
+     "shown": "berry",
+     "spoken": "berry",
+     "s": 30.046,
+     "e": 30.467
+    },
+    {
+     "shown": "bush?",
+     "spoken": "bush?",
+     "s": 30.467,
+     "e": 30.709
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "narrator",
+   "s": 31.039,
+   "e": 34.315,
+   "shown": "Behind the big tree was a bush covered in strawberries!",
+   "spoken": "Behind the big tree was a bush covered in strawberries!",
+   "words": [
+    {
+     "shown": "Behind",
+     "spoken": "Behind",
+     "s": 31.069,
+     "e": 31.481
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 31.481,
+     "e": 31.718
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 31.718,
+     "e": 31.955
+    },
+    {
+     "shown": "tree",
+     "spoken": "tree",
+     "s": 31.955,
+     "e": 32.192
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 32.192,
+     "e": 32.429
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 32.429,
+     "e": 32.666
+    },
+    {
+     "shown": "bush",
+     "spoken": "bush",
+     "s": 32.666,
+     "e": 32.903
+    },
+    {
+     "shown": "covered",
+     "spoken": "covered",
+     "s": 32.903,
+     "e": 33.491
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 33.491,
+     "e": 33.727
+    },
+    {
+     "shown": "strawberries!",
+     "spoken": "strawberries!",
+     "s": 33.727,
+     "e": 34.315
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "narrator",
+   "s": 34.615,
+   "e": 38.425,
+   "shown": "Pip learned that sharing doesn't make things smaller. It makes them bigger.",
+   "spoken": "Pip learned that sharing doesn't make things smaller. It makes them bigger.",
+   "words": [
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 34.645,
+     "e": 34.875
+    },
+    {
+     "shown": "learned",
+     "spoken": "learned",
+     "s": 34.875,
+     "e": 35.275
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 35.275,
+     "e": 35.505
+    },
+    {
+     "shown": "sharing",
+     "spoken": "sharing",
+     "s": 35.505,
+     "e": 35.905
+    },
+    {
+     "shown": "doesn't",
+     "spoken": "doesn't",
+     "s": 35.905,
+     "e": 36.135
+    },
+    {
+     "shown": "make",
+     "spoken": "make",
+     "s": 36.135,
+     "e": 36.365
+    },
+    {
+     "shown": "things",
+     "spoken": "things",
+     "s": 36.365,
+     "e": 36.595
+    },
+    {
+     "shown": "smaller.",
+     "spoken": "smaller.",
+     "s": 36.595,
+     "e": 36.995
+    },
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 37.455,
+     "e": 37.627
+    },
+    {
+     "shown": "makes",
+     "spoken": "makes",
+     "s": 37.627,
+     "e": 37.925
+    },
+    {
+     "shown": "them",
+     "spoken": "them",
+     "s": 37.925,
+     "e": 38.097
+    },
+    {
+     "shown": "bigger.",
+     "spoken": "bigger.",
+     "s": 38.097,
+     "e": 38.395
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 38.725,
+   "e": 41.355,
+   "shown": "So, what would you do with the very last strawberry?",
+   "spoken": "So, what would you do with the very last strawberry?",
+   "words": [
+    {
+     "shown": "So,",
+     "spoken": "So,",
+     "s": 38.755,
+     "e": 39.145
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 39.345,
+     "e": 39.522
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 39.522,
+     "e": 39.698
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 39.698,
+     "e": 39.875
+    },
+    {
+     "shown": "do",
+     "spoken": "do",
+     "s": 39.875,
+     "e": 40.051
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 40.051,
+     "e": 40.228
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 40.228,
+     "e": 40.404
+    },
+    {
+     "shown": "very",
+     "spoken": "very",
+     "s": 40.404,
+     "e": 40.711
+    },
+    {
+     "shown": "last",
+     "spoken": "last",
+     "s": 40.711,
+     "e": 40.888
+    },
+    {
+     "shown": "strawberry?",
+     "spoken": "strawberry?",
+     "s": 40.888,
+     "e": 41.325
+    }
+   ]
+  }
+ ]
+}

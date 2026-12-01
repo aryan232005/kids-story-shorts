@@ -1,0 +1,162 @@
+HOW THE VIDEOS ARE MADE  (tech-shorts engine)
+==============================================
+
+Every Short is code: a script (src/scripts.json), a voice (Kokoro TTS, local and free), generated music,
+and one React/Remotion scene per script line (src/ep/eNN.tsx). Output: 1080x1920, 60 fps MP4.
+This channel makes ANIMATED STORIES FOR KIDS 6-10 with a recurring cast. Read Part A, then Part C, then src/ep/e01.tsx.
+
+PART A: THE RULES (read before building an episode)
+---------------------------------------------------
+
+A1. Never change the words in src/scripts.json. The script was written and fact-checked upstream.
+    Markup [spoken|SHOWN] = the voice says "spoken", captions show "SHOWN".
+
+A2. Build order for episode eNN:
+    1) Odd words:   node scripts/phonemes.mjs "word1 word2"
+       If a brand, acronym or number would be mispronounced, tell the operator. Do not edit the words yourself.
+       (Kokoro already handles normal acronyms like GPS and USB well.)
+    2) Voice:       node scripts/make-voice.mjs eNN
+       -> public/voice/eNN.wav + src/timing/eNN.json. Prints length + words/s. Aim for 40-58 s.
+       Too long? re-run faster:  node scripts/make-voice.mjs eNN --speed 1.1   (default 0.9; kids need it slow, max ~1.1)
+       If the model can't download, add --engine py (Python fallback, see SETUP.md).
+       Lines starting with a cast name ("Pip: ...") use that character's voice from src/cast.json.
+       Other voices: --voice af_bella | af_nicole | am_michael | am_adam | bf_emma | bm_george
+    3) Music:       add  eNN: { mood: "...", seed: <new number> }  to MOODS in scripts/make-audio.mjs,
+                    then node scripts/make-audio.mjs
+       kids moods: playful (funny) | gentle (kind, sharing) | adventure (quests) | lullaby (bedtime).
+       Also: curious | upbeat | mysterious | chill. Always a new seed.
+    4) Scenes:      write src/ep/eNN.tsx (copy the structure of src/ep/e01.tsx and the most recent episodes).
+    5) Register:    add the import + entry in src/ep/index.ts.
+    6) Typecheck:   npx tsc --noEmit   must be clean.
+    7) Review:      node scripts/sheet.mjs eNN 36   then OPEN out/review/eNN.jpg and look at every cell.
+                    Fix and repeat until clean. Do not render the MP4 unless asked (scripts/render.mjs eNN).
+
+A3. One scene per script line, in order. scenes: [S0, S1, ...] must have exactly as many entries as lines.
+    A missing scene shows a red "MISSING SCENE n" in the sheet.
+
+A4. Sync to the voice with useLine():
+        const { at, sec, frame, dur } = useLine();
+        at("word")         local frame where that word starts (0 = start of this line)
+        at("the", 2)       the 2nd "the"
+        at("word", 1, "e") where it ends
+        sec(0.3)           0.3 s in frames (60 fps)
+    Things appear ON the word that names them. at() throws if the word isn't in that line: use the
+    exact words of that line (spoken or shown form; case and punctuation don't matter).
+
+A5. Layout (1080 x 1920, every part positioned by its CENTER x,y):
+    - Art lives between y=170 and y=1380. Captions own y 1400-1610 automatically. YouTube's own UI
+      covers the bottom ~300 px and the right edge x>960 from y 1000 down, so keep important things
+      inside x 90..960.
+    - Top strip y 0..160 is used by the progress bar / chapter labels when those flags are on.
+    - One big idea per scene. One hero prop (size 400-700) + at most 2-3 supporting labels.
+    - Text in scenes: short (1-4 words), size 64-130. Never repeat the whole caption on screen.
+
+A6. Line 0 (the hook) must show its main prop by sec(0.05): no empty first frame. Something must move
+    or change at least every ~1.5 s (spring-ins on words, counters, Shake on sound words like "Clunk.").
+
+A7. The last line runs back into line 0, so its final scene should look like line 0's opening
+    (reuse the same hero component, like Phone in e01) for a seamless loop.
+
+A8. No brand logos, no real people, no copied artwork, and NEVER a known/licensed character (no Peppa, Bluey,
+    Disney, Pokemon...). Only our own cast and kit drawings.
+
+A9. Experiment flags (set by the pipeline, put them in episode({ flags: {...} })):
+      pastel: true    softer, lighter storybook colors
+      neon: true      dark neon look (explainers only, not for kids stories)
+      progress: true  progress bar at the top
+      chapters: true  chapter dots + label at the top; pass chapters: [{from: lineIndex, title}]
+                      (keep art below y=220 when chapters are on).
+
+A10. What the frame checker rejects: an empty or near-empty scene, text cut off at an edge, overlapping
+     text, art inside the caption zone (y > 1380), a scene that doesn't show what its line says,
+     broken/glitchy shapes, text too small to read on a phone (< 56 px).
+
+
+PART B: THE KIT  (import { ... } from "../kit")
+-----------------------------------------------
+Common props on most parts: x, y (center), at (local frame it springs in), out (frame it fades away),
+rotate (deg), scale. Colors: names (blue sky teal green lime yellow orange red pink purple gray ink white
+brown) or any hex.
+
+Parts
+  <Box x y w h d color label labelSize icon/>       pseudo-3D block, the signature "box world" prop
+  <Txt x y size color bg stroke maxWidth>text</Txt> text; bg="red" makes it a sticker/pill
+  <Icon name x y size color/>                       flat icon (names below)
+  <Card x y w h color icon label/>                  rounded panel with icon + label
+  <Arrow from={[x,y]} to={[x,y]} at dur color width bend dashed flow head/>  draws itself
+  <Counter x y from to at dur size color prefix suffix decimals/>            number that counts
+  <Meter x y w h value from at dur color label/>    bar filling to value (0..1)
+  <Waves x y at color size count period/>           expanding rings: signal, sound, radar
+  <Mark kind="check"|"cross" x y size at/>          big stamp
+  <Bubble x y size color tail at>text</Bubble>      speech bubble
+  <Strike x y w at color angle/>                    red line drawn through something (myth busted)
+  <Traveler path={[[x,y],...]} at dur size color icon loop/>  thing moving along a path (packet, car)
+  <Shadow x y w/>                                   soft floor shadow under a hero prop
+  <Swarm x y cols rows size gap color litColor lit icon stagger at/>  grid of many things; lit = highlighted count
+
+Motion wrappers (wrap parts; all take at)
+  <Pop from="scale|up|down|left|right|fade">   <Fade dur out>   <Show at until>  (hard cut in/out)
+  <Move by={[dx,dy]} dur rotate scale>   <Shake dur amount>   <Float amp speed>
+  <Pulse x y amount period>   <Zoom x y to dur>
+  ease(frame, at, dur) -> 0..1 for custom animation; interpolate() from "remotion" also works.
+
+Icons
+  phone laptop wifi signal battery bolt chip cloud server globe satellite tower clock lock key eye
+  person house car plane bulb magnet sun fire drop coin heart warning question search camera mic
+  speaker mail cursor gear bug shield rocket atom qr card headphones tv game thermometer ruler chat
+  (add new ones to src/kit/icons.tsx: a 100x100 SVG using c = color, d = dark, l = light)
+
+Episode file skeleton
+  import React from "react";
+  import timing from "../timing/eNN.json";
+  import { episode, useLine, Icon, Txt } from "../kit";
+  const S0 = () => { const { at, sec } = useLine(); return <>
+      <Icon name="wifi" x={540} y={700} size={600} color="blue" at={sec(0.05)} />
+      <Txt x={540} y={300} size={90} bg="red" at={at("never")}>NEVER</Txt>
+  </>; };
+  ...
+  export default episode({ id: "eNN", timing, accent: "#facc15", flags: {}, scenes: [S0, S1, ...] });
+
+Useful commands
+  npm run studio                         live preview of every episode in the browser (Remotion Studio)
+  npx remotion still src/index.ts eNN-<slug> out/review/f.png --frame=120   one frame full size
+  node scripts/render.mjs eNN            final MP4 -> out/eNN-<slug>.mp4
+
+
+PART C: KIDS STORIES (world: "story")
+-------------------------------------
+C1. Always: export default episode({ id, timing, world: "story", scenes: [...] }).
+    Every scene starts with a background: <Backdrop place="meadow" time="day" />
+      places: meadow | forest | pond | village | orchard | garden | room | bedroom      time: day | sunset | night
+    Or compose your own: <Sky time/> <Hills time/> <Tree x kind="round|pine|apple|blossom"/> <Bush x berries="#ef4444"/>
+    <Flowers/> <House x color roof light/> <Pond/> <Fence/> <Rock x/> <Room time bed/>.
+    Ground line is GROUND (y=1250): characters' feet and props stand on it.
+
+C2. The cast (src/cast.json): pip (bunny), bobo (bear), fizz (fox), mimi (cat), tula (turtle).
+    <Character id="pip" x={380} y={GROUND} size={0.9} mood="happy" pose="wave" look={[1, -0.3]} face="left" holding="strawberry" />
+      x, y      feet position. Two characters: x ≈ 290 and 760. One: x = 540. Keep them inside x 150..930.
+      size      0.8-1.1 (Bobo the bear is the big one: use ~1.05; Pip/Mimi ~0.9). size 1 ≈ 700 px tall.
+      mood      happy | sad | surprised | angry | worried | sleepy | excited | thinking | neutral
+      pose      idle | wave | cheer | point | shrug | open | hold | think | cover
+      look      where the eyes point: [-1..1, -1..1], e.g. [1, -0.3] looks right at someone taller.
+      face      "left" mirrors them (use so two characters face each other: the one on the right faces left).
+      holding   any icon name (strawberry, apple, carrot, honey, cookie, cake, ball, balloon, flower, star, gift,
+                book, kite, umbrella, acorn, key, crown, toy, sock, heart...)
+      walk      bouncy walk cycle (combine with <Move by={[dx,0]}> to walk in or out)
+      jump      local frame to hop (e.g. jump={at("yay")})
+      at / out  pop in / fade out
+    Mouths move AUTOMATICALLY while a character's own line ("Pip: ...") is spoken. They blink and breathe on their own.
+
+C3. Acting: every line must SHOW what it says. Change mood on the word that triggers it:
+        mood={frame >= at("rumble") ? "surprised" : "neutral"}
+    (Use one Character with a changing mood, never two stacked copies.) Listeners look at the speaker.
+    Use <Bubble thought> for thoughts and wishes (it can hold a <Glyph name="..."/>), <Sparkles/> for magic or joy,
+    <Hearts/> for love and kindness, <Rain/> for sad moments, <Dim/> for "that night...", a stroke <Txt> for
+    sound words ("SPLASH!", "GRUMBLE!") with <Shake>.
+
+C4. The lesson line gets a big friendly sticker: <Txt bg="pink">Sharing makes it</Txt> + <Txt stroke>BIGGER!</Txt>.
+    Keep on-screen text to 1-4 easy words. Kids 6-10 are still learning to read: big and short.
+
+C5. The first scene and the last scene should look alike (reuse a component, like Opening in e01) so the loop is smooth.
+
+C6. Kid safety in the picture too: no scary faces held long, no danger, nobody hurt, nobody laughed at.
