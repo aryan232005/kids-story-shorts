@@ -8,6 +8,7 @@
 //   (kids stories: playful for funny ones, gentle for kind/sharing ones, adventure for quests, lullaby for bedtime)
 export const MOODS = {
   e01: { mood: "gentle", seed: 207 },
+  e02: { mood: "playful", seed: 318 },
 };
 
 import { existsSync, statSync } from "node:fs";

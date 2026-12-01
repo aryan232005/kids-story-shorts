@@ -1,0 +1,1044 @@
+{
+ "episode": "e02",
+ "fps": 60,
+ "total": 46.327,
+ "voice": "voice/e02.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "fizz",
+   "s": 0,
+   "e": 1.87,
+   "shown": "Help! Help! My kite is stuck in the tree!",
+   "spoken": "Help! Help! My kite is stuck in the tree!",
+   "words": [
+    {
+     "shown": "Help!",
+     "spoken": "Help!",
+     "s": 0.03,
+     "e": 0.231
+    },
+    {
+     "shown": "Help!",
+     "spoken": "Help!",
+     "s": 0.231,
+     "e": 0.432
+    },
+    {
+     "shown": "My",
+     "spoken": "My",
+     "s": 0.432,
+     "e": 0.633
+    },
+    {
+     "shown": "kite",
+     "spoken": "kite",
+     "s": 0.633,
+     "e": 0.834
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 0.834,
+     "e": 1.036
+    },
+    {
+     "shown": "stuck",
+     "spoken": "stuck",
+     "s": 1.036,
+     "e": 1.237
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 1.237,
+     "e": 1.438
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 1.438,
+     "e": 1.639
+    },
+    {
+     "shown": "tree!",
+     "spoken": "tree!",
+     "s": 1.639,
+     "e": 1.84
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "narrator",
+   "s": 2.17,
+   "e": 4.06,
+   "shown": "Pip and Bobo came running fast.",
+   "spoken": "Pip and Bobo came running fast.",
+   "words": [
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 2.2,
+     "e": 2.445
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 2.445,
+     "e": 2.689
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 2.689,
+     "e": 3.115
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 3.115,
+     "e": 3.36
+    },
+    {
+     "shown": "running",
+     "spoken": "running",
+     "s": 3.36,
+     "e": 3.785
+    },
+    {
+     "shown": "fast.",
+     "spoken": "fast.",
+     "s": 3.785,
+     "e": 4.03
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "fizz",
+   "s": 4.36,
+   "e": 6.44,
+   "shown": "Ha ha! Just kidding! My kite is right here!",
+   "spoken": "Ha ha! Just kidding! My kite is right here!",
+   "words": [
+    {
+     "shown": "Ha",
+     "spoken": "Ha",
+     "s": 4.39,
+     "e": 4.597
+    },
+    {
+     "shown": "ha!",
+     "spoken": "ha!",
+     "s": 4.597,
+     "e": 4.805
+    },
+    {
+     "shown": "Just",
+     "spoken": "Just",
+     "s": 4.805,
+     "e": 5.012
+    },
+    {
+     "shown": "kidding!",
+     "spoken": "kidding!",
+     "s": 5.012,
+     "e": 5.373
+    },
+    {
+     "shown": "My",
+     "spoken": "My",
+     "s": 5.373,
+     "e": 5.58
+    },
+    {
+     "shown": "kite",
+     "spoken": "kite",
+     "s": 5.58,
+     "e": 5.788
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 5.788,
+     "e": 5.995
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 5.995,
+     "e": 6.203
+    },
+    {
+     "shown": "here!",
+     "spoken": "here!",
+     "s": 6.203,
+     "e": 6.41
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 6.74,
+   "e": 8.92,
+   "shown": "Pip frowned. That wasn't funny at all.",
+   "spoken": "Pip frowned. That wasn't funny at all.",
+   "words": [
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 6.77,
+     "e": 7.033
+    },
+    {
+     "shown": "frowned.",
+     "spoken": "frowned.",
+     "s": 7.033,
+     "e": 7.49
+    },
+    {
+     "shown": "That",
+     "spoken": "That",
+     "s": 7.76,
+     "e": 7.957
+    },
+    {
+     "shown": "wasn't",
+     "spoken": "wasn't",
+     "s": 7.957,
+     "e": 8.154
+    },
+    {
+     "shown": "funny",
+     "spoken": "funny",
+     "s": 8.154,
+     "e": 8.496
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 8.496,
+     "e": 8.693
+    },
+    {
+     "shown": "all.",
+     "spoken": "all.",
+     "s": 8.693,
+     "e": 8.89
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "narrator",
+   "s": 9.22,
+   "e": 11.15,
+   "shown": "The next day, Fizz shouted again.",
+   "spoken": "The next day, Fizz shouted again.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 9.25,
+     "e": 9.463
+    },
+    {
+     "shown": "next",
+     "spoken": "next",
+     "s": 9.463,
+     "e": 9.677
+    },
+    {
+     "shown": "day,",
+     "spoken": "day,",
+     "s": 9.677,
+     "e": 9.89
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 10.07,
+     "e": 10.304
+    },
+    {
+     "shown": "shouted",
+     "spoken": "shouted",
+     "s": 10.304,
+     "e": 10.712
+    },
+    {
+     "shown": "again.",
+     "spoken": "again.",
+     "s": 10.712,
+     "e": 11.12
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "fizz",
+   "s": 11.45,
+   "e": 13.33,
+   "shown": "Help! My kite is really stuck this time!",
+   "spoken": "Help! My kite is really stuck this time!",
+   "words": [
+    {
+     "shown": "Help!",
+     "spoken": "Help!",
+     "s": 11.48,
+     "e": 11.688
+    },
+    {
+     "shown": "My",
+     "spoken": "My",
+     "s": 11.688,
+     "e": 11.896
+    },
+    {
+     "shown": "kite",
+     "spoken": "kite",
+     "s": 11.896,
+     "e": 12.105
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 12.105,
+     "e": 12.313
+    },
+    {
+     "shown": "really",
+     "spoken": "really",
+     "s": 12.313,
+     "e": 12.675
+    },
+    {
+     "shown": "stuck",
+     "spoken": "stuck",
+     "s": 12.675,
+     "e": 12.884
+    },
+    {
+     "shown": "this",
+     "spoken": "this",
+     "s": 12.884,
+     "e": 13.092
+    },
+    {
+     "shown": "time!",
+     "spoken": "time!",
+     "s": 13.092,
+     "e": 13.3
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 13.63,
+   "e": 17.439,
+   "shown": "Bobo dropped his honey and ran. But Fizz just laughed again.",
+   "spoken": "Bobo dropped his honey and ran. But Fizz just laughed again.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 13.66,
+     "e": 14.041
+    },
+    {
+     "shown": "dropped",
+     "spoken": "dropped",
+     "s": 14.041,
+     "e": 14.422
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 14.422,
+     "e": 14.641
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 14.641,
+     "e": 15.022
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 15.022,
+     "e": 15.241
+    },
+    {
+     "shown": "ran.",
+     "spoken": "ran.",
+     "s": 15.241,
+     "e": 15.46
+    },
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 15.87,
+     "e": 16.112
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 16.112,
+     "e": 16.354
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 16.354,
+     "e": 16.596
+    },
+    {
+     "shown": "laughed",
+     "spoken": "laughed",
+     "s": 16.596,
+     "e": 17.017
+    },
+    {
+     "shown": "again.",
+     "spoken": "again.",
+     "s": 17.017,
+     "e": 17.439
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 17.739,
+   "e": 21.195,
+   "shown": "Then, one windy afternoon, a big gust came. Whoosh!",
+   "spoken": "Then, one windy afternoon, a big gust came. Whoosh!",
+   "words": [
+    {
+     "shown": "Then,",
+     "spoken": "Then,",
+     "s": 17.769,
+     "e": 18.074
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 18.074,
+     "e": 18.379
+    },
+    {
+     "shown": "windy",
+     "spoken": "windy",
+     "s": 18.379,
+     "e": 18.911
+    },
+    {
+     "shown": "afternoon,",
+     "spoken": "afternoon,",
+     "s": 18.911,
+     "e": 19.668
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 19.668,
+     "e": 19.974
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 19.974,
+     "e": 20.279
+    },
+    {
+     "shown": "gust",
+     "spoken": "gust",
+     "s": 20.279,
+     "e": 20.584
+    },
+    {
+     "shown": "came.",
+     "spoken": "came.",
+     "s": 20.584,
+     "e": 20.889
+    },
+    {
+     "shown": "Whoosh!",
+     "spoken": "Whoosh!",
+     "s": 20.889,
+     "e": 21.195
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 21.495,
+   "e": 24.685,
+   "shown": "Fizz's kite flew up, up, and got stuck in the big tree.",
+   "spoken": "Fizz's kite flew up, up, and got stuck in the big tree.",
+   "words": [
+    {
+     "shown": "Fizz's",
+     "spoken": "Fizz's",
+     "s": 21.525,
+     "e": 21.785
+    },
+    {
+     "shown": "kite",
+     "spoken": "kite",
+     "s": 21.785,
+     "e": 22.046
+    },
+    {
+     "shown": "flew",
+     "spoken": "flew",
+     "s": 22.046,
+     "e": 22.307
+    },
+    {
+     "shown": "up,",
+     "spoken": "up,",
+     "s": 22.307,
+     "e": 22.568
+    },
+    {
+     "shown": "up,",
+     "spoken": "up,",
+     "s": 22.568,
+     "e": 22.829
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 22.829,
+     "e": 23.09
+    },
+    {
+     "shown": "got",
+     "spoken": "got",
+     "s": 23.09,
+     "e": 23.351
+    },
+    {
+     "shown": "stuck",
+     "spoken": "stuck",
+     "s": 23.351,
+     "e": 23.611
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 23.611,
+     "e": 23.872
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 23.872,
+     "e": 24.133
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 24.133,
+     "e": 24.394
+    },
+    {
+     "shown": "tree.",
+     "spoken": "tree.",
+     "s": 24.394,
+     "e": 24.655
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "fizz",
+   "s": 24.985,
+   "e": 26.495,
+   "shown": "Help! Please! It's true this time!",
+   "spoken": "Help! Please! It's true this time!",
+   "words": [
+    {
+     "shown": "Help!",
+     "spoken": "Help!",
+     "s": 25.015,
+     "e": 25.256
+    },
+    {
+     "shown": "Please!",
+     "spoken": "Please!",
+     "s": 25.256,
+     "e": 25.498
+    },
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "s": 25.498,
+     "e": 25.74
+    },
+    {
+     "shown": "true",
+     "spoken": "true",
+     "s": 25.74,
+     "e": 25.981
+    },
+    {
+     "shown": "this",
+     "spoken": "this",
+     "s": 25.981,
+     "e": 26.223
+    },
+    {
+     "shown": "time!",
+     "spoken": "time!",
+     "s": 26.223,
+     "e": 26.465
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 26.795,
+   "e": 29.647,
+   "shown": "But nobody came. They thought it was another joke.",
+   "spoken": "But nobody came. They thought it was another joke.",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 26.825,
+     "e": 27.061
+    },
+    {
+     "shown": "nobody",
+     "spoken": "nobody",
+     "s": 27.061,
+     "e": 27.646
+    },
+    {
+     "shown": "came.",
+     "spoken": "came.",
+     "s": 27.646,
+     "e": 27.882
+    },
+    {
+     "shown": "They",
+     "spoken": "They",
+     "s": 27.882,
+     "e": 28.118
+    },
+    {
+     "shown": "thought",
+     "spoken": "thought",
+     "s": 28.118,
+     "e": 28.354
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 28.354,
+     "e": 28.59
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 28.59,
+     "e": 28.826
+    },
+    {
+     "shown": "another",
+     "spoken": "another",
+     "s": 28.826,
+     "e": 29.411
+    },
+    {
+     "shown": "joke.",
+     "spoken": "joke.",
+     "s": 29.411,
+     "e": 29.647
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "narrator",
+   "s": 29.947,
+   "e": 32.797,
+   "shown": "So Fizz walked to his friends, feeling very small.",
+   "spoken": "So Fizz walked to his friends, feeling very small.",
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "s": 29.977,
+     "e": 30.192
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 30.192,
+     "e": 30.408
+    },
+    {
+     "shown": "walked",
+     "spoken": "walked",
+     "s": 30.408,
+     "e": 30.782
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 30.782,
+     "e": 30.997
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 30.997,
+     "e": 31.212
+    },
+    {
+     "shown": "friends,",
+     "spoken": "friends,",
+     "s": 31.212,
+     "e": 31.427
+    },
+    {
+     "shown": "feeling",
+     "spoken": "feeling",
+     "s": 31.727,
+     "e": 32.131
+    },
+    {
+     "shown": "very",
+     "spoken": "very",
+     "s": 32.131,
+     "e": 32.535
+    },
+    {
+     "shown": "small.",
+     "spoken": "small.",
+     "s": 32.535,
+     "e": 32.767
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "fizz",
+   "s": 33.097,
+   "e": 36.297,
+   "shown": "I'm sorry I tricked you. From now on, I'll only tell the truth.",
+   "spoken": "I'm sorry I tricked you. From now on, I'll only tell the truth.",
+   "words": [
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 33.127,
+     "e": 33.334
+    },
+    {
+     "shown": "sorry",
+     "spoken": "sorry",
+     "s": 33.334,
+     "e": 33.693
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 33.693,
+     "e": 33.899
+    },
+    {
+     "shown": "tricked",
+     "spoken": "tricked",
+     "s": 33.899,
+     "e": 34.258
+    },
+    {
+     "shown": "you.",
+     "spoken": "you.",
+     "s": 34.258,
+     "e": 34.464
+    },
+    {
+     "shown": "From",
+     "spoken": "From",
+     "s": 34.464,
+     "e": 34.671
+    },
+    {
+     "shown": "now",
+     "spoken": "now",
+     "s": 34.671,
+     "e": 34.877
+    },
+    {
+     "shown": "on,",
+     "spoken": "on,",
+     "s": 34.877,
+     "e": 35.083
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 35.083,
+     "e": 35.289
+    },
+    {
+     "shown": "only",
+     "spoken": "only",
+     "s": 35.289,
+     "e": 35.649
+    },
+    {
+     "shown": "tell",
+     "spoken": "tell",
+     "s": 35.649,
+     "e": 35.855
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 35.855,
+     "e": 36.061
+    },
+    {
+     "shown": "truth.",
+     "spoken": "truth.",
+     "s": 36.061,
+     "e": 36.267
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 36.597,
+   "e": 39.767,
+   "shown": "So Bobo stood on his tiptoes and pulled the kite down.",
+   "spoken": "So Bobo stood on his tiptoes and pulled the kite down.",
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "s": 36.627,
+     "e": 36.863
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 36.863,
+     "e": 37.272
+    },
+    {
+     "shown": "stood",
+     "spoken": "stood",
+     "s": 37.272,
+     "e": 37.507
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 37.507,
+     "e": 37.742
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 37.742,
+     "e": 37.978
+    },
+    {
+     "shown": "tiptoes",
+     "spoken": "tiptoes",
+     "s": 37.978,
+     "e": 38.387
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 38.387,
+     "e": 38.622
+    },
+    {
+     "shown": "pulled",
+     "spoken": "pulled",
+     "s": 38.622,
+     "e": 39.032
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 39.032,
+     "e": 39.267
+    },
+    {
+     "shown": "kite",
+     "spoken": "kite",
+     "s": 39.267,
+     "e": 39.502
+    },
+    {
+     "shown": "down.",
+     "spoken": "down.",
+     "s": 39.502,
+     "e": 39.737
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "narrator",
+   "s": 40.067,
+   "e": 43.317,
+   "shown": "When you tell the truth, your friends will always believe you.",
+   "spoken": "When you tell the truth, your friends will always believe you.",
+   "words": [
+    {
+     "shown": "When",
+     "spoken": "When",
+     "s": 40.097,
+     "e": 40.315
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 40.315,
+     "e": 40.533
+    },
+    {
+     "shown": "tell",
+     "spoken": "tell",
+     "s": 40.533,
+     "e": 40.751
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 40.751,
+     "e": 40.969
+    },
+    {
+     "shown": "truth,",
+     "spoken": "truth,",
+     "s": 40.969,
+     "e": 41.187
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "s": 41.467,
+     "e": 41.711
+    },
+    {
+     "shown": "friends",
+     "spoken": "friends",
+     "s": 41.711,
+     "e": 41.954
+    },
+    {
+     "shown": "will",
+     "spoken": "will",
+     "s": 41.954,
+     "e": 42.197
+    },
+    {
+     "shown": "always",
+     "spoken": "always",
+     "s": 42.197,
+     "e": 42.621
+    },
+    {
+     "shown": "believe",
+     "spoken": "believe",
+     "s": 42.621,
+     "e": 43.044
+    },
+    {
+     "shown": "you.",
+     "spoken": "you.",
+     "s": 43.044,
+     "e": 43.287
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "narrator",
+   "s": 43.617,
+   "e": 46.327,
+   "shown": "Would you believe Fizz if he called for help today?",
+   "spoken": "Would you believe Fizz if he called for help today?",
+   "words": [
+    {
+     "shown": "Would",
+     "spoken": "Would",
+     "s": 43.647,
+     "e": 43.864
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 43.864,
+     "e": 44.081
+    },
+    {
+     "shown": "believe",
+     "spoken": "believe",
+     "s": 44.081,
+     "e": 44.458
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 44.458,
+     "e": 44.675
+    },
+    {
+     "shown": "if",
+     "spoken": "if",
+     "s": 44.675,
+     "e": 44.892
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 44.892,
+     "e": 45.109
+    },
+    {
+     "shown": "called",
+     "spoken": "called",
+     "s": 45.109,
+     "e": 45.486
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 45.486,
+     "e": 45.703
+    },
+    {
+     "shown": "help",
+     "spoken": "help",
+     "s": 45.703,
+     "e": 45.92
+    },
+    {
+     "shown": "today?",
+     "spoken": "today?",
+     "s": 45.92,
+     "e": 46.297
+    }
+   ]
+  }
+ ]
+}

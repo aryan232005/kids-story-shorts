@@ -1,3 +1,36 @@
 [
- { "episode": "e01", "date": "2026-12-01", "title": "Pip and the Last Strawberry", "lesson": "sharing", "cast": ["pip", "bobo"], "places": ["meadow"], "music": "gentle", "style": "storybook bright" }
+ {
+  "episode": "e01",
+  "date": "2026-12-01",
+  "title": "Pip and the Last Strawberry",
+  "lesson": "sharing",
+  "cast": [
+   "pip",
+   "bobo"
+  ],
+  "places": [
+   "meadow"
+  ],
+  "music": "gentle",
+  "style": "storybook bright",
+  "hook": "Discovery"
+ },
+ {
+  "episode": "e02",
+  "date": "2026-12-02",
+  "title": "Fizz and the Kite Joke",
+  "lesson": "honesty",
+  "cast": [
+   "fizz",
+   "pip",
+   "bobo"
+  ],
+  "places": [
+   "yard by the big tree",
+   "village at sunset"
+  ],
+  "music": "playful",
+  "style": "storybook chapters",
+  "hook": "Problem"
+ }
 ]

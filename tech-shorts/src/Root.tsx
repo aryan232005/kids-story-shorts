@@ -3,6 +3,7 @@ import { Composition } from "remotion";
 import { episodes } from "./ep";
 import scriptsJson from "./scripts.json";
 import { EpisodeVideo, Sheet, durationOf, sheetSize } from "./kit/Episode";
+import { Logo, Banner } from "./brand/Brand";
 
 // Props must stay JSON (Remotion serializes them), so compositions get the episode id and look it up here.
 const Video: React.FC<{ ep: string }> = ({ ep }) => <EpisodeVideo def={episodes[ep]} />;
@@ -14,6 +15,8 @@ export const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9-]+/g, "-
 // Composition ids: "<ep>-<slug>" (the video, 1080x1920 @ 60fps) and "sheet-<ep>" (contact sheet).
 export const Root: React.FC = () => (
   <>
+    <Composition id="brand-logo" component={Logo} durationInFrames={1} fps={60} width={800} height={800} />
+    <Composition id="brand-banner" component={Banner} durationInFrames={1} fps={60} width={2560} height={1440} />
     {Object.values(episodes).map((def) => (
       <React.Fragment key={def.id}>
         <Composition id={`${def.id}-${slugify(scripts[def.id]?.slug ?? "untitled")}`} component={Video}

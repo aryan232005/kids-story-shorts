@@ -31,7 +31,7 @@ const lineFrames = (t: Timing) => t.lines.map((l, i) => {
   return { from, dur: Math.max(1, to - from) };
 });
 
-function useFonts() {
+export function useFonts() {
   const [h] = useState(() => delayRender("fonts"));
   useEffect(() => {
     Promise.all(["500", "800", "900"].map((w) => document.fonts.load(`${w} 60px Rubik`))).catch(() => {}).finally(() => continueRender(h));

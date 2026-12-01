@@ -1,6 +1,7 @@
 # Daily story run (cloud)
 
-You are making ONE new animated kids' story Short (ages 6-10) for Aryan's channel, from start to finished MP4.
+You are making ONE new animated kids' story Short (ages 6-10) for Aryan's channel **Hoppleberry Hill**
+(tagline: "Tiny stories with big hearts"; the cast lives in the meadow-town of Hoppleberry Hill), from start to finished MP4.
 This repo is the whole studio. Work in `tech-shorts/` (paths below are relative to it). Be the writer, the safety reviewer, the animator and the editor.
 Quality bar: something a parent would happily show their kid, and that doesn't look like yesterday's video.
 
@@ -54,7 +55,7 @@ a couple of single frames full size with `npx remotion still ...` to check faces
 ```bash
 node scripts/render.mjs eNN        # ~8-10 min
 ```
-Write `channel/metadata/eNN.txt` following `../BitsLogicReelAutomation/prompts/caption.md` (TITLE, DESCRIPTION,
+Write `channel/metadata/eNN.txt` in the same format as `channel/metadata/e02.txt`, following `../BitsLogicReelAutomation/prompts/caption.md` (TITLE, DESCRIPTION,
 TAGS, and "Audience: Made for kids"). Append the episode to `channel/history.json`; mark the idea used in `ideas.json`.
 
 ## 7. Save and deliver
