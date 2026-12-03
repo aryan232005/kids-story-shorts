@@ -1,0 +1,1018 @@
+{
+ "episode": "e03",
+ "fps": 60,
+ "total": 48.039,
+ "voice": "voice/e03.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "mimi",
+   "s": 0,
+   "e": 3.02,
+   "shown": "I wish I could sing at the Moon Party tonight!",
+   "spoken": "I wish I could sing at the Moon Party tonight!",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 0.03,
+     "e": 0.288
+    },
+    {
+     "shown": "wish",
+     "spoken": "wish",
+     "s": 0.288,
+     "e": 0.546
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 0.546,
+     "e": 0.803
+    },
+    {
+     "shown": "could",
+     "spoken": "could",
+     "s": 0.803,
+     "e": 1.061
+    },
+    {
+     "shown": "sing",
+     "spoken": "sing",
+     "s": 1.061,
+     "e": 1.319
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 1.319,
+     "e": 1.577
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 1.577,
+     "e": 1.835
+    },
+    {
+     "shown": "Moon",
+     "spoken": "Moon",
+     "s": 1.835,
+     "e": 2.092
+    },
+    {
+     "shown": "Party",
+     "spoken": "Party",
+     "s": 2.092,
+     "e": 2.541
+    },
+    {
+     "shown": "tonight!",
+     "spoken": "tonight!",
+     "s": 2.541,
+     "e": 2.99
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "narrator",
+   "s": 3.32,
+   "e": 6.83,
+   "shown": "But Mimi was shy. Her voice was as soft as a whisper.",
+   "spoken": "But Mimi was shy. Her voice was as soft as a whisper.",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 3.35,
+     "e": 3.586
+    },
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 3.586,
+     "e": 3.997
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 3.997,
+     "e": 4.234
+    },
+    {
+     "shown": "shy.",
+     "spoken": "shy.",
+     "s": 4.234,
+     "e": 4.47
+    },
+    {
+     "shown": "Her",
+     "spoken": "Her",
+     "s": 4.88,
+     "e": 5.1
+    },
+    {
+     "shown": "voice",
+     "spoken": "voice",
+     "s": 5.1,
+     "e": 5.319
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 5.319,
+     "e": 5.539
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "s": 5.539,
+     "e": 5.759
+    },
+    {
+     "shown": "soft",
+     "spoken": "soft",
+     "s": 5.759,
+     "e": 5.978
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "s": 5.978,
+     "e": 6.198
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 6.198,
+     "e": 6.418
+    },
+    {
+     "shown": "whisper.",
+     "spoken": "whisper.",
+     "s": 6.418,
+     "e": 6.8
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 7.13,
+   "e": 10.18,
+   "shown": "That night, everyone met by the pond under the big moon.",
+   "spoken": "That night, everyone met by the pond under the big moon.",
+   "words": [
+    {
+     "shown": "That",
+     "spoken": "That",
+     "s": 7.16,
+     "e": 7.475
+    },
+    {
+     "shown": "night,",
+     "spoken": "night,",
+     "s": 7.475,
+     "e": 7.79
+    },
+    {
+     "shown": "everyone",
+     "spoken": "everyone",
+     "s": 7.99,
+     "e": 8.468
+    },
+    {
+     "shown": "met",
+     "spoken": "met",
+     "s": 8.468,
+     "e": 8.66
+    },
+    {
+     "shown": "by",
+     "spoken": "by",
+     "s": 8.66,
+     "e": 8.853
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 8.853,
+     "e": 9.045
+    },
+    {
+     "shown": "pond",
+     "spoken": "pond",
+     "s": 9.045,
+     "e": 9.238
+    },
+    {
+     "shown": "under",
+     "spoken": "under",
+     "s": 9.238,
+     "e": 9.573
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 9.573,
+     "e": 9.765
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 9.765,
+     "e": 9.958
+    },
+    {
+     "shown": "moon.",
+     "spoken": "moon.",
+     "s": 9.958,
+     "e": 10.15
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 10.48,
+   "e": 13.54,
+   "shown": "Pip was going to sing the Moon Song. Then... Hic!",
+   "spoken": "Pip was going to sing the Moon Song. Then... Hic!",
+   "words": [
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 10.51,
+     "e": 10.709
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 10.709,
+     "e": 10.907
+    },
+    {
+     "shown": "going",
+     "spoken": "going",
+     "s": 10.907,
+     "e": 11.106
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 11.106,
+     "e": 11.305
+    },
+    {
+     "shown": "sing",
+     "spoken": "sing",
+     "s": 11.305,
+     "e": 11.504
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 11.504,
+     "e": 11.702
+    },
+    {
+     "shown": "Moon",
+     "spoken": "Moon",
+     "s": 11.702,
+     "e": 11.901
+    },
+    {
+     "shown": "Song.",
+     "spoken": "Song.",
+     "s": 11.901,
+     "e": 12.1
+    },
+    {
+     "shown": "Then...",
+     "spoken": "Then...",
+     "s": 12.42,
+     "e": 12.87
+    },
+    {
+     "shown": "Hic!",
+     "spoken": "Hic!",
+     "s": 13.11,
+     "e": 13.51
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "pip",
+   "s": 13.84,
+   "e": 16.78,
+   "shown": "Oh no! Hic! I can't sing with the hiccups! Hic!",
+   "spoken": "Oh no! Hic! I can't sing with the hiccups! Hic!",
+   "words": [
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 13.87,
+     "e": 14.138
+    },
+    {
+     "shown": "no!",
+     "spoken": "no!",
+     "s": 14.138,
+     "e": 14.406
+    },
+    {
+     "shown": "Hic!",
+     "spoken": "Hic!",
+     "s": 14.406,
+     "e": 14.674
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 14.674,
+     "e": 14.943
+    },
+    {
+     "shown": "can't",
+     "spoken": "can't",
+     "s": 14.943,
+     "e": 15.211
+    },
+    {
+     "shown": "sing",
+     "spoken": "sing",
+     "s": 15.211,
+     "e": 15.479
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 15.479,
+     "e": 15.747
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 15.747,
+     "e": 16.015
+    },
+    {
+     "shown": "hiccups!",
+     "spoken": "hiccups!",
+     "s": 16.015,
+     "e": 16.482
+    },
+    {
+     "shown": "Hic!",
+     "spoken": "Hic!",
+     "s": 16.482,
+     "e": 16.75
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "narrator",
+   "s": 17.08,
+   "e": 19.73,
+   "shown": "Everyone looked around. Who else knew the Moon Song?",
+   "spoken": "Everyone looked around. Who else knew the Moon Song?",
+   "words": [
+    {
+     "shown": "Everyone",
+     "spoken": "Everyone",
+     "s": 17.11,
+     "e": 17.576
+    },
+    {
+     "shown": "looked",
+     "spoken": "looked",
+     "s": 17.576,
+     "e": 17.903
+    },
+    {
+     "shown": "around.",
+     "spoken": "around.",
+     "s": 17.903,
+     "e": 18.23
+    },
+    {
+     "shown": "Who",
+     "spoken": "Who",
+     "s": 18.54,
+     "e": 18.733
+    },
+    {
+     "shown": "else",
+     "spoken": "else",
+     "s": 18.733,
+     "e": 18.927
+    },
+    {
+     "shown": "knew",
+     "spoken": "knew",
+     "s": 18.927,
+     "e": 19.12
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 19.12,
+     "e": 19.313
+    },
+    {
+     "shown": "Moon",
+     "spoken": "Moon",
+     "s": 19.313,
+     "e": 19.507
+    },
+    {
+     "shown": "Song?",
+     "spoken": "Song?",
+     "s": 19.507,
+     "e": 19.7
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 20.03,
+   "e": 23.01,
+   "shown": "Mimi knew every word. But her paws were shaking.",
+   "spoken": "Mimi knew every word. But her paws were shaking.",
+   "words": [
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 20.06,
+     "e": 20.424
+    },
+    {
+     "shown": "knew",
+     "spoken": "knew",
+     "s": 20.424,
+     "e": 20.633
+    },
+    {
+     "shown": "every",
+     "spoken": "every",
+     "s": 20.633,
+     "e": 21.151
+    },
+    {
+     "shown": "word.",
+     "spoken": "word.",
+     "s": 21.151,
+     "e": 21.36
+    },
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 21.71,
+     "e": 21.931
+    },
+    {
+     "shown": "her",
+     "spoken": "her",
+     "s": 21.931,
+     "e": 22.152
+    },
+    {
+     "shown": "paws",
+     "spoken": "paws",
+     "s": 22.152,
+     "e": 22.374
+    },
+    {
+     "shown": "were",
+     "spoken": "were",
+     "s": 22.374,
+     "e": 22.595
+    },
+    {
+     "shown": "shaking.",
+     "spoken": "shaking.",
+     "s": 22.595,
+     "e": 22.98
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "tula",
+   "s": 23.31,
+   "e": 27.27,
+   "shown": "A small voice is still a voice, little one. Give it a try.",
+   "spoken": "A small voice is still a voice, little one. Give it a try.",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 23.33,
+     "e": 23.631
+    },
+    {
+     "shown": "small",
+     "spoken": "small",
+     "s": 23.631,
+     "e": 23.932
+    },
+    {
+     "shown": "voice",
+     "spoken": "voice",
+     "s": 23.932,
+     "e": 24.232
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 24.232,
+     "e": 24.533
+    },
+    {
+     "shown": "still",
+     "spoken": "still",
+     "s": 24.533,
+     "e": 24.834
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 24.834,
+     "e": 25.135
+    },
+    {
+     "shown": "voice,",
+     "spoken": "voice,",
+     "s": 25.135,
+     "e": 25.435
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 25.435,
+     "e": 25.736
+    },
+    {
+     "shown": "one.",
+     "spoken": "one.",
+     "s": 25.736,
+     "e": 26.037
+    },
+    {
+     "shown": "Give",
+     "spoken": "Give",
+     "s": 26.037,
+     "e": 26.338
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 26.338,
+     "e": 26.638
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 26.638,
+     "e": 26.939
+    },
+    {
+     "shown": "try.",
+     "spoken": "try.",
+     "s": 26.939,
+     "e": 27.24
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 27.57,
+   "e": 31.379,
+   "shown": "Mimi took a big breath, and began to sing. Soft and sweet.",
+   "spoken": "Mimi took a big breath, and began to sing. Soft and sweet.",
+   "words": [
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 27.6,
+     "e": 28.088
+    },
+    {
+     "shown": "took",
+     "spoken": "took",
+     "s": 28.088,
+     "e": 28.368
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 28.368,
+     "e": 28.648
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 28.648,
+     "e": 28.929
+    },
+    {
+     "shown": "breath,",
+     "spoken": "breath,",
+     "s": 28.929,
+     "e": 29.209
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 29.209,
+     "e": 29.489
+    },
+    {
+     "shown": "began",
+     "spoken": "began",
+     "s": 29.489,
+     "e": 29.977
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 29.977,
+     "e": 30.258
+    },
+    {
+     "shown": "sing.",
+     "spoken": "sing.",
+     "s": 30.258,
+     "e": 30.538
+    },
+    {
+     "shown": "Soft",
+     "spoken": "Soft",
+     "s": 30.538,
+     "e": 30.818
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 30.818,
+     "e": 31.098
+    },
+    {
+     "shown": "sweet.",
+     "spoken": "sweet.",
+     "s": 31.098,
+     "e": 31.379
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 31.679,
+   "e": 35.539,
+   "shown": "Then Pip's hiccups joined in. Hic! Hic! Like a tiny drum!",
+   "spoken": "Then Pip's hiccups joined in. Hic! Hic! Like a tiny drum!",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 31.709,
+     "e": 31.996
+    },
+    {
+     "shown": "Pip's",
+     "spoken": "Pip's",
+     "s": 31.996,
+     "e": 32.283
+    },
+    {
+     "shown": "hiccups",
+     "spoken": "hiccups",
+     "s": 32.283,
+     "e": 32.784
+    },
+    {
+     "shown": "joined",
+     "spoken": "joined",
+     "s": 32.784,
+     "e": 33.284
+    },
+    {
+     "shown": "in.",
+     "spoken": "in.",
+     "s": 33.284,
+     "e": 33.571
+    },
+    {
+     "shown": "Hic!",
+     "spoken": "Hic!",
+     "s": 33.571,
+     "e": 33.859
+    },
+    {
+     "shown": "Hic!",
+     "spoken": "Hic!",
+     "s": 33.859,
+     "e": 34.146
+    },
+    {
+     "shown": "Like",
+     "spoken": "Like",
+     "s": 34.146,
+     "e": 34.434
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 34.434,
+     "e": 34.721
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 34.721,
+     "e": 35.221
+    },
+    {
+     "shown": "drum!",
+     "spoken": "drum!",
+     "s": 35.221,
+     "e": 35.509
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 35.839,
+   "e": 39.209,
+   "shown": "Tula hummed along. Soon the whole night was full of music.",
+   "spoken": "Toola hummed along. Soon the whole night was full of music.",
+   "words": [
+    {
+     "shown": "Tula",
+     "spoken": "Toola",
+     "s": 35.869,
+     "e": 36.235
+    },
+    {
+     "shown": "hummed",
+     "spoken": "hummed",
+     "s": 36.235,
+     "e": 36.602
+    },
+    {
+     "shown": "along.",
+     "spoken": "along.",
+     "s": 36.602,
+     "e": 36.969
+    },
+    {
+     "shown": "Soon",
+     "spoken": "Soon",
+     "s": 37.329,
+     "e": 37.54
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 37.54,
+     "e": 37.752
+    },
+    {
+     "shown": "whole",
+     "spoken": "whole",
+     "s": 37.752,
+     "e": 37.964
+    },
+    {
+     "shown": "night",
+     "spoken": "night",
+     "s": 37.964,
+     "e": 38.175
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 38.175,
+     "e": 38.387
+    },
+    {
+     "shown": "full",
+     "spoken": "full",
+     "s": 38.387,
+     "e": 38.599
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 38.599,
+     "e": 38.81
+    },
+    {
+     "shown": "music.",
+     "spoken": "music.",
+     "s": 38.81,
+     "e": 39.179
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "mimi",
+   "s": 39.509,
+   "e": 42.569,
+   "shown": "I did it! My voice was small, but I was brave!",
+   "spoken": "I did it! My voice was small, but I was brave!",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 39.539,
+     "e": 39.759
+    },
+    {
+     "shown": "did",
+     "spoken": "did",
+     "s": 39.759,
+     "e": 39.979
+    },
+    {
+     "shown": "it!",
+     "spoken": "it!",
+     "s": 39.979,
+     "e": 40.199
+    },
+    {
+     "shown": "My",
+     "spoken": "My",
+     "s": 40.329,
+     "e": 40.744
+    },
+    {
+     "shown": "voice",
+     "spoken": "voice",
+     "s": 40.744,
+     "e": 41.159
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 41.159,
+     "e": 41.574
+    },
+    {
+     "shown": "small,",
+     "spoken": "small,",
+     "s": 41.574,
+     "e": 41.989
+    },
+    {
+     "shown": "but",
+     "spoken": "but",
+     "s": 42.109,
+     "e": 42.216
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 42.216,
+     "e": 42.324
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 42.324,
+     "e": 42.431
+    },
+    {
+     "shown": "brave!",
+     "spoken": "brave!",
+     "s": 42.431,
+     "e": 42.539
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "narrator",
+   "s": 42.869,
+   "e": 45.999,
+   "shown": "Being brave means feeling scared, and trying anyway.",
+   "spoken": "Being brave means feeling scared, and trying anyway.",
+   "words": [
+    {
+     "shown": "Being",
+     "spoken": "Being",
+     "s": 42.899,
+     "e": 43.167
+    },
+    {
+     "shown": "brave",
+     "spoken": "brave",
+     "s": 43.167,
+     "e": 43.436
+    },
+    {
+     "shown": "means",
+     "spoken": "means",
+     "s": 43.436,
+     "e": 43.704
+    },
+    {
+     "shown": "feeling",
+     "spoken": "feeling",
+     "s": 43.704,
+     "e": 44.171
+    },
+    {
+     "shown": "scared,",
+     "spoken": "scared,",
+     "s": 44.171,
+     "e": 44.639
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 44.969,
+     "e": 45.192
+    },
+    {
+     "shown": "trying",
+     "spoken": "trying",
+     "s": 45.192,
+     "e": 45.415
+    },
+    {
+     "shown": "anyway.",
+     "spoken": "anyway.",
+     "s": 45.415,
+     "e": 45.969
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 46.299,
+   "e": 48.039,
+   "shown": "What would YOU be brave enough to try?",
+   "spoken": "What would YOU be brave enough to try?",
+   "words": [
+    {
+     "shown": "What",
+     "spoken": "What",
+     "s": 46.329,
+     "e": 46.521
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 46.521,
+     "e": 46.713
+    },
+    {
+     "shown": "YOU",
+     "spoken": "YOU",
+     "s": 46.713,
+     "e": 46.905
+    },
+    {
+     "shown": "be",
+     "spoken": "be",
+     "s": 46.905,
+     "e": 47.097
+    },
+    {
+     "shown": "brave",
+     "spoken": "brave",
+     "s": 47.097,
+     "e": 47.29
+    },
+    {
+     "shown": "enough",
+     "spoken": "enough",
+     "s": 47.29,
+     "e": 47.624
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 47.624,
+     "e": 47.816
+    },
+    {
+     "shown": "try?",
+     "spoken": "try?",
+     "s": 47.816,
+     "e": 48.009
+    }
+   ]
+  }
+ ]
+}

@@ -32,5 +32,23 @@
   "music": "playful",
   "style": "storybook chapters",
   "hook": "Problem"
+ },
+ {
+  "episode": "e03",
+  "date": "2026-12-03",
+  "title": "Mimi and the Moon Song",
+  "lesson": "bravery",
+  "cast": [
+   "mimi",
+   "pip",
+   "tula"
+  ],
+  "places": [
+   "Mimi's room at sunset",
+   "pond at night (Moon Party)"
+  ],
+  "music": "lullaby",
+  "style": "storybook pastel",
+  "hook": "Wish"
  }
 ]

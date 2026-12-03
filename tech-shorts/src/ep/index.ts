@@ -2,5 +2,6 @@
 import type { EpisodeDef } from "../kit";
 import e01 from "./e01";
 import e02 from "./e02";
+import e03 from "./e03";
 
-export const episodes: Record<string, EpisodeDef> = { e01, e02 };
+export const episodes: Record<string, EpisodeDef> = { e01, e02, e03 };
