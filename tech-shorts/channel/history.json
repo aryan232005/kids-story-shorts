@@ -50,5 +50,22 @@
   "music": "lullaby",
   "style": "storybook pastel",
   "hook": "Wish"
+ },
+ {
+  "episode": "e04",
+  "date": "2026-12-04",
+  "title": "Bobo and the Snowy Day Basket",
+  "lesson": "plan ahead",
+  "cast": [
+   "bobo",
+   "fizz"
+  ],
+  "places": [
+   "apple orchard (day, sunset)",
+   "Fizz's house on a snowy morning (outside + inside)"
+  ],
+  "music": "upbeat",
+  "style": "storybook bright",
+  "hook": "Surprise"
  }
 ]

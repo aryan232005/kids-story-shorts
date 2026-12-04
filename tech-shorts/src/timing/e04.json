@@ -1,0 +1,950 @@
+{
+ "episode": "e04",
+ "fps": 60,
+ "total": 47.58,
+ "voice": "voice/e04.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "narrator",
+   "s": 0,
+   "e": 3.52,
+   "shown": "Plop! A shiny red apple dropped right into Bobo's paws!",
+   "spoken": "Plop! A shiny red apple dropped right into Bobo's paws!",
+   "words": [
+    {
+     "shown": "Plop!",
+     "spoken": "Plop!",
+     "s": 0.03,
+     "e": 0.46
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 0.67,
+     "e": 0.908
+    },
+    {
+     "shown": "shiny",
+     "spoken": "shiny",
+     "s": 0.908,
+     "e": 1.323
+    },
+    {
+     "shown": "red",
+     "spoken": "red",
+     "s": 1.323,
+     "e": 1.561
+    },
+    {
+     "shown": "apple",
+     "spoken": "apple",
+     "s": 1.561,
+     "e": 1.799
+    },
+    {
+     "shown": "dropped",
+     "spoken": "dropped",
+     "s": 1.799,
+     "e": 2.214
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 2.214,
+     "e": 2.452
+    },
+    {
+     "shown": "into",
+     "spoken": "into",
+     "s": 2.452,
+     "e": 2.867
+    },
+    {
+     "shown": "Bobo's",
+     "spoken": "Bobo's",
+     "s": 2.867,
+     "e": 3.282
+    },
+    {
+     "shown": "paws!",
+     "spoken": "paws!",
+     "s": 3.282,
+     "e": 3.52
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "bobo",
+   "s": 3.82,
+   "e": 7.32,
+   "shown": "Apples! Just in time to fill my basket for winter.",
+   "spoken": "Apples! Just in time to fill my basket for winter.",
+   "words": [
+    {
+     "shown": "Apples!",
+     "spoken": "Apples!",
+     "s": 3.85,
+     "e": 4.3
+    },
+    {
+     "shown": "Just",
+     "spoken": "Just",
+     "s": 4.58,
+     "e": 4.839
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 4.839,
+     "e": 5.097
+    },
+    {
+     "shown": "time",
+     "spoken": "time",
+     "s": 5.097,
+     "e": 5.356
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 5.356,
+     "e": 5.614
+    },
+    {
+     "shown": "fill",
+     "spoken": "fill",
+     "s": 5.614,
+     "e": 5.873
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 5.873,
+     "e": 6.131
+    },
+    {
+     "shown": "basket",
+     "spoken": "basket",
+     "s": 6.131,
+     "e": 6.581
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 6.581,
+     "e": 6.84
+    },
+    {
+     "shown": "winter.",
+     "spoken": "winter.",
+     "s": 6.84,
+     "e": 7.29
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 7.62,
+   "e": 10.25,
+   "shown": "Fizz zoomed by, bouncing a big blue ball.",
+   "spoken": "Fizz zoomed by, bouncing a big blue ball.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 7.65,
+     "e": 7.933
+    },
+    {
+     "shown": "zoomed",
+     "spoken": "zoomed",
+     "s": 7.933,
+     "e": 8.427
+    },
+    {
+     "shown": "by,",
+     "spoken": "by,",
+     "s": 8.427,
+     "e": 8.71
+    },
+    {
+     "shown": "bouncing",
+     "spoken": "bouncing",
+     "s": 8.99,
+     "e": 9.363
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 9.363,
+     "e": 9.577
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 9.577,
+     "e": 9.791
+    },
+    {
+     "shown": "blue",
+     "spoken": "blue",
+     "s": 9.791,
+     "e": 10.006
+    },
+    {
+     "shown": "ball.",
+     "spoken": "ball.",
+     "s": 10.006,
+     "e": 10.22
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "fizz",
+   "s": 10.55,
+   "e": 12.55,
+   "shown": "Baskets are boring, Bobo! Come and play!",
+   "spoken": "Baskets are boring, Bobo! Come and play!",
+   "words": [
+    {
+     "shown": "Baskets",
+     "spoken": "Baskets",
+     "s": 10.58,
+     "e": 10.946
+    },
+    {
+     "shown": "are",
+     "spoken": "are",
+     "s": 10.946,
+     "e": 11.157
+    },
+    {
+     "shown": "boring,",
+     "spoken": "boring,",
+     "s": 11.157,
+     "e": 11.523
+    },
+    {
+     "shown": "Bobo!",
+     "spoken": "Bobo!",
+     "s": 11.523,
+     "e": 11.889
+    },
+    {
+     "shown": "Come",
+     "spoken": "Come",
+     "s": 11.889,
+     "e": 12.099
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 12.099,
+     "e": 12.31
+    },
+    {
+     "shown": "play!",
+     "spoken": "play!",
+     "s": 12.31,
+     "e": 12.52
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "bobo",
+   "s": 12.85,
+   "e": 17.254,
+   "shown": "I'll play soon. First, I'm saving snacks for snowy days.",
+   "spoken": "I'll play soon. First, I'm saving snacks for snowy days.",
+   "words": [
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 12.88,
+     "e": 13.261
+    },
+    {
+     "shown": "play",
+     "spoken": "play",
+     "s": 13.261,
+     "e": 13.642
+    },
+    {
+     "shown": "soon.",
+     "spoken": "soon.",
+     "s": 13.642,
+     "e": 14.023
+    },
+    {
+     "shown": "First,",
+     "spoken": "First,",
+     "s": 14.023,
+     "e": 14.404
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 14.404,
+     "e": 14.785
+    },
+    {
+     "shown": "saving",
+     "spoken": "saving",
+     "s": 14.785,
+     "e": 15.448
+    },
+    {
+     "shown": "snacks",
+     "spoken": "snacks",
+     "s": 15.448,
+     "e": 15.829
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 15.829,
+     "e": 16.21
+    },
+    {
+     "shown": "snowy",
+     "spoken": "snowy",
+     "s": 16.21,
+     "e": 16.873
+    },
+    {
+     "shown": "days.",
+     "spoken": "days.",
+     "s": 16.873,
+     "e": 17.254
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "narrator",
+   "s": 17.554,
+   "e": 20.984,
+   "shown": "Fizz played all day. Bobo picked, and picked, and picked.",
+   "spoken": "Fizz played all day. Bobo picked, and picked, and picked.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 17.584,
+     "e": 17.844
+    },
+    {
+     "shown": "played",
+     "spoken": "played",
+     "s": 17.844,
+     "e": 18.104
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 18.104,
+     "e": 18.363
+    },
+    {
+     "shown": "day.",
+     "spoken": "day.",
+     "s": 18.363,
+     "e": 18.623
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 18.623,
+     "e": 19.076
+    },
+    {
+     "shown": "picked,",
+     "spoken": "picked,",
+     "s": 19.076,
+     "e": 19.529
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 19.529,
+     "e": 19.789
+    },
+    {
+     "shown": "picked,",
+     "spoken": "picked,",
+     "s": 19.789,
+     "e": 20.241
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 20.241,
+     "e": 20.501
+    },
+    {
+     "shown": "picked.",
+     "spoken": "picked.",
+     "s": 20.501,
+     "e": 20.954
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 21.284,
+   "e": 24.584,
+   "shown": "When his basket was full, Bobo played too. Hooray!",
+   "spoken": "When his basket was full, Bobo played too. Hooray!",
+   "words": [
+    {
+     "shown": "When",
+     "spoken": "When",
+     "s": 21.314,
+     "e": 21.523
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 21.523,
+     "e": 21.732
+    },
+    {
+     "shown": "basket",
+     "spoken": "basket",
+     "s": 21.732,
+     "e": 22.096
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 22.096,
+     "e": 22.305
+    },
+    {
+     "shown": "full,",
+     "spoken": "full,",
+     "s": 22.305,
+     "e": 22.514
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 22.604,
+     "e": 23.088
+    },
+    {
+     "shown": "played",
+     "spoken": "played",
+     "s": 23.088,
+     "e": 23.366
+    },
+    {
+     "shown": "too.",
+     "spoken": "too.",
+     "s": 23.366,
+     "e": 23.644
+    },
+    {
+     "shown": "Hooray!",
+     "spoken": "Hooray!",
+     "s": 24.044,
+     "e": 24.554
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 24.884,
+   "e": 28.404,
+   "shown": "The next morning, soft white snow covered the whole orchard.",
+   "spoken": "The next morning, soft white snow covered the whole orchard.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 24.914,
+     "e": 25.119
+    },
+    {
+     "shown": "next",
+     "spoken": "next",
+     "s": 25.119,
+     "e": 25.325
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 25.325,
+     "e": 25.684
+    },
+    {
+     "shown": "soft",
+     "spoken": "soft",
+     "s": 26.014,
+     "e": 26.269
+    },
+    {
+     "shown": "white",
+     "spoken": "white",
+     "s": 26.269,
+     "e": 26.525
+    },
+    {
+     "shown": "snow",
+     "spoken": "snow",
+     "s": 26.525,
+     "e": 26.781
+    },
+    {
+     "shown": "covered",
+     "spoken": "covered",
+     "s": 26.781,
+     "e": 27.416
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 27.416,
+     "e": 27.672
+    },
+    {
+     "shown": "whole",
+     "spoken": "whole",
+     "s": 27.672,
+     "e": 27.928
+    },
+    {
+     "shown": "orchard.",
+     "spoken": "orchard.",
+     "s": 27.928,
+     "e": 28.374
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 28.704,
+   "e": 31.904,
+   "shown": "Grumble! Fizz was hungry, but his cupboard was empty.",
+   "spoken": "Grumble! Fizz was hungry, but his cupboard was empty.",
+   "words": [
+    {
+     "shown": "Grumble!",
+     "spoken": "Grumble!",
+     "s": 28.734,
+     "e": 29.234
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 29.404,
+     "e": 29.647
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 29.647,
+     "e": 29.89
+    },
+    {
+     "shown": "hungry,",
+     "spoken": "hungry,",
+     "s": 29.89,
+     "e": 30.314
+    },
+    {
+     "shown": "but",
+     "spoken": "but",
+     "s": 30.594,
+     "e": 30.791
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 30.791,
+     "e": 30.989
+    },
+    {
+     "shown": "cupboard",
+     "spoken": "cupboard",
+     "s": 30.989,
+     "e": 31.332
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 31.332,
+     "e": 31.53
+    },
+    {
+     "shown": "empty.",
+     "spoken": "empty.",
+     "s": 31.53,
+     "e": 31.874
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "fizz",
+   "s": 32.204,
+   "e": 34.234,
+   "shown": "Oh no. I didn't save any snacks at all.",
+   "spoken": "Oh no. I didn't save any snacks at all.",
+   "words": [
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 32.234,
+     "e": 32.436
+    },
+    {
+     "shown": "no.",
+     "spoken": "no.",
+     "s": 32.436,
+     "e": 32.638
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 32.638,
+     "e": 32.84
+    },
+    {
+     "shown": "didn't",
+     "spoken": "didn't",
+     "s": 32.84,
+     "e": 33.043
+    },
+    {
+     "shown": "save",
+     "spoken": "save",
+     "s": 33.043,
+     "e": 33.245
+    },
+    {
+     "shown": "any",
+     "spoken": "any",
+     "s": 33.245,
+     "e": 33.597
+    },
+    {
+     "shown": "snacks",
+     "spoken": "snacks",
+     "s": 33.597,
+     "e": 33.799
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 33.799,
+     "e": 34.001
+    },
+    {
+     "shown": "all.",
+     "spoken": "all.",
+     "s": 34.001,
+     "e": 34.204
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 34.534,
+   "e": 37.64,
+   "shown": "Knock, knock! It was Bobo, with his big basket.",
+   "spoken": "Knock, knock! It was Bobo, with his big basket.",
+   "words": [
+    {
+     "shown": "Knock,",
+     "spoken": "Knock,",
+     "s": 34.564,
+     "e": 34.857
+    },
+    {
+     "shown": "knock!",
+     "spoken": "knock!",
+     "s": 34.857,
+     "e": 35.151
+    },
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 35.151,
+     "e": 35.444
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 35.444,
+     "e": 35.737
+    },
+    {
+     "shown": "Bobo,",
+     "spoken": "Bobo,",
+     "s": 35.737,
+     "e": 36.248
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 36.248,
+     "e": 36.542
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 36.542,
+     "e": 36.835
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 36.835,
+     "e": 37.129
+    },
+    {
+     "shown": "basket.",
+     "spoken": "basket.",
+     "s": 37.129,
+     "e": 37.64
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "bobo",
+   "s": 37.94,
+   "e": 40.17,
+   "shown": "There's plenty for two. Let's share!",
+   "spoken": "There's plenty for two. Let's share!",
+   "words": [
+    {
+     "shown": "There's",
+     "spoken": "There's",
+     "s": 37.97,
+     "e": 38.357
+    },
+    {
+     "shown": "plenty",
+     "spoken": "plenty",
+     "s": 38.357,
+     "e": 38.744
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 38.744,
+     "e": 38.967
+    },
+    {
+     "shown": "two.",
+     "spoken": "two.",
+     "s": 38.967,
+     "e": 39.19
+    },
+    {
+     "shown": "Let's",
+     "spoken": "Let's",
+     "s": 39.36,
+     "e": 39.75
+    },
+    {
+     "shown": "share!",
+     "spoken": "share!",
+     "s": 39.75,
+     "e": 40.14
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "fizz",
+   "s": 40.47,
+   "e": 42.75,
+   "shown": "Thank you, Bobo! Next time, I'll plan ahead too.",
+   "spoken": "Thank you, Bobo! Next time, I'll plan ahead too.",
+   "words": [
+    {
+     "shown": "Thank",
+     "spoken": "Thank",
+     "s": 40.5,
+     "e": 40.711
+    },
+    {
+     "shown": "you,",
+     "spoken": "you,",
+     "s": 40.711,
+     "e": 40.923
+    },
+    {
+     "shown": "Bobo!",
+     "spoken": "Bobo!",
+     "s": 40.923,
+     "e": 41.292
+    },
+    {
+     "shown": "Next",
+     "spoken": "Next",
+     "s": 41.292,
+     "e": 41.504
+    },
+    {
+     "shown": "time,",
+     "spoken": "time,",
+     "s": 41.504,
+     "e": 41.715
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 41.715,
+     "e": 41.927
+    },
+    {
+     "shown": "plan",
+     "spoken": "plan",
+     "s": 41.927,
+     "e": 42.139
+    },
+    {
+     "shown": "ahead",
+     "spoken": "ahead",
+     "s": 42.139,
+     "e": 42.508
+    },
+    {
+     "shown": "too.",
+     "spoken": "too.",
+     "s": 42.508,
+     "e": 42.72
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 43.05,
+   "e": 45.5,
+   "shown": "Plan a little today, for a happy tomorrow.",
+   "spoken": "Plan a little today, for a happy tomorrow.",
+   "words": [
+    {
+     "shown": "Plan",
+     "spoken": "Plan",
+     "s": 43.08,
+     "e": 43.297
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 43.297,
+     "e": 43.514
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 43.514,
+     "e": 43.731
+    },
+    {
+     "shown": "today,",
+     "spoken": "today,",
+     "s": 43.731,
+     "e": 44.11
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 44.34,
+     "e": 44.521
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 44.521,
+     "e": 44.703
+    },
+    {
+     "shown": "happy",
+     "spoken": "happy",
+     "s": 44.703,
+     "e": 45.019
+    },
+    {
+     "shown": "tomorrow.",
+     "spoken": "tomorrow.",
+     "s": 45.019,
+     "e": 45.47
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "narrator",
+   "s": 45.8,
+   "e": 47.58,
+   "shown": "What would YOU save for a snowy day?",
+   "spoken": "What would YOU save for a snowy day?",
+   "words": [
+    {
+     "shown": "What",
+     "spoken": "What",
+     "s": 45.83,
+     "e": 46.026
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 46.026,
+     "e": 46.223
+    },
+    {
+     "shown": "YOU",
+     "spoken": "YOU",
+     "s": 46.223,
+     "e": 46.42
+    },
+    {
+     "shown": "save",
+     "spoken": "save",
+     "s": 46.42,
+     "e": 46.617
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 46.617,
+     "e": 46.813
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 46.813,
+     "e": 47.01
+    },
+    {
+     "shown": "snowy",
+     "spoken": "snowy",
+     "s": 47.01,
+     "e": 47.353
+    },
+    {
+     "shown": "day?",
+     "spoken": "day?",
+     "s": 47.353,
+     "e": 47.55
+    }
+   ]
+  }
+ ]
+}
