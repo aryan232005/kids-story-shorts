@@ -1,0 +1,936 @@
+{
+ "episode": "e05",
+ "fps": 60,
+ "total": 47.053,
+ "voice": "voice/e05.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "fizz",
+   "s": 0,
+   "e": 2.8,
+   "shown": "I'll find the golden acorn first! Just watch me!",
+   "spoken": "I'll find the golden acorn first! Just watch me!",
+   "words": [
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 0.03,
+     "e": 0.291
+    },
+    {
+     "shown": "find",
+     "spoken": "find",
+     "s": 0.291,
+     "e": 0.553
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 0.553,
+     "e": 0.814
+    },
+    {
+     "shown": "golden",
+     "spoken": "golden",
+     "s": 0.814,
+     "e": 1.269
+    },
+    {
+     "shown": "acorn",
+     "spoken": "acorn",
+     "s": 1.269,
+     "e": 1.724
+    },
+    {
+     "shown": "first!",
+     "spoken": "first!",
+     "s": 1.724,
+     "e": 1.986
+    },
+    {
+     "shown": "Just",
+     "spoken": "Just",
+     "s": 1.986,
+     "e": 2.247
+    },
+    {
+     "shown": "watch",
+     "spoken": "watch",
+     "s": 2.247,
+     "e": 2.509
+    },
+    {
+     "shown": "me!",
+     "spoken": "me!",
+     "s": 2.509,
+     "e": 2.77
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "narrator",
+   "s": 3.1,
+   "e": 6.984,
+   "shown": "It was treasure hunt day! Pip hid a golden acorn in the forest.",
+   "spoken": "It was treasure hunt day! Pip hid a golden acorn in the forest.",
+   "words": [
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 3.13,
+     "e": 3.334
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 3.334,
+     "e": 3.538
+    },
+    {
+     "shown": "treasure",
+     "spoken": "treasure",
+     "s": 3.538,
+     "e": 3.892
+    },
+    {
+     "shown": "hunt",
+     "spoken": "hunt",
+     "s": 3.892,
+     "e": 4.096
+    },
+    {
+     "shown": "day!",
+     "spoken": "day!",
+     "s": 4.096,
+     "e": 4.3
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 4.72,
+     "e": 4.941
+    },
+    {
+     "shown": "hid",
+     "spoken": "hid",
+     "s": 4.941,
+     "e": 5.163
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 5.163,
+     "e": 5.384
+    },
+    {
+     "shown": "golden",
+     "spoken": "golden",
+     "s": 5.384,
+     "e": 5.77
+    },
+    {
+     "shown": "acorn",
+     "spoken": "acorn",
+     "s": 5.77,
+     "e": 6.156
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 6.156,
+     "e": 6.377
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 6.377,
+     "e": 6.598
+    },
+    {
+     "shown": "forest.",
+     "spoken": "forest.",
+     "s": 6.598,
+     "e": 6.984
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "pip",
+   "s": 7.284,
+   "e": 8.844,
+   "shown": "Ready, set... go!",
+   "spoken": "Ready, set... go!",
+   "words": [
+    {
+     "shown": "Ready,",
+     "spoken": "Ready,",
+     "s": 7.314,
+     "e": 8.012
+    },
+    {
+     "shown": "set...",
+     "spoken": "set...",
+     "s": 8.012,
+     "e": 8.413
+    },
+    {
+     "shown": "go!",
+     "spoken": "go!",
+     "s": 8.413,
+     "e": 8.814
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 9.144,
+   "e": 11.764,
+   "shown": "Zoom! Fizz dashed off, fast as the wind.",
+   "spoken": "Zoom! Fizz dashed off, fast as the wind.",
+   "words": [
+    {
+     "shown": "Zoom!",
+     "spoken": "Zoom!",
+     "s": 9.174,
+     "e": 9.684
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 9.844,
+     "e": 10.087
+    },
+    {
+     "shown": "dashed",
+     "spoken": "dashed",
+     "s": 10.087,
+     "e": 10.511
+    },
+    {
+     "shown": "off,",
+     "spoken": "off,",
+     "s": 10.511,
+     "e": 10.754
+    },
+    {
+     "shown": "fast",
+     "spoken": "fast",
+     "s": 10.884,
+     "e": 11.097
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "s": 11.097,
+     "e": 11.309
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 11.309,
+     "e": 11.521
+    },
+    {
+     "shown": "wind.",
+     "spoken": "wind.",
+     "s": 11.521,
+     "e": 11.734
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "tula",
+   "s": 12.064,
+   "e": 14.444,
+   "shown": "I'll go slow, and look closely.",
+   "spoken": "I'll go slow, and look closely.",
+   "words": [
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 12.094,
+     "e": 12.564
+    },
+    {
+     "shown": "go",
+     "spoken": "go",
+     "s": 12.564,
+     "e": 13.034
+    },
+    {
+     "shown": "slow,",
+     "spoken": "slow,",
+     "s": 13.034,
+     "e": 13.504
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 13.614,
+     "e": 13.793
+    },
+    {
+     "shown": "look",
+     "spoken": "look",
+     "s": 13.793,
+     "e": 13.971
+    },
+    {
+     "shown": "closely.",
+     "spoken": "closely.",
+     "s": 13.971,
+     "e": 14.414
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "narrator",
+   "s": 14.744,
+   "e": 18.154,
+   "shown": "Fizz zipped past rocks and logs. Zip! Zip! Zip!",
+   "spoken": "Fizz zipped past rocks and logs. Zip! Zip! Zip!",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 14.774,
+     "e": 15.047
+    },
+    {
+     "shown": "zipped",
+     "spoken": "zipped",
+     "s": 15.047,
+     "e": 15.522
+    },
+    {
+     "shown": "past",
+     "spoken": "past",
+     "s": 15.522,
+     "e": 15.795
+    },
+    {
+     "shown": "rocks",
+     "spoken": "rocks",
+     "s": 15.795,
+     "e": 16.068
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 16.068,
+     "e": 16.341
+    },
+    {
+     "shown": "logs.",
+     "spoken": "logs.",
+     "s": 16.341,
+     "e": 16.614
+    },
+    {
+     "shown": "Zip!",
+     "spoken": "Zip!",
+     "s": 16.954,
+     "e": 17.284
+    },
+    {
+     "shown": "Zip!",
+     "spoken": "Zip!",
+     "s": 17.394,
+     "e": 18.014
+    },
+    {
+     "shown": "Zip!",
+     "spoken": "Zip!",
+     "s": 18.104,
+     "e": 18.124
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 18.454,
+   "e": 20.714,
+   "shown": "But he was so fast, he didn't see a thing.",
+   "spoken": "But he was so fast, he didn't see a thing.",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 18.484,
+     "e": 18.708
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 18.708,
+     "e": 18.932
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 18.932,
+     "e": 19.156
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 19.156,
+     "e": 19.38
+    },
+    {
+     "shown": "fast,",
+     "spoken": "fast,",
+     "s": 19.38,
+     "e": 19.604
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 19.804,
+     "e": 19.98
+    },
+    {
+     "shown": "didn't",
+     "spoken": "didn't",
+     "s": 19.98,
+     "e": 20.156
+    },
+    {
+     "shown": "see",
+     "spoken": "see",
+     "s": 20.156,
+     "e": 20.332
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 20.332,
+     "e": 20.508
+    },
+    {
+     "shown": "thing.",
+     "spoken": "thing.",
+     "s": 20.508,
+     "e": 20.684
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 21.014,
+   "e": 23.974,
+   "shown": "Tula went step by step, peeking under every leaf.",
+   "spoken": "Toola went step by step, peeking under every leaf.",
+   "words": [
+    {
+     "shown": "Tula",
+     "spoken": "Toola",
+     "s": 21.044,
+     "e": 21.453
+    },
+    {
+     "shown": "went",
+     "spoken": "went",
+     "s": 21.453,
+     "e": 21.689
+    },
+    {
+     "shown": "step",
+     "spoken": "step",
+     "s": 21.689,
+     "e": 21.924
+    },
+    {
+     "shown": "by",
+     "spoken": "by",
+     "s": 21.924,
+     "e": 22.159
+    },
+    {
+     "shown": "step,",
+     "spoken": "step,",
+     "s": 22.159,
+     "e": 22.394
+    },
+    {
+     "shown": "peeking",
+     "spoken": "peeking",
+     "s": 22.704,
+     "e": 23.014
+    },
+    {
+     "shown": "under",
+     "spoken": "under",
+     "s": 23.014,
+     "e": 23.324
+    },
+    {
+     "shown": "every",
+     "spoken": "every",
+     "s": 23.324,
+     "e": 23.766
+    },
+    {
+     "shown": "leaf.",
+     "spoken": "leaf.",
+     "s": 23.766,
+     "e": 23.944
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "tula",
+   "s": 24.274,
+   "e": 26.583,
+   "shown": "Look! Tiny bunny footprints!",
+   "spoken": "Look! Tiny bunny footprints!",
+   "words": [
+    {
+     "shown": "Look!",
+     "spoken": "Look!",
+     "s": 24.294,
+     "e": 24.662
+    },
+    {
+     "shown": "Tiny",
+     "spoken": "Tiny",
+     "s": 24.662,
+     "e": 25.302
+    },
+    {
+     "shown": "bunny",
+     "spoken": "bunny",
+     "s": 25.302,
+     "e": 25.943
+    },
+    {
+     "shown": "footprints!",
+     "spoken": "footprints!",
+     "s": 25.943,
+     "e": 26.583
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 26.883,
+   "e": 29.083,
+   "shown": "The footprints led to a big mossy log.",
+   "spoken": "The footprints led to a big mossy log.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 26.913,
+     "e": 27.139
+    },
+    {
+     "shown": "footprints",
+     "spoken": "footprints",
+     "s": 27.139,
+     "e": 27.532
+    },
+    {
+     "shown": "led",
+     "spoken": "led",
+     "s": 27.532,
+     "e": 27.758
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 27.758,
+     "e": 27.983
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 27.983,
+     "e": 28.209
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 28.209,
+     "e": 28.435
+    },
+    {
+     "shown": "mossy",
+     "spoken": "mossy",
+     "s": 28.435,
+     "e": 28.828
+    },
+    {
+     "shown": "log.",
+     "spoken": "log.",
+     "s": 28.828,
+     "e": 29.053
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 29.383,
+   "e": 31.623,
+   "shown": "Fizz zoomed back, huffing and puffing.",
+   "spoken": "Fizz zoomed back, huffing and puffing.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 29.413,
+     "e": 29.67
+    },
+    {
+     "shown": "zoomed",
+     "spoken": "zoomed",
+     "s": 29.67,
+     "e": 30.117
+    },
+    {
+     "shown": "back,",
+     "spoken": "back,",
+     "s": 30.117,
+     "e": 30.373
+    },
+    {
+     "shown": "huffing",
+     "spoken": "huffing",
+     "s": 30.553,
+     "e": 30.957
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 30.957,
+     "e": 31.189
+    },
+    {
+     "shown": "puffing.",
+     "spoken": "puffing.",
+     "s": 31.189,
+     "e": 31.593
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "fizz",
+   "s": 31.923,
+   "e": 34.133,
+   "shown": "I'm the fastest. But I can't find it anywhere!",
+   "spoken": "I'm the fastest. But I can't find it anywhere!",
+   "words": [
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 31.953,
+     "e": 32.145
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 32.145,
+     "e": 32.336
+    },
+    {
+     "shown": "fastest.",
+     "spoken": "fastest.",
+     "s": 32.336,
+     "e": 32.67
+    },
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 32.67,
+     "e": 32.862
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 32.862,
+     "e": 33.053
+    },
+    {
+     "shown": "can't",
+     "spoken": "can't",
+     "s": 33.053,
+     "e": 33.245
+    },
+    {
+     "shown": "find",
+     "spoken": "find",
+     "s": 33.245,
+     "e": 33.436
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 33.436,
+     "e": 33.628
+    },
+    {
+     "shown": "anywhere!",
+     "spoken": "anywhere!",
+     "s": 33.628,
+     "e": 34.103
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "tula",
+   "s": 34.433,
+   "e": 37.123,
+   "shown": "Come, Fizz. Let's look together, slowly.",
+   "spoken": "Come, Fizz. Let's look together, slowly.",
+   "words": [
+    {
+     "shown": "Come,",
+     "spoken": "Come,",
+     "s": 34.463,
+     "e": 34.783
+    },
+    {
+     "shown": "Fizz.",
+     "spoken": "Fizz.",
+     "s": 34.783,
+     "e": 35.103
+    },
+    {
+     "shown": "Let's",
+     "spoken": "Let's",
+     "s": 35.103,
+     "e": 35.423
+    },
+    {
+     "shown": "look",
+     "spoken": "look",
+     "s": 35.423,
+     "e": 35.743
+    },
+    {
+     "shown": "together,",
+     "spoken": "together,",
+     "s": 35.743,
+     "e": 36.536
+    },
+    {
+     "shown": "slowly.",
+     "spoken": "slowly.",
+     "s": 36.536,
+     "e": 37.093
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 37.423,
+   "e": 40.523,
+   "shown": "They peeked in together. The golden acorn! Hooray!",
+   "spoken": "They peeked in together. The golden acorn! Hooray!",
+   "words": [
+    {
+     "shown": "They",
+     "spoken": "They",
+     "s": 37.453,
+     "e": 37.619
+    },
+    {
+     "shown": "peeked",
+     "spoken": "peeked",
+     "s": 37.619,
+     "e": 37.907
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 37.907,
+     "e": 38.072
+    },
+    {
+     "shown": "together.",
+     "spoken": "together.",
+     "s": 38.072,
+     "e": 38.483
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 38.843,
+     "e": 39.08
+    },
+    {
+     "shown": "golden",
+     "spoken": "golden",
+     "s": 39.08,
+     "e": 39.492
+    },
+    {
+     "shown": "acorn!",
+     "spoken": "acorn!",
+     "s": 39.492,
+     "e": 39.903
+    },
+    {
+     "shown": "Hooray!",
+     "spoken": "Hooray!",
+     "s": 39.993,
+     "e": 40.493
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "narrator",
+   "s": 40.823,
+   "e": 43.803,
+   "shown": "Fast is fun, but going slow helps you see more.",
+   "spoken": "Fast is fun, but going slow helps you see more.",
+   "words": [
+    {
+     "shown": "Fast",
+     "spoken": "Fast",
+     "s": 40.853,
+     "e": 41.173
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 41.173,
+     "e": 41.493
+    },
+    {
+     "shown": "fun,",
+     "spoken": "fun,",
+     "s": 41.493,
+     "e": 41.813
+    },
+    {
+     "shown": "but",
+     "spoken": "but",
+     "s": 42.113,
+     "e": 42.35
+    },
+    {
+     "shown": "going",
+     "spoken": "going",
+     "s": 42.35,
+     "e": 42.588
+    },
+    {
+     "shown": "slow",
+     "spoken": "slow",
+     "s": 42.588,
+     "e": 42.825
+    },
+    {
+     "shown": "helps",
+     "spoken": "helps",
+     "s": 42.825,
+     "e": 43.062
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 43.062,
+     "e": 43.299
+    },
+    {
+     "shown": "see",
+     "spoken": "see",
+     "s": 43.299,
+     "e": 43.536
+    },
+    {
+     "shown": "more.",
+     "spoken": "more.",
+     "s": 43.536,
+     "e": 43.773
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "narrator",
+   "s": 44.103,
+   "e": 47.053,
+   "shown": "Would YOU zoom like Fizz, or look closely like Tula?",
+   "spoken": "Would YOU zoom like Fizz, or look closely like Toola?",
+   "words": [
+    {
+     "shown": "Would",
+     "spoken": "Would",
+     "s": 44.133,
+     "e": 44.37
+    },
+    {
+     "shown": "YOU",
+     "spoken": "YOU",
+     "s": 44.37,
+     "e": 44.606
+    },
+    {
+     "shown": "zoom",
+     "spoken": "zoom",
+     "s": 44.606,
+     "e": 44.843
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 44.843,
+     "e": 45.079
+    },
+    {
+     "shown": "Fizz,",
+     "spoken": "Fizz,",
+     "s": 45.079,
+     "e": 45.316
+    },
+    {
+     "shown": "or",
+     "spoken": "or",
+     "s": 45.316,
+     "e": 45.552
+    },
+    {
+     "shown": "look",
+     "spoken": "look",
+     "s": 45.552,
+     "e": 45.788
+    },
+    {
+     "shown": "closely",
+     "spoken": "closely",
+     "s": 45.788,
+     "e": 46.375
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 46.375,
+     "e": 46.612
+    },
+    {
+     "shown": "Tula?",
+     "spoken": "Toola?",
+     "s": 46.612,
+     "e": 47.023
+    }
+   ]
+  }
+ ]
+}

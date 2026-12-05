@@ -67,5 +67,22 @@
   "music": "upbeat",
   "style": "storybook bright",
   "hook": "Surprise"
+ },
+ {
+  "episode": "e05",
+  "date": "2026-12-05",
+  "title": "Tula and the Golden Acorn",
+  "lesson": "slow and careful (notice more)",
+  "cast": [
+   "tula",
+   "fizz",
+   "pip"
+  ],
+  "places": [
+   "sunny forest with light beams (day)"
+  ],
+  "music": "adventure",
+  "style": "storybook chapters",
+  "hook": "Challenge"
  }
 ]
