@@ -101,5 +101,23 @@
   "music": "gentle",
   "style": "storybook pastel",
   "hook": "Question"
+ },
+ {
+  "episode": "e07",
+  "date": "2026-12-06",
+  "title": "Fizz and the Swing Turns",
+  "lesson": "taking turns",
+  "cast": [
+   "fizz",
+   "mimi",
+   "bobo"
+  ],
+  "places": [
+   "meadow under the big oak with a rope swing (day)"
+  ],
+  "music": "playful",
+  "style": "storybook bright",
+  "hook": "Surprise",
+  "note": "bonus episode, requested by Aryan on the same day as e06"
  }
 ]

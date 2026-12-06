@@ -1,0 +1,920 @@
+{
+ "episode": "e07",
+ "fps": 60,
+ "total": 45.74,
+ "voice": "voice/e07.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "narrator",
+   "s": 0,
+   "e": 3.02,
+   "shown": "Whee! A brand-new swing hung from the big oak tree!",
+   "spoken": "Whee! A brand-new swing hung from the big oak tree!",
+   "words": [
+    {
+     "shown": "Whee!",
+     "spoken": "Whee!",
+     "s": 0.03,
+     "e": 0.4
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 0.67,
+     "e": 0.908
+    },
+    {
+     "shown": "brand-new",
+     "spoken": "brand-new",
+     "s": 0.908,
+     "e": 1.323
+    },
+    {
+     "shown": "swing",
+     "spoken": "swing",
+     "s": 1.323,
+     "e": 1.561
+    },
+    {
+     "shown": "hung",
+     "spoken": "hung",
+     "s": 1.561,
+     "e": 1.799
+    },
+    {
+     "shown": "from",
+     "spoken": "from",
+     "s": 1.799,
+     "e": 2.037
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 2.037,
+     "e": 2.275
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 2.275,
+     "e": 2.514
+    },
+    {
+     "shown": "oak",
+     "spoken": "oak",
+     "s": 2.514,
+     "e": 2.752
+    },
+    {
+     "shown": "tree!",
+     "spoken": "tree!",
+     "s": 2.752,
+     "e": 2.99
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "narrator",
+   "s": 3.32,
+   "e": 7.25,
+   "shown": "Fizz got there first. He swung back and forth, back and forth.",
+   "spoken": "Fizz got there first. He swung back and forth, back and forth.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 3.35,
+     "e": 3.667
+    },
+    {
+     "shown": "got",
+     "spoken": "got",
+     "s": 3.667,
+     "e": 3.985
+    },
+    {
+     "shown": "there",
+     "spoken": "there",
+     "s": 3.985,
+     "e": 4.303
+    },
+    {
+     "shown": "first.",
+     "spoken": "first.",
+     "s": 4.303,
+     "e": 4.62
+    },
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 5.03,
+     "e": 5.28
+    },
+    {
+     "shown": "swung",
+     "spoken": "swung",
+     "s": 5.28,
+     "e": 5.53
+    },
+    {
+     "shown": "back",
+     "spoken": "back",
+     "s": 5.53,
+     "e": 5.78
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 5.78,
+     "e": 6.03
+    },
+    {
+     "shown": "forth,",
+     "spoken": "forth,",
+     "s": 6.03,
+     "e": 6.28
+    },
+    {
+     "shown": "back",
+     "spoken": "back",
+     "s": 6.37,
+     "e": 6.653
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 6.653,
+     "e": 6.937
+    },
+    {
+     "shown": "forth.",
+     "spoken": "forth.",
+     "s": 6.937,
+     "e": 7.22
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 7.55,
+   "e": 10.18,
+   "shown": "Mimi and Bobo came to wait for a turn.",
+   "spoken": "Mimi and Bobo came to wait for a turn.",
+   "words": [
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 7.58,
+     "e": 8.007
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 8.007,
+     "e": 8.252
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 8.252,
+     "e": 8.679
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 8.679,
+     "e": 8.924
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 8.924,
+     "e": 9.169
+    },
+    {
+     "shown": "wait",
+     "spoken": "wait",
+     "s": 9.169,
+     "e": 9.414
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 9.414,
+     "e": 9.66
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 9.66,
+     "e": 9.905
+    },
+    {
+     "shown": "turn.",
+     "spoken": "turn.",
+     "s": 9.905,
+     "e": 10.15
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "mimi",
+   "s": 10.48,
+   "e": 12.5,
+   "shown": "Can I have a turn, Fizz?",
+   "spoken": "Can I have a turn, Fizz?",
+   "words": [
+    {
+     "shown": "Can",
+     "spoken": "Can",
+     "s": 10.51,
+     "e": 10.837
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 10.837,
+     "e": 11.163
+    },
+    {
+     "shown": "have",
+     "spoken": "have",
+     "s": 11.163,
+     "e": 11.49
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 11.49,
+     "e": 11.817
+    },
+    {
+     "shown": "turn,",
+     "spoken": "turn,",
+     "s": 11.817,
+     "e": 12.143
+    },
+    {
+     "shown": "Fizz?",
+     "spoken": "Fizz?",
+     "s": 12.143,
+     "e": 12.47
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "fizz",
+   "s": 12.8,
+   "e": 14.29,
+   "shown": "Not yet! Just one more swing!",
+   "spoken": "Not yet! Just one more swing!",
+   "words": [
+    {
+     "shown": "Not",
+     "spoken": "Not",
+     "s": 12.83,
+     "e": 13.068
+    },
+    {
+     "shown": "yet!",
+     "spoken": "yet!",
+     "s": 13.068,
+     "e": 13.307
+    },
+    {
+     "shown": "Just",
+     "spoken": "Just",
+     "s": 13.307,
+     "e": 13.545
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 13.545,
+     "e": 13.783
+    },
+    {
+     "shown": "more",
+     "spoken": "more",
+     "s": 13.783,
+     "e": 14.022
+    },
+    {
+     "shown": "swing!",
+     "spoken": "swing!",
+     "s": 14.022,
+     "e": 14.26
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "narrator",
+   "s": 14.59,
+   "e": 18.15,
+   "shown": "One more swing became ten more swings. Then twenty!",
+   "spoken": "One more swing became ten more swings. Then twenty!",
+   "words": [
+    {
+     "shown": "One",
+     "spoken": "One",
+     "s": 14.62,
+     "e": 14.921
+    },
+    {
+     "shown": "more",
+     "spoken": "more",
+     "s": 14.921,
+     "e": 15.222
+    },
+    {
+     "shown": "swing",
+     "spoken": "swing",
+     "s": 15.222,
+     "e": 15.523
+    },
+    {
+     "shown": "became",
+     "spoken": "became",
+     "s": 15.523,
+     "e": 16.047
+    },
+    {
+     "shown": "ten",
+     "spoken": "ten",
+     "s": 16.047,
+     "e": 16.348
+    },
+    {
+     "shown": "more",
+     "spoken": "more",
+     "s": 16.348,
+     "e": 16.649
+    },
+    {
+     "shown": "swings.",
+     "spoken": "swings.",
+     "s": 16.649,
+     "e": 16.95
+    },
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 17.36,
+     "e": 17.637
+    },
+    {
+     "shown": "twenty!",
+     "spoken": "twenty!",
+     "s": 17.637,
+     "e": 18.12
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 18.45,
+   "e": 21.81,
+   "shown": "Mimi sat down on a rock. Bobo started to yawn.",
+   "spoken": "Mimi sat down on a rock. Bobo started to yawn.",
+   "words": [
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 18.48,
+     "e": 18.88
+    },
+    {
+     "shown": "sat",
+     "spoken": "sat",
+     "s": 18.88,
+     "e": 19.11
+    },
+    {
+     "shown": "down",
+     "spoken": "down",
+     "s": 19.11,
+     "e": 19.34
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 19.34,
+     "e": 19.57
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 19.57,
+     "e": 19.8
+    },
+    {
+     "shown": "rock.",
+     "spoken": "rock.",
+     "s": 19.8,
+     "e": 20.03
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 20.4,
+     "e": 20.838
+    },
+    {
+     "shown": "started",
+     "spoken": "started",
+     "s": 20.838,
+     "e": 21.276
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 21.276,
+     "e": 21.528
+    },
+    {
+     "shown": "yawn.",
+     "spoken": "yawn.",
+     "s": 21.528,
+     "e": 21.78
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 22.11,
+   "e": 25.49,
+   "shown": "Soon, Fizz looked around. He was swinging all alone.",
+   "spoken": "Soon, Fizz looked around. He was swinging all alone.",
+   "words": [
+    {
+     "shown": "Soon,",
+     "spoken": "Soon,",
+     "s": 22.14,
+     "e": 22.418
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 22.418,
+     "e": 22.695
+    },
+    {
+     "shown": "looked",
+     "spoken": "looked",
+     "s": 22.695,
+     "e": 23.178
+    },
+    {
+     "shown": "around.",
+     "spoken": "around.",
+     "s": 23.178,
+     "e": 23.661
+    },
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 23.661,
+     "e": 23.939
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 23.939,
+     "e": 24.216
+    },
+    {
+     "shown": "swinging",
+     "spoken": "swinging",
+     "s": 24.216,
+     "e": 24.699
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 24.699,
+     "e": 24.977
+    },
+    {
+     "shown": "alone.",
+     "spoken": "alone.",
+     "s": 24.977,
+     "e": 25.46
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 25.79,
+   "e": 28.35,
+   "shown": "Mimi and Bobo were playing tag together.",
+   "spoken": "Mimi and Bobo were playing tag together.",
+   "words": [
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 25.82,
+     "e": 26.257
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 26.257,
+     "e": 26.508
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 26.508,
+     "e": 26.945
+    },
+    {
+     "shown": "were",
+     "spoken": "were",
+     "s": 26.945,
+     "e": 27.195
+    },
+    {
+     "shown": "playing",
+     "spoken": "playing",
+     "s": 27.195,
+     "e": 27.446
+    },
+    {
+     "shown": "tag",
+     "spoken": "tag",
+     "s": 27.446,
+     "e": 27.697
+    },
+    {
+     "shown": "together.",
+     "spoken": "together.",
+     "s": 27.697,
+     "e": 28.32
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "fizz",
+   "s": 28.65,
+   "e": 30.65,
+   "shown": "Swinging by myself isn't fun at all.",
+   "spoken": "Swinging by myself isn't fun at all.",
+   "words": [
+    {
+     "shown": "Swinging",
+     "spoken": "Swinging",
+     "s": 28.68,
+     "e": 29.078
+    },
+    {
+     "shown": "by",
+     "spoken": "by",
+     "s": 29.078,
+     "e": 29.307
+    },
+    {
+     "shown": "myself",
+     "spoken": "myself",
+     "s": 29.307,
+     "e": 29.705
+    },
+    {
+     "shown": "isn't",
+     "spoken": "isn't",
+     "s": 29.705,
+     "e": 29.934
+    },
+    {
+     "shown": "fun",
+     "spoken": "fun",
+     "s": 29.934,
+     "e": 30.163
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 30.163,
+     "e": 30.391
+    },
+    {
+     "shown": "all.",
+     "spoken": "all.",
+     "s": 30.391,
+     "e": 30.62
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 30.95,
+   "e": 33.99,
+   "shown": "So Fizz slowed down, climbed off, and ran over.",
+   "spoken": "So Fizz slowed down, climbed off, and ran over.",
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "s": 30.98,
+     "e": 31.246
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 31.246,
+     "e": 31.511
+    },
+    {
+     "shown": "slowed",
+     "spoken": "slowed",
+     "s": 31.511,
+     "e": 31.973
+    },
+    {
+     "shown": "down,",
+     "spoken": "down,",
+     "s": 31.973,
+     "e": 32.239
+    },
+    {
+     "shown": "climbed",
+     "spoken": "climbed",
+     "s": 32.239,
+     "e": 32.701
+    },
+    {
+     "shown": "off,",
+     "spoken": "off,",
+     "s": 32.701,
+     "e": 32.967
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 32.967,
+     "e": 33.232
+    },
+    {
+     "shown": "ran",
+     "spoken": "ran",
+     "s": 33.232,
+     "e": 33.498
+    },
+    {
+     "shown": "over.",
+     "spoken": "over.",
+     "s": 33.498,
+     "e": 33.96
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "fizz",
+   "s": 34.29,
+   "e": 36.06,
+   "shown": "Mimi, your turn! I'll push gently!",
+   "spoken": "Mimi, your turn! I'll push gently!",
+   "words": [
+    {
+     "shown": "Mimi,",
+     "spoken": "Mimi,",
+     "s": 34.32,
+     "e": 34.718
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "s": 34.718,
+     "e": 34.946
+    },
+    {
+     "shown": "turn!",
+     "spoken": "turn!",
+     "s": 34.946,
+     "e": 35.175
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 35.175,
+     "e": 35.404
+    },
+    {
+     "shown": "push",
+     "spoken": "push",
+     "s": 35.404,
+     "e": 35.632
+    },
+    {
+     "shown": "gently!",
+     "spoken": "gently!",
+     "s": 35.632,
+     "e": 36.03
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "narrator",
+   "s": 36.36,
+   "e": 40.2,
+   "shown": "Whee! Mimi swung and giggled. Then Bobo, then Fizz again!",
+   "spoken": "Whee! Mimi swung and giggled. Then Bobo, then Fizz again!",
+   "words": [
+    {
+     "shown": "Whee!",
+     "spoken": "Whee!",
+     "s": 36.39,
+     "e": 36.682
+    },
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 36.682,
+     "e": 37.189
+    },
+    {
+     "shown": "swung",
+     "spoken": "swung",
+     "s": 37.189,
+     "e": 37.481
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 37.481,
+     "e": 37.772
+    },
+    {
+     "shown": "giggled.",
+     "spoken": "giggled.",
+     "s": 37.772,
+     "e": 38.28
+    },
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 38.28,
+     "e": 38.572
+    },
+    {
+     "shown": "Bobo,",
+     "spoken": "Bobo,",
+     "s": 38.572,
+     "e": 39.079
+    },
+    {
+     "shown": "then",
+     "spoken": "then",
+     "s": 39.079,
+     "e": 39.371
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 39.371,
+     "e": 39.662
+    },
+    {
+     "shown": "again!",
+     "spoken": "again!",
+     "s": 39.662,
+     "e": 40.17
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 40.5,
+   "e": 43.27,
+   "shown": "When we take turns, everybody gets to play!",
+   "spoken": "When we take turns, everybody gets to play!",
+   "words": [
+    {
+     "shown": "When",
+     "spoken": "When",
+     "s": 40.53,
+     "e": 40.818
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 40.818,
+     "e": 41.105
+    },
+    {
+     "shown": "take",
+     "spoken": "take",
+     "s": 41.105,
+     "e": 41.392
+    },
+    {
+     "shown": "turns,",
+     "spoken": "turns,",
+     "s": 41.392,
+     "e": 41.68
+    },
+    {
+     "shown": "everybody",
+     "spoken": "everybody",
+     "s": 41.95,
+     "e": 42.684
+    },
+    {
+     "shown": "gets",
+     "spoken": "gets",
+     "s": 42.684,
+     "e": 42.869
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 42.869,
+     "e": 43.055
+    },
+    {
+     "shown": "play!",
+     "spoken": "play!",
+     "s": 43.055,
+     "e": 43.24
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "narrator",
+   "s": 43.57,
+   "e": 45.74,
+   "shown": "Whose turn would YOU give the swing to next?",
+   "spoken": "Whose turn would YOU give the swing to next?",
+   "words": [
+    {
+     "shown": "Whose",
+     "spoken": "Whose",
+     "s": 43.6,
+     "e": 43.834
+    },
+    {
+     "shown": "turn",
+     "spoken": "turn",
+     "s": 43.834,
+     "e": 44.069
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 44.069,
+     "e": 44.303
+    },
+    {
+     "shown": "YOU",
+     "spoken": "YOU",
+     "s": 44.303,
+     "e": 44.538
+    },
+    {
+     "shown": "give",
+     "spoken": "give",
+     "s": 44.538,
+     "e": 44.772
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 44.772,
+     "e": 45.007
+    },
+    {
+     "shown": "swing",
+     "spoken": "swing",
+     "s": 45.007,
+     "e": 45.241
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 45.241,
+     "e": 45.476
+    },
+    {
+     "shown": "next?",
+     "spoken": "next?",
+     "s": 45.476,
+     "e": 45.71
+    }
+   ]
+  }
+ ]
+}

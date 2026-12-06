@@ -30,9 +30,9 @@
   "used": false
  },
  {
-  "premise": "Fizz won't let anyone else have a turn on the swing",
+  "premise": "Fizz won't let anyone else have a turn on the swing (made as e07: swing turns)",
   "lesson": "taking turns",
-  "used": false
+  "used": true
  },
  {
   "premise": "Bobo tries a strange new fruit and loves it",

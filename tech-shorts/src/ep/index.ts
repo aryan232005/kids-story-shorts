@@ -6,5 +6,6 @@ import e03 from "./e03";
 import e04 from "./e04";
 import e05 from "./e05";
 import e06 from "./e06";
+import e07 from "./e07";
 
-export const episodes: Record<string, EpisodeDef> = { e01, e02, e03, e04, e05, e06 };
+export const episodes: Record<string, EpisodeDef> = { e01, e02, e03, e04, e05, e06, e07 };
