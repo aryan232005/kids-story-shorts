@@ -141,5 +141,5 @@ export const Character: React.FC<{
 };
 
 const PROP_COLORS: Record<string, string> = { strawberry: "#ef4444", apple: "#ef4444", carrot: "#f97316", honey: "#f59e0b", cookie: "#d97706", cake: "#f472b6", ball: "#3b82f6",
-  balloon: "#ec4899", flower: "#f472b6", star: "#facc15", gift: "#a855f7", book: "#3b82f6", kite: "#14b8a6", umbrella: "#6366f1", heart: "#f43f5e", key: "#eab308", acorn: "#a16207", basket: "#d97706", snowflake: "#38bdf8" };
+  balloon: "#ec4899", flower: "#f472b6", star: "#facc15", gift: "#a855f7", book: "#3b82f6", kite: "#14b8a6", umbrella: "#6366f1", heart: "#f43f5e", key: "#eab308", acorn: "#a16207", basket: "#d97706", snowflake: "#38bdf8", sunflower: "#facc15", boot: "#ef4444" };
 export const colorFor = (name: string) => PROP_COLORS[name] ?? "#3b82f6";

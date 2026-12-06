@@ -1,0 +1,1028 @@
+{
+ "episode": "e06",
+ "fps": 60,
+ "total": 49.785,
+ "voice": "voice/e06.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "narrator",
+   "s": 0,
+   "e": 3.318,
+   "shown": "Bonk! Oh no... who knocked over Mimi's flower pot?",
+   "spoken": "Bonk! Oh no... who knocked over Mimi's flower pot?",
+   "words": [
+    {
+     "shown": "Bonk!",
+     "spoken": "Bonk!",
+     "s": 0.03,
+     "e": 0.305
+    },
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 0.305,
+     "e": 0.58
+    },
+    {
+     "shown": "no...",
+     "spoken": "no...",
+     "s": 0.58,
+     "e": 0.855
+    },
+    {
+     "shown": "who",
+     "spoken": "who",
+     "s": 0.855,
+     "e": 1.129
+    },
+    {
+     "shown": "knocked",
+     "spoken": "knocked",
+     "s": 1.129,
+     "e": 1.608
+    },
+    {
+     "shown": "over",
+     "spoken": "over",
+     "s": 1.608,
+     "e": 2.086
+    },
+    {
+     "shown": "Mimi's",
+     "spoken": "Mimi's",
+     "s": 2.086,
+     "e": 2.565
+    },
+    {
+     "shown": "flower",
+     "spoken": "flower",
+     "s": 2.565,
+     "e": 3.043
+    },
+    {
+     "shown": "pot?",
+     "spoken": "pot?",
+     "s": 3.043,
+     "e": 3.318
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "narrator",
+   "s": 3.618,
+   "e": 7.178,
+   "shown": "It was Pip's bouncy ball. Crack! The pot split in two.",
+   "spoken": "It was Pip's bouncy ball. Crack! The pot split in two.",
+   "words": [
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 3.648,
+     "e": 3.878
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 3.878,
+     "e": 4.108
+    },
+    {
+     "shown": "Pip's",
+     "spoken": "Pip's",
+     "s": 4.108,
+     "e": 4.338
+    },
+    {
+     "shown": "bouncy",
+     "spoken": "bouncy",
+     "s": 4.338,
+     "e": 4.738
+    },
+    {
+     "shown": "ball.",
+     "spoken": "ball.",
+     "s": 4.738,
+     "e": 4.968
+    },
+    {
+     "shown": "Crack!",
+     "spoken": "Crack!",
+     "s": 5.308,
+     "e": 5.778
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 5.948,
+     "e": 6.188
+    },
+    {
+     "shown": "pot",
+     "spoken": "pot",
+     "s": 6.188,
+     "e": 6.428
+    },
+    {
+     "shown": "split",
+     "spoken": "split",
+     "s": 6.428,
+     "e": 6.668
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 6.668,
+     "e": 6.908
+    },
+    {
+     "shown": "two.",
+     "spoken": "two.",
+     "s": 6.908,
+     "e": 7.148
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 7.478,
+   "e": 11.558,
+   "shown": "Inside was Mimi's sunflower. She grew it from one tiny seed.",
+   "spoken": "Inside was Mimi's sunflower. She grew it from one tiny seed.",
+   "words": [
+    {
+     "shown": "Inside",
+     "spoken": "Inside",
+     "s": 7.508,
+     "e": 7.968
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 7.968,
+     "e": 8.232
+    },
+    {
+     "shown": "Mimi's",
+     "spoken": "Mimi's",
+     "s": 8.232,
+     "e": 8.692
+    },
+    {
+     "shown": "sunflower.",
+     "spoken": "sunflower.",
+     "s": 8.692,
+     "e": 9.348
+    },
+    {
+     "shown": "She",
+     "spoken": "She",
+     "s": 9.738,
+     "e": 9.969
+    },
+    {
+     "shown": "grew",
+     "spoken": "grew",
+     "s": 9.969,
+     "e": 10.2
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 10.2,
+     "e": 10.432
+    },
+    {
+     "shown": "from",
+     "spoken": "from",
+     "s": 10.432,
+     "e": 10.663
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 10.663,
+     "e": 10.894
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 10.894,
+     "e": 11.297
+    },
+    {
+     "shown": "seed.",
+     "spoken": "seed.",
+     "s": 11.297,
+     "e": 11.528
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "pip",
+   "s": 11.858,
+   "e": 14.108,
+   "shown": "Uh-oh. Mimi loves that sunflower.",
+   "spoken": "Uh-oh. Mimi loves that sunflower.",
+   "words": [
+    {
+     "shown": "Uh-oh.",
+     "spoken": "Uh-oh.",
+     "s": 11.888,
+     "e": 12.318
+    },
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 12.458,
+     "e": 12.863
+    },
+    {
+     "shown": "loves",
+     "spoken": "loves",
+     "s": 12.863,
+     "e": 13.268
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 13.268,
+     "e": 13.501
+    },
+    {
+     "shown": "sunflower.",
+     "spoken": "sunflower.",
+     "s": 13.501,
+     "e": 14.078
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "narrator",
+   "s": 14.408,
+   "e": 16.168,
+   "shown": "Pip wanted to hop away and hide.",
+   "spoken": "Pip wanted to hop away and hide.",
+   "words": [
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 14.438,
+     "e": 14.638
+    },
+    {
+     "shown": "wanted",
+     "spoken": "wanted",
+     "s": 14.638,
+     "e": 14.987
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 14.987,
+     "e": 15.188
+    },
+    {
+     "shown": "hop",
+     "spoken": "hop",
+     "s": 15.188,
+     "e": 15.388
+    },
+    {
+     "shown": "away",
+     "spoken": "away",
+     "s": 15.388,
+     "e": 15.737
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 15.737,
+     "e": 15.938
+    },
+    {
+     "shown": "hide.",
+     "spoken": "hide.",
+     "s": 15.938,
+     "e": 16.138
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "mimi",
+   "s": 16.468,
+   "e": 18.888,
+   "shown": "Oh no! My sunflower! Who did this?",
+   "spoken": "Oh no! My sunflower! Who did this?",
+   "words": [
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 16.498,
+     "e": 16.776
+    },
+    {
+     "shown": "no!",
+     "spoken": "no!",
+     "s": 16.776,
+     "e": 17.055
+    },
+    {
+     "shown": "My",
+     "spoken": "My",
+     "s": 17.055,
+     "e": 17.333
+    },
+    {
+     "shown": "sunflower!",
+     "spoken": "sunflower!",
+     "s": 17.333,
+     "e": 18.023
+    },
+    {
+     "shown": "Who",
+     "spoken": "Who",
+     "s": 18.023,
+     "e": 18.301
+    },
+    {
+     "shown": "did",
+     "spoken": "did",
+     "s": 18.301,
+     "e": 18.58
+    },
+    {
+     "shown": "this?",
+     "spoken": "this?",
+     "s": 18.58,
+     "e": 18.858
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 19.188,
+   "e": 22.367,
+   "shown": "Pip's tummy felt wobbly. But Pip took a big breath.",
+   "spoken": "Pip's tummy felt wobbly. But Pip took a big breath.",
+   "words": [
+    {
+     "shown": "Pip's",
+     "spoken": "Pip's",
+     "s": 19.218,
+     "e": 19.486
+    },
+    {
+     "shown": "tummy",
+     "spoken": "tummy",
+     "s": 19.486,
+     "e": 19.953
+    },
+    {
+     "shown": "felt",
+     "spoken": "felt",
+     "s": 19.953,
+     "e": 20.221
+    },
+    {
+     "shown": "wobbly.",
+     "spoken": "wobbly.",
+     "s": 20.221,
+     "e": 20.688
+    },
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 21.018,
+     "e": 21.243
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 21.243,
+     "e": 21.468
+    },
+    {
+     "shown": "took",
+     "spoken": "took",
+     "s": 21.468,
+     "e": 21.692
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 21.692,
+     "e": 21.917
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 21.917,
+     "e": 22.142
+    },
+    {
+     "shown": "breath.",
+     "spoken": "breath.",
+     "s": 22.142,
+     "e": 22.367
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "pip",
+   "s": 22.667,
+   "e": 26.267,
+   "shown": "It was me, Mimi. My ball hit your pot. I'm so sorry.",
+   "spoken": "It was me, Mimi. My ball hit your pot. I'm so sorry.",
+   "words": [
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 22.697,
+     "e": 22.959
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 22.959,
+     "e": 23.222
+    },
+    {
+     "shown": "me,",
+     "spoken": "me,",
+     "s": 23.222,
+     "e": 23.484
+    },
+    {
+     "shown": "Mimi.",
+     "spoken": "Mimi.",
+     "s": 23.484,
+     "e": 23.942
+    },
+    {
+     "shown": "My",
+     "spoken": "My",
+     "s": 23.942,
+     "e": 24.204
+    },
+    {
+     "shown": "ball",
+     "spoken": "ball",
+     "s": 24.204,
+     "e": 24.467
+    },
+    {
+     "shown": "hit",
+     "spoken": "hit",
+     "s": 24.467,
+     "e": 24.729
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "s": 24.729,
+     "e": 24.992
+    },
+    {
+     "shown": "pot.",
+     "spoken": "pot.",
+     "s": 24.992,
+     "e": 25.254
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 25.254,
+     "e": 25.517
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 25.517,
+     "e": 25.78
+    },
+    {
+     "shown": "sorry.",
+     "spoken": "sorry.",
+     "s": 25.78,
+     "e": 26.237
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "mimi",
+   "s": 26.567,
+   "e": 28.547,
+   "shown": "It was my favorite pot...",
+   "spoken": "It was my favorite pot...",
+   "words": [
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 26.597,
+     "e": 26.893
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 26.893,
+     "e": 27.189
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 27.189,
+     "e": 27.485
+    },
+    {
+     "shown": "favorite",
+     "spoken": "favorite",
+     "s": 27.485,
+     "e": 28.22
+    },
+    {
+     "shown": "pot...",
+     "spoken": "pot...",
+     "s": 28.22,
+     "e": 28.517
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "pip",
+   "s": 28.847,
+   "e": 31.747,
+   "shown": "Wait! I can help fix it. I have an idea!",
+   "spoken": "Wait! I can help fix it. I have an idea!",
+   "words": [
+    {
+     "shown": "Wait!",
+     "spoken": "Wait!",
+     "s": 28.877,
+     "e": 29.141
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 29.141,
+     "e": 29.405
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 29.405,
+     "e": 29.67
+    },
+    {
+     "shown": "help",
+     "spoken": "help",
+     "s": 29.67,
+     "e": 29.934
+    },
+    {
+     "shown": "fix",
+     "spoken": "fix",
+     "s": 29.934,
+     "e": 30.199
+    },
+    {
+     "shown": "it.",
+     "spoken": "it.",
+     "s": 30.199,
+     "e": 30.463
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 30.463,
+     "e": 30.728
+    },
+    {
+     "shown": "have",
+     "spoken": "have",
+     "s": 30.728,
+     "e": 30.992
+    },
+    {
+     "shown": "an",
+     "spoken": "an",
+     "s": 30.992,
+     "e": 31.256
+    },
+    {
+     "shown": "idea!",
+     "spoken": "idea!",
+     "s": 31.256,
+     "e": 31.717
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 32.047,
+   "e": 35.375,
+   "shown": "Pip hopped home and came back with an old red rain boot.",
+   "spoken": "Pip hopped home and came back with an old red rain boot.",
+   "words": [
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 32.077,
+     "e": 32.336
+    },
+    {
+     "shown": "hopped",
+     "spoken": "hopped",
+     "s": 32.336,
+     "e": 32.786
+    },
+    {
+     "shown": "home",
+     "spoken": "home",
+     "s": 32.786,
+     "e": 33.045
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 33.045,
+     "e": 33.304
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 33.304,
+     "e": 33.563
+    },
+    {
+     "shown": "back",
+     "spoken": "back",
+     "s": 33.563,
+     "e": 33.822
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 33.822,
+     "e": 34.08
+    },
+    {
+     "shown": "an",
+     "spoken": "an",
+     "s": 34.08,
+     "e": 34.339
+    },
+    {
+     "shown": "old",
+     "spoken": "old",
+     "s": 34.339,
+     "e": 34.598
+    },
+    {
+     "shown": "red",
+     "spoken": "red",
+     "s": 34.598,
+     "e": 34.857
+    },
+    {
+     "shown": "rain",
+     "spoken": "rain",
+     "s": 34.857,
+     "e": 35.116
+    },
+    {
+     "shown": "boot.",
+     "spoken": "boot.",
+     "s": 35.116,
+     "e": 35.375
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "narrator",
+   "s": 35.675,
+   "e": 39.345,
+   "shown": "Together, they filled the boot with soil and tucked the sunflower in.",
+   "spoken": "Together, they filled the boot with soil and tucked the sunflower in.",
+   "words": [
+    {
+     "shown": "Together,",
+     "spoken": "Together,",
+     "s": 35.705,
+     "e": 36.249
+    },
+    {
+     "shown": "they",
+     "spoken": "they",
+     "s": 36.249,
+     "e": 36.469
+    },
+    {
+     "shown": "filled",
+     "spoken": "filled",
+     "s": 36.469,
+     "e": 36.851
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 36.851,
+     "e": 37.071
+    },
+    {
+     "shown": "boot",
+     "spoken": "boot",
+     "s": 37.071,
+     "e": 37.29
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 37.29,
+     "e": 37.51
+    },
+    {
+     "shown": "soil",
+     "spoken": "soil",
+     "s": 37.51,
+     "e": 37.729
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 37.729,
+     "e": 37.949
+    },
+    {
+     "shown": "tucked",
+     "spoken": "tucked",
+     "s": 37.949,
+     "e": 38.331
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 38.331,
+     "e": 38.55
+    },
+    {
+     "shown": "sunflower",
+     "spoken": "sunflower",
+     "s": 38.55,
+     "e": 39.095
+    },
+    {
+     "shown": "in.",
+     "spoken": "in.",
+     "s": 39.095,
+     "e": 39.315
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "mimi",
+   "s": 39.645,
+   "e": 43.365,
+   "shown": "A sunflower in a boot! It's the best pot ever! Thank you, Pip!",
+   "spoken": "A sunflower in a boot! It's the best pot ever! Thank you, Pip!",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 39.675,
+     "e": 39.905
+    },
+    {
+     "shown": "sunflower",
+     "spoken": "sunflower",
+     "s": 39.905,
+     "e": 40.475
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 40.475,
+     "e": 40.705
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 40.705,
+     "e": 40.935
+    },
+    {
+     "shown": "boot!",
+     "spoken": "boot!",
+     "s": 40.935,
+     "e": 41.165
+    },
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "s": 41.265,
+     "e": 41.47
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 41.47,
+     "e": 41.676
+    },
+    {
+     "shown": "best",
+     "spoken": "best",
+     "s": 41.676,
+     "e": 41.881
+    },
+    {
+     "shown": "pot",
+     "spoken": "pot",
+     "s": 41.881,
+     "e": 42.087
+    },
+    {
+     "shown": "ever!",
+     "spoken": "ever!",
+     "s": 42.087,
+     "e": 42.445
+    },
+    {
+     "shown": "Thank",
+     "spoken": "Thank",
+     "s": 42.585,
+     "e": 42.89
+    },
+    {
+     "shown": "you,",
+     "spoken": "you,",
+     "s": 42.89,
+     "e": 43.195
+    },
+    {
+     "shown": "Pip!",
+     "spoken": "Pip!",
+     "s": 43.285,
+     "e": 43.335
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 43.665,
+   "e": 46.975,
+   "shown": "Saying sorry is good. Helping fix it is even better!",
+   "spoken": "Saying sorry is good. Helping fix it is even better!",
+   "words": [
+    {
+     "shown": "Saying",
+     "spoken": "Saying",
+     "s": 43.695,
+     "e": 43.973
+    },
+    {
+     "shown": "sorry",
+     "spoken": "sorry",
+     "s": 43.973,
+     "e": 44.458
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 44.458,
+     "e": 44.736
+    },
+    {
+     "shown": "good.",
+     "spoken": "good.",
+     "s": 44.736,
+     "e": 45.015
+    },
+    {
+     "shown": "Helping",
+     "spoken": "Helping",
+     "s": 45.395,
+     "e": 45.723
+    },
+    {
+     "shown": "fix",
+     "spoken": "fix",
+     "s": 45.723,
+     "e": 45.911
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 45.911,
+     "e": 46.1
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 46.1,
+     "e": 46.288
+    },
+    {
+     "shown": "even",
+     "spoken": "even",
+     "s": 46.288,
+     "e": 46.617
+    },
+    {
+     "shown": "better!",
+     "spoken": "better!",
+     "s": 46.617,
+     "e": 46.945
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "narrator",
+   "s": 47.275,
+   "e": 49.785,
+   "shown": "What would YOU do if your ball knocked over a pot?",
+   "spoken": "What would YOU do if your ball knocked over a pot?",
+   "words": [
+    {
+     "shown": "What",
+     "spoken": "What",
+     "s": 47.305,
+     "e": 47.501
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 47.501,
+     "e": 47.697
+    },
+    {
+     "shown": "YOU",
+     "spoken": "YOU",
+     "s": 47.697,
+     "e": 47.894
+    },
+    {
+     "shown": "do",
+     "spoken": "do",
+     "s": 47.894,
+     "e": 48.09
+    },
+    {
+     "shown": "if",
+     "spoken": "if",
+     "s": 48.09,
+     "e": 48.286
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "s": 48.286,
+     "e": 48.482
+    },
+    {
+     "shown": "ball",
+     "spoken": "ball",
+     "s": 48.482,
+     "e": 48.679
+    },
+    {
+     "shown": "knocked",
+     "spoken": "knocked",
+     "s": 48.679,
+     "e": 49.02
+    },
+    {
+     "shown": "over",
+     "spoken": "over",
+     "s": 49.02,
+     "e": 49.362
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 49.362,
+     "e": 49.558
+    },
+    {
+     "shown": "pot?",
+     "spoken": "pot?",
+     "s": 49.558,
+     "e": 49.755
+    }
+   ]
+  }
+ ]
+}

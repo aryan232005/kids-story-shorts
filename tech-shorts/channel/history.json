@@ -84,5 +84,22 @@
   "music": "adventure",
   "style": "storybook chapters",
   "hook": "Challenge"
+ },
+ {
+  "episode": "e06",
+  "date": "2026-12-06",
+  "title": "Pip and the Sunflower Boot",
+  "lesson": "saying sorry (and helping fix it)",
+  "cast": [
+   "pip",
+   "mimi"
+  ],
+  "places": [
+   "Mimi's garden (day)",
+   "Mimi's garden at sunset (lesson)"
+  ],
+  "music": "gentle",
+  "style": "storybook pastel",
+  "hook": "Question"
  }
 ]
