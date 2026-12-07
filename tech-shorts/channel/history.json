@@ -119,5 +119,21 @@
   "style": "storybook bright",
   "hook": "Surprise",
   "note": "bonus episode, requested by Aryan on the same day as e06"
+ },
+ {
+  "episode": "e08",
+  "date": "2026-12-07",
+  "title": "Bobo and the Fuzzy Kiwi",
+  "lesson": "trying new things (one tiny taste)",
+  "cast": [
+   "bobo",
+   "tula"
+  ],
+  "places": [
+   "picnic blanket by the pond at sunset"
+  ],
+  "music": "curious",
+  "style": "storybook chapters",
+  "hook": "Discovery"
  }
 ]
