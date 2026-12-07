@@ -1,7 +1,7 @@
 {
  "episode": "e08",
  "fps": 60,
- "total": 54.807,
+ "total": 94.097,
  "voice": "voice/e08.wav",
  "lines": [
   {
@@ -268,777 +268,1517 @@
   },
   {
    "i": 4,
-   "speaker": "bobo",
+   "speaker": "narrator",
    "s": 13.82,
-   "e": 16.81,
+   "e": 18.49,
+   "shown": "Bobo sniffed it. Sniff, sniff. He rolled it on the blanket. Roll, roll.",
+   "spoken": "Bobo sniffed it. Sniff, sniff. He rolled it on the blanket. Roll, roll.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 13.85,
+     "e": 14.353
+    },
+    {
+     "shown": "sniffed",
+     "spoken": "sniffed",
+     "s": 14.353,
+     "e": 14.855
+    },
+    {
+     "shown": "it.",
+     "spoken": "it.",
+     "s": 14.855,
+     "e": 15.144
+    },
+    {
+     "shown": "Sniff,",
+     "spoken": "Sniff,",
+     "s": 15.144,
+     "e": 15.433
+    },
+    {
+     "shown": "sniff.",
+     "spoken": "sniff.",
+     "s": 15.433,
+     "e": 15.722
+    },
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 15.722,
+     "e": 16.011
+    },
+    {
+     "shown": "rolled",
+     "spoken": "rolled",
+     "s": 16.011,
+     "e": 16.513
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 16.513,
+     "e": 16.802
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 16.802,
+     "e": 17.091
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 17.091,
+     "e": 17.38
+    },
+    {
+     "shown": "blanket.",
+     "spoken": "blanket.",
+     "s": 17.38,
+     "e": 17.882
+    },
+    {
+     "shown": "Roll,",
+     "spoken": "Roll,",
+     "s": 17.882,
+     "e": 18.171
+    },
+    {
+     "shown": "roll.",
+     "spoken": "roll.",
+     "s": 18.171,
+     "e": 18.46
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "bobo",
+   "s": 18.79,
+   "e": 21.78,
    "shown": "But I only eat honey. It looks too fuzzy!",
    "spoken": "But I only eat honey. It looks too fuzzy!",
    "words": [
     {
      "shown": "But",
      "spoken": "But",
-     "s": 13.85,
-     "e": 14.057
+     "s": 18.82,
+     "e": 19.027
     },
     {
      "shown": "I",
      "spoken": "I",
-     "s": 14.057,
-     "e": 14.263
+     "s": 19.027,
+     "e": 19.233
     },
     {
      "shown": "only",
      "spoken": "only",
-     "s": 14.263,
-     "e": 14.623
+     "s": 19.233,
+     "e": 19.593
     },
     {
      "shown": "eat",
      "spoken": "eat",
-     "s": 14.623,
-     "e": 14.83
+     "s": 19.593,
+     "e": 19.8
     },
     {
      "shown": "honey.",
      "spoken": "honey.",
-     "s": 14.83,
-     "e": 15.19
+     "s": 19.8,
+     "e": 20.16
     },
     {
      "shown": "It",
      "spoken": "It",
-     "s": 15.56,
-     "e": 15.817
+     "s": 20.53,
+     "e": 20.787
     },
     {
      "shown": "looks",
      "spoken": "looks",
-     "s": 15.817,
-     "e": 16.075
+     "s": 20.787,
+     "e": 21.045
     },
     {
      "shown": "too",
      "spoken": "too",
-     "s": 16.075,
-     "e": 16.332
+     "s": 21.045,
+     "e": 21.302
     },
     {
      "shown": "fuzzy!",
      "spoken": "fuzzy!",
-     "s": 16.332,
-     "e": 16.78
-    }
-   ]
-  },
-  {
-   "i": 5,
-   "speaker": "narrator",
-   "s": 17.11,
-   "e": 20.05,
-   "shown": "Tula smiled and held up a kiwi, cut in half.",
-   "spoken": "Tula smiled and held up a kiwi, cut in half.",
-   "words": [
-    {
-     "shown": "Tula",
-     "spoken": "Tula",
-     "s": 17.14,
-     "e": 17.493
-    },
-    {
-     "shown": "smiled",
-     "spoken": "smiled",
-     "s": 17.493,
-     "e": 17.846
-    },
-    {
-     "shown": "and",
-     "spoken": "and",
-     "s": 17.846,
-     "e": 18.049
-    },
-    {
-     "shown": "held",
-     "spoken": "held",
-     "s": 18.049,
-     "e": 18.251
-    },
-    {
-     "shown": "up",
-     "spoken": "up",
-     "s": 18.251,
-     "e": 18.454
-    },
-    {
-     "shown": "a",
-     "spoken": "a",
-     "s": 18.454,
-     "e": 18.657
-    },
-    {
-     "shown": "kiwi,",
-     "spoken": "kiwi,",
-     "s": 18.657,
-     "e": 19.01
-    },
-    {
-     "shown": "cut",
-     "spoken": "cut",
-     "s": 19.33,
-     "e": 19.56
-    },
-    {
-     "shown": "in",
-     "spoken": "in",
-     "s": 19.56,
-     "e": 19.79
-    },
-    {
-     "shown": "half.",
-     "spoken": "half.",
-     "s": 19.79,
-     "e": 20.02
+     "s": 21.302,
+     "e": 21.75
     }
    ]
   },
   {
    "i": 6,
-   "speaker": "narrator",
-   "s": 20.35,
-   "e": 24.137,
-   "shown": "Inside was bright green, like a little sun with tiny seeds!",
-   "spoken": "Inside was bright green, like a little sun with tiny seeds!",
+   "speaker": "bobo",
+   "s": 22.08,
+   "e": 26.29,
+   "shown": "Honey is golden and sweet. This is just brown and fuzzy.",
+   "spoken": "Honey is golden and sweet. This is just brown and fuzzy.",
    "words": [
     {
-     "shown": "Inside",
-     "spoken": "Inside",
-     "s": 20.38,
-     "e": 20.904
+     "shown": "Honey",
+     "spoken": "Honey",
+     "s": 22.11,
+     "e": 22.656
     },
     {
-     "shown": "was",
-     "spoken": "was",
-     "s": 20.904,
-     "e": 21.205
+     "shown": "is",
+     "spoken": "is",
+     "s": 22.656,
+     "e": 22.97
     },
     {
-     "shown": "bright",
-     "spoken": "bright",
-     "s": 21.205,
-     "e": 21.506
+     "shown": "golden",
+     "spoken": "golden",
+     "s": 22.97,
+     "e": 23.517
     },
     {
-     "shown": "green,",
-     "spoken": "green,",
-     "s": 21.506,
-     "e": 21.807
+     "shown": "and",
+     "spoken": "and",
+     "s": 23.517,
+     "e": 23.83
     },
     {
-     "shown": "like",
-     "spoken": "like",
-     "s": 21.807,
-     "e": 22.108
+     "shown": "sweet.",
+     "spoken": "sweet.",
+     "s": 23.83,
+     "e": 24.144
     },
     {
-     "shown": "a",
-     "spoken": "a",
-     "s": 22.108,
-     "e": 22.409
+     "shown": "This",
+     "spoken": "This",
+     "s": 24.144,
+     "e": 24.458
     },
     {
-     "shown": "little",
-     "spoken": "little",
-     "s": 22.409,
-     "e": 22.71
+     "shown": "is",
+     "spoken": "is",
+     "s": 24.458,
+     "e": 24.772
     },
     {
-     "shown": "sun",
-     "spoken": "sun",
-     "s": 22.71,
-     "e": 23.011
+     "shown": "just",
+     "spoken": "just",
+     "s": 24.772,
+     "e": 25.086
     },
     {
-     "shown": "with",
-     "spoken": "with",
-     "s": 23.011,
-     "e": 23.312
+     "shown": "brown",
+     "spoken": "brown",
+     "s": 25.086,
+     "e": 25.4
     },
     {
-     "shown": "tiny",
-     "spoken": "tiny",
-     "s": 23.312,
-     "e": 23.836
+     "shown": "and",
+     "spoken": "and",
+     "s": 25.4,
+     "e": 25.714
     },
     {
-     "shown": "seeds!",
-     "spoken": "seeds!",
-     "s": 23.836,
-     "e": 24.137
+     "shown": "fuzzy.",
+     "spoken": "fuzzy.",
+     "s": 25.714,
+     "e": 26.26
     }
    ]
   },
   {
    "i": 7,
    "speaker": "narrator",
-   "s": 24.437,
-   "e": 27.647,
-   "shown": "Bobo wasn't sure. New things can feel a little scary.",
-   "spoken": "Bobo wasn't sure. New things can feel a little scary.",
+   "s": 26.59,
+   "e": 29.53,
+   "shown": "Tula smiled and held up a kiwi, cut in half.",
+   "spoken": "Tula smiled and held up a kiwi, cut in half.",
    "words": [
     {
-     "shown": "Bobo",
-     "spoken": "Bobo",
-     "s": 24.467,
-     "e": 25.002
+     "shown": "Tula",
+     "spoken": "Tula",
+     "s": 26.62,
+     "e": 26.973
     },
     {
-     "shown": "wasn't",
-     "spoken": "wasn't",
-     "s": 25.002,
-     "e": 25.31
+     "shown": "smiled",
+     "spoken": "smiled",
+     "s": 26.973,
+     "e": 27.326
     },
     {
-     "shown": "sure.",
-     "spoken": "sure.",
-     "s": 25.31,
-     "e": 25.617
+     "shown": "and",
+     "spoken": "and",
+     "s": 27.326,
+     "e": 27.529
     },
     {
-     "shown": "New",
-     "spoken": "New",
-     "s": 26.007,
-     "e": 26.215
+     "shown": "held",
+     "spoken": "held",
+     "s": 27.529,
+     "e": 27.731
     },
     {
-     "shown": "things",
-     "spoken": "things",
-     "s": 26.215,
-     "e": 26.423
-    },
-    {
-     "shown": "can",
-     "spoken": "can",
-     "s": 26.423,
-     "e": 26.631
-    },
-    {
-     "shown": "feel",
-     "spoken": "feel",
-     "s": 26.631,
-     "e": 26.839
+     "shown": "up",
+     "spoken": "up",
+     "s": 27.731,
+     "e": 27.934
     },
     {
      "shown": "a",
      "spoken": "a",
-     "s": 26.839,
-     "e": 27.047
+     "s": 27.934,
+     "e": 28.137
     },
     {
-     "shown": "little",
-     "spoken": "little",
-     "s": 27.047,
-     "e": 27.255
+     "shown": "kiwi,",
+     "spoken": "kiwi,",
+     "s": 28.137,
+     "e": 28.49
     },
     {
-     "shown": "scary.",
-     "spoken": "scary.",
-     "s": 27.255,
-     "e": 27.617
+     "shown": "cut",
+     "spoken": "cut",
+     "s": 28.81,
+     "e": 29.04
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 29.04,
+     "e": 29.27
+    },
+    {
+     "shown": "half.",
+     "spoken": "half.",
+     "s": 29.27,
+     "e": 29.5
     }
    ]
   },
   {
    "i": 8,
-   "speaker": "tula",
-   "s": 27.947,
-   "e": 31.687,
-   "shown": "Try one tiny bite. If you don't like it, that's okay.",
-   "spoken": "Try one tiny bite. If you don't like it, that's okay.",
+   "speaker": "narrator",
+   "s": 29.83,
+   "e": 33.617,
+   "shown": "Inside was bright green, like a little sun with tiny seeds!",
+   "spoken": "Inside was bright green, like a little sun with tiny seeds!",
    "words": [
     {
-     "shown": "Try",
-     "spoken": "Try",
-     "s": 27.977,
-     "e": 28.315
+     "shown": "Inside",
+     "spoken": "Inside",
+     "s": 29.86,
+     "e": 30.384
     },
     {
-     "shown": "one",
-     "spoken": "one",
-     "s": 28.315,
-     "e": 28.652
+     "shown": "was",
+     "spoken": "was",
+     "s": 30.384,
+     "e": 30.685
     },
     {
-     "shown": "tiny",
-     "spoken": "tiny",
-     "s": 28.652,
-     "e": 29.24
+     "shown": "bright",
+     "spoken": "bright",
+     "s": 30.685,
+     "e": 30.986
     },
     {
-     "shown": "bite.",
-     "spoken": "bite.",
-     "s": 29.24,
-     "e": 29.577
-    },
-    {
-     "shown": "If",
-     "spoken": "If",
-     "s": 29.667,
-     "e": 29.841
-    },
-    {
-     "shown": "you",
-     "spoken": "you",
-     "s": 29.841,
-     "e": 30.015
-    },
-    {
-     "shown": "don't",
-     "spoken": "don't",
-     "s": 30.015,
-     "e": 30.189
+     "shown": "green,",
+     "spoken": "green,",
+     "s": 30.986,
+     "e": 31.287
     },
     {
      "shown": "like",
      "spoken": "like",
-     "s": 30.189,
-     "e": 30.363
+     "s": 31.287,
+     "e": 31.588
     },
     {
-     "shown": "it,",
-     "spoken": "it,",
-     "s": 30.363,
-     "e": 30.537
+     "shown": "a",
+     "spoken": "a",
+     "s": 31.588,
+     "e": 31.889
     },
     {
-     "shown": "that's",
-     "spoken": "that's",
-     "s": 30.637,
-     "e": 31.009
+     "shown": "little",
+     "spoken": "little",
+     "s": 31.889,
+     "e": 32.19
     },
     {
-     "shown": "okay.",
-     "spoken": "okay.",
-     "s": 31.009,
-     "e": 31.657
+     "shown": "sun",
+     "spoken": "sun",
+     "s": 32.19,
+     "e": 32.491
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 32.491,
+     "e": 32.792
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 32.792,
+     "e": 33.316
+    },
+    {
+     "shown": "seeds!",
+     "spoken": "seeds!",
+     "s": 33.316,
+     "e": 33.617
     }
    ]
   },
   {
    "i": 9,
-   "speaker": "narrator",
-   "s": 31.987,
-   "e": 35.377,
-   "shown": "So Bobo scooped the teeniest, tiniest bite with a spoon.",
-   "spoken": "So Bobo scooped the teeniest, tiniest bite with a spoon.",
+   "speaker": "bobo",
+   "s": 33.917,
+   "e": 36.737,
+   "shown": "Whoa! It's green inside? Like a secret!",
+   "spoken": "Whoa! It's green inside? Like a secret!",
    "words": [
     {
-     "shown": "So",
-     "spoken": "So",
-     "s": 32.017,
-     "e": 32.236
+     "shown": "Whoa!",
+     "spoken": "Whoa!",
+     "s": 33.947,
+     "e": 34.273
     },
     {
-     "shown": "Bobo",
-     "spoken": "Bobo",
-     "s": 32.236,
-     "e": 32.617
+     "shown": "It's",
+     "spoken": "It's",
+     "s": 34.273,
+     "e": 34.598
     },
     {
-     "shown": "scooped",
-     "spoken": "scooped",
-     "s": 32.617,
-     "e": 32.998
+     "shown": "green",
+     "spoken": "green",
+     "s": 34.598,
+     "e": 34.924
     },
     {
-     "shown": "the",
-     "spoken": "the",
-     "s": 32.998,
-     "e": 33.217
+     "shown": "inside?",
+     "spoken": "inside?",
+     "s": 34.924,
+     "e": 35.49
     },
     {
-     "shown": "teeniest,",
-     "spoken": "teeniest,",
-     "s": 33.217,
-     "e": 33.597
-    },
-    {
-     "shown": "tiniest",
-     "spoken": "tiniest",
-     "s": 33.887,
-     "e": 34.33
-    },
-    {
-     "shown": "bite",
-     "spoken": "bite",
-     "s": 34.33,
-     "e": 34.584
-    },
-    {
-     "shown": "with",
-     "spoken": "with",
-     "s": 34.584,
-     "e": 34.839
+     "shown": "Like",
+     "spoken": "Like",
+     "s": 35.49,
+     "e": 35.815
     },
     {
      "shown": "a",
      "spoken": "a",
-     "s": 34.839,
-     "e": 35.093
+     "s": 35.815,
+     "e": 36.141
     },
     {
-     "shown": "spoon.",
-     "spoken": "spoon.",
-     "s": 35.093,
-     "e": 35.347
+     "shown": "secret!",
+     "spoken": "secret!",
+     "s": 36.141,
+     "e": 36.707
     }
    ]
   },
   {
    "i": 10,
    "speaker": "narrator",
-   "s": 35.677,
-   "e": 39.627,
-   "shown": "Munch, munch... Sweet! A little tangy! Bobo's eyes went wide.",
-   "spoken": "Munch, munch... Sweet! A little tangy! Bobo's eyes went wide.",
+   "s": 37.037,
+   "e": 40.247,
+   "shown": "Bobo wasn't sure. New things can feel a little scary.",
+   "spoken": "Bobo wasn't sure. New things can feel a little scary.",
    "words": [
     {
-     "shown": "Munch,",
-     "spoken": "Munch,",
-     "s": 35.707,
-     "e": 36.046
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 37.067,
+     "e": 37.602
     },
     {
-     "shown": "munch...",
-     "spoken": "munch...",
-     "s": 36.046,
-     "e": 36.385
+     "shown": "wasn't",
+     "spoken": "wasn't",
+     "s": 37.602,
+     "e": 37.91
     },
     {
-     "shown": "Sweet!",
-     "spoken": "Sweet!",
-     "s": 36.385,
-     "e": 36.724
+     "shown": "sure.",
+     "spoken": "sure.",
+     "s": 37.91,
+     "e": 38.217
     },
     {
-     "shown": "A",
-     "spoken": "A",
-     "s": 36.724,
-     "e": 37.063
+     "shown": "New",
+     "spoken": "New",
+     "s": 38.607,
+     "e": 38.815
+    },
+    {
+     "shown": "things",
+     "spoken": "things",
+     "s": 38.815,
+     "e": 39.023
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 39.023,
+     "e": 39.231
+    },
+    {
+     "shown": "feel",
+     "spoken": "feel",
+     "s": 39.231,
+     "e": 39.439
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 39.439,
+     "e": 39.647
     },
     {
      "shown": "little",
      "spoken": "little",
-     "s": 37.063,
-     "e": 37.401
+     "s": 39.647,
+     "e": 39.855
     },
     {
-     "shown": "tangy!",
-     "spoken": "tangy!",
-     "s": 37.401,
-     "e": 37.991
-    },
-    {
-     "shown": "Bobo's",
-     "spoken": "Bobo's",
-     "s": 37.991,
-     "e": 38.581
-    },
-    {
-     "shown": "eyes",
-     "spoken": "eyes",
-     "s": 38.581,
-     "e": 38.92
-    },
-    {
-     "shown": "went",
-     "spoken": "went",
-     "s": 38.92,
-     "e": 39.259
-    },
-    {
-     "shown": "wide.",
-     "spoken": "wide.",
-     "s": 39.259,
-     "e": 39.597
+     "shown": "scary.",
+     "spoken": "scary.",
+     "s": 39.855,
+     "e": 40.217
     }
    ]
   },
   {
    "i": 11,
    "speaker": "bobo",
-   "s": 39.927,
-   "e": 43.837,
-   "shown": "Yum! It tastes like sunshine! Can I have more, please?",
-   "spoken": "Yum! It tastes like sunshine! Can I have more, please?",
+   "s": 40.547,
+   "e": 42.097,
+   "shown": "What if it tastes yucky?",
+   "spoken": "What if it tastes yucky?",
    "words": [
     {
-     "shown": "Yum!",
-     "spoken": "Yum!",
-     "s": 39.957,
-     "e": 40.293
+     "shown": "What",
+     "spoken": "What",
+     "s": 40.577,
+     "e": 40.807
     },
     {
-     "shown": "It",
-     "spoken": "It",
-     "s": 40.293,
-     "e": 40.628
+     "shown": "if",
+     "spoken": "if",
+     "s": 40.807,
+     "e": 41.037
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 41.037,
+     "e": 41.267
     },
     {
      "shown": "tastes",
      "spoken": "tastes",
-     "s": 40.628,
-     "e": 41.212
+     "s": 41.267,
+     "e": 41.667
     },
     {
-     "shown": "like",
-     "spoken": "like",
-     "s": 41.212,
-     "e": 41.547
-    },
-    {
-     "shown": "sunshine!",
-     "spoken": "sunshine!",
-     "s": 41.547,
-     "e": 42.131
-    },
-    {
-     "shown": "Can",
-     "spoken": "Can",
-     "s": 42.131,
-     "e": 42.466
-    },
-    {
-     "shown": "I",
-     "spoken": "I",
-     "s": 42.466,
-     "e": 42.801
-    },
-    {
-     "shown": "have",
-     "spoken": "have",
-     "s": 42.801,
-     "e": 43.137
-    },
-    {
-     "shown": "more,",
-     "spoken": "more,",
-     "s": 43.137,
-     "e": 43.472
-    },
-    {
-     "shown": "please?",
-     "spoken": "please?",
-     "s": 43.472,
-     "e": 43.807
+     "shown": "yucky?",
+     "spoken": "yucky?",
+     "s": 41.667,
+     "e": 42.067
     }
    ]
   },
   {
    "i": 12,
-   "speaker": "narrator",
-   "s": 44.137,
-   "e": 48.487,
-   "shown": "Tula shared her kiwis. Bobo shared his honey. Best picnic ever!",
-   "spoken": "Tula shared her kiwis. Bobo shared his honey. Best picnic ever!",
+   "speaker": "tula",
+   "s": 42.397,
+   "e": 46.137,
+   "shown": "Try one tiny bite. If you don't like it, that's okay.",
+   "spoken": "Try one tiny bite. If you don't like it, that's okay.",
    "words": [
     {
-     "shown": "Tula",
-     "spoken": "Tula",
-     "s": 44.167,
-     "e": 44.545
+     "shown": "Try",
+     "spoken": "Try",
+     "s": 42.427,
+     "e": 42.765
     },
     {
-     "shown": "shared",
-     "spoken": "shared",
-     "s": 44.545,
-     "e": 44.923
+     "shown": "one",
+     "spoken": "one",
+     "s": 42.765,
+     "e": 43.102
     },
     {
-     "shown": "her",
-     "spoken": "her",
-     "s": 44.923,
-     "e": 45.14
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 43.102,
+     "e": 43.69
     },
     {
-     "shown": "kiwis.",
-     "spoken": "kiwis.",
-     "s": 45.14,
-     "e": 45.517
+     "shown": "bite.",
+     "spoken": "bite.",
+     "s": 43.69,
+     "e": 44.027
     },
     {
-     "shown": "Bobo",
-     "spoken": "Bobo",
-     "s": 45.897,
-     "e": 46.239
+     "shown": "If",
+     "spoken": "If",
+     "s": 44.117,
+     "e": 44.291
     },
     {
-     "shown": "shared",
-     "spoken": "shared",
-     "s": 46.239,
-     "e": 46.58
+     "shown": "you",
+     "spoken": "you",
+     "s": 44.291,
+     "e": 44.465
     },
     {
-     "shown": "his",
-     "spoken": "his",
-     "s": 46.58,
-     "e": 46.776
+     "shown": "don't",
+     "spoken": "don't",
+     "s": 44.465,
+     "e": 44.639
     },
     {
-     "shown": "honey.",
-     "spoken": "honey.",
-     "s": 46.776,
-     "e": 47.117
+     "shown": "like",
+     "spoken": "like",
+     "s": 44.639,
+     "e": 44.813
     },
     {
-     "shown": "Best",
-     "spoken": "Best",
-     "s": 47.447,
-     "e": 47.673
+     "shown": "it,",
+     "spoken": "it,",
+     "s": 44.813,
+     "e": 44.987
     },
     {
-     "shown": "picnic",
-     "spoken": "picnic",
-     "s": 47.673,
-     "e": 48.065
+     "shown": "that's",
+     "spoken": "that's",
+     "s": 45.087,
+     "e": 45.459
     },
     {
-     "shown": "ever!",
-     "spoken": "ever!",
-     "s": 48.065,
-     "e": 48.457
+     "shown": "okay.",
+     "spoken": "okay.",
+     "s": 45.459,
+     "e": 46.107
     }
    ]
   },
   {
    "i": 13,
-   "speaker": "narrator",
-   "s": 48.787,
-   "e": 51.977,
-   "shown": "One tiny taste might turn into a brand-new favorite!",
-   "spoken": "One tiny taste might turn into a brand-new favorite!",
+   "speaker": "tula",
+   "s": 46.437,
+   "e": 50.017,
+   "shown": "Lots of yummy things looked strange to me at first.",
+   "spoken": "Lots of yummy things looked strange to me at first.",
    "words": [
     {
-     "shown": "One",
-     "spoken": "One",
-     "s": 48.817,
-     "e": 49.064
+     "shown": "Lots",
+     "spoken": "Lots",
+     "s": 46.457,
+     "e": 46.765
     },
     {
-     "shown": "tiny",
-     "spoken": "tiny",
-     "s": 49.064,
-     "e": 49.493
+     "shown": "of",
+     "spoken": "of",
+     "s": 46.765,
+     "e": 47.072
     },
     {
-     "shown": "taste",
-     "spoken": "taste",
-     "s": 49.493,
-     "e": 49.739
+     "shown": "yummy",
+     "spoken": "yummy",
+     "s": 47.072,
+     "e": 47.607
     },
     {
-     "shown": "might",
-     "spoken": "might",
-     "s": 49.739,
-     "e": 49.985
+     "shown": "things",
+     "spoken": "things",
+     "s": 47.607,
+     "e": 47.915
     },
     {
-     "shown": "turn",
-     "spoken": "turn",
-     "s": 49.985,
-     "e": 50.232
+     "shown": "looked",
+     "spoken": "looked",
+     "s": 47.915,
+     "e": 48.45
     },
     {
-     "shown": "into",
-     "spoken": "into",
-     "s": 50.232,
-     "e": 50.661
+     "shown": "strange",
+     "spoken": "strange",
+     "s": 48.45,
+     "e": 48.758
     },
     {
-     "shown": "a",
-     "spoken": "a",
-     "s": 50.661,
-     "e": 50.907
+     "shown": "to",
+     "spoken": "to",
+     "s": 48.758,
+     "e": 49.065
     },
     {
-     "shown": "brand-new",
-     "spoken": "brand-new",
-     "s": 50.907,
-     "e": 51.336
+     "shown": "me",
+     "spoken": "me",
+     "s": 49.065,
+     "e": 49.372
     },
     {
-     "shown": "favorite!",
-     "spoken": "favorite!",
-     "s": 51.336,
-     "e": 51.947
+     "shown": "at",
+     "spoken": "at",
+     "s": 49.372,
+     "e": 49.68
+    },
+    {
+     "shown": "first.",
+     "spoken": "first.",
+     "s": 49.68,
+     "e": 49.987
     }
    ]
   },
   {
    "i": 14,
    "speaker": "narrator",
-   "s": 52.277,
-   "e": 54.807,
+   "s": 50.317,
+   "e": 53.707,
+   "shown": "So Bobo scooped the teeniest, tiniest bite with a spoon.",
+   "spoken": "So Bobo scooped the teeniest, tiniest bite with a spoon.",
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "s": 50.347,
+     "e": 50.566
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 50.566,
+     "e": 50.947
+    },
+    {
+     "shown": "scooped",
+     "spoken": "scooped",
+     "s": 50.947,
+     "e": 51.328
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 51.328,
+     "e": 51.547
+    },
+    {
+     "shown": "teeniest,",
+     "spoken": "teeniest,",
+     "s": 51.547,
+     "e": 51.927
+    },
+    {
+     "shown": "tiniest",
+     "spoken": "tiniest",
+     "s": 52.217,
+     "e": 52.66
+    },
+    {
+     "shown": "bite",
+     "spoken": "bite",
+     "s": 52.66,
+     "e": 52.914
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 52.914,
+     "e": 53.169
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 53.169,
+     "e": 53.423
+    },
+    {
+     "shown": "spoon.",
+     "spoken": "spoon.",
+     "s": 53.423,
+     "e": 53.677
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "narrator",
+   "s": 54.007,
+   "e": 56.757,
+   "shown": "He closed his eyes. One, two, three... Chomp!",
+   "spoken": "He closed his eyes. One, two, three... Chomp!",
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 54.037,
+     "e": 54.345
+    },
+    {
+     "shown": "closed",
+     "spoken": "closed",
+     "s": 54.345,
+     "e": 54.881
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 54.881,
+     "e": 55.189
+    },
+    {
+     "shown": "eyes.",
+     "spoken": "eyes.",
+     "s": 55.189,
+     "e": 55.496
+    },
+    {
+     "shown": "One,",
+     "spoken": "One,",
+     "s": 55.496,
+     "e": 55.804
+    },
+    {
+     "shown": "two,",
+     "spoken": "two,",
+     "s": 55.804,
+     "e": 56.112
+    },
+    {
+     "shown": "three...",
+     "spoken": "three...",
+     "s": 56.112,
+     "e": 56.42
+    },
+    {
+     "shown": "Chomp!",
+     "spoken": "Chomp!",
+     "s": 56.42,
+     "e": 56.727
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "speaker": "narrator",
+   "s": 57.057,
+   "e": 61.007,
+   "shown": "Munch, munch... Sweet! A little tangy! Bobo's eyes went wide.",
+   "spoken": "Munch, munch... Sweet! A little tangy! Bobo's eyes went wide.",
+   "words": [
+    {
+     "shown": "Munch,",
+     "spoken": "Munch,",
+     "s": 57.087,
+     "e": 57.426
+    },
+    {
+     "shown": "munch...",
+     "spoken": "munch...",
+     "s": 57.426,
+     "e": 57.765
+    },
+    {
+     "shown": "Sweet!",
+     "spoken": "Sweet!",
+     "s": 57.765,
+     "e": 58.104
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 58.104,
+     "e": 58.443
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 58.443,
+     "e": 58.781
+    },
+    {
+     "shown": "tangy!",
+     "spoken": "tangy!",
+     "s": 58.781,
+     "e": 59.371
+    },
+    {
+     "shown": "Bobo's",
+     "spoken": "Bobo's",
+     "s": 59.371,
+     "e": 59.961
+    },
+    {
+     "shown": "eyes",
+     "spoken": "eyes",
+     "s": 59.961,
+     "e": 60.3
+    },
+    {
+     "shown": "went",
+     "spoken": "went",
+     "s": 60.3,
+     "e": 60.639
+    },
+    {
+     "shown": "wide.",
+     "spoken": "wide.",
+     "s": 60.639,
+     "e": 60.977
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "speaker": "bobo",
+   "s": 61.307,
+   "e": 65.217,
+   "shown": "Yum! It tastes like sunshine! Can I have more, please?",
+   "spoken": "Yum! It tastes like sunshine! Can I have more, please?",
+   "words": [
+    {
+     "shown": "Yum!",
+     "spoken": "Yum!",
+     "s": 61.337,
+     "e": 61.673
+    },
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 61.673,
+     "e": 62.008
+    },
+    {
+     "shown": "tastes",
+     "spoken": "tastes",
+     "s": 62.008,
+     "e": 62.592
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 62.592,
+     "e": 62.927
+    },
+    {
+     "shown": "sunshine!",
+     "spoken": "sunshine!",
+     "s": 62.927,
+     "e": 63.511
+    },
+    {
+     "shown": "Can",
+     "spoken": "Can",
+     "s": 63.511,
+     "e": 63.846
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 63.846,
+     "e": 64.181
+    },
+    {
+     "shown": "have",
+     "spoken": "have",
+     "s": 64.181,
+     "e": 64.517
+    },
+    {
+     "shown": "more,",
+     "spoken": "more,",
+     "s": 64.517,
+     "e": 64.852
+    },
+    {
+     "shown": "please?",
+     "spoken": "please?",
+     "s": 64.852,
+     "e": 65.187
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "speaker": "narrator",
+   "s": 65.517,
+   "e": 68.147,
+   "shown": "Just then, Pip came hopping over to the picnic.",
+   "spoken": "Just then, Pip came hopping over to the picnic.",
+   "words": [
+    {
+     "shown": "Just",
+     "spoken": "Just",
+     "s": 65.547,
+     "e": 65.877
+    },
+    {
+     "shown": "then,",
+     "spoken": "then,",
+     "s": 65.877,
+     "e": 66.207
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 66.387,
+     "e": 66.575
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 66.575,
+     "e": 66.763
+    },
+    {
+     "shown": "hopping",
+     "spoken": "hopping",
+     "s": 66.763,
+     "e": 67.089
+    },
+    {
+     "shown": "over",
+     "spoken": "over",
+     "s": 67.089,
+     "e": 67.416
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 67.416,
+     "e": 67.603
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 67.603,
+     "e": 67.791
+    },
+    {
+     "shown": "picnic.",
+     "spoken": "picnic.",
+     "s": 67.791,
+     "e": 68.117
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "speaker": "pip",
+   "s": 68.447,
+   "e": 71.527,
+   "shown": "Ooh, a picnic! But what's that fuzzy brown thing?",
+   "spoken": "Ooh, a picnic! But what's that fuzzy brown thing?",
+   "words": [
+    {
+     "shown": "Ooh,",
+     "spoken": "Ooh,",
+     "s": 68.477,
+     "e": 68.947
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 69.047,
+     "e": 69.222
+    },
+    {
+     "shown": "picnic!",
+     "spoken": "picnic!",
+     "s": 69.222,
+     "e": 69.527
+    },
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 69.697,
+     "e": 69.964
+    },
+    {
+     "shown": "what's",
+     "spoken": "what's",
+     "s": 69.964,
+     "e": 70.231
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 70.231,
+     "e": 70.498
+    },
+    {
+     "shown": "fuzzy",
+     "spoken": "fuzzy",
+     "s": 70.498,
+     "e": 70.963
+    },
+    {
+     "shown": "brown",
+     "spoken": "brown",
+     "s": 70.963,
+     "e": 71.23
+    },
+    {
+     "shown": "thing?",
+     "spoken": "thing?",
+     "s": 71.23,
+     "e": 71.497
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "speaker": "bobo",
+   "s": 71.827,
+   "e": 76.517,
+   "shown": "It's a kiwi! Try one tiny bite. If you don't like it, that's okay.",
+   "spoken": "It's a kiwi! Try one tiny bite. If you don't like it, that's okay.",
+   "words": [
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "s": 71.857,
+     "e": 72.143
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 72.143,
+     "e": 72.428
+    },
+    {
+     "shown": "kiwi!",
+     "spoken": "kiwi!",
+     "s": 72.428,
+     "e": 72.925
+    },
+    {
+     "shown": "Try",
+     "spoken": "Try",
+     "s": 72.925,
+     "e": 73.21
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 73.21,
+     "e": 73.496
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 73.496,
+     "e": 73.993
+    },
+    {
+     "shown": "bite.",
+     "spoken": "bite.",
+     "s": 73.993,
+     "e": 74.278
+    },
+    {
+     "shown": "If",
+     "spoken": "If",
+     "s": 74.278,
+     "e": 74.563
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 74.563,
+     "e": 74.849
+    },
+    {
+     "shown": "don't",
+     "spoken": "don't",
+     "s": 74.849,
+     "e": 75.134
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 75.134,
+     "e": 75.42
+    },
+    {
+     "shown": "it,",
+     "spoken": "it,",
+     "s": 75.42,
+     "e": 75.705
+    },
+    {
+     "shown": "that's",
+     "spoken": "that's",
+     "s": 75.705,
+     "e": 75.991
+    },
+    {
+     "shown": "okay.",
+     "spoken": "okay.",
+     "s": 75.991,
+     "e": 76.487
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "speaker": "narrator",
+   "s": 76.817,
+   "e": 79.907,
+   "shown": "Pip took a tiny bite. Pip's ears popped straight up!",
+   "spoken": "Pip took a tiny bite. Pip's ears popped straight up!",
+   "words": [
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 76.847,
+     "e": 77.055
+    },
+    {
+     "shown": "took",
+     "spoken": "took",
+     "s": 77.055,
+     "e": 77.262
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 77.262,
+     "e": 77.469
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 77.469,
+     "e": 77.83
+    },
+    {
+     "shown": "bite.",
+     "spoken": "bite.",
+     "s": 77.83,
+     "e": 78.037
+    },
+    {
+     "shown": "Pip's",
+     "spoken": "Pip's",
+     "s": 78.387,
+     "e": 78.647
+    },
+    {
+     "shown": "ears",
+     "spoken": "ears",
+     "s": 78.647,
+     "e": 78.906
+    },
+    {
+     "shown": "popped",
+     "spoken": "popped",
+     "s": 78.906,
+     "e": 79.358
+    },
+    {
+     "shown": "straight",
+     "spoken": "straight",
+     "s": 79.358,
+     "e": 79.618
+    },
+    {
+     "shown": "up!",
+     "spoken": "up!",
+     "s": 79.618,
+     "e": 79.877
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "speaker": "pip",
+   "s": 80.207,
+   "e": 83.127,
+   "shown": "Yummy! It's sweet and tangy, like a sunny day!",
+   "spoken": "Yummy! It's sweet and tangy, like a sunny day!",
+   "words": [
+    {
+     "shown": "Yummy!",
+     "spoken": "Yummy!",
+     "s": 80.237,
+     "e": 80.747
+    },
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "s": 80.867,
+     "e": 81.12
+    },
+    {
+     "shown": "sweet",
+     "spoken": "sweet",
+     "s": 81.12,
+     "e": 81.374
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 81.374,
+     "e": 81.627
+    },
+    {
+     "shown": "tangy,",
+     "spoken": "tangy,",
+     "s": 81.627,
+     "e": 82.067
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 82.157,
+     "e": 82.356
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 82.356,
+     "e": 82.554
+    },
+    {
+     "shown": "sunny",
+     "spoken": "sunny",
+     "s": 82.554,
+     "e": 82.899
+    },
+    {
+     "shown": "day!",
+     "spoken": "day!",
+     "s": 82.899,
+     "e": 83.097
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "speaker": "narrator",
+   "s": 83.427,
+   "e": 87.777,
+   "shown": "Tula shared her kiwis. Bobo shared his honey. Best picnic ever!",
+   "spoken": "Tula shared her kiwis. Bobo shared his honey. Best picnic ever!",
+   "words": [
+    {
+     "shown": "Tula",
+     "spoken": "Tula",
+     "s": 83.457,
+     "e": 83.835
+    },
+    {
+     "shown": "shared",
+     "spoken": "shared",
+     "s": 83.835,
+     "e": 84.213
+    },
+    {
+     "shown": "her",
+     "spoken": "her",
+     "s": 84.213,
+     "e": 84.43
+    },
+    {
+     "shown": "kiwis.",
+     "spoken": "kiwis.",
+     "s": 84.43,
+     "e": 84.807
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 85.187,
+     "e": 85.529
+    },
+    {
+     "shown": "shared",
+     "spoken": "shared",
+     "s": 85.529,
+     "e": 85.87
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 85.87,
+     "e": 86.066
+    },
+    {
+     "shown": "honey.",
+     "spoken": "honey.",
+     "s": 86.066,
+     "e": 86.407
+    },
+    {
+     "shown": "Best",
+     "spoken": "Best",
+     "s": 86.737,
+     "e": 86.963
+    },
+    {
+     "shown": "picnic",
+     "spoken": "picnic",
+     "s": 86.963,
+     "e": 87.355
+    },
+    {
+     "shown": "ever!",
+     "spoken": "ever!",
+     "s": 87.355,
+     "e": 87.747
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "speaker": "narrator",
+   "s": 88.077,
+   "e": 91.267,
+   "shown": "One tiny taste might turn into a brand-new favorite!",
+   "spoken": "One tiny taste might turn into a brand-new favorite!",
+   "words": [
+    {
+     "shown": "One",
+     "spoken": "One",
+     "s": 88.107,
+     "e": 88.354
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 88.354,
+     "e": 88.783
+    },
+    {
+     "shown": "taste",
+     "spoken": "taste",
+     "s": 88.783,
+     "e": 89.029
+    },
+    {
+     "shown": "might",
+     "spoken": "might",
+     "s": 89.029,
+     "e": 89.275
+    },
+    {
+     "shown": "turn",
+     "spoken": "turn",
+     "s": 89.275,
+     "e": 89.522
+    },
+    {
+     "shown": "into",
+     "spoken": "into",
+     "s": 89.522,
+     "e": 89.951
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 89.951,
+     "e": 90.197
+    },
+    {
+     "shown": "brand-new",
+     "spoken": "brand-new",
+     "s": 90.197,
+     "e": 90.626
+    },
+    {
+     "shown": "favorite!",
+     "spoken": "favorite!",
+     "s": 90.626,
+     "e": 91.237
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "speaker": "narrator",
+   "s": 91.567,
+   "e": 94.097,
    "shown": "What new food would YOU try one tiny bite of?",
    "spoken": "What new food would YOU try one tiny bite of?",
    "words": [
     {
      "shown": "What",
      "spoken": "What",
-     "s": 52.307,
-     "e": 52.537
+     "s": 91.597,
+     "e": 91.827
     },
     {
      "shown": "new",
      "spoken": "new",
-     "s": 52.537,
-     "e": 52.767
+     "s": 91.827,
+     "e": 92.057
     },
     {
      "shown": "food",
      "spoken": "food",
-     "s": 52.767,
-     "e": 52.997
+     "s": 92.057,
+     "e": 92.287
     },
     {
      "shown": "would",
      "spoken": "would",
-     "s": 52.997,
-     "e": 53.227
+     "s": 92.287,
+     "e": 92.517
     },
     {
      "shown": "YOU",
      "spoken": "YOU",
-     "s": 53.227,
-     "e": 53.457
+     "s": 92.517,
+     "e": 92.747
     },
     {
      "shown": "try",
      "spoken": "try",
-     "s": 53.457,
-     "e": 53.687
+     "s": 92.747,
+     "e": 92.977
     },
     {
      "shown": "one",
      "spoken": "one",
-     "s": 53.687,
-     "e": 53.917
+     "s": 92.977,
+     "e": 93.207
     },
     {
      "shown": "tiny",
      "spoken": "tiny",
-     "s": 53.917,
-     "e": 54.317
+     "s": 93.207,
+     "e": 93.607
     },
     {
      "shown": "bite",
      "spoken": "bite",
-     "s": 54.317,
-     "e": 54.547
+     "s": 93.607,
+     "e": 93.837
     },
     {
      "shown": "of?",
      "spoken": "of?",
-     "s": 54.547,
-     "e": 54.777
+     "s": 93.837,
+     "e": 94.067
     }
    ]
   }

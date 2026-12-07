@@ -127,13 +127,15 @@
   "lesson": "trying new things (one tiny taste)",
   "cast": [
    "bobo",
-   "tula"
+   "tula",
+   "pip"
   ],
   "places": [
    "picnic blanket by the pond at sunset"
   ],
   "music": "curious",
   "style": "storybook chapters",
-  "hook": "Discovery"
+  "hook": "Discovery",
+  "length": "~94 s (1.5-minute version, requested by Aryan)"
  }
 ]
