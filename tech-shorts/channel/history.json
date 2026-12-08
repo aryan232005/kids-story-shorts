@@ -154,5 +154,26 @@
   "music": "upbeat",
   "style": "storybook pastel",
   "hook": "Wish"
+ },
+ {
+  "episode": "e10",
+  "date": "2026-12-08",
+  "title": "Fizz and the Christmas Sled",
+  "lesson": "teamwork (pull together)",
+  "cast": [
+   "fizz",
+   "bobo",
+   "pip",
+   "tula"
+  ],
+  "places": [
+   "snowy forest path at sunset",
+   "village square at night with the giant Christmas tree"
+  ],
+  "music": "adventure",
+  "style": "storybook bright",
+  "hook": "Problem",
+  "length": "~88 s (1.5 min)",
+  "note": "Christmas trip episode requested by Aryan on the same day as e09"
  }
 ]

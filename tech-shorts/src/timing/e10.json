@@ -1,0 +1,1694 @@
+{
+ "episode": "e10",
+ "fps": 60,
+ "total": 86.98,
+ "voice": "voice/e10.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "narrator",
+   "s": 0,
+   "e": 3.15,
+   "shown": "Oh no! The sled was stuck in the deep, deep snow!",
+   "spoken": "Oh no! The sled was stuck in the deep, deep snow!",
+   "words": [
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 0.03,
+     "e": 0.335
+    },
+    {
+     "shown": "no!",
+     "spoken": "no!",
+     "s": 0.335,
+     "e": 0.64
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 0.89,
+     "e": 1.093
+    },
+    {
+     "shown": "sled",
+     "spoken": "sled",
+     "s": 1.093,
+     "e": 1.296
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 1.296,
+     "e": 1.499
+    },
+    {
+     "shown": "stuck",
+     "spoken": "stuck",
+     "s": 1.499,
+     "e": 1.701
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 1.701,
+     "e": 1.904
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 1.904,
+     "e": 2.107
+    },
+    {
+     "shown": "deep,",
+     "spoken": "deep,",
+     "s": 2.107,
+     "e": 2.31
+    },
+    {
+     "shown": "deep",
+     "spoken": "deep",
+     "s": 2.44,
+     "e": 2.78
+    },
+    {
+     "shown": "snow!",
+     "spoken": "snow!",
+     "s": 2.78,
+     "e": 3.12
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "narrator",
+   "s": 3.45,
+   "e": 6.86,
+   "shown": "Fizz, Bobo, Pip and Tula were on a Christmas trip.",
+   "spoken": "Fizz, Bobo, Pip and Tula were on a Christmas trip.",
+   "words": [
+    {
+     "shown": "Fizz,",
+     "spoken": "Fizz,",
+     "s": 3.48,
+     "e": 4.5
+    },
+    {
+     "shown": "Bobo,",
+     "spoken": "Bobo,",
+     "s": 4.77,
+     "e": 6.72
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 6.81,
+     "e": 6.812
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 6.812,
+     "e": 6.814
+    },
+    {
+     "shown": "Tula",
+     "spoken": "Tula",
+     "s": 6.814,
+     "e": 6.818
+    },
+    {
+     "shown": "were",
+     "spoken": "were",
+     "s": 6.818,
+     "e": 6.82
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 6.82,
+     "e": 6.822
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 6.822,
+     "e": 6.824
+    },
+    {
+     "shown": "Christmas",
+     "spoken": "Christmas",
+     "s": 6.824,
+     "e": 6.828
+    },
+    {
+     "shown": "trip.",
+     "spoken": "trip.",
+     "s": 6.828,
+     "e": 6.83
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 7.16,
+   "e": 10.78,
+   "shown": "They were going to the village to see the giant Christmas tree.",
+   "spoken": "They were going to the village to see the giant Christmas tree.",
+   "words": [
+    {
+     "shown": "They",
+     "spoken": "They",
+     "s": 7.19,
+     "e": 7.454
+    },
+    {
+     "shown": "were",
+     "spoken": "were",
+     "s": 7.454,
+     "e": 7.718
+    },
+    {
+     "shown": "going",
+     "spoken": "going",
+     "s": 7.718,
+     "e": 7.982
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 7.982,
+     "e": 8.246
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 8.246,
+     "e": 8.51
+    },
+    {
+     "shown": "village",
+     "spoken": "village",
+     "s": 8.51,
+     "e": 8.97
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 8.97,
+     "e": 9.234
+    },
+    {
+     "shown": "see",
+     "spoken": "see",
+     "s": 9.234,
+     "e": 9.498
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 9.498,
+     "e": 9.762
+    },
+    {
+     "shown": "giant",
+     "spoken": "giant",
+     "s": 9.762,
+     "e": 10.026
+    },
+    {
+     "shown": "Christmas",
+     "spoken": "Christmas",
+     "s": 10.026,
+     "e": 10.486
+    },
+    {
+     "shown": "tree.",
+     "spoken": "tree.",
+     "s": 10.486,
+     "e": 10.75
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 11.08,
+   "e": 13.95,
+   "shown": "Tula rode on the sled with a pile of presents.",
+   "spoken": "Tula rode on the sled with a pile of presents.",
+   "words": [
+    {
+     "shown": "Tula",
+     "spoken": "Tula",
+     "s": 11.11,
+     "e": 11.536
+    },
+    {
+     "shown": "rode",
+     "spoken": "rode",
+     "s": 11.536,
+     "e": 11.781
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 11.781,
+     "e": 12.026
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 12.026,
+     "e": 12.27
+    },
+    {
+     "shown": "sled",
+     "spoken": "sled",
+     "s": 12.27,
+     "e": 12.515
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 12.515,
+     "e": 12.76
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 12.76,
+     "e": 13.004
+    },
+    {
+     "shown": "pile",
+     "spoken": "pile",
+     "s": 13.004,
+     "e": 13.249
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 13.249,
+     "e": 13.494
+    },
+    {
+     "shown": "presents.",
+     "spoken": "presents.",
+     "s": 13.494,
+     "e": 13.92
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "fizz",
+   "s": 14.25,
+   "e": 16.98,
+   "shown": "Hurry! The tree lights up tonight. We can't be late!",
+   "spoken": "Hurry! The tree lights up tonight. We can't be late!",
+   "words": [
+    {
+     "shown": "Hurry!",
+     "spoken": "Hurry!",
+     "s": 14.28,
+     "e": 14.685
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 14.685,
+     "e": 14.917
+    },
+    {
+     "shown": "tree",
+     "spoken": "tree",
+     "s": 14.917,
+     "e": 15.15
+    },
+    {
+     "shown": "lights",
+     "spoken": "lights",
+     "s": 15.15,
+     "e": 15.382
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 15.382,
+     "e": 15.615
+    },
+    {
+     "shown": "tonight.",
+     "spoken": "tonight.",
+     "s": 15.615,
+     "e": 16.02
+    },
+    {
+     "shown": "We",
+     "spoken": "We",
+     "s": 16.02,
+     "e": 16.252
+    },
+    {
+     "shown": "can't",
+     "spoken": "can't",
+     "s": 16.252,
+     "e": 16.485
+    },
+    {
+     "shown": "be",
+     "spoken": "be",
+     "s": 16.485,
+     "e": 16.717
+    },
+    {
+     "shown": "late!",
+     "spoken": "late!",
+     "s": 16.717,
+     "e": 16.95
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "narrator",
+   "s": 17.28,
+   "e": 20.57,
+   "shown": "Bobo pulled the rope. Pip pushed. Heave, heave!",
+   "spoken": "Bobo pulled the rope. Pip pushed. Heave, heave!",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 17.31,
+     "e": 17.694
+    },
+    {
+     "shown": "pulled",
+     "spoken": "pulled",
+     "s": 17.694,
+     "e": 18.079
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 18.079,
+     "e": 18.299
+    },
+    {
+     "shown": "rope.",
+     "spoken": "rope.",
+     "s": 18.299,
+     "e": 18.52
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 18.71,
+     "e": 18.757
+    },
+    {
+     "shown": "pushed.",
+     "spoken": "pushed.",
+     "s": 18.757,
+     "e": 18.84
+    },
+    {
+     "shown": "Heave,",
+     "spoken": "Heave,",
+     "s": 18.94,
+     "e": 19.4
+    },
+    {
+     "shown": "heave!",
+     "spoken": "heave!",
+     "s": 19.71,
+     "e": 20.54
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 20.87,
+   "e": 23.9,
+   "shown": "But the sled didn't move. Not one tiny bit.",
+   "spoken": "But the sled didn't move. Not one tiny bit.",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 20.9,
+     "e": 21.168
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 21.168,
+     "e": 21.436
+    },
+    {
+     "shown": "sled",
+     "spoken": "sled",
+     "s": 21.436,
+     "e": 21.704
+    },
+    {
+     "shown": "didn't",
+     "spoken": "didn't",
+     "s": 21.704,
+     "e": 21.972
+    },
+    {
+     "shown": "move.",
+     "spoken": "move.",
+     "s": 21.972,
+     "e": 22.24
+    },
+    {
+     "shown": "Not",
+     "spoken": "Not",
+     "s": 22.61,
+     "e": 22.876
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 22.876,
+     "e": 23.142
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 23.142,
+     "e": 23.604
+    },
+    {
+     "shown": "bit.",
+     "spoken": "bit.",
+     "s": 23.604,
+     "e": 23.87
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "fizz",
+   "s": 24.2,
+   "e": 27.25,
+   "shown": "I'm the fastest. I'll run ahead and see the lights first!",
+   "spoken": "I'm the fastest. I'll run ahead and see the lights first!",
+   "words": [
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 24.23,
+     "e": 24.513
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 24.513,
+     "e": 24.797
+    },
+    {
+     "shown": "fastest.",
+     "spoken": "fastest.",
+     "s": 24.797,
+     "e": 25.29
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 25.4,
+     "e": 25.608
+    },
+    {
+     "shown": "run",
+     "spoken": "run",
+     "s": 25.608,
+     "e": 25.816
+    },
+    {
+     "shown": "ahead",
+     "spoken": "ahead",
+     "s": 25.816,
+     "e": 26.179
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 26.179,
+     "e": 26.387
+    },
+    {
+     "shown": "see",
+     "spoken": "see",
+     "s": 26.387,
+     "e": 26.595
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 26.595,
+     "e": 26.804
+    },
+    {
+     "shown": "lights",
+     "spoken": "lights",
+     "s": 26.804,
+     "e": 27.012
+    },
+    {
+     "shown": "first!",
+     "spoken": "first!",
+     "s": 27.012,
+     "e": 27.22
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 27.55,
+   "e": 31.26,
+   "shown": "Fizz took three quick steps. Then he stopped and looked back.",
+   "spoken": "Fizz took three quick steps. Then he stopped and looked back.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 27.58,
+     "e": 27.872
+    },
+    {
+     "shown": "took",
+     "spoken": "took",
+     "s": 27.872,
+     "e": 28.165
+    },
+    {
+     "shown": "three",
+     "spoken": "three",
+     "s": 28.165,
+     "e": 28.457
+    },
+    {
+     "shown": "quick",
+     "spoken": "quick",
+     "s": 28.457,
+     "e": 28.75
+    },
+    {
+     "shown": "steps.",
+     "spoken": "steps.",
+     "s": 28.75,
+     "e": 29.042
+    },
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 29.042,
+     "e": 29.335
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 29.335,
+     "e": 29.627
+    },
+    {
+     "shown": "stopped",
+     "spoken": "stopped",
+     "s": 29.627,
+     "e": 30.136
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 30.136,
+     "e": 30.429
+    },
+    {
+     "shown": "looked",
+     "spoken": "looked",
+     "s": 30.429,
+     "e": 30.938
+    },
+    {
+     "shown": "back.",
+     "spoken": "back.",
+     "s": 30.938,
+     "e": 31.23
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 31.56,
+   "e": 36.11,
+   "shown": "Bobo was puffing. Pip's ears drooped. And Tula was getting chilly.",
+   "spoken": "Bobo was puffing. Pip's ears drooped. And Tula was getting chilly.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 31.59,
+     "e": 32.048
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 32.048,
+     "e": 32.312
+    },
+    {
+     "shown": "puffing.",
+     "spoken": "puffing.",
+     "s": 32.312,
+     "e": 32.77
+    },
+    {
+     "shown": "Pip's",
+     "spoken": "Pip's",
+     "s": 33.08,
+     "e": 33.395
+    },
+    {
+     "shown": "ears",
+     "spoken": "ears",
+     "s": 33.395,
+     "e": 33.711
+    },
+    {
+     "shown": "drooped.",
+     "spoken": "drooped.",
+     "s": 33.711,
+     "e": 34.26
+    },
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 34.63,
+     "e": 34.831
+    },
+    {
+     "shown": "Tula",
+     "spoken": "Tula",
+     "s": 34.831,
+     "e": 35.18
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 35.18,
+     "e": 35.381
+    },
+    {
+     "shown": "getting",
+     "spoken": "getting",
+     "s": 35.381,
+     "e": 35.731
+    },
+    {
+     "shown": "chilly.",
+     "spoken": "chilly.",
+     "s": 35.731,
+     "e": 36.08
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "fizz",
+   "s": 36.41,
+   "e": 38.94,
+   "shown": "Seeing the lights won't be fun without my friends.",
+   "spoken": "Seeing the lights won't be fun without my friends.",
+   "words": [
+    {
+     "shown": "Seeing",
+     "spoken": "Seeing",
+     "s": 36.44,
+     "e": 36.694
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 36.694,
+     "e": 36.947
+    },
+    {
+     "shown": "lights",
+     "spoken": "lights",
+     "s": 36.947,
+     "e": 37.201
+    },
+    {
+     "shown": "won't",
+     "spoken": "won't",
+     "s": 37.201,
+     "e": 37.454
+    },
+    {
+     "shown": "be",
+     "spoken": "be",
+     "s": 37.454,
+     "e": 37.708
+    },
+    {
+     "shown": "fun",
+     "spoken": "fun",
+     "s": 37.708,
+     "e": 37.961
+    },
+    {
+     "shown": "without",
+     "spoken": "without",
+     "s": 37.961,
+     "e": 38.403
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 38.403,
+     "e": 38.656
+    },
+    {
+     "shown": "friends.",
+     "spoken": "friends.",
+     "s": 38.656,
+     "e": 38.91
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "narrator",
+   "s": 39.24,
+   "e": 41.79,
+   "shown": "So Fizz ran back and grabbed the rope too.",
+   "spoken": "So Fizz ran back and grabbed the rope too.",
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "s": 39.27,
+     "e": 39.526
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 39.526,
+     "e": 39.781
+    },
+    {
+     "shown": "ran",
+     "spoken": "ran",
+     "s": 39.781,
+     "e": 40.037
+    },
+    {
+     "shown": "back",
+     "spoken": "back",
+     "s": 40.037,
+     "e": 40.293
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 40.293,
+     "e": 40.548
+    },
+    {
+     "shown": "grabbed",
+     "spoken": "grabbed",
+     "s": 40.548,
+     "e": 40.993
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 40.993,
+     "e": 41.249
+    },
+    {
+     "shown": "rope",
+     "spoken": "rope",
+     "s": 41.249,
+     "e": 41.504
+    },
+    {
+     "shown": "too.",
+     "spoken": "too.",
+     "s": 41.504,
+     "e": 41.76
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "fizz",
+   "s": 42.09,
+   "e": 44.58,
+   "shown": "Let's all pull together. Ready? One, two, three!",
+   "spoken": "Let's all pull together. Ready? One, two, three!",
+   "words": [
+    {
+     "shown": "Let's",
+     "spoken": "Let's",
+     "s": 42.12,
+     "e": 42.358
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 42.358,
+     "e": 42.595
+    },
+    {
+     "shown": "pull",
+     "spoken": "pull",
+     "s": 42.595,
+     "e": 42.833
+    },
+    {
+     "shown": "together.",
+     "spoken": "together.",
+     "s": 42.833,
+     "e": 43.423
+    },
+    {
+     "shown": "Ready?",
+     "spoken": "Ready?",
+     "s": 43.423,
+     "e": 43.837
+    },
+    {
+     "shown": "One,",
+     "spoken": "One,",
+     "s": 43.837,
+     "e": 44.075
+    },
+    {
+     "shown": "two,",
+     "spoken": "two,",
+     "s": 44.075,
+     "e": 44.312
+    },
+    {
+     "shown": "three!",
+     "spoken": "three!",
+     "s": 44.312,
+     "e": 44.55
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 44.88,
+   "e": 49.18,
+   "shown": "Heave-ho! Whoosh! The sled slid free and zipped across the snow!",
+   "spoken": "Heave-ho! Whoosh! The sled slid free and zipped across the snow!",
+   "words": [
+    {
+     "shown": "Heave-ho!",
+     "spoken": "Heave-ho!",
+     "s": 44.91,
+     "e": 45.57
+    },
+    {
+     "shown": "Whoosh!",
+     "spoken": "Whoosh!",
+     "s": 45.69,
+     "e": 46.26
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 46.67,
+     "e": 46.907
+    },
+    {
+     "shown": "sled",
+     "spoken": "sled",
+     "s": 46.907,
+     "e": 47.143
+    },
+    {
+     "shown": "slid",
+     "spoken": "slid",
+     "s": 47.143,
+     "e": 47.38
+    },
+    {
+     "shown": "free",
+     "spoken": "free",
+     "s": 47.38,
+     "e": 47.616
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 47.616,
+     "e": 47.853
+    },
+    {
+     "shown": "zipped",
+     "spoken": "zipped",
+     "s": 47.853,
+     "e": 48.265
+    },
+    {
+     "shown": "across",
+     "spoken": "across",
+     "s": 48.265,
+     "e": 48.677
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 48.677,
+     "e": 48.913
+    },
+    {
+     "shown": "snow!",
+     "spoken": "snow!",
+     "s": 48.913,
+     "e": 49.15
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "narrator",
+   "s": 49.48,
+   "e": 53.78,
+   "shown": "They pulled together, singing a jolly song all the way down the path.",
+   "spoken": "They pulled together, singing a jolly song all the way down the path.",
+   "words": [
+    {
+     "shown": "They",
+     "spoken": "They",
+     "s": 49.51,
+     "e": 49.764
+    },
+    {
+     "shown": "pulled",
+     "spoken": "pulled",
+     "s": 49.764,
+     "e": 50.206
+    },
+    {
+     "shown": "together,",
+     "spoken": "together,",
+     "s": 50.206,
+     "e": 50.836
+    },
+    {
+     "shown": "singing",
+     "spoken": "singing",
+     "s": 50.836,
+     "e": 51.277
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 51.277,
+     "e": 51.531
+    },
+    {
+     "shown": "jolly",
+     "spoken": "jolly",
+     "s": 51.531,
+     "e": 51.973
+    },
+    {
+     "shown": "song",
+     "spoken": "song",
+     "s": 51.973,
+     "e": 52.227
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 52.227,
+     "e": 52.481
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 52.481,
+     "e": 52.735
+    },
+    {
+     "shown": "way",
+     "spoken": "way",
+     "s": 52.735,
+     "e": 52.988
+    },
+    {
+     "shown": "down",
+     "spoken": "down",
+     "s": 52.988,
+     "e": 53.242
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 53.242,
+     "e": 53.496
+    },
+    {
+     "shown": "path.",
+     "spoken": "path.",
+     "s": 53.496,
+     "e": 53.75
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "narrator",
+   "s": 54.08,
+   "e": 57.75,
+   "shown": "The sky turned dark and starry. Then they saw the village!",
+   "spoken": "The sky turned dark and starry. Then they saw the village!",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 54.11,
+     "e": 54.376
+    },
+    {
+     "shown": "sky",
+     "spoken": "sky",
+     "s": 54.376,
+     "e": 54.642
+    },
+    {
+     "shown": "turned",
+     "spoken": "turned",
+     "s": 54.642,
+     "e": 55.105
+    },
+    {
+     "shown": "dark",
+     "spoken": "dark",
+     "s": 55.105,
+     "e": 55.371
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 55.371,
+     "e": 55.637
+    },
+    {
+     "shown": "starry.",
+     "spoken": "starry.",
+     "s": 55.637,
+     "e": 56.1
+    },
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 56.53,
+     "e": 56.737
+    },
+    {
+     "shown": "they",
+     "spoken": "they",
+     "s": 56.737,
+     "e": 56.945
+    },
+    {
+     "shown": "saw",
+     "spoken": "saw",
+     "s": 56.945,
+     "e": 57.152
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 57.152,
+     "e": 57.359
+    },
+    {
+     "shown": "village!",
+     "spoken": "village!",
+     "s": 57.359,
+     "e": 57.72
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "speaker": "narrator",
+   "s": 58.05,
+   "e": 61.67,
+   "shown": "Everyone in the square was counting. Three... two... one!",
+   "spoken": "Everyone in the square was counting. Three... two... one!",
+   "words": [
+    {
+     "shown": "Everyone",
+     "spoken": "Everyone",
+     "s": 58.08,
+     "e": 58.581
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 58.581,
+     "e": 58.783
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 58.783,
+     "e": 58.985
+    },
+    {
+     "shown": "square",
+     "spoken": "square",
+     "s": 58.985,
+     "e": 59.187
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 59.187,
+     "e": 59.389
+    },
+    {
+     "shown": "counting.",
+     "spoken": "counting.",
+     "s": 59.389,
+     "e": 59.74
+    },
+    {
+     "shown": "Three...",
+     "spoken": "Three...",
+     "s": 59.92,
+     "e": 60.37
+    },
+    {
+     "shown": "two...",
+     "spoken": "two...",
+     "s": 60.64,
+     "e": 61.05
+    },
+    {
+     "shown": "one!",
+     "spoken": "one!",
+     "s": 61.23,
+     "e": 61.64
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "speaker": "narrator",
+   "s": 61.97,
+   "e": 65.95,
+   "shown": "Click! The giant tree lit up! Red, gold and twinkly blue!",
+   "spoken": "Click! The giant tree lit up! Red, gold and twinkly blue!",
+   "words": [
+    {
+     "shown": "Click!",
+     "spoken": "Click!",
+     "s": 62,
+     "e": 63.5
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 63.59,
+     "e": 63.598
+    },
+    {
+     "shown": "giant",
+     "spoken": "giant",
+     "s": 63.598,
+     "e": 63.606
+    },
+    {
+     "shown": "tree",
+     "spoken": "tree",
+     "s": 63.606,
+     "e": 63.614
+    },
+    {
+     "shown": "lit",
+     "spoken": "lit",
+     "s": 63.614,
+     "e": 63.622
+    },
+    {
+     "shown": "up!",
+     "spoken": "up!",
+     "s": 63.622,
+     "e": 63.63
+    },
+    {
+     "shown": "Red,",
+     "spoken": "Red,",
+     "s": 64.04,
+     "e": 64.45
+    },
+    {
+     "shown": "gold",
+     "spoken": "gold",
+     "s": 64.58,
+     "e": 64.863
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 64.863,
+     "e": 65.145
+    },
+    {
+     "shown": "twinkly",
+     "spoken": "twinkly",
+     "s": 65.145,
+     "e": 65.637
+    },
+    {
+     "shown": "blue!",
+     "spoken": "blue!",
+     "s": 65.637,
+     "e": 65.92
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "speaker": "bobo",
+   "s": 66.25,
+   "e": 70.52,
+   "shown": "Ooh! It's so sparkly! Look at the shiny star on top!",
+   "spoken": "Ooh! It's so sparkly! Look at the shiny star on top!",
+   "words": [
+    {
+     "shown": "Ooh!",
+     "spoken": "Ooh!",
+     "s": 66.28,
+     "e": 66.617
+    },
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "s": 66.617,
+     "e": 66.955
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 66.955,
+     "e": 67.292
+    },
+    {
+     "shown": "sparkly!",
+     "spoken": "sparkly!",
+     "s": 67.292,
+     "e": 67.879
+    },
+    {
+     "shown": "Look",
+     "spoken": "Look",
+     "s": 67.879,
+     "e": 68.216
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 68.216,
+     "e": 68.554
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 68.554,
+     "e": 68.891
+    },
+    {
+     "shown": "shiny",
+     "spoken": "shiny",
+     "s": 68.891,
+     "e": 69.478
+    },
+    {
+     "shown": "star",
+     "spoken": "star",
+     "s": 69.478,
+     "e": 69.815
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 69.815,
+     "e": 70.153
+    },
+    {
+     "shown": "top!",
+     "spoken": "top!",
+     "s": 70.153,
+     "e": 70.49
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "speaker": "pip",
+   "s": 70.82,
+   "e": 73.86,
+   "shown": "And we got here just in time, all together!",
+   "spoken": "And we got here just in time, all together!",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 70.85,
+     "e": 71.137
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 71.137,
+     "e": 71.424
+    },
+    {
+     "shown": "got",
+     "spoken": "got",
+     "s": 71.424,
+     "e": 71.711
+    },
+    {
+     "shown": "here",
+     "spoken": "here",
+     "s": 71.711,
+     "e": 71.999
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 71.999,
+     "e": 72.286
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 72.286,
+     "e": 72.573
+    },
+    {
+     "shown": "time,",
+     "spoken": "time,",
+     "s": 72.573,
+     "e": 72.86
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 73.04,
+     "e": 73.267
+    },
+    {
+     "shown": "together!",
+     "spoken": "together!",
+     "s": 73.267,
+     "e": 73.83
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "speaker": "narrator",
+   "s": 74.16,
+   "e": 78.89,
+   "shown": "Tula gave each friend a present from the sled. Cozy, warm mittens!",
+   "spoken": "Tula gave each friend a present from the sled. Cozy, warm mittens!",
+   "words": [
+    {
+     "shown": "Tula",
+     "spoken": "Tula",
+     "s": 74.19,
+     "e": 74.579
+    },
+    {
+     "shown": "gave",
+     "spoken": "gave",
+     "s": 74.579,
+     "e": 74.802
+    },
+    {
+     "shown": "each",
+     "spoken": "each",
+     "s": 74.802,
+     "e": 75.025
+    },
+    {
+     "shown": "friend",
+     "spoken": "friend",
+     "s": 75.025,
+     "e": 75.248
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 75.248,
+     "e": 75.472
+    },
+    {
+     "shown": "present",
+     "spoken": "present",
+     "s": 75.472,
+     "e": 75.86
+    },
+    {
+     "shown": "from",
+     "spoken": "from",
+     "s": 75.86,
+     "e": 76.083
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 76.083,
+     "e": 76.307
+    },
+    {
+     "shown": "sled.",
+     "spoken": "sled.",
+     "s": 76.307,
+     "e": 76.53
+    },
+    {
+     "shown": "Cozy,",
+     "spoken": "Cozy,",
+     "s": 77.09,
+     "e": 77.69
+    },
+    {
+     "shown": "warm",
+     "spoken": "warm",
+     "s": 77.94,
+     "e": 78.276
+    },
+    {
+     "shown": "mittens!",
+     "spoken": "mittens!",
+     "s": 78.276,
+     "e": 78.86
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "speaker": "fizz",
+   "s": 79.19,
+   "e": 81.94,
+   "shown": "Thank you, Tula! Pulling together was the best part.",
+   "spoken": "Thank you, Tula! Pulling together was the best part.",
+   "words": [
+    {
+     "shown": "Thank",
+     "spoken": "Thank",
+     "s": 79.22,
+     "e": 79.445
+    },
+    {
+     "shown": "you,",
+     "spoken": "you,",
+     "s": 79.445,
+     "e": 79.67
+    },
+    {
+     "shown": "Tula!",
+     "spoken": "Tula!",
+     "s": 79.67,
+     "e": 80.061
+    },
+    {
+     "shown": "Pulling",
+     "spoken": "Pulling",
+     "s": 80.061,
+     "e": 80.453
+    },
+    {
+     "shown": "together",
+     "spoken": "together",
+     "s": 80.453,
+     "e": 81.011
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 81.011,
+     "e": 81.235
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 81.235,
+     "e": 81.46
+    },
+    {
+     "shown": "best",
+     "spoken": "best",
+     "s": 81.46,
+     "e": 81.685
+    },
+    {
+     "shown": "part.",
+     "spoken": "part.",
+     "s": 81.685,
+     "e": 81.91
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "speaker": "narrator",
+   "s": 82.24,
+   "e": 84.67,
+   "shown": "When we pull together, we get there together!",
+   "spoken": "When we pull together, we get there together!",
+   "words": [
+    {
+     "shown": "When",
+     "spoken": "When",
+     "s": 82.27,
+     "e": 82.458
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 82.458,
+     "e": 82.646
+    },
+    {
+     "shown": "pull",
+     "spoken": "pull",
+     "s": 82.646,
+     "e": 82.834
+    },
+    {
+     "shown": "together,",
+     "spoken": "together,",
+     "s": 82.834,
+     "e": 83.3
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 83.59,
+     "e": 83.782
+    },
+    {
+     "shown": "get",
+     "spoken": "get",
+     "s": 83.782,
+     "e": 83.973
+    },
+    {
+     "shown": "there",
+     "spoken": "there",
+     "s": 83.973,
+     "e": 84.165
+    },
+    {
+     "shown": "together!",
+     "spoken": "together!",
+     "s": 84.165,
+     "e": 84.64
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "speaker": "narrator",
+   "s": 84.97,
+   "e": 86.98,
+   "shown": "Who would YOU bring on a Christmas trip?",
+   "spoken": "Who would YOU bring on a Christmas trip?",
+   "words": [
+    {
+     "shown": "Who",
+     "spoken": "Who",
+     "s": 85,
+     "e": 85.223
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 85.223,
+     "e": 85.446
+    },
+    {
+     "shown": "YOU",
+     "spoken": "YOU",
+     "s": 85.446,
+     "e": 85.669
+    },
+    {
+     "shown": "bring",
+     "spoken": "bring",
+     "s": 85.669,
+     "e": 85.892
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 85.892,
+     "e": 86.115
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 86.115,
+     "e": 86.339
+    },
+    {
+     "shown": "Christmas",
+     "spoken": "Christmas",
+     "s": 86.339,
+     "e": 86.727
+    },
+    {
+     "shown": "trip?",
+     "spoken": "trip?",
+     "s": 86.727,
+     "e": 86.95
+    }
+   ]
+  }
+ ]
+}
