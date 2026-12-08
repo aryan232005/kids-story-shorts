@@ -137,5 +137,22 @@
   "style": "storybook chapters",
   "hook": "Discovery",
   "length": "~94 s (1.5-minute version, requested by Aryan)"
+ },
+ {
+  "episode": "e09",
+  "date": "2026-12-08",
+  "title": "Mimi and the Waiting Cake",
+  "lesson": "patience (waiting is easier when you do something fun)",
+  "cast": [
+   "mimi",
+   "tula",
+   "pip"
+  ],
+  "places": [
+   "kitchen with birthday bunting (day)"
+  ],
+  "music": "upbeat",
+  "style": "storybook pastel",
+  "hook": "Wish"
  }
 ]

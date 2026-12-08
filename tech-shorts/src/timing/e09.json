@@ -1,0 +1,1026 @@
+{
+ "episode": "e09",
+ "fps": 60,
+ "total": 53.213,
+ "voice": "voice/e09.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "narrator",
+   "s": 0,
+   "e": 3.89,
+   "shown": "Mimi had one big wish: to frost Pip's birthday cake right now!",
+   "spoken": "Mimi had one big wish: to frost Pip's birthday cake right now!",
+   "words": [
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 0.03,
+     "e": 0.467
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 0.467,
+     "e": 0.717
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 0.717,
+     "e": 0.968
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 0.968,
+     "e": 1.219
+    },
+    {
+     "shown": "wish:",
+     "spoken": "wish:",
+     "s": 1.219,
+     "e": 1.47
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 1.81,
+     "e": 2.075
+    },
+    {
+     "shown": "frost",
+     "spoken": "frost",
+     "s": 2.075,
+     "e": 2.34
+    },
+    {
+     "shown": "Pip's",
+     "spoken": "Pip's",
+     "s": 2.34,
+     "e": 2.604
+    },
+    {
+     "shown": "birthday",
+     "spoken": "birthday",
+     "s": 2.604,
+     "e": 3.066
+    },
+    {
+     "shown": "cake",
+     "spoken": "cake",
+     "s": 3.066,
+     "e": 3.33
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 3.33,
+     "e": 3.595
+    },
+    {
+     "shown": "now!",
+     "spoken": "now!",
+     "s": 3.595,
+     "e": 3.86
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "tula",
+   "s": 4.19,
+   "e": 7.71,
+   "shown": "Not yet, Mimi. A warm cake has to cool first.",
+   "spoken": "Not yet, Mimi. A warm cake has to cool first.",
+   "words": [
+    {
+     "shown": "Not",
+     "spoken": "Not",
+     "s": 4.22,
+     "e": 4.542
+    },
+    {
+     "shown": "yet,",
+     "spoken": "yet,",
+     "s": 4.542,
+     "e": 4.864
+    },
+    {
+     "shown": "Mimi.",
+     "spoken": "Mimi.",
+     "s": 4.864,
+     "e": 5.425
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 5.425,
+     "e": 5.747
+    },
+    {
+     "shown": "warm",
+     "spoken": "warm",
+     "s": 5.747,
+     "e": 6.069
+    },
+    {
+     "shown": "cake",
+     "spoken": "cake",
+     "s": 6.069,
+     "e": 6.391
+    },
+    {
+     "shown": "has",
+     "spoken": "has",
+     "s": 6.391,
+     "e": 6.714
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 6.714,
+     "e": 7.036
+    },
+    {
+     "shown": "cool",
+     "spoken": "cool",
+     "s": 7.036,
+     "e": 7.358
+    },
+    {
+     "shown": "first.",
+     "spoken": "first.",
+     "s": 7.358,
+     "e": 7.68
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "tula",
+   "s": 8.01,
+   "e": 11.35,
+   "shown": "Or the frosting will melt and slide right off!",
+   "spoken": "Or the frosting will melt and slide right off!",
+   "words": [
+    {
+     "shown": "Or",
+     "spoken": "Or",
+     "s": 8.03,
+     "e": 8.368
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 8.368,
+     "e": 8.706
+    },
+    {
+     "shown": "frosting",
+     "spoken": "frosting",
+     "s": 8.706,
+     "e": 9.293
+    },
+    {
+     "shown": "will",
+     "spoken": "will",
+     "s": 9.293,
+     "e": 9.631
+    },
+    {
+     "shown": "melt",
+     "spoken": "melt",
+     "s": 9.631,
+     "e": 9.969
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 9.969,
+     "e": 10.307
+    },
+    {
+     "shown": "slide",
+     "spoken": "slide",
+     "s": 10.307,
+     "e": 10.644
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 10.644,
+     "e": 10.982
+    },
+    {
+     "shown": "off!",
+     "spoken": "off!",
+     "s": 10.982,
+     "e": 11.32
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 11.65,
+   "e": 14.94,
+   "shown": "Mimi stared at the clock. Tick, tock. Tick, tock.",
+   "spoken": "Mimi stared at the clock. Tick, tock. Tick, tock.",
+   "words": [
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 11.68,
+     "e": 12.216
+    },
+    {
+     "shown": "stared",
+     "spoken": "stared",
+     "s": 12.216,
+     "e": 12.753
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 12.753,
+     "e": 13.061
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 13.061,
+     "e": 13.369
+    },
+    {
+     "shown": "clock.",
+     "spoken": "clock.",
+     "s": 13.369,
+     "e": 13.677
+    },
+    {
+     "shown": "Tick,",
+     "spoken": "Tick,",
+     "s": 13.677,
+     "e": 13.986
+    },
+    {
+     "shown": "tock.",
+     "spoken": "tock.",
+     "s": 13.986,
+     "e": 14.294
+    },
+    {
+     "shown": "Tick,",
+     "spoken": "Tick,",
+     "s": 14.294,
+     "e": 14.602
+    },
+    {
+     "shown": "tock.",
+     "spoken": "tock.",
+     "s": 14.602,
+     "e": 14.91
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "narrator",
+   "s": 15.24,
+   "e": 18.35,
+   "shown": "She fanned the cake with a book. Flap, flap, flap!",
+   "spoken": "She fanned the cake with a book. Flap, flap, flap!",
+   "words": [
+    {
+     "shown": "She",
+     "spoken": "She",
+     "s": 15.27,
+     "e": 15.554
+    },
+    {
+     "shown": "fanned",
+     "spoken": "fanned",
+     "s": 15.554,
+     "e": 16.048
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 16.048,
+     "e": 16.332
+    },
+    {
+     "shown": "cake",
+     "spoken": "cake",
+     "s": 16.332,
+     "e": 16.616
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 16.616,
+     "e": 16.9
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 16.9,
+     "e": 17.184
+    },
+    {
+     "shown": "book.",
+     "spoken": "book.",
+     "s": 17.184,
+     "e": 17.468
+    },
+    {
+     "shown": "Flap,",
+     "spoken": "Flap,",
+     "s": 17.468,
+     "e": 17.752
+    },
+    {
+     "shown": "flap,",
+     "spoken": "flap,",
+     "s": 17.752,
+     "e": 18.036
+    },
+    {
+     "shown": "flap!",
+     "spoken": "flap!",
+     "s": 18.036,
+     "e": 18.32
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "mimi",
+   "s": 18.65,
+   "e": 21.34,
+   "shown": "It's still warm! Waiting takes forever!",
+   "spoken": "It's still warm! Waiting takes forever!",
+   "words": [
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "s": 18.68,
+     "e": 18.973
+    },
+    {
+     "shown": "still",
+     "spoken": "still",
+     "s": 18.973,
+     "e": 19.267
+    },
+    {
+     "shown": "warm!",
+     "spoken": "warm!",
+     "s": 19.267,
+     "e": 19.56
+    },
+    {
+     "shown": "Waiting",
+     "spoken": "Waiting",
+     "s": 19.56,
+     "e": 20.071
+    },
+    {
+     "shown": "takes",
+     "spoken": "takes",
+     "s": 20.071,
+     "e": 20.582
+    },
+    {
+     "shown": "forever!",
+     "spoken": "forever!",
+     "s": 20.582,
+     "e": 21.31
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "tula",
+   "s": 21.64,
+   "e": 24.7,
+   "shown": "Let's make Pip a birthday card while we wait.",
+   "spoken": "Let's make Pip a birthday card while we wait.",
+   "words": [
+    {
+     "shown": "Let's",
+     "spoken": "Let's",
+     "s": 21.67,
+     "e": 21.978
+    },
+    {
+     "shown": "make",
+     "spoken": "make",
+     "s": 21.978,
+     "e": 22.286
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 22.286,
+     "e": 22.594
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 22.594,
+     "e": 22.902
+    },
+    {
+     "shown": "birthday",
+     "spoken": "birthday",
+     "s": 22.902,
+     "e": 23.438
+    },
+    {
+     "shown": "card",
+     "spoken": "card",
+     "s": 23.438,
+     "e": 23.746
+    },
+    {
+     "shown": "while",
+     "spoken": "while",
+     "s": 23.746,
+     "e": 24.054
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 24.054,
+     "e": 24.362
+    },
+    {
+     "shown": "wait.",
+     "spoken": "wait.",
+     "s": 24.362,
+     "e": 24.67
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 25,
+   "e": 28.373,
+   "shown": "Mimi drew a bunny. Tula drew a big, wobbly heart.",
+   "spoken": "Mimi drew a bunny. Tula drew a big, wobbly heart.",
+   "words": [
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 25.03,
+     "e": 25.479
+    },
+    {
+     "shown": "drew",
+     "spoken": "drew",
+     "s": 25.479,
+     "e": 25.737
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 25.737,
+     "e": 25.995
+    },
+    {
+     "shown": "bunny.",
+     "spoken": "bunny.",
+     "s": 25.995,
+     "e": 26.444
+    },
+    {
+     "shown": "Tula",
+     "spoken": "Tula",
+     "s": 26.444,
+     "e": 26.893
+    },
+    {
+     "shown": "drew",
+     "spoken": "drew",
+     "s": 26.893,
+     "e": 27.151
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 27.151,
+     "e": 27.409
+    },
+    {
+     "shown": "big,",
+     "spoken": "big,",
+     "s": 27.409,
+     "e": 27.666
+    },
+    {
+     "shown": "wobbly",
+     "spoken": "wobbly",
+     "s": 27.666,
+     "e": 28.115
+    },
+    {
+     "shown": "heart.",
+     "spoken": "heart.",
+     "s": 28.115,
+     "e": 28.373
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 28.673,
+   "e": 32.183,
+   "shown": "They added stars and a smiling sun. Giggle, giggle!",
+   "spoken": "They added stars and a smiling sun. Giggle, giggle!",
+   "words": [
+    {
+     "shown": "They",
+     "spoken": "They",
+     "s": 28.703,
+     "e": 28.947
+    },
+    {
+     "shown": "added",
+     "spoken": "added",
+     "s": 28.947,
+     "e": 29.372
+    },
+    {
+     "shown": "stars",
+     "spoken": "stars",
+     "s": 29.372,
+     "e": 29.616
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 29.616,
+     "e": 29.86
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 29.86,
+     "e": 30.104
+    },
+    {
+     "shown": "smiling",
+     "spoken": "smiling",
+     "s": 30.104,
+     "e": 30.529
+    },
+    {
+     "shown": "sun.",
+     "spoken": "sun.",
+     "s": 30.529,
+     "e": 30.773
+    },
+    {
+     "shown": "Giggle,",
+     "spoken": "Giggle,",
+     "s": 31.193,
+     "e": 31.663
+    },
+    {
+     "shown": "giggle!",
+     "spoken": "giggle!",
+     "s": 31.773,
+     "e": 32.153
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "mimi",
+   "s": 32.483,
+   "e": 35.243,
+   "shown": "Is the cake cool already? That was fast!",
+   "spoken": "Is the cake cool already? That was fast!",
+   "words": [
+    {
+     "shown": "Is",
+     "spoken": "Is",
+     "s": 32.513,
+     "e": 32.798
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 32.798,
+     "e": 33.083
+    },
+    {
+     "shown": "cake",
+     "spoken": "cake",
+     "s": 33.083,
+     "e": 33.368
+    },
+    {
+     "shown": "cool",
+     "spoken": "cool",
+     "s": 33.368,
+     "e": 33.652
+    },
+    {
+     "shown": "already?",
+     "spoken": "already?",
+     "s": 33.652,
+     "e": 34.359
+    },
+    {
+     "shown": "That",
+     "spoken": "That",
+     "s": 34.359,
+     "e": 34.644
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 34.644,
+     "e": 34.929
+    },
+    {
+     "shown": "fast!",
+     "spoken": "fast!",
+     "s": 34.929,
+     "e": 35.213
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 35.543,
+   "e": 39.303,
+   "shown": "Swish, swish! Pink frosting, then sprinkles. Nothing melted!",
+   "spoken": "Swish, swish! Pink frosting, then sprinkles. Nothing melted!",
+   "words": [
+    {
+     "shown": "Swish,",
+     "spoken": "Swish,",
+     "s": 35.573,
+     "e": 35.911
+    },
+    {
+     "shown": "swish!",
+     "spoken": "swish!",
+     "s": 35.911,
+     "e": 36.248
+    },
+    {
+     "shown": "Pink",
+     "spoken": "Pink",
+     "s": 36.248,
+     "e": 36.586
+    },
+    {
+     "shown": "frosting,",
+     "spoken": "frosting,",
+     "s": 36.586,
+     "e": 37.173
+    },
+    {
+     "shown": "then",
+     "spoken": "then",
+     "s": 37.173,
+     "e": 37.511
+    },
+    {
+     "shown": "sprinkles.",
+     "spoken": "sprinkles.",
+     "s": 37.511,
+     "e": 38.098
+    },
+    {
+     "shown": "Nothing",
+     "spoken": "Nothing",
+     "s": 38.098,
+     "e": 38.686
+    },
+    {
+     "shown": "melted!",
+     "spoken": "melted!",
+     "s": 38.686,
+     "e": 39.273
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "narrator",
+   "s": 39.603,
+   "e": 42.133,
+   "shown": "Knock, knock! In hopped Pip for the party.",
+   "spoken": "Knock, knock! In hopped Pip for the party.",
+   "words": [
+    {
+     "shown": "Knock,",
+     "spoken": "Knock,",
+     "s": 39.633,
+     "e": 39.894
+    },
+    {
+     "shown": "knock!",
+     "spoken": "knock!",
+     "s": 39.894,
+     "e": 40.154
+    },
+    {
+     "shown": "In",
+     "spoken": "In",
+     "s": 40.154,
+     "e": 40.415
+    },
+    {
+     "shown": "hopped",
+     "spoken": "hopped",
+     "s": 40.415,
+     "e": 40.868
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 40.868,
+     "e": 41.129
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 41.129,
+     "e": 41.389
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 41.389,
+     "e": 41.65
+    },
+    {
+     "shown": "party.",
+     "spoken": "party.",
+     "s": 41.65,
+     "e": 42.103
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "pip",
+   "s": 42.433,
+   "e": 44.563,
+   "shown": "Wow! A cake and a card? For me?",
+   "spoken": "Wow! A cake and a card? For me?",
+   "words": [
+    {
+     "shown": "Wow!",
+     "spoken": "Wow!",
+     "s": 42.463,
+     "e": 42.722
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 42.722,
+     "e": 42.981
+    },
+    {
+     "shown": "cake",
+     "spoken": "cake",
+     "s": 42.981,
+     "e": 43.24
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 43.24,
+     "e": 43.498
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 43.498,
+     "e": 43.757
+    },
+    {
+     "shown": "card?",
+     "spoken": "card?",
+     "s": 43.757,
+     "e": 44.016
+    },
+    {
+     "shown": "For",
+     "spoken": "For",
+     "s": 44.016,
+     "e": 44.275
+    },
+    {
+     "shown": "me?",
+     "spoken": "me?",
+     "s": 44.275,
+     "e": 44.533
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "mimi",
+   "s": 44.863,
+   "e": 48.113,
+   "shown": "Happy birthday, Pip! We made the card while we waited!",
+   "spoken": "Happy birthday, Pip! We made the card while we waited!",
+   "words": [
+    {
+     "shown": "Happy",
+     "spoken": "Happy",
+     "s": 44.893,
+     "e": 45.348
+    },
+    {
+     "shown": "birthday,",
+     "spoken": "birthday,",
+     "s": 45.348,
+     "e": 45.802
+    },
+    {
+     "shown": "Pip!",
+     "spoken": "Pip!",
+     "s": 45.802,
+     "e": 46.063
+    },
+    {
+     "shown": "We",
+     "spoken": "We",
+     "s": 46.063,
+     "e": 46.324
+    },
+    {
+     "shown": "made",
+     "spoken": "made",
+     "s": 46.324,
+     "e": 46.585
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 46.585,
+     "e": 46.846
+    },
+    {
+     "shown": "card",
+     "spoken": "card",
+     "s": 46.846,
+     "e": 47.107
+    },
+    {
+     "shown": "while",
+     "spoken": "while",
+     "s": 47.107,
+     "e": 47.368
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 47.368,
+     "e": 47.629
+    },
+    {
+     "shown": "waited!",
+     "spoken": "waited!",
+     "s": 47.629,
+     "e": 48.083
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "narrator",
+   "s": 48.413,
+   "e": 50.923,
+   "shown": "Waiting is easier when you do something fun!",
+   "spoken": "Waiting is easier when you do something fun!",
+   "words": [
+    {
+     "shown": "Waiting",
+     "spoken": "Waiting",
+     "s": 48.443,
+     "e": 48.832
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 48.832,
+     "e": 49.056
+    },
+    {
+     "shown": "easier",
+     "spoken": "easier",
+     "s": 49.056,
+     "e": 49.445
+    },
+    {
+     "shown": "when",
+     "spoken": "when",
+     "s": 49.445,
+     "e": 49.668
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 49.668,
+     "e": 49.892
+    },
+    {
+     "shown": "do",
+     "spoken": "do",
+     "s": 49.892,
+     "e": 50.115
+    },
+    {
+     "shown": "something",
+     "spoken": "something",
+     "s": 50.115,
+     "e": 50.67
+    },
+    {
+     "shown": "fun!",
+     "spoken": "fun!",
+     "s": 50.67,
+     "e": 50.893
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "narrator",
+   "s": 51.223,
+   "e": 53.213,
+   "shown": "What fun thing would YOU do while you wait?",
+   "spoken": "What fun thing would YOU do while you wait?",
+   "words": [
+    {
+     "shown": "What",
+     "spoken": "What",
+     "s": 51.253,
+     "e": 51.468
+    },
+    {
+     "shown": "fun",
+     "spoken": "fun",
+     "s": 51.468,
+     "e": 51.682
+    },
+    {
+     "shown": "thing",
+     "spoken": "thing",
+     "s": 51.682,
+     "e": 51.897
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 51.897,
+     "e": 52.111
+    },
+    {
+     "shown": "YOU",
+     "spoken": "YOU",
+     "s": 52.111,
+     "e": 52.326
+    },
+    {
+     "shown": "do",
+     "spoken": "do",
+     "s": 52.326,
+     "e": 52.54
+    },
+    {
+     "shown": "while",
+     "spoken": "while",
+     "s": 52.54,
+     "e": 52.754
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 52.754,
+     "e": 52.969
+    },
+    {
+     "shown": "wait?",
+     "spoken": "wait?",
+     "s": 52.969,
+     "e": 53.183
+    }
+   ]
+  }
+ ]
+}

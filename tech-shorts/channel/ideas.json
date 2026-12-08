@@ -60,9 +60,9 @@
   "used": false
  },
  {
-  "premise": "Mimi can't wait for the cake to finish baking",
+  "premise": "Mimi can't wait for the cake to finish baking (made as e09: Pip's birthday cake must cool before frosting; staring at the clock and fanning don't help, making Pip a card with Tula makes the wait fly by)",
   "lesson": "patience",
-  "used": false
+  "used": true
  },
  {
   "premise": "Pip and Fizz argue over who found the shiny stone first",
