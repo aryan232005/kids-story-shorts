@@ -50,9 +50,9 @@
   "used": false
  },
  {
-  "premise": "Tula loses her glasses and everyone helps look",
-  "lesson": "helping",
-  "used": false
+  "premise": "Tula loses her glasses and everyone helps look (made as e11: story night at Tula's house; she says she can find them herself, searches slowly while Pip and Bobo get sleepy, then asks for help and Pip spots them on top of her head)",
+  "lesson": "asking for help",
+  "used": true
  },
  {
   "premise": "Fizz gets a gift he doesn't like and has to say thank you",

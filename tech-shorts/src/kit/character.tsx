@@ -23,7 +23,9 @@ const ARMS: Record<Pose, [number, number]> = { // degrees, 0 = hanging down, + =
 export const Character: React.FC<{
   id: string; x: number; y: number; size?: number; mood?: Mood; pose?: Pose; face?: "left" | "right";
   holding?: string; look?: [number, number]; walk?: boolean; talk?: boolean; at?: number; out?: number; jump?: number;
-}> = ({ id, x, y, size = 1, mood = "happy", pose = "idle", face = "right", holding, look = [0, 0], walk, talk, at, out, jump }) => {
+  /** optional round glasses: "eyes" = worn, "head" = pushed up on top of the head. */
+  specs?: "eyes" | "head"; specsColor?: string;
+}> = ({ id, x, y, size = 1, mood = "happy", pose = "idle", face = "right", holding, look = [0, 0], walk, talk, at, out, jump, specs, specsColor = "#dc2626" }) => {
   const f = useCurrentFrame(); const { fps } = useVideoConfig(); const ctx = useContext(LineContext);
   const c = CAST[id]; if (!c) return <div style={{ position: "absolute", left: x - 150, top: y - 200, color: "red", fontSize: 50 }}>no cast "{id}"</div>;
   const species = c.species ?? "bunny", col = c.color, dark = shade(col, -0.35), light = shade(col, 0.55);
@@ -132,6 +134,7 @@ export const Character: React.FC<{
             <circle cx={138} cy={124} r={10} fill="#fb7185" opacity={0.38} />
             <ellipse cx={100} cy={118} rx={species === "bear" ? 9 : 6} ry={species === "bear" ? 6 : 4.5} fill="#1e293b" />
             {mouthEl()}
+            {specs && <Specs on={specs} color={specsColor} />}
             {mood === "sleepy" && <text x={150} y={40} fontSize={30} fontWeight={900} fill="#64748b" fontFamily="Rubik">z</text>}
           </g>
         </g>
@@ -140,6 +143,22 @@ export const Character: React.FC<{
   );
 };
 
+/** Round glasses in the character's 200x270 head space. */
+const Specs: React.FC<{ on: "eyes" | "head"; color: string }> = ({ on, color }) => {
+  const head = on === "head";
+  const cy = head ? 44 : 103, r = head ? 19 : 23, dx = head ? 21 : 23;
+  return (
+    <g transform={head ? "rotate(-4 100 44)" : undefined}>
+      {!head && <><path d={`M${100 - dx - r} ${cy - 4} L40 ${cy - 10}`} stroke={color} strokeWidth={5} strokeLinecap="round" /><path d={`M${100 + dx + r} ${cy - 4} L160 ${cy - 10}`} stroke={color} strokeWidth={5} strokeLinecap="round" /></>}
+      {[-1, 1].map((s) => <g key={s}>
+        <circle cx={100 + s * dx} cy={cy} r={r} fill="#e0f2fe" fillOpacity={head ? 0.75 : 0.28} stroke={color} strokeWidth={6} />
+        <path d={`M${100 + s * dx - r * 0.5} ${cy - r * 0.35} Q${100 + s * dx - r * 0.2} ${cy - r * 0.65} ${100 + s * dx + r * 0.15} ${cy - r * 0.6}`} fill="none" stroke="white" strokeWidth={4} strokeLinecap="round" />
+      </g>)}
+      <path d={`M${100 - dx + r} ${cy} Q100 ${cy - 9} ${100 + dx - r} ${cy}`} fill="none" stroke={color} strokeWidth={6} strokeLinecap="round" />
+    </g>
+  );
+};
+
 const PROP_COLORS: Record<string, string> = { strawberry: "#ef4444", apple: "#ef4444", carrot: "#f97316", honey: "#f59e0b", cookie: "#d97706", cake: "#f472b6", ball: "#3b82f6",
-  balloon: "#ec4899", flower: "#f472b6", star: "#facc15", gift: "#a855f7", book: "#3b82f6", kite: "#14b8a6", umbrella: "#6366f1", heart: "#f43f5e", key: "#eab308", acorn: "#a16207", basket: "#d97706", snowflake: "#38bdf8", sunflower: "#facc15", boot: "#ef4444", kiwi: "#a16207", spoon: "#cbd5e1", potato: "#d6a35c", hamper: "#d97706", frosting: "#60a5fa", crayon: "#ec4899", mitten: "#ef4444" };
+  balloon: "#ec4899", flower: "#f472b6", star: "#facc15", gift: "#a855f7", book: "#3b82f6", kite: "#14b8a6", umbrella: "#6366f1", heart: "#f43f5e", key: "#eab308", acorn: "#a16207", basket: "#d97706", snowflake: "#38bdf8", sunflower: "#facc15", boot: "#ef4444", kiwi: "#a16207", spoon: "#cbd5e1", potato: "#d6a35c", hamper: "#d97706", frosting: "#60a5fa", crayon: "#ec4899", mitten: "#ef4444", glasses: "#dc2626", pillow: "#a78bfa" };
 export const colorFor = (name: string) => PROP_COLORS[name] ?? "#3b82f6";

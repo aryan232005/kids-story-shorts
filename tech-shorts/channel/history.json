@@ -175,5 +175,22 @@
   "hook": "Problem",
   "length": "~88 s (1.5 min)",
   "note": "Christmas trip episode requested by Aryan on the same day as e09"
+ },
+ {
+  "episode": "e11",
+  "date": "2026-12-09",
+  "title": "Tula and the Lost Glasses",
+  "lesson": "asking for help (friends can see what you can't)",
+  "cast": [
+   "tula",
+   "pip",
+   "bobo"
+  ],
+  "places": [
+   "Tula's cosy house at night (round moon window, bookshelf, sofa)"
+  ],
+  "music": "playful",
+  "style": "storybook chapters",
+  "hook": "Question"
  }
 ]

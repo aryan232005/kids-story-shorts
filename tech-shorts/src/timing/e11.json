@@ -1,0 +1,1050 @@
+{
+ "episode": "e11",
+ "fps": 60,
+ "total": 55.735,
+ "voice": "voice/e11.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "narrator",
+   "s": 0,
+   "e": 3.12,
+   "shown": "Tula lost her reading glasses. Can YOU spot them?",
+   "spoken": "Tula lost her reading glasses. Can YOU spot them?",
+   "words": [
+    {
+     "shown": "Tula",
+     "spoken": "Tula",
+     "s": 0.02,
+     "e": 0.496
+    },
+    {
+     "shown": "lost",
+     "spoken": "lost",
+     "s": 0.496,
+     "e": 0.77
+    },
+    {
+     "shown": "her",
+     "spoken": "her",
+     "s": 0.77,
+     "e": 1.043
+    },
+    {
+     "shown": "reading",
+     "spoken": "reading",
+     "s": 1.043,
+     "e": 1.52
+    },
+    {
+     "shown": "glasses.",
+     "spoken": "glasses.",
+     "s": 1.52,
+     "e": 1.996
+    },
+    {
+     "shown": "Can",
+     "spoken": "Can",
+     "s": 1.996,
+     "e": 2.269
+    },
+    {
+     "shown": "YOU",
+     "spoken": "YOU",
+     "s": 2.269,
+     "e": 2.543
+    },
+    {
+     "shown": "spot",
+     "spoken": "spot",
+     "s": 2.543,
+     "e": 2.816
+    },
+    {
+     "shown": "them?",
+     "spoken": "them?",
+     "s": 2.816,
+     "e": 3.09
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "narrator",
+   "s": 3.42,
+   "e": 7.431,
+   "shown": "Story night! Pip and Bobo snuggled up at Tula's cozy house.",
+   "spoken": "Story night! Pip and Bobo snuggled up at Tula's cozy house.",
+   "words": [
+    {
+     "shown": "Story",
+     "spoken": "Story",
+     "s": 3.45,
+     "e": 3.901
+    },
+    {
+     "shown": "night!",
+     "spoken": "night!",
+     "s": 3.901,
+     "e": 4.16
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 4.56,
+     "e": 4.8
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 4.8,
+     "e": 5.04
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 5.04,
+     "e": 5.458
+    },
+    {
+     "shown": "snuggled",
+     "spoken": "snuggled",
+     "s": 5.458,
+     "e": 5.875
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 5.875,
+     "e": 6.115
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 6.115,
+     "e": 6.355
+    },
+    {
+     "shown": "Tula's",
+     "spoken": "Tula's",
+     "s": 6.355,
+     "e": 6.773
+    },
+    {
+     "shown": "cozy",
+     "spoken": "cozy",
+     "s": 6.773,
+     "e": 7.191
+    },
+    {
+     "shown": "house.",
+     "spoken": "house.",
+     "s": 7.191,
+     "e": 7.431
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "pip",
+   "s": 7.731,
+   "e": 10.941,
+   "shown": "Read the pancake story, Tula! Please, please!",
+   "spoken": "Read the pancake story, Tula! Please, please!",
+   "words": [
+    {
+     "shown": "Read",
+     "spoken": "Read",
+     "s": 7.761,
+     "e": 8.102
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 8.102,
+     "e": 8.444
+    },
+    {
+     "shown": "pancake",
+     "spoken": "pancake",
+     "s": 8.444,
+     "e": 9.038
+    },
+    {
+     "shown": "story,",
+     "spoken": "story,",
+     "s": 9.038,
+     "e": 9.633
+    },
+    {
+     "shown": "Tula!",
+     "spoken": "Tula!",
+     "s": 9.633,
+     "e": 10.228
+    },
+    {
+     "shown": "Please,",
+     "spoken": "Please,",
+     "s": 10.228,
+     "e": 10.569
+    },
+    {
+     "shown": "please!",
+     "spoken": "please!",
+     "s": 10.569,
+     "e": 10.911
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "tula",
+   "s": 11.241,
+   "e": 14.401,
+   "shown": "Oh dear. I can't read without my glasses!",
+   "spoken": "Oh dear. I can't read without my glasses!",
+   "words": [
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 11.271,
+     "e": 11.598
+    },
+    {
+     "shown": "dear.",
+     "spoken": "dear.",
+     "s": 11.598,
+     "e": 11.925
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 11.925,
+     "e": 12.252
+    },
+    {
+     "shown": "can't",
+     "spoken": "can't",
+     "s": 12.252,
+     "e": 12.578
+    },
+    {
+     "shown": "read",
+     "spoken": "read",
+     "s": 12.578,
+     "e": 12.905
+    },
+    {
+     "shown": "without",
+     "spoken": "without",
+     "s": 12.905,
+     "e": 13.475
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 13.475,
+     "e": 13.802
+    },
+    {
+     "shown": "glasses!",
+     "spoken": "glasses!",
+     "s": 13.802,
+     "e": 14.371
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "bobo",
+   "s": 14.701,
+   "e": 15.961,
+   "shown": "We can help you look!",
+   "spoken": "We can help you look!",
+   "words": [
+    {
+     "shown": "We",
+     "spoken": "We",
+     "s": 14.731,
+     "e": 14.971
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 14.971,
+     "e": 15.211
+    },
+    {
+     "shown": "help",
+     "spoken": "help",
+     "s": 15.211,
+     "e": 15.451
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 15.451,
+     "e": 15.691
+    },
+    {
+     "shown": "look!",
+     "spoken": "look!",
+     "s": 15.691,
+     "e": 15.931
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "tula",
+   "s": 16.261,
+   "e": 19.121,
+   "shown": "No, thank you. I can find them myself.",
+   "spoken": "No, thank you. I can find them myself.",
+   "words": [
+    {
+     "shown": "No,",
+     "spoken": "No,",
+     "s": 16.291,
+     "e": 16.611
+    },
+    {
+     "shown": "thank",
+     "spoken": "thank",
+     "s": 16.611,
+     "e": 16.931
+    },
+    {
+     "shown": "you.",
+     "spoken": "you.",
+     "s": 16.931,
+     "e": 17.252
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 17.252,
+     "e": 17.572
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 17.572,
+     "e": 17.892
+    },
+    {
+     "shown": "find",
+     "spoken": "find",
+     "s": 17.892,
+     "e": 18.213
+    },
+    {
+     "shown": "them",
+     "spoken": "them",
+     "s": 18.213,
+     "e": 18.533
+    },
+    {
+     "shown": "myself.",
+     "spoken": "myself.",
+     "s": 18.533,
+     "e": 19.091
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 19.421,
+   "e": 23.474,
+   "shown": "Tula looked under the rug. Slowly, slowly... No glasses.",
+   "spoken": "Tula looked under the rug. Slowly, slowly... No glasses.",
+   "words": [
+    {
+     "shown": "Tula",
+     "spoken": "Tula",
+     "s": 19.441,
+     "e": 19.963
+    },
+    {
+     "shown": "looked",
+     "spoken": "looked",
+     "s": 19.963,
+     "e": 20.485
+    },
+    {
+     "shown": "under",
+     "spoken": "under",
+     "s": 20.485,
+     "e": 21.007
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 21.007,
+     "e": 21.307
+    },
+    {
+     "shown": "rug.",
+     "spoken": "rug.",
+     "s": 21.307,
+     "e": 21.607
+    },
+    {
+     "shown": "Slowly,",
+     "spoken": "Slowly,",
+     "s": 21.607,
+     "e": 22.13
+    },
+    {
+     "shown": "slowly...",
+     "spoken": "slowly...",
+     "s": 22.13,
+     "e": 22.652
+    },
+    {
+     "shown": "No",
+     "spoken": "No",
+     "s": 22.652,
+     "e": 22.952
+    },
+    {
+     "shown": "glasses.",
+     "spoken": "glasses.",
+     "s": 22.952,
+     "e": 23.474
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 23.774,
+   "e": 27.955,
+   "shown": "She peeked in the cookie jar. Slowly, slowly... No glasses!",
+   "spoken": "She peeked in the cookie jar. Slowly, slowly... No glasses!",
+   "words": [
+    {
+     "shown": "She",
+     "spoken": "She",
+     "s": 23.804,
+     "e": 24.107
+    },
+    {
+     "shown": "peeked",
+     "spoken": "peeked",
+     "s": 24.107,
+     "e": 24.634
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 24.634,
+     "e": 24.937
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 24.937,
+     "e": 25.24
+    },
+    {
+     "shown": "cookie",
+     "spoken": "cookie",
+     "s": 25.24,
+     "e": 25.767
+    },
+    {
+     "shown": "jar.",
+     "spoken": "jar.",
+     "s": 25.767,
+     "e": 26.07
+    },
+    {
+     "shown": "Slowly,",
+     "spoken": "Slowly,",
+     "s": 26.07,
+     "e": 26.598
+    },
+    {
+     "shown": "slowly...",
+     "spoken": "slowly...",
+     "s": 26.598,
+     "e": 27.125
+    },
+    {
+     "shown": "No",
+     "spoken": "No",
+     "s": 27.125,
+     "e": 27.428
+    },
+    {
+     "shown": "glasses!",
+     "spoken": "glasses!",
+     "s": 27.428,
+     "e": 27.955
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 28.255,
+   "e": 31.775,
+   "shown": "Pip yawned. Bobo got sleepy. It was almost bedtime!",
+   "spoken": "Pip yawned. Bobo got sleepy. It was almost bedtime!",
+   "words": [
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 28.285,
+     "e": 28.544
+    },
+    {
+     "shown": "yawned.",
+     "spoken": "yawned.",
+     "s": 28.544,
+     "e": 28.995
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 29.295,
+     "e": 29.695
+    },
+    {
+     "shown": "got",
+     "spoken": "got",
+     "s": 29.695,
+     "e": 29.925
+    },
+    {
+     "shown": "sleepy.",
+     "spoken": "sleepy.",
+     "s": 29.925,
+     "e": 30.325
+    },
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 30.535,
+     "e": 30.756
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 30.756,
+     "e": 30.977
+    },
+    {
+     "shown": "almost",
+     "spoken": "almost",
+     "s": 30.977,
+     "e": 31.361
+    },
+    {
+     "shown": "bedtime!",
+     "spoken": "bedtime!",
+     "s": 31.361,
+     "e": 31.745
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "tula",
+   "s": 32.075,
+   "e": 35.215,
+   "shown": "Hmm... I think I need help. Will you help me look?",
+   "spoken": "Hmm... I think I need help. Will you help me look?",
+   "words": [
+    {
+     "shown": "Hmm...",
+     "spoken": "Hmm...",
+     "s": 32.105,
+     "e": 32.385
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 32.385,
+     "e": 32.665
+    },
+    {
+     "shown": "think",
+     "spoken": "think",
+     "s": 32.665,
+     "e": 32.945
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 32.945,
+     "e": 33.225
+    },
+    {
+     "shown": "need",
+     "spoken": "need",
+     "s": 33.225,
+     "e": 33.505
+    },
+    {
+     "shown": "help.",
+     "spoken": "help.",
+     "s": 33.505,
+     "e": 33.785
+    },
+    {
+     "shown": "Will",
+     "spoken": "Will",
+     "s": 33.785,
+     "e": 34.065
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 34.065,
+     "e": 34.345
+    },
+    {
+     "shown": "help",
+     "spoken": "help",
+     "s": 34.345,
+     "e": 34.625
+    },
+    {
+     "shown": "me",
+     "spoken": "me",
+     "s": 34.625,
+     "e": 34.905
+    },
+    {
+     "shown": "look?",
+     "spoken": "look?",
+     "s": 34.905,
+     "e": 35.185
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 35.515,
+   "e": 39.205,
+   "shown": "Bobo checked under the pillows. Pip looked up... and gasped!",
+   "spoken": "Bobo checked under the pillows. Pip looked up... and gasped!",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 35.545,
+     "e": 35.889
+    },
+    {
+     "shown": "checked",
+     "spoken": "checked",
+     "s": 35.889,
+     "e": 36.232
+    },
+    {
+     "shown": "under",
+     "spoken": "under",
+     "s": 36.232,
+     "e": 36.575
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 36.575,
+     "e": 36.772
+    },
+    {
+     "shown": "pillows.",
+     "spoken": "pillows.",
+     "s": 36.772,
+     "e": 37.115
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 37.385,
+     "e": 37.578
+    },
+    {
+     "shown": "looked",
+     "spoken": "looked",
+     "s": 37.578,
+     "e": 37.913
+    },
+    {
+     "shown": "up...",
+     "spoken": "up...",
+     "s": 37.913,
+     "e": 38.105
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 38.385,
+     "e": 38.674
+    },
+    {
+     "shown": "gasped!",
+     "spoken": "gasped!",
+     "s": 38.674,
+     "e": 39.175
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "pip",
+   "s": 39.505,
+   "e": 42.315,
+   "shown": "Tula! Your glasses are on top of your head!",
+   "spoken": "Tula! Your glasses are on top of your head!",
+   "words": [
+    {
+     "shown": "Tula!",
+     "spoken": "Tula!",
+     "s": 39.535,
+     "e": 40.085
+    },
+    {
+     "shown": "Your",
+     "spoken": "Your",
+     "s": 40.265,
+     "e": 40.496
+    },
+    {
+     "shown": "glasses",
+     "spoken": "glasses",
+     "s": 40.496,
+     "e": 40.899
+    },
+    {
+     "shown": "are",
+     "spoken": "are",
+     "s": 40.899,
+     "e": 41.13
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 41.13,
+     "e": 41.361
+    },
+    {
+     "shown": "top",
+     "spoken": "top",
+     "s": 41.361,
+     "e": 41.592
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 41.592,
+     "e": 41.823
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "s": 41.823,
+     "e": 42.054
+    },
+    {
+     "shown": "head!",
+     "spoken": "head!",
+     "s": 42.054,
+     "e": 42.285
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "tula",
+   "s": 42.615,
+   "e": 45.995,
+   "shown": "Oh my! I can't see the top of my head! Ha ha!",
+   "spoken": "Oh my! I can't see the top of my head! Ha ha!",
+   "words": [
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 42.645,
+     "e": 42.922
+    },
+    {
+     "shown": "my!",
+     "spoken": "my!",
+     "s": 42.922,
+     "e": 43.199
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 43.199,
+     "e": 43.475
+    },
+    {
+     "shown": "can't",
+     "spoken": "can't",
+     "s": 43.475,
+     "e": 43.752
+    },
+    {
+     "shown": "see",
+     "spoken": "see",
+     "s": 43.752,
+     "e": 44.029
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 44.029,
+     "e": 44.305
+    },
+    {
+     "shown": "top",
+     "spoken": "top",
+     "s": 44.305,
+     "e": 44.582
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 44.582,
+     "e": 44.859
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 44.859,
+     "e": 45.135
+    },
+    {
+     "shown": "head!",
+     "spoken": "head!",
+     "s": 45.135,
+     "e": 45.412
+    },
+    {
+     "shown": "Ha",
+     "spoken": "Ha",
+     "s": 45.412,
+     "e": 45.689
+    },
+    {
+     "shown": "ha!",
+     "spoken": "ha!",
+     "s": 45.689,
+     "e": 45.965
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 46.295,
+   "e": 50.205,
+   "shown": "Glasses on, Tula read the pancake story. Everyone giggled.",
+   "spoken": "Glasses on, Tula read the pancake story. Everyone giggled.",
+   "words": [
+    {
+     "shown": "Glasses",
+     "spoken": "Glasses",
+     "s": 46.325,
+     "e": 46.798
+    },
+    {
+     "shown": "on,",
+     "spoken": "on,",
+     "s": 46.798,
+     "e": 47.069
+    },
+    {
+     "shown": "Tula",
+     "spoken": "Tula",
+     "s": 47.069,
+     "e": 47.542
+    },
+    {
+     "shown": "read",
+     "spoken": "read",
+     "s": 47.542,
+     "e": 47.813
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 47.813,
+     "e": 48.084
+    },
+    {
+     "shown": "pancake",
+     "spoken": "pancake",
+     "s": 48.084,
+     "e": 48.557
+    },
+    {
+     "shown": "story.",
+     "spoken": "story.",
+     "s": 48.557,
+     "e": 49.029
+    },
+    {
+     "shown": "Everyone",
+     "spoken": "Everyone",
+     "s": 49.029,
+     "e": 49.703
+    },
+    {
+     "shown": "giggled.",
+     "spoken": "giggled.",
+     "s": 49.703,
+     "e": 50.175
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "narrator",
+   "s": 50.505,
+   "e": 53.875,
+   "shown": "Friends can see what you can't. It's okay to ask for help!",
+   "spoken": "Friends can see what you can't. It's okay to ask for help!",
+   "words": [
+    {
+     "shown": "Friends",
+     "spoken": "Friends",
+     "s": 50.535,
+     "e": 50.782
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 50.782,
+     "e": 51.029
+    },
+    {
+     "shown": "see",
+     "spoken": "see",
+     "s": 51.029,
+     "e": 51.275
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 51.275,
+     "e": 51.522
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 51.522,
+     "e": 51.769
+    },
+    {
+     "shown": "can't.",
+     "spoken": "can't.",
+     "s": 51.769,
+     "e": 52.015
+    },
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "s": 52.405,
+     "e": 52.619
+    },
+    {
+     "shown": "okay",
+     "spoken": "okay",
+     "s": 52.619,
+     "e": 52.991
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 52.991,
+     "e": 53.204
+    },
+    {
+     "shown": "ask",
+     "spoken": "ask",
+     "s": 53.204,
+     "e": 53.418
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 53.418,
+     "e": 53.632
+    },
+    {
+     "shown": "help!",
+     "spoken": "help!",
+     "s": 53.632,
+     "e": 53.845
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "narrator",
+   "s": 54.175,
+   "e": 55.735,
+   "shown": "Who do YOU ask when you need help?",
+   "spoken": "Who do YOU ask when you need help?",
+   "words": [
+    {
+     "shown": "Who",
+     "spoken": "Who",
+     "s": 54.205,
+     "e": 54.393
+    },
+    {
+     "shown": "do",
+     "spoken": "do",
+     "s": 54.393,
+     "e": 54.58
+    },
+    {
+     "shown": "YOU",
+     "spoken": "YOU",
+     "s": 54.58,
+     "e": 54.768
+    },
+    {
+     "shown": "ask",
+     "spoken": "ask",
+     "s": 54.768,
+     "e": 54.955
+    },
+    {
+     "shown": "when",
+     "spoken": "when",
+     "s": 54.955,
+     "e": 55.143
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 55.143,
+     "e": 55.33
+    },
+    {
+     "shown": "need",
+     "spoken": "need",
+     "s": 55.33,
+     "e": 55.518
+    },
+    {
+     "shown": "help?",
+     "spoken": "help?",
+     "s": 55.518,
+     "e": 55.705
+    }
+   ]
+  }
+ ]
+}
