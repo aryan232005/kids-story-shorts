@@ -192,5 +192,22 @@
   "music": "playful",
   "style": "storybook chapters",
   "hook": "Question"
+ },
+ {
+  "episode": "e12",
+  "date": "2026-12-10",
+  "title": "Pip and the Shiny Stone",
+  "lesson": "solving fights kindly (stop, breathe, talk it out)",
+  "cast": [
+   "pip",
+   "fizz"
+  ],
+  "hook": "Surprise",
+  "places": [
+   "pebbly pond shore on a sunny morning",
+   "pond bank close-up with their reflection in the water"
+  ],
+  "style": "storybook pastel",
+  "music": "gentle"
  }
 ]

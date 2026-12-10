@@ -160,5 +160,5 @@ const Specs: React.FC<{ on: "eyes" | "head"; color: string }> = ({ on, color }) 
 };
 
 const PROP_COLORS: Record<string, string> = { strawberry: "#ef4444", apple: "#ef4444", carrot: "#f97316", honey: "#f59e0b", cookie: "#d97706", cake: "#f472b6", ball: "#3b82f6",
-  balloon: "#ec4899", flower: "#f472b6", star: "#facc15", gift: "#a855f7", book: "#3b82f6", kite: "#14b8a6", umbrella: "#6366f1", heart: "#f43f5e", key: "#eab308", acorn: "#a16207", basket: "#d97706", snowflake: "#38bdf8", sunflower: "#facc15", boot: "#ef4444", kiwi: "#a16207", spoon: "#cbd5e1", potato: "#d6a35c", hamper: "#d97706", frosting: "#60a5fa", crayon: "#ec4899", mitten: "#ef4444", glasses: "#dc2626", pillow: "#a78bfa" };
+  balloon: "#ec4899", flower: "#f472b6", star: "#facc15", gift: "#a855f7", book: "#3b82f6", kite: "#14b8a6", umbrella: "#6366f1", heart: "#f43f5e", key: "#eab308", acorn: "#a16207", basket: "#d97706", snowflake: "#38bdf8", sunflower: "#facc15", boot: "#ef4444", kiwi: "#a16207", spoon: "#cbd5e1", potato: "#d6a35c", hamper: "#d97706", frosting: "#60a5fa", crayon: "#ec4899", mitten: "#ef4444", glasses: "#dc2626", pillow: "#a78bfa", gem: "#67e8f9", pebble: "#94a3b8" };
 export const colorFor = (name: string) => PROP_COLORS[name] ?? "#3b82f6";

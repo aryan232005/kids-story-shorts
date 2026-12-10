@@ -1,0 +1,1068 @@
+{
+ "episode": "e12",
+ "fps": 60,
+ "total": 49.119,
+ "voice": "voice/e12.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "narrator",
+   "s": 0,
+   "e": 2.65,
+   "shown": "Two paws grabbed the same shiny stone at once!",
+   "spoken": "Two paws grabbed the same shiny stone at once!",
+   "words": [
+    {
+     "shown": "Two",
+     "spoken": "Two",
+     "s": 0.03,
+     "e": 0.277
+    },
+    {
+     "shown": "paws",
+     "spoken": "paws",
+     "s": 0.277,
+     "e": 0.524
+    },
+    {
+     "shown": "grabbed",
+     "spoken": "grabbed",
+     "s": 0.524,
+     "e": 0.954
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 0.954,
+     "e": 1.201
+    },
+    {
+     "shown": "same",
+     "spoken": "same",
+     "s": 1.201,
+     "e": 1.449
+    },
+    {
+     "shown": "shiny",
+     "spoken": "shiny",
+     "s": 1.449,
+     "e": 1.879
+    },
+    {
+     "shown": "stone",
+     "spoken": "stone",
+     "s": 1.879,
+     "e": 2.126
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 2.126,
+     "e": 2.373
+    },
+    {
+     "shown": "once!",
+     "spoken": "once!",
+     "s": 2.373,
+     "e": 2.62
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "narrator",
+   "s": 2.95,
+   "e": 6.72,
+   "shown": "One sunny morning, Pip and Fizz hunted for pebbles by the pond.",
+   "spoken": "One sunny morning, Pip and Fizz hunted for pebbles by the pond.",
+   "words": [
+    {
+     "shown": "One",
+     "spoken": "One",
+     "s": 2.98,
+     "e": 3.208
+    },
+    {
+     "shown": "sunny",
+     "spoken": "sunny",
+     "s": 3.208,
+     "e": 3.604
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 3.604,
+     "e": 4
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 4.37,
+     "e": 4.591
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 4.591,
+     "e": 4.813
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 4.813,
+     "e": 5.034
+    },
+    {
+     "shown": "hunted",
+     "spoken": "hunted",
+     "s": 5.034,
+     "e": 5.419
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 5.419,
+     "e": 5.641
+    },
+    {
+     "shown": "pebbles",
+     "spoken": "pebbles",
+     "s": 5.641,
+     "e": 6.026
+    },
+    {
+     "shown": "by",
+     "spoken": "by",
+     "s": 6.026,
+     "e": 6.247
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 6.247,
+     "e": 6.469
+    },
+    {
+     "shown": "pond.",
+     "spoken": "pond.",
+     "s": 6.469,
+     "e": 6.69
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "pip",
+   "s": 7.02,
+   "e": 9.08,
+   "shown": "I saw it first! It's mine!",
+   "spoken": "I saw it first! It's mine!",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 7.05,
+     "e": 7.2
+    },
+    {
+     "shown": "saw",
+     "spoken": "saw",
+     "s": 7.2,
+     "e": 7.35
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 7.35,
+     "e": 7.5
+    },
+    {
+     "shown": "first!",
+     "spoken": "first!",
+     "s": 7.5,
+     "e": 7.65
+    },
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "s": 7.81,
+     "e": 8.43
+    },
+    {
+     "shown": "mine!",
+     "spoken": "mine!",
+     "s": 8.43,
+     "e": 9.05
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "fizz",
+   "s": 9.38,
+   "e": 10.97,
+   "shown": "No, I saw it first! It's mine!",
+   "spoken": "No, I saw it first! It's mine!",
+   "words": [
+    {
+     "shown": "No,",
+     "spoken": "No,",
+     "s": 9.41,
+     "e": 9.629
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 9.629,
+     "e": 9.847
+    },
+    {
+     "shown": "saw",
+     "spoken": "saw",
+     "s": 9.847,
+     "e": 10.066
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 10.066,
+     "e": 10.284
+    },
+    {
+     "shown": "first!",
+     "spoken": "first!",
+     "s": 10.284,
+     "e": 10.503
+    },
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "s": 10.503,
+     "e": 10.721
+    },
+    {
+     "shown": "mine!",
+     "spoken": "mine!",
+     "s": 10.721,
+     "e": 10.94
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "narrator",
+   "s": 11.27,
+   "e": 14.67,
+   "shown": "Pip held on. Fizz held on. Nobody would let go!",
+   "spoken": "Pip held on. Fizz held on. Nobody would let go!",
+   "words": [
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 11.3,
+     "e": 11.57
+    },
+    {
+     "shown": "held",
+     "spoken": "held",
+     "s": 11.57,
+     "e": 11.84
+    },
+    {
+     "shown": "on.",
+     "spoken": "on.",
+     "s": 11.84,
+     "e": 12.11
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 12.39,
+     "e": 12.67
+    },
+    {
+     "shown": "held",
+     "spoken": "held",
+     "s": 12.67,
+     "e": 12.95
+    },
+    {
+     "shown": "on.",
+     "spoken": "on.",
+     "s": 12.95,
+     "e": 13.23
+    },
+    {
+     "shown": "Nobody",
+     "spoken": "Nobody",
+     "s": 13.5,
+     "e": 14.016
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 14.016,
+     "e": 14.224
+    },
+    {
+     "shown": "let",
+     "spoken": "let",
+     "s": 14.224,
+     "e": 14.432
+    },
+    {
+     "shown": "go!",
+     "spoken": "go!",
+     "s": 14.432,
+     "e": 14.64
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "narrator",
+   "s": 14.97,
+   "e": 18.757,
+   "shown": "Then Pip looked down at the water. Two grumpy faces looked back!",
+   "spoken": "Then Pip looked down at the water. Two grumpy faces looked back!",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 15,
+     "e": 15.192
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 15.192,
+     "e": 15.384
+    },
+    {
+     "shown": "looked",
+     "spoken": "looked",
+     "s": 15.384,
+     "e": 15.719
+    },
+    {
+     "shown": "down",
+     "spoken": "down",
+     "s": 15.719,
+     "e": 15.911
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 15.911,
+     "e": 16.103
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 16.103,
+     "e": 16.295
+    },
+    {
+     "shown": "water.",
+     "spoken": "water.",
+     "s": 16.295,
+     "e": 16.63
+    },
+    {
+     "shown": "Two",
+     "spoken": "Two",
+     "s": 17.03,
+     "e": 17.269
+    },
+    {
+     "shown": "grumpy",
+     "spoken": "grumpy",
+     "s": 17.269,
+     "e": 17.686
+    },
+    {
+     "shown": "faces",
+     "spoken": "faces",
+     "s": 17.686,
+     "e": 18.102
+    },
+    {
+     "shown": "looked",
+     "spoken": "looked",
+     "s": 18.102,
+     "e": 18.518
+    },
+    {
+     "shown": "back!",
+     "spoken": "back!",
+     "s": 18.518,
+     "e": 18.757
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "pip",
+   "s": 19.057,
+   "e": 21.117,
+   "shown": "Oh! Is that what we look like?",
+   "spoken": "Oh! Is that what we look like?",
+   "words": [
+    {
+     "shown": "Oh!",
+     "spoken": "Oh!",
+     "s": 19.087,
+     "e": 19.657
+    },
+    {
+     "shown": "Is",
+     "spoken": "Is",
+     "s": 19.777,
+     "e": 19.996
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 19.996,
+     "e": 20.214
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 20.214,
+     "e": 20.432
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 20.432,
+     "e": 20.651
+    },
+    {
+     "shown": "look",
+     "spoken": "look",
+     "s": 20.651,
+     "e": 20.869
+    },
+    {
+     "shown": "like?",
+     "spoken": "like?",
+     "s": 20.869,
+     "e": 21.087
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "fizz",
+   "s": 21.417,
+   "e": 22.667,
+   "shown": "Hee hee! We look so silly!",
+   "spoken": "Hee hee! We look so silly!",
+   "words": [
+    {
+     "shown": "Hee",
+     "spoken": "Hee",
+     "s": 21.447,
+     "e": 21.624
+    },
+    {
+     "shown": "hee!",
+     "spoken": "hee!",
+     "s": 21.624,
+     "e": 21.8
+    },
+    {
+     "shown": "We",
+     "spoken": "We",
+     "s": 21.8,
+     "e": 21.977
+    },
+    {
+     "shown": "look",
+     "spoken": "look",
+     "s": 21.977,
+     "e": 22.153
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 22.153,
+     "e": 22.33
+    },
+    {
+     "shown": "silly!",
+     "spoken": "silly!",
+     "s": 22.33,
+     "e": 22.637
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 22.967,
+   "e": 25.877,
+   "shown": "Pip took a big, slow breath. In... and out.",
+   "spoken": "Pip took a big, slow breath. In... and out.",
+   "words": [
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 22.997,
+     "e": 23.314
+    },
+    {
+     "shown": "took",
+     "spoken": "took",
+     "s": 23.314,
+     "e": 23.631
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 23.631,
+     "e": 23.947
+    },
+    {
+     "shown": "big,",
+     "spoken": "big,",
+     "s": 23.947,
+     "e": 24.264
+    },
+    {
+     "shown": "slow",
+     "spoken": "slow",
+     "s": 24.264,
+     "e": 24.581
+    },
+    {
+     "shown": "breath.",
+     "spoken": "breath.",
+     "s": 24.581,
+     "e": 24.897
+    },
+    {
+     "shown": "In...",
+     "spoken": "In...",
+     "s": 24.897,
+     "e": 25.214
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 25.214,
+     "e": 25.531
+    },
+    {
+     "shown": "out.",
+     "spoken": "out.",
+     "s": 25.531,
+     "e": 25.847
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "pip",
+   "s": 26.177,
+   "e": 29.037,
+   "shown": "Fighting is no fun. Let's talk instead.",
+   "spoken": "Fighting is no fun. Let's talk instead.",
+   "words": [
+    {
+     "shown": "Fighting",
+     "spoken": "Fighting",
+     "s": 26.207,
+     "e": 26.714
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 26.714,
+     "e": 27.005
+    },
+    {
+     "shown": "no",
+     "spoken": "no",
+     "s": 27.005,
+     "e": 27.296
+    },
+    {
+     "shown": "fun.",
+     "spoken": "fun.",
+     "s": 27.296,
+     "e": 27.587
+    },
+    {
+     "shown": "Let's",
+     "spoken": "Let's",
+     "s": 27.757,
+     "e": 28.091
+    },
+    {
+     "shown": "talk",
+     "spoken": "talk",
+     "s": 28.091,
+     "e": 28.426
+    },
+    {
+     "shown": "instead.",
+     "spoken": "instead.",
+     "s": 28.426,
+     "e": 29.007
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "fizz",
+   "s": 29.337,
+   "e": 31.467,
+   "shown": "I like it because it sparkles like a star.",
+   "spoken": "I like it because it sparkles like a star.",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 29.367,
+     "e": 29.565
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 29.565,
+     "e": 29.762
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 29.762,
+     "e": 29.96
+    },
+    {
+     "shown": "because",
+     "spoken": "because",
+     "s": 29.96,
+     "e": 30.304
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 30.304,
+     "e": 30.501
+    },
+    {
+     "shown": "sparkles",
+     "spoken": "sparkles",
+     "s": 30.501,
+     "e": 30.845
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 30.845,
+     "e": 31.042
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 31.042,
+     "e": 31.24
+    },
+    {
+     "shown": "star.",
+     "spoken": "star.",
+     "s": 31.24,
+     "e": 31.437
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "pip",
+   "s": 31.767,
+   "e": 34.047,
+   "shown": "Me too! So... what if it's our star?",
+   "spoken": "Me too! So... what if it's our star?",
+   "words": [
+    {
+     "shown": "Me",
+     "spoken": "Me",
+     "s": 31.797,
+     "e": 32.075
+    },
+    {
+     "shown": "too!",
+     "spoken": "too!",
+     "s": 32.075,
+     "e": 32.352
+    },
+    {
+     "shown": "So...",
+     "spoken": "So...",
+     "s": 32.352,
+     "e": 32.63
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 32.63,
+     "e": 32.907
+    },
+    {
+     "shown": "if",
+     "spoken": "if",
+     "s": 32.907,
+     "e": 33.185
+    },
+    {
+     "shown": "it's",
+     "spoken": "it's",
+     "s": 33.185,
+     "e": 33.462
+    },
+    {
+     "shown": "our",
+     "spoken": "our",
+     "s": 33.462,
+     "e": 33.74
+    },
+    {
+     "shown": "star?",
+     "spoken": "star?",
+     "s": 33.74,
+     "e": 34.017
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "narrator",
+   "s": 34.347,
+   "e": 38.087,
+   "shown": "Together they built a pebble tower, with the shiny stone on top.",
+   "spoken": "Together they built a pebble tower, with the shiny stone on top.",
+   "words": [
+    {
+     "shown": "Together",
+     "spoken": "Together",
+     "s": 34.377,
+     "e": 34.988
+    },
+    {
+     "shown": "they",
+     "spoken": "they",
+     "s": 34.988,
+     "e": 35.234
+    },
+    {
+     "shown": "built",
+     "spoken": "built",
+     "s": 35.234,
+     "e": 35.48
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 35.48,
+     "e": 35.725
+    },
+    {
+     "shown": "pebble",
+     "spoken": "pebble",
+     "s": 35.725,
+     "e": 35.971
+    },
+    {
+     "shown": "tower,",
+     "spoken": "tower,",
+     "s": 35.971,
+     "e": 36.4
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 36.4,
+     "e": 36.645
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 36.645,
+     "e": 36.891
+    },
+    {
+     "shown": "shiny",
+     "spoken": "shiny",
+     "s": 36.891,
+     "e": 37.32
+    },
+    {
+     "shown": "stone",
+     "spoken": "stone",
+     "s": 37.32,
+     "e": 37.565
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 37.565,
+     "e": 37.811
+    },
+    {
+     "shown": "top.",
+     "spoken": "top.",
+     "s": 37.811,
+     "e": 38.057
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 38.387,
+   "e": 41.677,
+   "shown": "The sun hit it. Twinkle! It shone like a real star.",
+   "spoken": "The sun hit it. Twinkle! It shone like a real star.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 38.417,
+     "e": 38.597
+    },
+    {
+     "shown": "sun",
+     "spoken": "sun",
+     "s": 38.597,
+     "e": 38.777
+    },
+    {
+     "shown": "hit",
+     "spoken": "hit",
+     "s": 38.777,
+     "e": 38.957
+    },
+    {
+     "shown": "it.",
+     "spoken": "it.",
+     "s": 38.957,
+     "e": 39.137
+    },
+    {
+     "shown": "Twinkle!",
+     "spoken": "Twinkle!",
+     "s": 39.407,
+     "e": 39.887
+    },
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 40.107,
+     "e": 40.364
+    },
+    {
+     "shown": "shone",
+     "spoken": "shone",
+     "s": 40.364,
+     "e": 40.621
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 40.621,
+     "e": 40.877
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 40.877,
+     "e": 41.134
+    },
+    {
+     "shown": "real",
+     "spoken": "real",
+     "s": 41.134,
+     "e": 41.391
+    },
+    {
+     "shown": "star.",
+     "spoken": "star.",
+     "s": 41.391,
+     "e": 41.647
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "narrator",
+   "s": 41.977,
+   "e": 45.829,
+   "shown": "When you both want the same thing, stop, breathe, and talk it out.",
+   "spoken": "When you both want the same thing, stop, breathe, and talk it out.",
+   "words": [
+    {
+     "shown": "When",
+     "spoken": "When",
+     "s": 42.007,
+     "e": 42.301
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 42.301,
+     "e": 42.595
+    },
+    {
+     "shown": "both",
+     "spoken": "both",
+     "s": 42.595,
+     "e": 42.889
+    },
+    {
+     "shown": "want",
+     "spoken": "want",
+     "s": 42.889,
+     "e": 43.183
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 43.183,
+     "e": 43.477
+    },
+    {
+     "shown": "same",
+     "spoken": "same",
+     "s": 43.477,
+     "e": 43.771
+    },
+    {
+     "shown": "thing,",
+     "spoken": "thing,",
+     "s": 43.771,
+     "e": 44.065
+    },
+    {
+     "shown": "stop,",
+     "spoken": "stop,",
+     "s": 44.065,
+     "e": 44.359
+    },
+    {
+     "shown": "breathe,",
+     "spoken": "breathe,",
+     "s": 44.359,
+     "e": 44.653
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 44.653,
+     "e": 44.947
+    },
+    {
+     "shown": "talk",
+     "spoken": "talk",
+     "s": 44.947,
+     "e": 45.241
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 45.241,
+     "e": 45.535
+    },
+    {
+     "shown": "out.",
+     "spoken": "out.",
+     "s": 45.535,
+     "e": 45.829
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "narrator",
+   "s": 46.129,
+   "e": 49.119,
+   "shown": "What would YOU say if you both grabbed the same shiny stone?",
+   "spoken": "What would YOU say if you both grabbed the same shiny stone?",
+   "words": [
+    {
+     "shown": "What",
+     "spoken": "What",
+     "s": 46.159,
+     "e": 46.376
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 46.376,
+     "e": 46.593
+    },
+    {
+     "shown": "YOU",
+     "spoken": "YOU",
+     "s": 46.593,
+     "e": 46.811
+    },
+    {
+     "shown": "say",
+     "spoken": "say",
+     "s": 46.811,
+     "e": 47.028
+    },
+    {
+     "shown": "if",
+     "spoken": "if",
+     "s": 47.028,
+     "e": 47.245
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 47.245,
+     "e": 47.463
+    },
+    {
+     "shown": "both",
+     "spoken": "both",
+     "s": 47.463,
+     "e": 47.68
+    },
+    {
+     "shown": "grabbed",
+     "spoken": "grabbed",
+     "s": 47.68,
+     "e": 48.058
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 48.058,
+     "e": 48.276
+    },
+    {
+     "shown": "same",
+     "spoken": "same",
+     "s": 48.276,
+     "e": 48.493
+    },
+    {
+     "shown": "shiny",
+     "spoken": "shiny",
+     "s": 48.493,
+     "e": 48.871
+    },
+    {
+     "shown": "stone?",
+     "spoken": "stone?",
+     "s": 48.871,
+     "e": 49.089
+    }
+   ]
+  }
+ ]
+}
