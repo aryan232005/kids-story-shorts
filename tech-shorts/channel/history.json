@@ -209,5 +209,22 @@
   ],
   "style": "storybook pastel",
   "music": "gentle"
+ },
+ {
+  "episode": "e13",
+  "date": "2026-12-11",
+  "title": "Bobo and the Big Bear Hug",
+  "lesson": "ask first (every friend gets to choose their hello: hug, high five or wave)",
+  "cast": [
+   "bobo",
+   "pip",
+   "mimi"
+  ],
+  "hook": "Problem",
+  "places": [
+   "village square of Hoppleberry Hill on a sunny morning (cobbles, bunting, houses, Mimi's garden fence)"
+  ],
+  "style": "storybook bright",
+  "music": "upbeat"
  }
 ]

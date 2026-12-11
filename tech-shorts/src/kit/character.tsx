@@ -25,7 +25,9 @@ export const Character: React.FC<{
   holding?: string; look?: [number, number]; walk?: boolean; talk?: boolean; at?: number; out?: number; jump?: number;
   /** optional round glasses: "eyes" = worn, "head" = pushed up on top of the head. */
   specs?: "eyes" | "head"; specsColor?: string;
-}> = ({ id, x, y, size = 1, mood = "happy", pose = "idle", face = "right", holding, look = [0, 0], walk, talk, at, out, jump, specs, specsColor = "#dc2626" }) => {
+  /** optional: custom arm angles [left, right] in degrees (overrides pose), hide both arms (draw your own), tilt ears outward (deg). */
+  arms?: [number, number]; noArms?: boolean; earTilt?: number;
+}> = ({ id, x, y, size = 1, mood = "happy", pose = "idle", face = "right", holding, look = [0, 0], walk, talk, at, out, jump, specs, specsColor = "#dc2626", arms, noArms, earTilt = 0 }) => {
   const f = useCurrentFrame(); const { fps } = useVideoConfig(); const ctx = useContext(LineContext);
   const c = CAST[id]; if (!c) return <div style={{ position: "absolute", left: x - 150, top: y - 200, color: "red", fontSize: 50 }}>no cast "{id}"</div>;
   const species = c.species ?? "bunny", col = c.color, dark = shade(col, -0.35), light = shade(col, 0.55);
@@ -51,7 +53,7 @@ export const Character: React.FC<{
   const bob = walk ? -Math.abs(Math.sin(f / 7)) * 18 : mouth > 0 ? -mouth * 5 : 0;
   const hop = jump !== undefined && f >= jump && f < jump + 24 ? -Math.sin(((f - jump) / 24) * Math.PI) * 120 : 0;
   const step = walk ? Math.sin(f / 7) * 9 : 0;
-  const [la, ra0] = ARMS[pose]; const ra = pose === "wave" ? ra0 + Math.sin(f / 5) * 18 : ra0;
+  const [la, ra0] = arms ?? ARMS[pose]; const ra = pose === "wave" && !arms ? ra0 + Math.sin(f / 5) * 18 : ra0;
 
   const W = 200 * 2.6 * size, H = 270 * 2.6 * size;
   const [lx, ly] = look;
@@ -90,7 +92,7 @@ export const Character: React.FC<{
 
   const ears = () => {
     switch (species) {
-      case "bunny": return <g>{[74, 126].map((ex, i) => <g key={ex} transform={`rotate(${(i ? 1 : -1) * (8 + Math.sin(f / 20 + i) * 3)} ${ex} 60)`}><ellipse cx={ex} cy={18} rx={17} ry={48} fill={col} stroke={dark} strokeWidth={3} /><ellipse cx={ex} cy={22} rx={8} ry={34} fill="#fecdd3" /></g>)}</g>;
+      case "bunny": return <g>{[74, 126].map((ex, i) => <g key={ex} transform={`rotate(${(i ? 1 : -1) * (8 + Math.sin(f / 20 + i) * 3 + earTilt)} ${ex} 60)`}><ellipse cx={ex} cy={18} rx={17} ry={48} fill={col} stroke={dark} strokeWidth={3} /><ellipse cx={ex} cy={22} rx={8} ry={34} fill="#fecdd3" /></g>)}</g>;
       case "bear": return <g>{[48, 152].map((ex) => <g key={ex}><circle cx={ex} cy={56} r={22} fill={col} stroke={dark} strokeWidth={3} /><circle cx={ex} cy={56} r={11} fill={light} /></g>)}</g>;
       case "fox": return <g>{[56, 144].map((ex, i) => <path key={ex} d={i ? "M124 62 L156 14 L166 74 Z" : "M76 62 L44 14 L34 74 Z"} fill={col} stroke={dark} strokeWidth={3} strokeLinejoin="round" />)}</g>;
       case "cat": return <g>{[0, 1].map((i) => <g key={i}><path d={i ? "M126 58 L152 26 L160 76 Z" : "M74 58 L48 26 L40 76 Z"} fill={col} stroke={dark} strokeWidth={3} strokeLinejoin="round" /><path d={i ? "M132 60 L148 40 L152 70 Z" : "M68 60 L52 40 L48 70 Z"} fill="#fecdd3" /></g>)}</g>;
@@ -119,9 +121,9 @@ export const Character: React.FC<{
         <ellipse cx={76 - step} cy={252} rx={22} ry={12} fill={dark} />
         <ellipse cx={124 + step} cy={252} rx={22} ry={12} fill={dark} />
         <g transform={`scale(1 ${breathe})`} style={{ transformOrigin: "100px 260px" }}>
-          {arm(50, la, -1)}
+          {!noArms && arm(50, la, -1)}
           {bodyEl}
-          {arm(150, ra, 1)}
+          {!noArms && arm(150, ra, 1)}
           <g transform={pose === "think" ? "rotate(-6 100 110)" : undefined}>
             {ears()}
             <circle cx={100} cy={102} r={62} fill={species === "turtle" ? col : col} stroke={dark} strokeWidth={3} />

@@ -1,0 +1,972 @@
+{
+ "episode": "e13",
+ "fps": 60,
+ "total": 49.398,
+ "voice": "voice/e13.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "narrator",
+   "s": 0,
+   "e": 2.57,
+   "shown": "Uh-oh! Bobo's bear hugs were a little TOO big!",
+   "spoken": "Uh-oh! Bobo's bear hugs were a little too big!",
+   "words": [
+    {
+     "shown": "Uh-oh!",
+     "spoken": "Uh-oh!",
+     "s": 0.03,
+     "e": 0.47
+    },
+    {
+     "shown": "Bobo's",
+     "spoken": "Bobo's",
+     "s": 0.65,
+     "e": 1.026
+    },
+    {
+     "shown": "bear",
+     "spoken": "bear",
+     "s": 1.026,
+     "e": 1.243
+    },
+    {
+     "shown": "hugs",
+     "spoken": "hugs",
+     "s": 1.243,
+     "e": 1.459
+    },
+    {
+     "shown": "were",
+     "spoken": "were",
+     "s": 1.459,
+     "e": 1.675
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 1.675,
+     "e": 1.891
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 1.891,
+     "e": 2.108
+    },
+    {
+     "shown": "TOO",
+     "spoken": "too",
+     "s": 2.108,
+     "e": 2.324
+    },
+    {
+     "shown": "big!",
+     "spoken": "big!",
+     "s": 2.324,
+     "e": 2.54
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "narrator",
+   "s": 2.87,
+   "e": 6.518,
+   "shown": "One sunny morning, Bobo waited in the village for his friends.",
+   "spoken": "One sunny morning, Bobo waited in the village for his friends.",
+   "words": [
+    {
+     "shown": "One",
+     "spoken": "One",
+     "s": 2.9,
+     "e": 3.121
+    },
+    {
+     "shown": "sunny",
+     "spoken": "sunny",
+     "s": 3.121,
+     "e": 3.505
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 3.505,
+     "e": 3.89
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 4.24,
+     "e": 4.628
+    },
+    {
+     "shown": "waited",
+     "spoken": "waited",
+     "s": 4.628,
+     "e": 5.016
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 5.016,
+     "e": 5.239
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 5.239,
+     "e": 5.462
+    },
+    {
+     "shown": "village",
+     "spoken": "village",
+     "s": 5.462,
+     "e": 5.849
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 5.849,
+     "e": 6.072
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 6.072,
+     "e": 6.295
+    },
+    {
+     "shown": "friends.",
+     "spoken": "friends.",
+     "s": 6.295,
+     "e": 6.518
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "bobo",
+   "s": 6.818,
+   "e": 9.518,
+   "shown": "Here comes Pip! Hooray! Big bear hug!",
+   "spoken": "Here comes Pip! Hooray! Big bear hug!",
+   "words": [
+    {
+     "shown": "Here",
+     "spoken": "Here",
+     "s": 6.848,
+     "e": 7.054
+    },
+    {
+     "shown": "comes",
+     "spoken": "comes",
+     "s": 7.054,
+     "e": 7.412
+    },
+    {
+     "shown": "Pip!",
+     "spoken": "Pip!",
+     "s": 7.412,
+     "e": 7.618
+    },
+    {
+     "shown": "Hooray!",
+     "spoken": "Hooray!",
+     "s": 7.708,
+     "e": 7.728
+    },
+    {
+     "shown": "Big",
+     "spoken": "Big",
+     "s": 8.038,
+     "e": 8.521
+    },
+    {
+     "shown": "bear",
+     "spoken": "bear",
+     "s": 8.521,
+     "e": 9.005
+    },
+    {
+     "shown": "hug!",
+     "spoken": "hug!",
+     "s": 9.005,
+     "e": 9.488
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 9.818,
+   "e": 12.598,
+   "shown": "Squeeze! Pip's ears went as flat as pancakes.",
+   "spoken": "Squeeze! Pip's ears went as flat as pancakes.",
+   "words": [
+    {
+     "shown": "Squeeze!",
+     "spoken": "Squeeze!",
+     "s": 9.848,
+     "e": 10.398
+    },
+    {
+     "shown": "Pip's",
+     "spoken": "Pip's",
+     "s": 10.568,
+     "e": 10.804
+    },
+    {
+     "shown": "ears",
+     "spoken": "ears",
+     "s": 10.804,
+     "e": 11.04
+    },
+    {
+     "shown": "went",
+     "spoken": "went",
+     "s": 11.04,
+     "e": 11.275
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "s": 11.275,
+     "e": 11.511
+    },
+    {
+     "shown": "flat",
+     "spoken": "flat",
+     "s": 11.511,
+     "e": 11.747
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "s": 11.747,
+     "e": 11.983
+    },
+    {
+     "shown": "pancakes.",
+     "spoken": "pancakes.",
+     "s": 11.983,
+     "e": 12.568
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "pip",
+   "s": 12.898,
+   "e": 15.098,
+   "shown": "Oof! Bobo, that's too squishy!",
+   "spoken": "Oof! Bobo, that's too squishy!",
+   "words": [
+    {
+     "shown": "Oof!",
+     "spoken": "Oof!",
+     "s": 12.928,
+     "e": 13.258
+    },
+    {
+     "shown": "Bobo,",
+     "spoken": "Bobo,",
+     "s": 13.258,
+     "e": 13.833
+    },
+    {
+     "shown": "that's",
+     "spoken": "that's",
+     "s": 13.833,
+     "e": 14.163
+    },
+    {
+     "shown": "too",
+     "spoken": "too",
+     "s": 14.163,
+     "e": 14.493
+    },
+    {
+     "shown": "squishy!",
+     "spoken": "squishy!",
+     "s": 14.493,
+     "e": 15.068
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "narrator",
+   "s": 15.398,
+   "e": 20.218,
+   "shown": "Then Mimi skipped around the corner. Bobo ran to her, arms wide open!",
+   "spoken": "Then Mimi skipped around the corner. Bobo ran to her, arms wide open!",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 15.428,
+     "e": 15.622
+    },
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 15.622,
+     "e": 15.96
+    },
+    {
+     "shown": "skipped",
+     "spoken": "skipped",
+     "s": 15.96,
+     "e": 16.298
+    },
+    {
+     "shown": "around",
+     "spoken": "around",
+     "s": 16.298,
+     "e": 16.636
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 16.636,
+     "e": 16.83
+    },
+    {
+     "shown": "corner.",
+     "spoken": "corner.",
+     "s": 16.83,
+     "e": 17.168
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 17.708,
+     "e": 18.116
+    },
+    {
+     "shown": "ran",
+     "spoken": "ran",
+     "s": 18.116,
+     "e": 18.35
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 18.35,
+     "e": 18.584
+    },
+    {
+     "shown": "her,",
+     "spoken": "her,",
+     "s": 18.584,
+     "e": 18.818
+    },
+    {
+     "shown": "arms",
+     "spoken": "arms",
+     "s": 19.078,
+     "e": 19.375
+    },
+    {
+     "shown": "wide",
+     "spoken": "wide",
+     "s": 19.375,
+     "e": 19.671
+    },
+    {
+     "shown": "open!",
+     "spoken": "open!",
+     "s": 19.671,
+     "e": 20.188
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 20.518,
+   "e": 23.198,
+   "shown": "Mimi froze. Then she hid behind the fence.",
+   "spoken": "Mimi froze. Then she hid behind the fence.",
+   "words": [
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 20.548,
+     "e": 21.177
+    },
+    {
+     "shown": "froze.",
+     "spoken": "froze.",
+     "s": 21.177,
+     "e": 21.538
+    },
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 21.848,
+     "e": 22.044
+    },
+    {
+     "shown": "she",
+     "spoken": "she",
+     "s": 22.044,
+     "e": 22.24
+    },
+    {
+     "shown": "hid",
+     "spoken": "hid",
+     "s": 22.24,
+     "e": 22.435
+    },
+    {
+     "shown": "behind",
+     "spoken": "behind",
+     "s": 22.435,
+     "e": 22.776
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 22.776,
+     "e": 22.972
+    },
+    {
+     "shown": "fence.",
+     "spoken": "fence.",
+     "s": 22.972,
+     "e": 23.168
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "bobo",
+   "s": 23.498,
+   "e": 25.358,
+   "shown": "Oh no. Doesn't Mimi like me?",
+   "spoken": "Oh no. Doesn't Mimi like me?",
+   "words": [
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 23.528,
+     "e": 23.795
+    },
+    {
+     "shown": "no.",
+     "spoken": "no.",
+     "s": 23.795,
+     "e": 24.062
+    },
+    {
+     "shown": "Doesn't",
+     "spoken": "Doesn't",
+     "s": 24.062,
+     "e": 24.329
+    },
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 24.329,
+     "e": 24.794
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 24.794,
+     "e": 25.061
+    },
+    {
+     "shown": "me?",
+     "spoken": "me?",
+     "s": 25.061,
+     "e": 25.328
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 25.658,
+   "e": 27.888,
+   "shown": "Bobo sat down and thought very hard.",
+   "spoken": "Bobo sat down and thought very hard.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 25.688,
+     "e": 26.133
+    },
+    {
+     "shown": "sat",
+     "spoken": "sat",
+     "s": 26.133,
+     "e": 26.389
+    },
+    {
+     "shown": "down",
+     "spoken": "down",
+     "s": 26.389,
+     "e": 26.645
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 26.645,
+     "e": 26.901
+    },
+    {
+     "shown": "thought",
+     "spoken": "thought",
+     "s": 26.901,
+     "e": 27.157
+    },
+    {
+     "shown": "very",
+     "spoken": "very",
+     "s": 27.157,
+     "e": 27.602
+    },
+    {
+     "shown": "hard.",
+     "spoken": "hard.",
+     "s": 27.602,
+     "e": 27.858
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "bobo",
+   "s": 28.188,
+   "e": 32.118,
+   "shown": "Maybe not everyone likes big hugs. I should ask first!",
+   "spoken": "Maybe not everyone likes big hugs. I should ask first!",
+   "words": [
+    {
+     "shown": "Maybe",
+     "spoken": "Maybe",
+     "s": 28.218,
+     "e": 28.535
+    },
+    {
+     "shown": "not",
+     "spoken": "not",
+     "s": 28.535,
+     "e": 28.851
+    },
+    {
+     "shown": "everyone",
+     "spoken": "everyone",
+     "s": 28.851,
+     "e": 29.637
+    },
+    {
+     "shown": "likes",
+     "spoken": "likes",
+     "s": 29.637,
+     "e": 30.188
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 30.188,
+     "e": 30.505
+    },
+    {
+     "shown": "hugs.",
+     "spoken": "hugs.",
+     "s": 30.505,
+     "e": 30.821
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 30.821,
+     "e": 31.138
+    },
+    {
+     "shown": "should",
+     "spoken": "should",
+     "s": 31.138,
+     "e": 31.455
+    },
+    {
+     "shown": "ask",
+     "spoken": "ask",
+     "s": 31.455,
+     "e": 31.771
+    },
+    {
+     "shown": "first!",
+     "spoken": "first!",
+     "s": 31.771,
+     "e": 32.088
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "bobo",
+   "s": 32.418,
+   "e": 35.468,
+   "shown": "Mimi, would you like a hug, or a high five?",
+   "spoken": "Mimi, would you like a hug, or a high five?",
+   "words": [
+    {
+     "shown": "Mimi,",
+     "spoken": "Mimi,",
+     "s": 32.448,
+     "e": 32.933
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 32.933,
+     "e": 33.211
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 33.211,
+     "e": 33.489
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 33.489,
+     "e": 33.768
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 33.768,
+     "e": 34.046
+    },
+    {
+     "shown": "hug,",
+     "spoken": "hug,",
+     "s": 34.046,
+     "e": 34.324
+    },
+    {
+     "shown": "or",
+     "spoken": "or",
+     "s": 34.324,
+     "e": 34.603
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 34.603,
+     "e": 34.881
+    },
+    {
+     "shown": "high",
+     "spoken": "high",
+     "s": 34.881,
+     "e": 35.16
+    },
+    {
+     "shown": "five?",
+     "spoken": "five?",
+     "s": 35.16,
+     "e": 35.438
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "mimi",
+   "s": 35.768,
+   "e": 38.568,
+   "shown": "I like you, Bobo! A high five, please!",
+   "spoken": "I like you, Bobo! A high five, please!",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 35.798,
+     "e": 36.111
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 36.111,
+     "e": 36.425
+    },
+    {
+     "shown": "you,",
+     "spoken": "you,",
+     "s": 36.425,
+     "e": 36.738
+    },
+    {
+     "shown": "Bobo!",
+     "spoken": "Bobo!",
+     "s": 36.738,
+     "e": 37.284
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 37.284,
+     "e": 37.598
+    },
+    {
+     "shown": "high",
+     "spoken": "high",
+     "s": 37.598,
+     "e": 37.911
+    },
+    {
+     "shown": "five,",
+     "spoken": "five,",
+     "s": 37.911,
+     "e": 38.225
+    },
+    {
+     "shown": "please!",
+     "spoken": "please!",
+     "s": 38.225,
+     "e": 38.538
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "narrator",
+   "s": 38.868,
+   "e": 41.488,
+   "shown": "Clap! A perfect high five! Mimi giggled.",
+   "spoken": "Clap! A perfect high five! Mimi giggled.",
+   "words": [
+    {
+     "shown": "Clap!",
+     "spoken": "Clap!",
+     "s": 38.898,
+     "e": 39.176
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 39.176,
+     "e": 39.453
+    },
+    {
+     "shown": "perfect",
+     "spoken": "perfect",
+     "s": 39.453,
+     "e": 39.936
+    },
+    {
+     "shown": "high",
+     "spoken": "high",
+     "s": 39.936,
+     "e": 40.214
+    },
+    {
+     "shown": "five!",
+     "spoken": "five!",
+     "s": 40.214,
+     "e": 40.492
+    },
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 40.492,
+     "e": 40.975
+    },
+    {
+     "shown": "giggled.",
+     "spoken": "giggled.",
+     "s": 40.975,
+     "e": 41.458
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "pip",
+   "s": 41.788,
+   "e": 44.328,
+   "shown": "Can I have a hug too? A gentle one?",
+   "spoken": "Can I have a hug too? A gentle one?",
+   "words": [
+    {
+     "shown": "Can",
+     "spoken": "Can",
+     "s": 41.808,
+     "e": 42.038
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 42.038,
+     "e": 42.268
+    },
+    {
+     "shown": "have",
+     "spoken": "have",
+     "s": 42.268,
+     "e": 42.498
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 42.498,
+     "e": 42.728
+    },
+    {
+     "shown": "hug",
+     "spoken": "hug",
+     "s": 42.728,
+     "e": 42.958
+    },
+    {
+     "shown": "too?",
+     "spoken": "too?",
+     "s": 42.958,
+     "e": 43.188
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 43.388,
+     "e": 43.691
+    },
+    {
+     "shown": "gentle",
+     "spoken": "gentle",
+     "s": 43.691,
+     "e": 43.995
+    },
+    {
+     "shown": "one?",
+     "spoken": "one?",
+     "s": 43.995,
+     "e": 44.298
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "narrator",
+   "s": 44.628,
+   "e": 47.658,
+   "shown": "Ask first! Every friend gets to choose their hello.",
+   "spoken": "Ask first! Every friend gets to choose their hello.",
+   "words": [
+    {
+     "shown": "Ask",
+     "spoken": "Ask",
+     "s": 44.658,
+     "e": 45.068
+    },
+    {
+     "shown": "first!",
+     "spoken": "first!",
+     "s": 45.068,
+     "e": 45.478
+    },
+    {
+     "shown": "Every",
+     "spoken": "Every",
+     "s": 45.768,
+     "e": 46.268
+    },
+    {
+     "shown": "friend",
+     "spoken": "friend",
+     "s": 46.268,
+     "e": 46.47
+    },
+    {
+     "shown": "gets",
+     "spoken": "gets",
+     "s": 46.47,
+     "e": 46.672
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 46.672,
+     "e": 46.874
+    },
+    {
+     "shown": "choose",
+     "spoken": "choose",
+     "s": 46.874,
+     "e": 47.075
+    },
+    {
+     "shown": "their",
+     "spoken": "their",
+     "s": 47.075,
+     "e": 47.277
+    },
+    {
+     "shown": "hello.",
+     "spoken": "hello.",
+     "s": 47.277,
+     "e": 47.628
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "narrator",
+   "s": 47.958,
+   "e": 49.398,
+   "shown": "How do YOU like to say hello?",
+   "spoken": "How do YOU like to say hello?",
+   "words": [
+    {
+     "shown": "How",
+     "spoken": "How",
+     "s": 47.988,
+     "e": 48.166
+    },
+    {
+     "shown": "do",
+     "spoken": "do",
+     "s": 48.166,
+     "e": 48.345
+    },
+    {
+     "shown": "YOU",
+     "spoken": "YOU",
+     "s": 48.345,
+     "e": 48.523
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 48.523,
+     "e": 48.701
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 48.701,
+     "e": 48.879
+    },
+    {
+     "shown": "say",
+     "spoken": "say",
+     "s": 48.879,
+     "e": 49.058
+    },
+    {
+     "shown": "hello?",
+     "spoken": "hello?",
+     "s": 49.058,
+     "e": 49.368
+    }
+   ]
+  }
+ ]
+}

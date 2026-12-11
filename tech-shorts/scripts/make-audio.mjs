@@ -19,6 +19,7 @@ export const MOODS = {
   e10: { mood: "adventure", seed: 1307 },
   e11: { mood: "playful", seed: 1529 },
   e12: { mood: "gentle", seed: 1663 },
+  e13: { mood: "upbeat", seed: 1791 },
 };
 
 import { existsSync, statSync } from "node:fs";
