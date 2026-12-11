@@ -2,7 +2,7 @@ import React from "react";
 import { Composition } from "remotion";
 import { episodes } from "./ep";
 import scriptsJson from "./scripts.json";
-import { EpisodeVideo, Sheet, durationOf, sheetSize } from "./kit/Episode";
+import { EpisodeVideo, Sheet, dims, durationOf, sheetSize } from "./kit/Episode";
 import { Logo, Banner } from "./brand/Brand";
 
 // Props must stay JSON (Remotion serializes them), so compositions get the episode id and look it up here.
@@ -12,7 +12,7 @@ const SheetOf: React.FC<{ ep: string; count: number }> = ({ ep, count }) => <She
 const scripts = scriptsJson as Record<string, { slug: string; title: string; lines: string[] }>;
 export const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "") || "untitled";
 
-// Composition ids: "<ep>-<slug>" (the video, 1080x1920 @ 60fps) and "sheet-<ep>" (contact sheet).
+// Composition ids: "<ep>-<slug>" (the video, 1080x1920 @ 60fps, or 1920x1080 for wide episodes) and "sheet-<ep>" (contact sheet).
 export const Root: React.FC = () => (
   <>
     <Composition id="brand-logo" component={Logo} durationInFrames={1} fps={60} width={800} height={800} />
@@ -20,10 +20,10 @@ export const Root: React.FC = () => (
     {Object.values(episodes).map((def) => (
       <React.Fragment key={def.id}>
         <Composition id={`${def.id}-${slugify(scripts[def.id]?.slug ?? "untitled")}`} component={Video}
-          durationInFrames={durationOf(def.timing)} fps={60} width={1080} height={1920} defaultProps={{ ep: def.id }} />
-        <Composition id={`sheet-${def.id}`} component={SheetOf} durationInFrames={durationOf(def.timing)} fps={60} {...sheetSize(36)}
+          durationInFrames={durationOf(def.timing)} fps={60} {...dims(def)} defaultProps={{ ep: def.id }} />
+        <Composition id={`sheet-${def.id}`} component={SheetOf} durationInFrames={durationOf(def.timing)} fps={60} {...sheetSize(36, def.wide)}
           defaultProps={{ ep: def.id, count: 36 }}
-          calculateMetadata={({ props }) => sheetSize(props.count)} />
+          calculateMetadata={({ props }) => sheetSize(props.count, episodes[props.ep]?.wide)} />
       </React.Fragment>
     ))}
   </>

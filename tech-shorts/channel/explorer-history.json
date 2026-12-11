@@ -1,0 +1,28 @@
+[
+ {
+  "episode": "x01",
+  "date": "2026-12-11",
+  "series": "Bobo the Story Explorer",
+  "format": "16:9, 4:59",
+  "title": "The Little Seed That Never Gave Up",
+  "lesson": "never give up; great things take time, patience and care",
+  "cast": [
+   "bobo",
+   "rocky",
+   "granny",
+   "pip",
+   "fizz",
+   "mimi",
+   "tula"
+  ],
+  "places": [
+   "forest clearing (day, morning)",
+   "old tree",
+   "garden patch in a storm",
+   "giant pink blossom tree",
+   "Granny memory at sunset"
+  ],
+  "music": "gentle",
+  "script": "Aryan's own script (signature greeting added as line 0)"
+ }
+]

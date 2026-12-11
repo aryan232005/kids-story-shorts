@@ -60,6 +60,11 @@ A7. The last line runs back into line 0, so its final scene should look like lin
 A8. No brand logos, no real people, no copied artwork, and NEVER a known/licensed character (no Peppa, Bluey,
     Disney, Pokemon...). Only our own cast and kit drawings.
 
+A8b. Two formats. eNN = daily 9:16 Short (everything above). xNN = "Bobo the Story Explorer" long video, 16:9 (1920x1080),
+     ~5 min: episode({ ..., wide: true }). In wide episodes feet stand on y≈800, captions own y 846-1046, and the kit's
+     Backdrop/Hills/Room/Rain are 1080-wide, so draw wide scenery in the episode (see src/ep/x01.tsx: World, Plot, Rain, Wind).
+     Long videos keep the user's script words, one scene per line, and go in channel/explorer-history.json, not history.json.
+
 A9. Experiment flags (set by the pipeline, put them in episode({ flags: {...} })):
       pastel: true    softer, lighter storybook colors
       neon: true      dark neon look (explainers only, not for kids stories)
@@ -132,10 +137,15 @@ C1. Always: export default episode({ id, timing, world: "story", scenes: [...] }
     <Flowers/> <House x color roof light/> <Pond/> <Fence/> <Rock x/> <Room time bed/>.
     Ground line is GROUND (y=1250): characters' feet and props stand on it.
 
-C2. The cast (src/cast.json): pip (bunny), bobo (bear), fizz (fox), mimi (cat), tula (turtle).
+C2. The cast (src/cast.json): pip (bunny), bobo (bear), fizz (fox), mimi (cat), tula (turtle), rocky (grey rabbit), granny (Bobo's grandma).
+    BOBO = "Bobo the Story Explorer" (Aryan's main character, from Dec 2026 on, in EVERY video): a cute brown baby bear in a
+    blue hoodie with a yellow backpack and a paw badge (drawn automatically by cast.json "outfit": "explorer"); curious,
+    funny, kind and adventurous; he calls the viewers "little explorers". Signature greeting (long videos open with it):
+    "Hello, my little explorers! Bobo is back with another magical story. Are you ready? Let's begin!"
+    Granny wears a pink scarf (outfit "shawl"); give her specs="eyes".
     <Character id="pip" x={380} y={GROUND} size={0.9} mood="happy" pose="wave" look={[1, -0.3]} face="left" holding="strawberry" />
       x, y      feet position. Two characters: x ≈ 290 and 760. One: x = 540. Keep them inside x 150..930.
-      size      0.8-1.1 (Bobo the bear is the big one: use ~1.05; Pip/Mimi ~0.9). size 1 ≈ 700 px tall.
+      size      0.8-1.1 (Bobo is a baby bear now: ~0.9, like Pip/Mimi; Tula ~0.9). size 1 ≈ 700 px tall.
       mood      happy | sad | surprised | angry | worried | sleepy | excited | thinking | neutral
       pose      idle | wave | cheer | point | shrug | open | hold | think | cover
       look      where the eyes point: [-1..1, -1..1], e.g. [1, -0.3] looks right at someone taller.

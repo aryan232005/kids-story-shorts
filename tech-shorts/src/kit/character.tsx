@@ -10,7 +10,7 @@ import { springIn, ease } from "./motion";
 import { ICONS } from "./icons";
 import { shade } from "./theme";
 
-type CastMember = { name: string; species?: string; color: string; voice: string };
+type CastMember = { name: string; species?: string; color: string; voice: string; outfit?: "explorer" | "shawl" };
 export const CAST = castJson as unknown as Record<string, CastMember>;
 
 export type Mood = "happy" | "sad" | "surprised" | "angry" | "worried" | "sleepy" | "excited" | "thinking" | "neutral";
@@ -31,6 +31,9 @@ export const Character: React.FC<{
   const f = useCurrentFrame(); const { fps } = useVideoConfig(); const ctx = useContext(LineContext);
   const c = CAST[id]; if (!c) return <div style={{ position: "absolute", left: x - 150, top: y - 200, color: "red", fontSize: 50 }}>no cast "{id}"</div>;
   const species = c.species ?? "bunny", col = c.color, dark = shade(col, -0.35), light = shade(col, 0.55);
+  // Outfits: "explorer" = Bobo's blue hoodie + yellow backpack + paw badge; "shawl" = Granny's pink shawl.
+  const explorer = c.outfit === "explorer", shawl = c.outfit === "shawl";
+  const HOOD = "#2563eb", HOOD_D = "#1e3a8a", PACK = "#facc15", PACK_D = "#a16207";
 
   // entrance / exit
   const p = at === undefined ? 1 : f < at ? 0 : springIn(f, fps, at, 160);
@@ -85,7 +88,8 @@ export const Character: React.FC<{
   };
   const arm = (sx: number, ang: number, side: -1 | 1) => (
     <g transform={`rotate(${ang * -side} ${sx} 172)`}>
-      <rect x={sx - 11} y={168} width={22} height={58} rx={11} fill={col} stroke={dark} strokeWidth={3} />
+      <rect x={sx - 11} y={168} width={22} height={58} rx={11} fill={explorer ? HOOD : col} stroke={explorer ? HOOD_D : dark} strokeWidth={3} />
+      {explorer && <><rect x={sx - 12} y={208} width={24} height={8} rx={4} fill={HOOD_D} /><circle cx={sx} cy={224} r={11} fill={col} stroke={dark} strokeWidth={3} /></>}
       {side === 1 && holding && ICONS[holding] && <g transform={`translate(${sx - 24} ${214}) scale(0.48)`}>{ICONS[holding]({ c: colorFor(holding), d: shade(colorFor(holding), -0.42), l: shade(colorFor(holding), 0.78) })}</g>}
     </g>
   );
@@ -110,7 +114,29 @@ export const Character: React.FC<{
     ? <g><ellipse cx={100} cy={204} rx={70} ry={50} fill="#a16207" stroke="#713f12" strokeWidth={4} />
         <path d="M60 196 L80 176 H120 L140 196 L120 216 H80 Z" fill="#ca8a04" stroke="#713f12" strokeWidth={3} />
         <ellipse cx={100} cy={240} rx={60} ry={14} fill={light} /></g>
-    : <g><ellipse cx={100} cy={200} rx={56} ry={56} fill={col} stroke={dark} strokeWidth={3} /><ellipse cx={100} cy={212} rx={34} ry={36} fill={light} /></g>;
+    : explorer
+    ? <g>
+        <ellipse cx={100} cy={200} rx={56} ry={56} fill={HOOD} stroke={HOOD_D} strokeWidth={3} />
+        <path d="M70 222 Q100 214 130 222 L126 246 Q100 252 74 246 Z" fill="#1d4ed8" stroke={HOOD_D} strokeWidth={2.5} />
+        <line x1={100} y1={160} x2={100} y2={252} stroke={HOOD_D} strokeWidth={3} />
+        <path d="M76 150 Q70 200 76 248" stroke={PACK} strokeWidth={9} fill="none" strokeLinecap="round" />
+        <path d="M124 150 Q130 200 124 248" stroke={PACK} strokeWidth={9} fill="none" strokeLinecap="round" />
+        <rect x={68} y={204} width={16} height={9} rx={2} fill="none" stroke={PACK_D} strokeWidth={3} />
+        <circle cx={112} cy={186} r={11} fill={PACK} stroke={PACK_D} strokeWidth={2.5} />
+        <ellipse cx={112} cy={189} rx={4.5} ry={3.6} fill={PACK_D} />
+        {[[106, 182], [110, 179], [114, 179], [118, 182]].map(([tx, ty]) => <circle key={tx} cx={tx} cy={ty} r={1.8} fill={PACK_D} />)}
+      </g>
+    : <g><ellipse cx={100} cy={200} rx={56} ry={56} fill={col} stroke={dark} strokeWidth={3} /><ellipse cx={100} cy={212} rx={34} ry={36} fill={light} />
+        {shawl && <><path d="M44 170 Q100 196 156 170 L162 192 Q100 222 38 192 Z" fill="#f9a8d4" stroke="#db2777" strokeWidth={3} strokeLinejoin="round" />
+          <path d="M126 196 L140 244 L156 240 L150 190 Z" fill="#f9a8d4" stroke="#db2777" strokeWidth={3} strokeLinejoin="round" />
+          {[142, 148, 154].map((tx) => <line key={tx} x1={tx} y1={242} x2={tx + 1} y2={252} stroke="#db2777" strokeWidth={3} strokeLinecap="round" />)}
+          {[60, 84, 108].map((dx) => <circle key={dx} cx={dx + 8} cy={190 + (dx === 84 ? 6 : 2)} r={3.5} fill="white" />)}</>}
+      </g>;
+  // Behind the body: the yellow backpack peeking out on the back side; behind the head: the hood.
+  const packEl = explorer && <g><rect x={22} y={150} width={46} height={92} rx={16} fill={PACK} stroke={PACK_D} strokeWidth={3} /><rect x={26} y={200} width={20} height={26} rx={6} fill="#fde047" stroke={PACK_D} strokeWidth={2.5} /></g>;
+  const hoodEl = explorer && <g><path d="M38 150 Q40 106 70 96 L130 96 Q160 106 162 150 Q100 176 38 150 Z" fill={HOOD} stroke={HOOD_D} strokeWidth={3} />
+  </g>;
+  const stringsEl = explorer && <g><path d="M90 158 L88 180 M110 158 L112 180" stroke="white" strokeWidth={3} strokeLinecap="round" /><circle cx={88} cy={182} r={3} fill="white" /><circle cx={112} cy={182} r={3} fill="white" /></g>;
 
   return (
     <div style={{ position: "absolute", left: x - W / 2, top: y - H + 10 * size, width: W, height: H, opacity: o,
@@ -121,11 +147,15 @@ export const Character: React.FC<{
         <ellipse cx={76 - step} cy={252} rx={22} ry={12} fill={dark} />
         <ellipse cx={124 + step} cy={252} rx={22} ry={12} fill={dark} />
         <g transform={`scale(1 ${breathe})`} style={{ transformOrigin: "100px 260px" }}>
+          {packEl}
           {!noArms && arm(50, la, -1)}
+          {hoodEl}
           {bodyEl}
+          {stringsEl}
           {!noArms && arm(150, ra, 1)}
           <g transform={pose === "think" ? "rotate(-6 100 110)" : undefined}>
             {ears()}
+            {explorer && <path d="M86 46 Q88 26 96 40 Q100 20 106 40 Q114 26 114 46 Z" fill={col} stroke={dark} strokeWidth={3} strokeLinejoin="round" />}
             <circle cx={100} cy={102} r={62} fill={species === "turtle" ? col : col} stroke={dark} strokeWidth={3} />
             {species === "fox" && <path d="M64 118 Q100 168 136 118 Q118 104 100 116 Q82 104 64 118 Z" fill="white" />}
             {species === "bear" && <ellipse cx={100} cy={128} rx={28} ry={20} fill={light} />}
@@ -162,5 +192,5 @@ const Specs: React.FC<{ on: "eyes" | "head"; color: string }> = ({ on, color }) 
 };
 
 const PROP_COLORS: Record<string, string> = { strawberry: "#ef4444", apple: "#ef4444", carrot: "#f97316", honey: "#f59e0b", cookie: "#d97706", cake: "#f472b6", ball: "#3b82f6",
-  balloon: "#ec4899", flower: "#f472b6", star: "#facc15", gift: "#a855f7", book: "#3b82f6", kite: "#14b8a6", umbrella: "#6366f1", heart: "#f43f5e", key: "#eab308", acorn: "#a16207", basket: "#d97706", snowflake: "#38bdf8", sunflower: "#facc15", boot: "#ef4444", kiwi: "#a16207", spoon: "#cbd5e1", potato: "#d6a35c", hamper: "#d97706", frosting: "#60a5fa", crayon: "#ec4899", mitten: "#ef4444", glasses: "#dc2626", pillow: "#a78bfa", gem: "#67e8f9", pebble: "#94a3b8" };
+  balloon: "#ec4899", flower: "#f472b6", star: "#facc15", gift: "#a855f7", book: "#3b82f6", kite: "#14b8a6", umbrella: "#6366f1", heart: "#f43f5e", key: "#eab308", acorn: "#a16207", basket: "#d97706", snowflake: "#38bdf8", sunflower: "#facc15", boot: "#ef4444", kiwi: "#a16207", spoon: "#cbd5e1", potato: "#d6a35c", hamper: "#d97706", frosting: "#60a5fa", crayon: "#ec4899", mitten: "#ef4444", glasses: "#dc2626", pillow: "#a78bfa", gem: "#67e8f9", pebble: "#94a3b8", seed: "#c8902e", wateringcan: "#38bdf8", trowel: "#94a3b8", sprout: "#4ade80", bell: "#facc15" };
 export const colorFor = (name: string) => PROP_COLORS[name] ?? "#3b82f6";

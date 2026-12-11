@@ -10,7 +10,7 @@ export const scripts = () => readJSON(join(ROOT, "src/scripts.json"), {});
 export const slugify = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "") || "untitled";
 
 export function needEpisode(ep) {
-  if (!ep || !/^e\d+$/.test(ep)) { console.error("usage: node scripts/<tool>.mjs eNN"); process.exit(1); }
+  if (!ep || !/^[ex]\d+$/.test(ep)) { console.error("usage: node scripts/<tool>.mjs eNN (Shorts) or xNN (Bobo the Story Explorer, 16:9)"); process.exit(1); }
   const s = scripts()[ep];
   if (!s) { console.error(`${ep} is not in src/scripts.json`); process.exit(1); }
   return s;

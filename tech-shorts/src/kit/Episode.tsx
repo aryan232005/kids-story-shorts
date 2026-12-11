@@ -20,7 +20,10 @@ export type EpisodeDef = {
   chapters?: { from: number; title: string }[]; // line index where each chapter starts (used when flags.chapters)
   musicVolume?: number;                     // default 0.12
   world?: "story" | "box";                  // story = sky + hills default background (kids stories). box = paper grid.
+  wide?: boolean;                           // 16:9 landscape (1920x1080) for long videos (Bobo the Story Explorer). Default = 9:16 Short.
 };
+/** Frame size of an episode: 1080x1920 Short, or 1920x1080 when wide. */
+export const dims = (def: { wide?: boolean }) => (def.wide ? { width: 1920, height: 1080 } : { width: 1080, height: 1920 });
 export const episode = (d: EpisodeDef) => d;
 
 const FPS = 60;
@@ -58,7 +61,7 @@ export const Stage: React.FC = () => {
 };
 
 /** Word-by-word captions in chunks of ~3 words, current word highlighted. Lives at y 1400-1600. */
-const Captions: React.FC<{ t: Timing; accent: string }> = ({ t, accent }) => {
+const Captions: React.FC<{ t: Timing; accent: string; wide?: boolean }> = ({ t, accent, wide }) => {
   const f = useCurrentFrame(); const now = f / FPS; const look = useLook();
   const li = Math.max(0, t.lines.findIndex((l, i) => now < (t.lines[i + 1]?.s ?? Infinity)));
   const line = t.lines[li]; if (!line) return null;
@@ -66,7 +69,7 @@ const Captions: React.FC<{ t: Timing; accent: string }> = ({ t, accent }) => {
   for (const w of line.words) {
     cur.push(w);
     const chars = cur.map((x) => x.shown).join(" ").length;
-    if (cur.length >= 3 || chars > 15 || /[.,!?;:]$/.test(w.shown)) { chunks.push(cur); cur = []; }
+    if (cur.length >= (wide ? 5 : 3) || chars > (wide ? 30 : 15) || /[.,!?;:]$/.test(w.shown)) { chunks.push(cur); cur = []; }
   }
   if (cur.length) chunks.push(cur);
   let ci = chunks.findIndex((c) => now < c[c.length - 1].e + 0.02); if (ci < 0) ci = chunks.length - 1;
@@ -76,12 +79,14 @@ const Captions: React.FC<{ t: Timing; accent: string }> = ({ t, accent }) => {
   const who = line.speaker && line.speaker !== "narrator" ? CAST[line.speaker] : undefined;
   return (
     <>
-    {who && <div style={{ position: "absolute", top: 1372, left: 0, width: 1080, display: "flex", justifyContent: "center" }}>
-      <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 46, color: "white", background: who.color, border: "6px solid #0f172a", borderRadius: 40, padding: "4px 30px",
+    {who && <div style={{ position: "absolute", top: wide ? 846 : 1372, left: 0, width: wide ? 1920 : 1080, display: "flex", justifyContent: "center" }}>
+      <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: wide ? 38 : 46, color: "white", background: who.color, border: "6px solid #0f172a", borderRadius: 40, padding: "4px 30px",
         WebkitTextStroke: "8px #0f172a", paintOrder: "stroke fill" }}>{who.name}</div>
     </div>}
-    <div style={{ position: "absolute", left: 90, width: 860, top: 1420, height: 190, display: "flex", alignItems: "center", justifyContent: "center", transform: `scale(${pop})` }}>
-      <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 88, lineHeight: 1.12, display: "flex", flexWrap: "wrap", justifyContent: "center", columnGap: 34, color: "white", WebkitTextStroke: "14px #0f172a", paintOrder: "stroke fill",
+    <div style={wide
+      ? { position: "absolute", left: 160, width: 1600, top: 896, height: 150, display: "flex", alignItems: "center", justifyContent: "center", transform: `scale(${pop})` }
+      : { position: "absolute", left: 90, width: 860, top: 1420, height: 190, display: "flex", alignItems: "center", justifyContent: "center", transform: `scale(${pop})` }}>
+      <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: wide ? 66 : 88, lineHeight: 1.12, display: "flex", flexWrap: "wrap", justifyContent: "center", columnGap: wide ? 26 : 34, color: "white", WebkitTextStroke: wide ? "11px #0f172a" : "14px #0f172a", paintOrder: "stroke fill",
         filter: look.neon ? "drop-shadow(0 0 12px rgba(0,0,0,0.9))" : "drop-shadow(0 8px 0 rgba(15,23,42,0.35))" }}>
         {chunk.map((w, i) => {
           const active = now >= w.s && now < w.e + 0.05;
@@ -129,30 +134,30 @@ export const EpisodeBody: React.FC<{ def: EpisodeDef; captions?: boolean }> = ({
   return (
     <LookContext.Provider value={look}>
       <AbsoluteFill style={{ overflow: "hidden" }}>
-        {def.world === "story" ? <><Sky /><Hills /></> : <Stage />}
+        {def.world === "story" ? (def.wide ? <Sky /> : <><Sky /><Hills /></>) : <Stage />}
         {t.lines.map((line, i) => {
           const Scene = def.scenes[i]; const { from, dur } = frames[i];
           return (
             <Sequence key={i} from={from} durationInFrames={dur} name={`L${i}: ${line.shown.slice(0, 40)}`}>
               <LineContext.Provider value={{ line, from, dur }}>
-                <SceneCamera dur={dur} pastel={flags.pastel}>{Scene ? <Scene /> : <MissingScene i={i} />}</SceneCamera>
+                <SceneCamera dur={dur} pastel={flags.pastel} wide={def.wide}>{Scene ? <Scene /> : <MissingScene i={i} />}</SceneCamera>
               </LineContext.Provider>
             </Sequence>
           );
         })}
         {flags.chapters && <Chapters def={def} frames={frames} />}
         {flags.progress && <Progress total={durationOf(t)} accent={accent} />}
-        {captions && <Captions t={t} accent={accent} />}
+        {captions && <Captions t={t} accent={accent} wide={def.wide} />}
       </AbsoluteFill>
     </LookContext.Provider>
   );
 };
 
 /** Slow push-in on every scene so the frame is never static. */
-const SceneCamera: React.FC<{ dur: number; pastel?: boolean; children: React.ReactNode }> = ({ dur, pastel, children }) => {
+const SceneCamera: React.FC<{ dur: number; pastel?: boolean; wide?: boolean; children: React.ReactNode }> = ({ dur, pastel, wide, children }) => {
   const f = useCurrentFrame();
   const s = interpolate(f, [0, dur], [1, 1.035], { extrapolateRight: "clamp" });
-  return <AbsoluteFill style={{ transform: `scale(${s})`, transformOrigin: "540px 760px", filter: pastel ? "saturate(0.72) brightness(1.06) contrast(0.94)" : undefined }}>{children}</AbsoluteFill>;
+  return <AbsoluteFill style={{ transform: `scale(${s})`, transformOrigin: wide ? "960px 470px" : "540px 760px", filter: pastel ? "saturate(0.72) brightness(1.06) contrast(0.94)" : undefined }}>{children}</AbsoluteFill>;
 };
 
 const hasFile = (p: string) => { try { return getStaticFiles().some((f) => f.name === p); } catch { return true; } };
@@ -171,7 +176,8 @@ export const EpisodeVideo: React.FC<{ def: EpisodeDef }> = ({ def }) => {
 
 /** Contact sheet: `count` frames of the episode in a grid, labelled with line number and time. */
 export const SHEET = { cols: 6, cellW: 300, cellH: 533, label: 44 };
-export const sheetSize = (count: number) => ({ width: SHEET.cols * SHEET.cellW, height: Math.ceil(count / SHEET.cols) * (SHEET.cellH + SHEET.label) });
+const cellOf = (wide?: boolean) => (wide ? { cols: 6, cellW: 400, cellH: 225 } : SHEET);
+export const sheetSize = (count: number, wide?: boolean) => { const c = cellOf(wide); return { width: c.cols * c.cellW, height: Math.ceil(count / c.cols) * (c.cellH + SHEET.label) }; };
 export function sheetFrames(def: EpisodeDef, count: number) {
   const fr = lineFrames(def.timing); const out: number[] = [];
   const per = Math.max(1, Math.floor(count / fr.length));
@@ -183,16 +189,17 @@ export function sheetFrames(def: EpisodeDef, count: number) {
 export const Sheet: React.FC<{ def: EpisodeDef; count: number }> = ({ def, count }) => {
   const frames = sheetFrames(def, count); const fr = lineFrames(def.timing);
   const { width, height } = useVideoConfig();
+  const cell = { ...SHEET, ...cellOf(def.wide) }; const d = dims(def);
   return (
     <AbsoluteFill style={{ background: "#111", width, height }}>
       {frames.map((f, k) => {
         const li = fr.findIndex((x) => f >= x.from && f < x.from + x.dur);
         return (
-          <div key={k} style={{ position: "absolute", left: (k % SHEET.cols) * SHEET.cellW, top: Math.floor(k / SHEET.cols) * (SHEET.cellH + SHEET.label), width: SHEET.cellW, height: SHEET.cellH + SHEET.label }}>
+          <div key={k} style={{ position: "absolute", left: (k % cell.cols) * cell.cellW, top: Math.floor(k / cell.cols) * (cell.cellH + SHEET.label), width: cell.cellW, height: cell.cellH + SHEET.label }}>
             <div style={{ height: SHEET.label, color: "white", fontFamily: "monospace", fontSize: 24, padding: "8px 10px", boxSizing: "border-box", background: li % 2 ? "#222" : "#333" }}>
               L{li} · {(f / FPS).toFixed(1)}s
             </div>
-            <div style={{ width: 1080, height: 1920, transform: `scale(${SHEET.cellW / 1080})`, transformOrigin: "0 0", position: "relative", overflow: "hidden" }}>
+            <div style={{ width: d.width, height: d.height, transform: `scale(${cell.cellW / d.width})`, transformOrigin: "0 0", position: "relative", overflow: "hidden" }}>
               <Freeze frame={f}><EpisodeBody def={def} /></Freeze>
             </div>
           </div>

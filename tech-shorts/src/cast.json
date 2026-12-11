@@ -1,9 +1,76 @@
 {
  "_note": "The recurring cast. Scripts use 'Name: words' for a character's line; lines without a name are the narrator. voice = Kokoro voice, pitch > 1 = higher/younger (also used for speed), speed = speaking speed.",
- "narrator": { "name": "Narrator", "voice": "af_heart", "pitch": 1.0, "speed": 0.98, "color": "#334155", "personality": "warm, gentle storyteller" },
- "pip":  { "name": "Pip",  "species": "bunny",  "color": "#f9a8d4", "voice": "af_sky",     "pitch": 1.16, "speed": 1.0,  "personality": "small, curious, excitable bunny; learns the lesson most often" },
- "bobo": { "name": "Bobo", "species": "bear",   "color": "#c08457", "voice": "am_michael", "pitch": 0.94, "speed": 0.95, "personality": "big, gentle, kind bear who loves honey and naps" },
- "fizz": { "name": "Fizz", "species": "fox",    "color": "#fb923c", "voice": "am_puck",    "pitch": 1.08, "speed": 1.04, "personality": "clever, quick fox; sometimes shows off or takes shortcuts" },
- "mimi": { "name": "Mimi", "species": "cat",    "color": "#fcd34d", "voice": "af_nova",    "pitch": 1.18, "speed": 1.0,  "personality": "shy little kitten who is braver than she thinks" },
- "tula": { "name": "Tula", "species": "turtle", "color": "#4ade80", "voice": "bf_lily",    "pitch": 0.97, "speed": 0.9,  "personality": "slow, wise old turtle who gives good advice" }
+ "narrator": {
+  "name": "Narrator",
+  "voice": "af_heart",
+  "pitch": 1.0,
+  "speed": 0.98,
+  "color": "#334155",
+  "personality": "warm, gentle storyteller"
+ },
+ "pip": {
+  "name": "Pip",
+  "species": "bunny",
+  "color": "#f9a8d4",
+  "voice": "af_sky",
+  "pitch": 1.16,
+  "speed": 1.0,
+  "personality": "small, curious, excitable bunny; learns the lesson most often"
+ },
+ "bobo": {
+  "name": "Bobo",
+  "species": "bear",
+  "color": "#c08457",
+  "voice": "am_michael",
+  "pitch": 1.1,
+  "speed": 0.97,
+  "personality": "Bobo the Story Explorer: cute brown baby bear in a blue hoodie and yellow backpack (paw badge on the chest); curious, funny, kind and adventurous; calls the viewers 'little explorers' (signature greeting: 'Hello, my little explorers! Bobo is back with another magical story. Are you ready? Let's begin!')",
+  "outfit": "explorer"
+ },
+ "fizz": {
+  "name": "Fizz",
+  "species": "fox",
+  "color": "#fb923c",
+  "voice": "am_puck",
+  "pitch": 1.08,
+  "speed": 1.04,
+  "personality": "clever, quick fox; sometimes shows off or takes shortcuts"
+ },
+ "mimi": {
+  "name": "Mimi",
+  "species": "cat",
+  "color": "#fcd34d",
+  "voice": "af_nova",
+  "pitch": 1.18,
+  "speed": 1.0,
+  "personality": "shy little kitten who is braver than she thinks"
+ },
+ "tula": {
+  "name": "Tula",
+  "species": "turtle",
+  "color": "#4ade80",
+  "voice": "bf_lily",
+  "pitch": 0.97,
+  "speed": 0.9,
+  "personality": "slow, wise old turtle who gives good advice"
+ },
+ "rocky": {
+  "name": "Rocky",
+  "species": "bunny",
+  "color": "#d4d4d8",
+  "voice": "am_echo",
+  "pitch": 1.18,
+  "speed": 1.02,
+  "personality": "grey rabbit, Bobo's bouncy friend; a little doubtful at first, cheers loudest in the end"
+ },
+ "granny": {
+  "name": "Granny",
+  "species": "bear",
+  "color": "#b08968",
+  "voice": "bf_emma",
+  "pitch": 0.95,
+  "speed": 0.88,
+  "outfit": "shawl",
+  "personality": "Bobo's wise, gentle grandmother bear (round glasses, pink shawl); appears in memories"
+ }
 }

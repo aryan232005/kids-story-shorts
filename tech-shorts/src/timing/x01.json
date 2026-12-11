@@ -1,0 +1,4680 @@
+{
+ "episode": "x01",
+ "fps": 60,
+ "total": 297.826,
+ "voice": "voice/x01.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "bobo",
+   "s": 0,
+   "e": 8.43,
+   "shown": "Hello, my little explorers! Bobo is back with another magical story. Are you ready? Let's begin!",
+   "spoken": "Hello, my little explorers! Bobo is back with another magical story. Are you ready? Let's begin!",
+   "words": [
+    {
+     "shown": "Hello,",
+     "spoken": "Hello,",
+     "s": 0.03,
+     "e": 0.633
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 0.633,
+     "e": 0.98
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 0.98,
+     "e": 1.327
+    },
+    {
+     "shown": "explorers!",
+     "spoken": "explorers!",
+     "s": 1.327,
+     "e": 2.187
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 2.187,
+     "e": 2.79
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 2.79,
+     "e": 3.137
+    },
+    {
+     "shown": "back",
+     "spoken": "back",
+     "s": 3.137,
+     "e": 3.483
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 3.483,
+     "e": 3.83
+    },
+    {
+     "shown": "another",
+     "spoken": "another",
+     "s": 3.83,
+     "e": 4.69
+    },
+    {
+     "shown": "magical",
+     "spoken": "magical",
+     "s": 4.69,
+     "e": 5.55
+    },
+    {
+     "shown": "story.",
+     "spoken": "story.",
+     "s": 5.55,
+     "e": 6.153
+    },
+    {
+     "shown": "Are",
+     "spoken": "Are",
+     "s": 6.153,
+     "e": 6.5
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 6.5,
+     "e": 6.847
+    },
+    {
+     "shown": "ready?",
+     "spoken": "ready?",
+     "s": 6.847,
+     "e": 7.45
+    },
+    {
+     "shown": "Let's",
+     "spoken": "Let's",
+     "s": 7.45,
+     "e": 7.797
+    },
+    {
+     "shown": "begin!",
+     "spoken": "begin!",
+     "s": 7.797,
+     "e": 8.4
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "narrator",
+   "s": 9.03,
+   "e": 14.32,
+   "shown": "Have you ever seen something so tiny that nobody believed it could become something BIG?",
+   "spoken": "Have you ever seen something so tiny that nobody believed it could become something big?",
+   "words": [
+    {
+     "shown": "Have",
+     "spoken": "Have",
+     "s": 9.06,
+     "e": 9.286
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 9.286,
+     "e": 9.512
+    },
+    {
+     "shown": "ever",
+     "spoken": "ever",
+     "s": 9.512,
+     "e": 9.905
+    },
+    {
+     "shown": "seen",
+     "spoken": "seen",
+     "s": 9.905,
+     "e": 10.131
+    },
+    {
+     "shown": "something",
+     "spoken": "something",
+     "s": 10.131,
+     "e": 10.692
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 10.692,
+     "e": 10.918
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 10.918,
+     "e": 11.311
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 11.311,
+     "e": 11.537
+    },
+    {
+     "shown": "nobody",
+     "spoken": "nobody",
+     "s": 11.537,
+     "e": 12.098
+    },
+    {
+     "shown": "believed",
+     "spoken": "believed",
+     "s": 12.098,
+     "e": 12.658
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 12.658,
+     "e": 12.884
+    },
+    {
+     "shown": "could",
+     "spoken": "could",
+     "s": 12.884,
+     "e": 13.11
+    },
+    {
+     "shown": "become",
+     "spoken": "become",
+     "s": 13.11,
+     "e": 13.503
+    },
+    {
+     "shown": "something",
+     "spoken": "something",
+     "s": 13.503,
+     "e": 14.064
+    },
+    {
+     "shown": "BIG?",
+     "spoken": "big?",
+     "s": 14.064,
+     "e": 14.29
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 14.92,
+   "e": 23.83,
+   "shown": "Well, today, I am going to tell you a magical story about a tiny little seed, a big dream, and a very special bear named BOBO!",
+   "spoken": "Well, today, I am going to tell you a magical story about a tiny little seed, a big dream, and a very special bear named Bobo!",
+   "words": [
+    {
+     "shown": "Well,",
+     "spoken": "Well,",
+     "s": 14.95,
+     "e": 15.215
+    },
+    {
+     "shown": "today,",
+     "spoken": "today,",
+     "s": 15.215,
+     "e": 15.676
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 15.676,
+     "e": 15.941
+    },
+    {
+     "shown": "am",
+     "spoken": "am",
+     "s": 15.941,
+     "e": 16.206
+    },
+    {
+     "shown": "going",
+     "spoken": "going",
+     "s": 16.206,
+     "e": 16.471
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 16.471,
+     "e": 16.736
+    },
+    {
+     "shown": "tell",
+     "spoken": "tell",
+     "s": 16.736,
+     "e": 17.001
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 17.001,
+     "e": 17.266
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 17.266,
+     "e": 17.53
+    },
+    {
+     "shown": "magical",
+     "spoken": "magical",
+     "s": 17.53,
+     "e": 18.188
+    },
+    {
+     "shown": "story",
+     "spoken": "story",
+     "s": 18.188,
+     "e": 18.649
+    },
+    {
+     "shown": "about",
+     "spoken": "about",
+     "s": 18.649,
+     "e": 19.11
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 19.11,
+     "e": 19.375
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 19.375,
+     "e": 19.836
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 19.836,
+     "e": 20.101
+    },
+    {
+     "shown": "seed,",
+     "spoken": "seed,",
+     "s": 20.101,
+     "e": 20.366
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 20.366,
+     "e": 20.631
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 20.631,
+     "e": 20.896
+    },
+    {
+     "shown": "dream,",
+     "spoken": "dream,",
+     "s": 20.896,
+     "e": 21.161
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 21.161,
+     "e": 21.426
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 21.426,
+     "e": 21.691
+    },
+    {
+     "shown": "very",
+     "spoken": "very",
+     "s": 21.691,
+     "e": 22.152
+    },
+    {
+     "shown": "special",
+     "spoken": "special",
+     "s": 22.152,
+     "e": 22.613
+    },
+    {
+     "shown": "bear",
+     "spoken": "bear",
+     "s": 22.613,
+     "e": 22.878
+    },
+    {
+     "shown": "named",
+     "spoken": "named",
+     "s": 22.878,
+     "e": 23.339
+    },
+    {
+     "shown": "BOBO!",
+     "spoken": "Bobo!",
+     "s": 23.339,
+     "e": 23.8
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 24.43,
+   "e": 29.3,
+   "shown": "One beautiful morning, Bobo was walking through the forest, singing happily.",
+   "spoken": "One beautiful morning, Bobo was walking through the forest, singing happily.",
+   "words": [
+    {
+     "shown": "One",
+     "spoken": "One",
+     "s": 24.46,
+     "e": 24.703
+    },
+    {
+     "shown": "beautiful",
+     "spoken": "beautiful",
+     "s": 24.703,
+     "e": 25.307
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 25.307,
+     "e": 25.73
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 26.05,
+     "e": 26.459
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 26.459,
+     "e": 26.693
+    },
+    {
+     "shown": "walking",
+     "spoken": "walking",
+     "s": 26.693,
+     "e": 27.102
+    },
+    {
+     "shown": "through",
+     "spoken": "through",
+     "s": 27.102,
+     "e": 27.337
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 27.337,
+     "e": 27.571
+    },
+    {
+     "shown": "forest,",
+     "spoken": "forest,",
+     "s": 27.571,
+     "e": 27.98
+    },
+    {
+     "shown": "singing",
+     "spoken": "singing",
+     "s": 28.26,
+     "e": 28.676
+    },
+    {
+     "shown": "happily.",
+     "spoken": "happily.",
+     "s": 28.676,
+     "e": 29.27
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "bobo",
+   "s": 29.9,
+   "e": 32.46,
+   "shown": "La la la! What a beautiful day!",
+   "spoken": "La la la! What a beautiful day!",
+   "words": [
+    {
+     "shown": "La",
+     "spoken": "La",
+     "s": 29.93,
+     "e": 30.233
+    },
+    {
+     "shown": "la",
+     "spoken": "la",
+     "s": 30.233,
+     "e": 30.537
+    },
+    {
+     "shown": "la!",
+     "spoken": "la!",
+     "s": 30.537,
+     "e": 30.84
+    },
+    {
+     "shown": "What",
+     "spoken": "What",
+     "s": 31.1,
+     "e": 31.343
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 31.343,
+     "e": 31.585
+    },
+    {
+     "shown": "beautiful",
+     "spoken": "beautiful",
+     "s": 31.585,
+     "e": 32.187
+    },
+    {
+     "shown": "day!",
+     "spoken": "day!",
+     "s": 32.187,
+     "e": 32.43
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "bobo",
+   "s": 33.06,
+   "e": 37.34,
+   "shown": "I wonder what exciting adventure is waiting for me today!",
+   "spoken": "I wonder what exciting adventure is waiting for me today!",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 33.09,
+     "e": 33.368
+    },
+    {
+     "shown": "wonder",
+     "spoken": "wonder",
+     "s": 33.368,
+     "e": 33.852
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 33.852,
+     "e": 34.13
+    },
+    {
+     "shown": "exciting",
+     "spoken": "exciting",
+     "s": 34.13,
+     "e": 34.819
+    },
+    {
+     "shown": "adventure",
+     "spoken": "adventure",
+     "s": 34.819,
+     "e": 35.509
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 35.509,
+     "e": 35.787
+    },
+    {
+     "shown": "waiting",
+     "spoken": "waiting",
+     "s": 35.787,
+     "e": 36.27
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 36.27,
+     "e": 36.548
+    },
+    {
+     "shown": "me",
+     "spoken": "me",
+     "s": 36.548,
+     "e": 36.826
+    },
+    {
+     "shown": "today!",
+     "spoken": "today!",
+     "s": 36.826,
+     "e": 37.31
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 37.94,
+   "e": 41.76,
+   "shown": "Suddenly, something shiny caught his attention near an old tree.",
+   "spoken": "Suddenly, something shiny caught his attention near an old tree.",
+   "words": [
+    {
+     "shown": "Suddenly,",
+     "spoken": "Suddenly,",
+     "s": 37.97,
+     "e": 38.52
+    },
+    {
+     "shown": "something",
+     "spoken": "something",
+     "s": 38.79,
+     "e": 39.364
+    },
+    {
+     "shown": "shiny",
+     "spoken": "shiny",
+     "s": 39.364,
+     "e": 39.767
+    },
+    {
+     "shown": "caught",
+     "spoken": "caught",
+     "s": 39.767,
+     "e": 39.999
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 39.999,
+     "e": 40.23
+    },
+    {
+     "shown": "attention",
+     "spoken": "attention",
+     "s": 40.23,
+     "e": 40.804
+    },
+    {
+     "shown": "near",
+     "spoken": "near",
+     "s": 40.804,
+     "e": 41.036
+    },
+    {
+     "shown": "an",
+     "spoken": "an",
+     "s": 41.036,
+     "e": 41.267
+    },
+    {
+     "shown": "old",
+     "spoken": "old",
+     "s": 41.267,
+     "e": 41.499
+    },
+    {
+     "shown": "tree.",
+     "spoken": "tree.",
+     "s": 41.499,
+     "e": 41.73
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "bobo",
+   "s": 42.36,
+   "e": 43.58,
+   "shown": "Oh! What's that?",
+   "spoken": "Oh! What's that?",
+   "words": [
+    {
+     "shown": "Oh!",
+     "spoken": "Oh!",
+     "s": 42.39,
+     "e": 42.777
+    },
+    {
+     "shown": "What's",
+     "spoken": "What's",
+     "s": 42.777,
+     "e": 43.163
+    },
+    {
+     "shown": "that?",
+     "spoken": "that?",
+     "s": 43.163,
+     "e": 43.55
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 44.18,
+   "e": 46.43,
+   "shown": "It was a tiny little golden-brown seed!",
+   "spoken": "It was a tiny little golden-brown seed!",
+   "words": [
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 44.21,
+     "e": 44.447
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 44.447,
+     "e": 44.685
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 44.685,
+     "e": 44.922
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 44.922,
+     "e": 45.336
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 45.336,
+     "e": 45.573
+    },
+    {
+     "shown": "golden-brown",
+     "spoken": "golden-brown",
+     "s": 45.573,
+     "e": 46.163
+    },
+    {
+     "shown": "seed!",
+     "spoken": "seed!",
+     "s": 46.163,
+     "e": 46.4
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 47.03,
+   "e": 50.41,
+   "shown": "Bobo picked up the little seed and looked at it carefully.",
+   "spoken": "Bobo picked up the little seed and looked at it carefully.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 47.06,
+     "e": 47.434
+    },
+    {
+     "shown": "picked",
+     "spoken": "picked",
+     "s": 47.434,
+     "e": 47.808
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 47.808,
+     "e": 48.023
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 48.023,
+     "e": 48.238
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 48.238,
+     "e": 48.453
+    },
+    {
+     "shown": "seed",
+     "spoken": "seed",
+     "s": 48.453,
+     "e": 48.668
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 48.668,
+     "e": 48.883
+    },
+    {
+     "shown": "looked",
+     "spoken": "looked",
+     "s": 48.883,
+     "e": 49.257
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 49.257,
+     "e": 49.472
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 49.472,
+     "e": 49.687
+    },
+    {
+     "shown": "carefully.",
+     "spoken": "carefully.",
+     "s": 49.687,
+     "e": 50.38
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "bobo",
+   "s": 51.01,
+   "e": 54.87,
+   "shown": "Hmm! You are so tiny! I wonder what you could become?",
+   "spoken": "Hmm! You are so tiny! I wonder what you could become?",
+   "words": [
+    {
+     "shown": "Hmm!",
+     "spoken": "Hmm!",
+     "s": 51.04,
+     "e": 51.327
+    },
+    {
+     "shown": "You",
+     "spoken": "You",
+     "s": 51.327,
+     "e": 51.615
+    },
+    {
+     "shown": "are",
+     "spoken": "are",
+     "s": 51.615,
+     "e": 51.902
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 51.902,
+     "e": 52.19
+    },
+    {
+     "shown": "tiny!",
+     "spoken": "tiny!",
+     "s": 52.19,
+     "e": 52.69
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 52.69,
+     "e": 52.977
+    },
+    {
+     "shown": "wonder",
+     "spoken": "wonder",
+     "s": 52.977,
+     "e": 53.478
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 53.478,
+     "e": 53.765
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 53.765,
+     "e": 54.052
+    },
+    {
+     "shown": "could",
+     "spoken": "could",
+     "s": 54.052,
+     "e": 54.34
+    },
+    {
+     "shown": "become?",
+     "spoken": "become?",
+     "s": 54.34,
+     "e": 54.84
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "narrator",
+   "s": 55.47,
+   "e": 58.85,
+   "shown": "Just then, his friend Rocky the rabbit came hopping along.",
+   "spoken": "Just then, his friend Rocky the rabbit came hopping along.",
+   "words": [
+    {
+     "shown": "Just",
+     "spoken": "Just",
+     "s": 55.5,
+     "e": 55.82
+    },
+    {
+     "shown": "then,",
+     "spoken": "then,",
+     "s": 55.82,
+     "e": 56.14
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 56.39,
+     "e": 56.612
+    },
+    {
+     "shown": "friend",
+     "spoken": "friend",
+     "s": 56.612,
+     "e": 56.833
+    },
+    {
+     "shown": "Rocky",
+     "spoken": "Rocky",
+     "s": 56.833,
+     "e": 57.219
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 57.219,
+     "e": 57.441
+    },
+    {
+     "shown": "rabbit",
+     "spoken": "rabbit",
+     "s": 57.441,
+     "e": 57.827
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 57.827,
+     "e": 58.048
+    },
+    {
+     "shown": "hopping",
+     "spoken": "hopping",
+     "s": 58.048,
+     "e": 58.434
+    },
+    {
+     "shown": "along.",
+     "spoken": "along.",
+     "s": 58.434,
+     "e": 58.82
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "rocky",
+   "s": 59.45,
+   "e": 61.84,
+   "shown": "Hey, Bobo! What are you looking at?",
+   "spoken": "Hey, Bobo! What are you looking at?",
+   "words": [
+    {
+     "shown": "Hey,",
+     "spoken": "Hey,",
+     "s": 59.48,
+     "e": 59.755
+    },
+    {
+     "shown": "Bobo!",
+     "spoken": "Bobo!",
+     "s": 59.755,
+     "e": 60.233
+    },
+    {
+     "shown": "What",
+     "spoken": "What",
+     "s": 60.233,
+     "e": 60.508
+    },
+    {
+     "shown": "are",
+     "spoken": "are",
+     "s": 60.508,
+     "e": 60.782
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 60.782,
+     "e": 61.057
+    },
+    {
+     "shown": "looking",
+     "spoken": "looking",
+     "s": 61.057,
+     "e": 61.535
+    },
+    {
+     "shown": "at?",
+     "spoken": "at?",
+     "s": 61.535,
+     "e": 61.81
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "bobo",
+   "s": 62.44,
+   "e": 64.52,
+   "shown": "Look, Rocky! I found a seed.",
+   "spoken": "Look, Rocky! I found a seed.",
+   "words": [
+    {
+     "shown": "Look,",
+     "spoken": "Look,",
+     "s": 62.47,
+     "e": 62.77
+    },
+    {
+     "shown": "Rocky!",
+     "spoken": "Rocky!",
+     "s": 62.77,
+     "e": 63.291
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 63.291,
+     "e": 63.591
+    },
+    {
+     "shown": "found",
+     "spoken": "found",
+     "s": 63.591,
+     "e": 63.891
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 63.891,
+     "e": 64.19
+    },
+    {
+     "shown": "seed.",
+     "spoken": "seed.",
+     "s": 64.19,
+     "e": 64.49
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "bobo",
+   "s": 65.12,
+   "e": 70.778,
+   "shown": "I'm going to plant it and grow the biggest, most beautiful tree in the forest!",
+   "spoken": "I'm going to plant it and grow the biggest, most beautiful tree in the forest!",
+   "words": [
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 65.15,
+     "e": 65.415
+    },
+    {
+     "shown": "going",
+     "spoken": "going",
+     "s": 65.415,
+     "e": 65.68
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 65.68,
+     "e": 65.945
+    },
+    {
+     "shown": "plant",
+     "spoken": "plant",
+     "s": 65.945,
+     "e": 66.209
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 66.209,
+     "e": 66.474
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 66.474,
+     "e": 66.739
+    },
+    {
+     "shown": "grow",
+     "spoken": "grow",
+     "s": 66.739,
+     "e": 67.004
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 67.004,
+     "e": 67.269
+    },
+    {
+     "shown": "biggest,",
+     "spoken": "biggest,",
+     "s": 67.269,
+     "e": 67.73
+    },
+    {
+     "shown": "most",
+     "spoken": "most",
+     "s": 68.19,
+     "e": 68.505
+    },
+    {
+     "shown": "beautiful",
+     "spoken": "beautiful",
+     "s": 68.505,
+     "e": 69.286
+    },
+    {
+     "shown": "tree",
+     "spoken": "tree",
+     "s": 69.286,
+     "e": 69.601
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 69.601,
+     "e": 69.915
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 69.915,
+     "e": 70.23
+    },
+    {
+     "shown": "forest!",
+     "spoken": "forest!",
+     "s": 70.23,
+     "e": 70.778
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "narrator",
+   "s": 71.378,
+   "e": 72.908,
+   "shown": "Rocky started laughing.",
+   "spoken": "Rocky started laughing.",
+   "words": [
+    {
+     "shown": "Rocky",
+     "spoken": "Rocky",
+     "s": 71.408,
+     "e": 71.898
+    },
+    {
+     "shown": "started",
+     "spoken": "started",
+     "s": 71.898,
+     "e": 72.388
+    },
+    {
+     "shown": "laughing.",
+     "spoken": "laughing.",
+     "s": 72.388,
+     "e": 72.878
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "speaker": "rocky",
+   "s": 73.508,
+   "e": 77.728,
+   "shown": "A tree? From that tiny seed? Oh, Bobo! That's impossible!",
+   "spoken": "A tree? From that tiny seed? Oh, Bobo! That's impossible!",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 73.538,
+     "e": 73.859
+    },
+    {
+     "shown": "tree?",
+     "spoken": "tree?",
+     "s": 73.859,
+     "e": 74.18
+    },
+    {
+     "shown": "From",
+     "spoken": "From",
+     "s": 74.18,
+     "e": 74.501
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 74.501,
+     "e": 74.822
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 74.822,
+     "e": 75.38
+    },
+    {
+     "shown": "seed?",
+     "spoken": "seed?",
+     "s": 75.38,
+     "e": 75.701
+    },
+    {
+     "shown": "Oh,",
+     "spoken": "Oh,",
+     "s": 75.701,
+     "e": 76.022
+    },
+    {
+     "shown": "Bobo!",
+     "spoken": "Bobo!",
+     "s": 76.022,
+     "e": 76.581
+    },
+    {
+     "shown": "That's",
+     "spoken": "That's",
+     "s": 76.581,
+     "e": 76.902
+    },
+    {
+     "shown": "impossible!",
+     "spoken": "impossible!",
+     "s": 76.902,
+     "e": 77.698
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "speaker": "narrator",
+   "s": 78.328,
+   "e": 80.658,
+   "shown": "Bobo looked at the seed and smiled.",
+   "spoken": "Bobo looked at the seed and smiled.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 78.358,
+     "e": 78.787
+    },
+    {
+     "shown": "looked",
+     "spoken": "looked",
+     "s": 78.787,
+     "e": 79.215
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 79.215,
+     "e": 79.461
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 79.461,
+     "e": 79.707
+    },
+    {
+     "shown": "seed",
+     "spoken": "seed",
+     "s": 79.707,
+     "e": 79.954
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 79.954,
+     "e": 80.2
+    },
+    {
+     "shown": "smiled.",
+     "spoken": "smiled.",
+     "s": 80.2,
+     "e": 80.628
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "speaker": "bobo",
+   "s": 81.258,
+   "e": 86.148,
+   "shown": "Maybe it's tiny today, but who knows what it can become tomorrow?",
+   "spoken": "Maybe it's tiny today, but who knows what it can become tomorrow?",
+   "words": [
+    {
+     "shown": "Maybe",
+     "spoken": "Maybe",
+     "s": 81.288,
+     "e": 81.602
+    },
+    {
+     "shown": "it's",
+     "spoken": "it's",
+     "s": 81.602,
+     "e": 81.916
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 81.916,
+     "e": 82.462
+    },
+    {
+     "shown": "today,",
+     "spoken": "today,",
+     "s": 82.462,
+     "e": 83.008
+    },
+    {
+     "shown": "but",
+     "spoken": "but",
+     "s": 83.548,
+     "e": 83.8
+    },
+    {
+     "shown": "who",
+     "spoken": "who",
+     "s": 83.8,
+     "e": 84.051
+    },
+    {
+     "shown": "knows",
+     "spoken": "knows",
+     "s": 84.051,
+     "e": 84.302
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 84.302,
+     "e": 84.554
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 84.554,
+     "e": 84.805
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 84.805,
+     "e": 85.057
+    },
+    {
+     "shown": "become",
+     "spoken": "become",
+     "s": 85.057,
+     "e": 85.494
+    },
+    {
+     "shown": "tomorrow?",
+     "spoken": "tomorrow?",
+     "s": 85.494,
+     "e": 86.118
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "speaker": "narrator",
+   "s": 86.748,
+   "e": 92.478,
+   "shown": "Bobo found a nice sunny spot, dug a little hole, and gently placed the seed inside.",
+   "spoken": "Bobo found a nice sunny spot, dug a little hole, and gently placed the seed inside.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 86.778,
+     "e": 87.276
+    },
+    {
+     "shown": "found",
+     "spoken": "found",
+     "s": 87.276,
+     "e": 87.562
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 87.562,
+     "e": 87.848
+    },
+    {
+     "shown": "nice",
+     "spoken": "nice",
+     "s": 87.848,
+     "e": 88.134
+    },
+    {
+     "shown": "sunny",
+     "spoken": "sunny",
+     "s": 88.134,
+     "e": 88.632
+    },
+    {
+     "shown": "spot,",
+     "spoken": "spot,",
+     "s": 88.632,
+     "e": 88.918
+    },
+    {
+     "shown": "dug",
+     "spoken": "dug",
+     "s": 89.298,
+     "e": 89.523
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 89.523,
+     "e": 89.748
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 89.748,
+     "e": 89.973
+    },
+    {
+     "shown": "hole,",
+     "spoken": "hole,",
+     "s": 89.973,
+     "e": 90.198
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 90.558,
+     "e": 90.788
+    },
+    {
+     "shown": "gently",
+     "spoken": "gently",
+     "s": 90.788,
+     "e": 91.188
+    },
+    {
+     "shown": "placed",
+     "spoken": "placed",
+     "s": 91.188,
+     "e": 91.588
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 91.588,
+     "e": 91.818
+    },
+    {
+     "shown": "seed",
+     "spoken": "seed",
+     "s": 91.818,
+     "e": 92.048
+    },
+    {
+     "shown": "inside.",
+     "spoken": "inside.",
+     "s": 92.048,
+     "e": 92.448
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "speaker": "narrator",
+   "s": 93.078,
+   "e": 96.198,
+   "shown": "He covered it with soft soil and poured a little water.",
+   "spoken": "He covered it with soft soil and poured a little water.",
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 93.108,
+     "e": 93.327
+    },
+    {
+     "shown": "covered",
+     "spoken": "covered",
+     "s": 93.327,
+     "e": 93.871
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 93.871,
+     "e": 94.09
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 94.09,
+     "e": 94.309
+    },
+    {
+     "shown": "soft",
+     "spoken": "soft",
+     "s": 94.309,
+     "e": 94.529
+    },
+    {
+     "shown": "soil",
+     "spoken": "soil",
+     "s": 94.529,
+     "e": 94.748
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 94.748,
+     "e": 94.967
+    },
+    {
+     "shown": "poured",
+     "spoken": "poured",
+     "s": 94.967,
+     "e": 95.348
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 95.348,
+     "e": 95.568
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 95.568,
+     "e": 95.787
+    },
+    {
+     "shown": "water.",
+     "spoken": "water.",
+     "s": 95.787,
+     "e": 96.168
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "speaker": "bobo",
+   "s": 96.798,
+   "e": 103.098,
+   "shown": "There you go, little seed! Grow big and strong. I'll take care of you every day!",
+   "spoken": "There you go, little seed! Grow big and strong. I'll take care of you every day!",
+   "words": [
+    {
+     "shown": "There",
+     "spoken": "There",
+     "s": 96.828,
+     "e": 97.395
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 97.395,
+     "e": 97.961
+    },
+    {
+     "shown": "go,",
+     "spoken": "go,",
+     "s": 97.961,
+     "e": 98.528
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 98.968,
+     "e": 99.778
+    },
+    {
+     "shown": "seed!",
+     "spoken": "seed!",
+     "s": 99.778,
+     "e": 100.588
+    },
+    {
+     "shown": "Grow",
+     "spoken": "Grow",
+     "s": 101.028,
+     "e": 101.136
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 101.136,
+     "e": 101.243
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 101.243,
+     "e": 101.351
+    },
+    {
+     "shown": "strong.",
+     "spoken": "strong.",
+     "s": 101.351,
+     "e": 101.458
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 101.568,
+     "e": 101.745
+    },
+    {
+     "shown": "take",
+     "spoken": "take",
+     "s": 101.745,
+     "e": 101.922
+    },
+    {
+     "shown": "care",
+     "spoken": "care",
+     "s": 101.922,
+     "e": 102.099
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 102.099,
+     "e": 102.276
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 102.276,
+     "e": 102.452
+    },
+    {
+     "shown": "every",
+     "spoken": "every",
+     "s": 102.452,
+     "e": 102.891
+    },
+    {
+     "shown": "day!",
+     "spoken": "day!",
+     "s": 102.891,
+     "e": 103.068
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "speaker": "narrator",
+   "s": 103.698,
+   "e": 106.208,
+   "shown": "The next morning, Bobo came running back.",
+   "spoken": "The next morning, Bobo came running back.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 103.728,
+     "e": 103.955
+    },
+    {
+     "shown": "next",
+     "spoken": "next",
+     "s": 103.955,
+     "e": 104.183
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 104.183,
+     "e": 104.578
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 104.818,
+     "e": 105.25
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 105.25,
+     "e": 105.498
+    },
+    {
+     "shown": "running",
+     "spoken": "running",
+     "s": 105.498,
+     "e": 105.93
+    },
+    {
+     "shown": "back.",
+     "spoken": "back.",
+     "s": 105.93,
+     "e": 106.178
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "speaker": "bobo",
+   "s": 106.808,
+   "e": 110.268,
+   "shown": "Good morning, little seed! Are you ready to grow?",
+   "spoken": "Good morning, little seed! Are you ready to grow?",
+   "words": [
+    {
+     "shown": "Good",
+     "spoken": "Good",
+     "s": 106.838,
+     "e": 107.163
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 107.163,
+     "e": 107.727
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 107.727,
+     "e": 108.052
+    },
+    {
+     "shown": "seed!",
+     "spoken": "seed!",
+     "s": 108.052,
+     "e": 108.376
+    },
+    {
+     "shown": "Are",
+     "spoken": "Are",
+     "s": 108.376,
+     "e": 108.7
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 108.7,
+     "e": 109.025
+    },
+    {
+     "shown": "ready",
+     "spoken": "ready",
+     "s": 109.025,
+     "e": 109.589
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 109.589,
+     "e": 109.914
+    },
+    {
+     "shown": "grow?",
+     "spoken": "grow?",
+     "s": 109.914,
+     "e": 110.238
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "speaker": "narrator",
+   "s": 110.868,
+   "e": 112.188,
+   "shown": "But nothing happened.",
+   "spoken": "But nothing happened.",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 110.898,
+     "e": 111.139
+    },
+    {
+     "shown": "nothing",
+     "spoken": "nothing",
+     "s": 111.139,
+     "e": 111.559
+    },
+    {
+     "shown": "happened.",
+     "spoken": "happened.",
+     "s": 111.559,
+     "e": 112.158
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "speaker": "narrator",
+   "s": 112.788,
+   "e": 114.688,
+   "shown": "The second day... nothing.",
+   "spoken": "The second day... nothing.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 112.818,
+     "e": 113.064
+    },
+    {
+     "shown": "second",
+     "spoken": "second",
+     "s": 113.064,
+     "e": 113.492
+    },
+    {
+     "shown": "day...",
+     "spoken": "day...",
+     "s": 113.492,
+     "e": 113.738
+    },
+    {
+     "shown": "nothing.",
+     "spoken": "nothing.",
+     "s": 114.028,
+     "e": 114.658
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "speaker": "narrator",
+   "s": 115.288,
+   "e": 117.218,
+   "shown": "The third day... still nothing!",
+   "spoken": "The third day... still nothing!",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 115.318,
+     "e": 115.605
+    },
+    {
+     "shown": "third",
+     "spoken": "third",
+     "s": 115.605,
+     "e": 115.892
+    },
+    {
+     "shown": "day...",
+     "spoken": "day...",
+     "s": 115.892,
+     "e": 116.178
+    },
+    {
+     "shown": "still",
+     "spoken": "still",
+     "s": 116.398,
+     "e": 116.686
+    },
+    {
+     "shown": "nothing!",
+     "spoken": "nothing!",
+     "s": 116.686,
+     "e": 117.188
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "speaker": "narrator",
+   "s": 117.818,
+   "e": 119.598,
+   "shown": "Bobo started feeling sad.",
+   "spoken": "Bobo started feeling sad.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 117.848,
+     "e": 118.329
+    },
+    {
+     "shown": "started",
+     "spoken": "started",
+     "s": 118.329,
+     "e": 118.811
+    },
+    {
+     "shown": "feeling",
+     "spoken": "feeling",
+     "s": 118.811,
+     "e": 119.292
+    },
+    {
+     "shown": "sad.",
+     "spoken": "sad.",
+     "s": 119.292,
+     "e": 119.568
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "speaker": "bobo",
+   "s": 120.198,
+   "e": 125.088,
+   "shown": "Oh dear! Maybe Rocky was right. Maybe this seed will never grow.",
+   "spoken": "Oh dear! Maybe Rocky was right. Maybe this seed will never grow.",
+   "words": [
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 120.228,
+     "e": 120.568
+    },
+    {
+     "shown": "dear!",
+     "spoken": "dear!",
+     "s": 120.568,
+     "e": 120.908
+    },
+    {
+     "shown": "Maybe",
+     "spoken": "Maybe",
+     "s": 121.068,
+     "e": 121.361
+    },
+    {
+     "shown": "Rocky",
+     "spoken": "Rocky",
+     "s": 121.361,
+     "e": 121.872
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 121.872,
+     "e": 122.165
+    },
+    {
+     "shown": "right.",
+     "spoken": "right.",
+     "s": 122.165,
+     "e": 122.458
+    },
+    {
+     "shown": "Maybe",
+     "spoken": "Maybe",
+     "s": 123.058,
+     "e": 123.355
+    },
+    {
+     "shown": "this",
+     "spoken": "this",
+     "s": 123.355,
+     "e": 123.652
+    },
+    {
+     "shown": "seed",
+     "spoken": "seed",
+     "s": 123.652,
+     "e": 123.948
+    },
+    {
+     "shown": "will",
+     "spoken": "will",
+     "s": 123.948,
+     "e": 124.245
+    },
+    {
+     "shown": "never",
+     "spoken": "never",
+     "s": 124.245,
+     "e": 124.761
+    },
+    {
+     "shown": "grow.",
+     "spoken": "grow.",
+     "s": 124.761,
+     "e": 125.058
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "speaker": "narrator",
+   "s": 125.688,
+   "e": 129.548,
+   "shown": "But then Bobo remembered something his grandmother once told him:",
+   "spoken": "But then Bobo remembered something his grandmother once told him:",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 125.718,
+     "e": 125.957
+    },
+    {
+     "shown": "then",
+     "spoken": "then",
+     "s": 125.957,
+     "e": 126.195
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 126.195,
+     "e": 126.611
+    },
+    {
+     "shown": "remembered",
+     "spoken": "remembered",
+     "s": 126.611,
+     "e": 127.38
+    },
+    {
+     "shown": "something",
+     "spoken": "something",
+     "s": 127.38,
+     "e": 127.972
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 127.972,
+     "e": 128.21
+    },
+    {
+     "shown": "grandmother",
+     "spoken": "grandmother",
+     "s": 128.21,
+     "e": 128.802
+    },
+    {
+     "shown": "once",
+     "spoken": "once",
+     "s": 128.802,
+     "e": 129.041
+    },
+    {
+     "shown": "told",
+     "spoken": "told",
+     "s": 129.041,
+     "e": 129.28
+    },
+    {
+     "shown": "him:",
+     "spoken": "him:",
+     "s": 129.28,
+     "e": 129.518
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "speaker": "granny",
+   "s": 130.148,
+   "e": 137.788,
+   "shown": "Wonderful things take time, little one. Never stop caring just because you cannot see the results.",
+   "spoken": "Wonderful things take time, little one. Never stop caring just because you cannot see the results.",
+   "words": [
+    {
+     "shown": "Wonderful",
+     "spoken": "Wonderful",
+     "s": 130.178,
+     "e": 131.527
+    },
+    {
+     "shown": "things",
+     "spoken": "things",
+     "s": 131.527,
+     "e": 132.071
+    },
+    {
+     "shown": "take",
+     "spoken": "take",
+     "s": 132.071,
+     "e": 132.615
+    },
+    {
+     "shown": "time,",
+     "spoken": "time,",
+     "s": 132.615,
+     "e": 133.158
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 133.818,
+     "e": 135.638
+    },
+    {
+     "shown": "one.",
+     "spoken": "one.",
+     "s": 135.638,
+     "e": 137.458
+    },
+    {
+     "shown": "Never",
+     "spoken": "Never",
+     "s": 137.568,
+     "e": 137.592
+    },
+    {
+     "shown": "stop",
+     "spoken": "stop",
+     "s": 137.592,
+     "e": 137.606
+    },
+    {
+     "shown": "caring",
+     "spoken": "caring",
+     "s": 137.606,
+     "e": 137.63
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 137.63,
+     "e": 137.644
+    },
+    {
+     "shown": "because",
+     "spoken": "because",
+     "s": 137.644,
+     "e": 137.668
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 137.668,
+     "e": 137.682
+    },
+    {
+     "shown": "cannot",
+     "spoken": "cannot",
+     "s": 137.682,
+     "e": 137.706
+    },
+    {
+     "shown": "see",
+     "spoken": "see",
+     "s": 137.706,
+     "e": 137.72
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 137.72,
+     "e": 137.734
+    },
+    {
+     "shown": "results.",
+     "spoken": "results.",
+     "s": 137.734,
+     "e": 137.758
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "speaker": "narrator",
+   "s": 138.388,
+   "e": 141.728,
+   "shown": "Days passed, and Bobo continued watering the soil.",
+   "spoken": "Days passed, and Bobo continued watering the soil.",
+   "words": [
+    {
+     "shown": "Days",
+     "spoken": "Days",
+     "s": 138.418,
+     "e": 138.783
+    },
+    {
+     "shown": "passed,",
+     "spoken": "passed,",
+     "s": 138.783,
+     "e": 139.418
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 139.658,
+     "e": 139.868
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 139.868,
+     "e": 140.234
+    },
+    {
+     "shown": "continued",
+     "spoken": "continued",
+     "s": 140.234,
+     "e": 140.756
+    },
+    {
+     "shown": "watering",
+     "spoken": "watering",
+     "s": 140.756,
+     "e": 141.278
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 141.278,
+     "e": 141.488
+    },
+    {
+     "shown": "soil.",
+     "spoken": "soil.",
+     "s": 141.488,
+     "e": 141.698
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "speaker": "narrator",
+   "s": 142.328,
+   "e": 145.228,
+   "shown": "One afternoon, dark clouds filled the sky.",
+   "spoken": "One afternoon, dark clouds filled the sky.",
+   "words": [
+    {
+     "shown": "One",
+     "spoken": "One",
+     "s": 142.358,
+     "e": 142.666
+    },
+    {
+     "shown": "afternoon,",
+     "spoken": "afternoon,",
+     "s": 142.666,
+     "e": 143.43
+    },
+    {
+     "shown": "dark",
+     "spoken": "dark",
+     "s": 143.43,
+     "e": 143.738
+    },
+    {
+     "shown": "clouds",
+     "spoken": "clouds",
+     "s": 143.738,
+     "e": 144.046
+    },
+    {
+     "shown": "filled",
+     "spoken": "filled",
+     "s": 144.046,
+     "e": 144.582
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 144.582,
+     "e": 144.89
+    },
+    {
+     "shown": "sky.",
+     "spoken": "sky.",
+     "s": 144.89,
+     "e": 145.198
+    }
+   ]
+  },
+  {
+   "i": 33,
+   "speaker": "narrator",
+   "s": 145.828,
+   "e": 147.788,
+   "shown": "WHOOSH! The wind started blowing.",
+   "spoken": "Whoosh! The wind started blowing.",
+   "words": [
+    {
+     "shown": "WHOOSH!",
+     "spoken": "Whoosh!",
+     "s": 145.858,
+     "e": 146.358
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 146.538,
+     "e": 146.761
+    },
+    {
+     "shown": "wind",
+     "spoken": "wind",
+     "s": 146.761,
+     "e": 146.983
+    },
+    {
+     "shown": "started",
+     "spoken": "started",
+     "s": 146.983,
+     "e": 147.371
+    },
+    {
+     "shown": "blowing.",
+     "spoken": "blowing.",
+     "s": 147.371,
+     "e": 147.758
+    }
+   ]
+  },
+  {
+   "i": 34,
+   "speaker": "narrator",
+   "s": 148.388,
+   "e": 149.978,
+   "shown": "Rain poured down heavily!",
+   "spoken": "Rain poured down heavily!",
+   "words": [
+    {
+     "shown": "Rain",
+     "spoken": "Rain",
+     "s": 148.418,
+     "e": 148.664
+    },
+    {
+     "shown": "poured",
+     "spoken": "poured",
+     "s": 148.664,
+     "e": 149.092
+    },
+    {
+     "shown": "down",
+     "spoken": "down",
+     "s": 149.092,
+     "e": 149.338
+    },
+    {
+     "shown": "heavily!",
+     "spoken": "heavily!",
+     "s": 149.338,
+     "e": 149.948
+    }
+   ]
+  },
+  {
+   "i": 35,
+   "speaker": "narrator",
+   "s": 150.578,
+   "e": 155.408,
+   "shown": "Bobo rushed to protect the little patch of soil with a small wooden shelter.",
+   "spoken": "Bobo rushed to protect the little patch of soil with a small wooden shelter.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 150.608,
+     "e": 151.077
+    },
+    {
+     "shown": "rushed",
+     "spoken": "rushed",
+     "s": 151.077,
+     "e": 151.546
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 151.546,
+     "e": 151.816
+    },
+    {
+     "shown": "protect",
+     "spoken": "protect",
+     "s": 151.816,
+     "e": 152.285
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 152.285,
+     "e": 152.554
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 152.554,
+     "e": 152.824
+    },
+    {
+     "shown": "patch",
+     "spoken": "patch",
+     "s": 152.824,
+     "e": 153.093
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 153.093,
+     "e": 153.362
+    },
+    {
+     "shown": "soil",
+     "spoken": "soil",
+     "s": 153.362,
+     "e": 153.632
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 153.632,
+     "e": 153.901
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 153.901,
+     "e": 154.171
+    },
+    {
+     "shown": "small",
+     "spoken": "small",
+     "s": 154.171,
+     "e": 154.44
+    },
+    {
+     "shown": "wooden",
+     "spoken": "wooden",
+     "s": 154.44,
+     "e": 154.909
+    },
+    {
+     "shown": "shelter.",
+     "spoken": "shelter.",
+     "s": 154.909,
+     "e": 155.378
+    }
+   ]
+  },
+  {
+   "i": 36,
+   "speaker": "bobo",
+   "s": 156.008,
+   "e": 159.138,
+   "shown": "Don't worry, little seed! I'm here for you!",
+   "spoken": "Don't worry, little seed! I'm here for you!",
+   "words": [
+    {
+     "shown": "Don't",
+     "spoken": "Don't",
+     "s": 156.038,
+     "e": 156.389
+    },
+    {
+     "shown": "worry,",
+     "spoken": "worry,",
+     "s": 156.389,
+     "e": 157.001
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 157.001,
+     "e": 157.352
+    },
+    {
+     "shown": "seed!",
+     "spoken": "seed!",
+     "s": 157.352,
+     "e": 157.703
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 157.703,
+     "e": 158.054
+    },
+    {
+     "shown": "here",
+     "spoken": "here",
+     "s": 158.054,
+     "e": 158.406
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 158.406,
+     "e": 158.757
+    },
+    {
+     "shown": "you!",
+     "spoken": "you!",
+     "s": 158.757,
+     "e": 159.108
+    }
+   ]
+  },
+  {
+   "i": 37,
+   "speaker": "narrator",
+   "s": 159.738,
+   "e": 161.978,
+   "shown": "The next morning, Bobo came to check.",
+   "spoken": "The next morning, Bobo came to check.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 159.768,
+     "e": 159.995
+    },
+    {
+     "shown": "next",
+     "spoken": "next",
+     "s": 159.995,
+     "e": 160.223
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 160.223,
+     "e": 160.618
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 160.818,
+     "e": 161.233
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 161.233,
+     "e": 161.471
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 161.471,
+     "e": 161.71
+    },
+    {
+     "shown": "check.",
+     "spoken": "check.",
+     "s": 161.71,
+     "e": 161.948
+    }
+   ]
+  },
+  {
+   "i": 38,
+   "speaker": "narrator",
+   "s": 162.578,
+   "e": 164.698,
+   "shown": "He gently moved the wet leaves aside.",
+   "spoken": "He gently moved the wet leaves aside.",
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 162.608,
+     "e": 162.815
+    },
+    {
+     "shown": "gently",
+     "spoken": "gently",
+     "s": 162.815,
+     "e": 163.175
+    },
+    {
+     "shown": "moved",
+     "spoken": "moved",
+     "s": 163.175,
+     "e": 163.535
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 163.535,
+     "e": 163.742
+    },
+    {
+     "shown": "wet",
+     "spoken": "wet",
+     "s": 163.742,
+     "e": 163.948
+    },
+    {
+     "shown": "leaves",
+     "spoken": "leaves",
+     "s": 163.948,
+     "e": 164.308
+    },
+    {
+     "shown": "aside.",
+     "spoken": "aside.",
+     "s": 164.308,
+     "e": 164.668
+    }
+   ]
+  },
+  {
+   "i": 39,
+   "speaker": "narrator",
+   "s": 165.298,
+   "e": 166.248,
+   "shown": "And suddenly...",
+   "spoken": "And suddenly...",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 165.328,
+     "e": 165.584
+    },
+    {
+     "shown": "suddenly...",
+     "spoken": "suddenly...",
+     "s": 165.584,
+     "e": 166.218
+    }
+   ]
+  },
+  {
+   "i": 40,
+   "speaker": "bobo",
+   "s": 166.848,
+   "e": 168.398,
+   "shown": "WAIT! WHAT IS THAT?",
+   "spoken": "Wait! What is that?",
+   "words": [
+    {
+     "shown": "WAIT!",
+     "spoken": "Wait!",
+     "s": 166.878,
+     "e": 167.251
+    },
+    {
+     "shown": "WHAT",
+     "spoken": "What",
+     "s": 167.251,
+     "e": 167.623
+    },
+    {
+     "shown": "IS",
+     "spoken": "is",
+     "s": 167.623,
+     "e": 167.996
+    },
+    {
+     "shown": "THAT?",
+     "spoken": "that?",
+     "s": 167.996,
+     "e": 168.368
+    }
+   ]
+  },
+  {
+   "i": 41,
+   "speaker": "narrator",
+   "s": 168.998,
+   "e": 171.898,
+   "shown": "A tiny green sprout was peeking out of the soil!",
+   "spoken": "A tiny green sprout was peeking out of the soil!",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 169.028,
+     "e": 169.276
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 169.276,
+     "e": 169.706
+    },
+    {
+     "shown": "green",
+     "spoken": "green",
+     "s": 169.706,
+     "e": 169.953
+    },
+    {
+     "shown": "sprout",
+     "spoken": "sprout",
+     "s": 169.953,
+     "e": 170.201
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 170.201,
+     "e": 170.448
+    },
+    {
+     "shown": "peeking",
+     "spoken": "peeking",
+     "s": 170.448,
+     "e": 170.879
+    },
+    {
+     "shown": "out",
+     "spoken": "out",
+     "s": 170.879,
+     "e": 171.126
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 171.126,
+     "e": 171.373
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 171.373,
+     "e": 171.621
+    },
+    {
+     "shown": "soil!",
+     "spoken": "soil!",
+     "s": 171.621,
+     "e": 171.868
+    }
+   ]
+  },
+  {
+   "i": 42,
+   "speaker": "narrator",
+   "s": 172.498,
+   "e": 174.318,
+   "shown": "Bobo jumped with excitement.",
+   "spoken": "Bobo jumped with excitement.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 172.528,
+     "e": 172.926
+    },
+    {
+     "shown": "jumped",
+     "spoken": "jumped",
+     "s": 172.926,
+     "e": 173.324
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 173.324,
+     "e": 173.552
+    },
+    {
+     "shown": "excitement.",
+     "spoken": "excitement.",
+     "s": 173.552,
+     "e": 174.288
+    }
+   ]
+  },
+  {
+   "i": 43,
+   "speaker": "bobo",
+   "s": 174.918,
+   "e": 177.858,
+   "shown": "YAAAAAY! You did it! You finally grew!",
+   "spoken": "Yaaay! You did it! You finally grew!",
+   "words": [
+    {
+     "shown": "YAAAAAY!",
+     "spoken": "Yaaay!",
+     "s": 174.948,
+     "e": 175.288
+    },
+    {
+     "shown": "You",
+     "spoken": "You",
+     "s": 175.288,
+     "e": 175.627
+    },
+    {
+     "shown": "did",
+     "spoken": "did",
+     "s": 175.627,
+     "e": 175.967
+    },
+    {
+     "shown": "it!",
+     "spoken": "it!",
+     "s": 175.967,
+     "e": 176.306
+    },
+    {
+     "shown": "You",
+     "spoken": "You",
+     "s": 176.306,
+     "e": 176.646
+    },
+    {
+     "shown": "finally",
+     "spoken": "finally",
+     "s": 176.646,
+     "e": 177.489
+    },
+    {
+     "shown": "grew!",
+     "spoken": "grew!",
+     "s": 177.489,
+     "e": 177.828
+    }
+   ]
+  },
+  {
+   "i": 44,
+   "speaker": "narrator",
+   "s": 178.458,
+   "e": 180.168,
+   "shown": "Rocky the rabbit came running.",
+   "spoken": "Rocky the rabbit came running.",
+   "words": [
+    {
+     "shown": "Rocky",
+     "spoken": "Rocky",
+     "s": 178.488,
+     "e": 178.886
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 178.886,
+     "e": 179.114
+    },
+    {
+     "shown": "rabbit",
+     "spoken": "rabbit",
+     "s": 179.114,
+     "e": 179.512
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 179.512,
+     "e": 179.74
+    },
+    {
+     "shown": "running.",
+     "spoken": "running.",
+     "s": 179.74,
+     "e": 180.138
+    }
+   ]
+  },
+  {
+   "i": 45,
+   "speaker": "rocky",
+   "s": 180.768,
+   "e": 183.748,
+   "shown": "Wow! It really grew! Bobo, you were right!",
+   "spoken": "Wow! It really grew! Bobo, you were right!",
+   "words": [
+    {
+     "shown": "Wow!",
+     "spoken": "Wow!",
+     "s": 180.798,
+     "e": 181.106
+    },
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 181.106,
+     "e": 181.414
+    },
+    {
+     "shown": "really",
+     "spoken": "really",
+     "s": 181.414,
+     "e": 181.95
+    },
+    {
+     "shown": "grew!",
+     "spoken": "grew!",
+     "s": 181.95,
+     "e": 182.258
+    },
+    {
+     "shown": "Bobo,",
+     "spoken": "Bobo,",
+     "s": 182.258,
+     "e": 182.794
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 182.794,
+     "e": 183.102
+    },
+    {
+     "shown": "were",
+     "spoken": "were",
+     "s": 183.102,
+     "e": 183.41
+    },
+    {
+     "shown": "right!",
+     "spoken": "right!",
+     "s": 183.41,
+     "e": 183.718
+    }
+   ]
+  },
+  {
+   "i": 46,
+   "speaker": "narrator",
+   "s": 184.348,
+   "e": 185.908,
+   "shown": "Bobo smiled proudly.",
+   "spoken": "Bobo smiled proudly.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 184.378,
+     "e": 184.878
+    },
+    {
+     "shown": "smiled",
+     "spoken": "smiled",
+     "s": 184.878,
+     "e": 185.378
+    },
+    {
+     "shown": "proudly.",
+     "spoken": "proudly.",
+     "s": 185.378,
+     "e": 185.878
+    }
+   ]
+  },
+  {
+   "i": 47,
+   "speaker": "bobo",
+   "s": 186.508,
+   "e": 191.848,
+   "shown": "See, Rocky? Sometimes we just need to believe and give things time!",
+   "spoken": "See, Rocky? Sometimes we just need to believe and give things time!",
+   "words": [
+    {
+     "shown": "See,",
+     "spoken": "See,",
+     "s": 186.538,
+     "e": 186.874
+    },
+    {
+     "shown": "Rocky?",
+     "spoken": "Rocky?",
+     "s": 186.874,
+     "e": 187.46
+    },
+    {
+     "shown": "Sometimes",
+     "spoken": "Sometimes",
+     "s": 187.46,
+     "e": 188.543
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 188.543,
+     "e": 188.879
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 188.879,
+     "e": 189.216
+    },
+    {
+     "shown": "need",
+     "spoken": "need",
+     "s": 189.216,
+     "e": 189.552
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 189.552,
+     "e": 189.888
+    },
+    {
+     "shown": "believe",
+     "spoken": "believe",
+     "s": 189.888,
+     "e": 190.473
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 190.473,
+     "e": 190.809
+    },
+    {
+     "shown": "give",
+     "spoken": "give",
+     "s": 190.809,
+     "e": 191.146
+    },
+    {
+     "shown": "things",
+     "spoken": "things",
+     "s": 191.146,
+     "e": 191.482
+    },
+    {
+     "shown": "time!",
+     "spoken": "time!",
+     "s": 191.482,
+     "e": 191.818
+    }
+   ]
+  },
+  {
+   "i": 48,
+   "speaker": "narrator",
+   "s": 192.448,
+   "e": 193.908,
+   "shown": "Weeks turned into months.",
+   "spoken": "Weeks turned into months.",
+   "words": [
+    {
+     "shown": "Weeks",
+     "spoken": "Weeks",
+     "s": 192.478,
+     "e": 192.734
+    },
+    {
+     "shown": "turned",
+     "spoken": "turned",
+     "s": 192.734,
+     "e": 193.178
+    },
+    {
+     "shown": "into",
+     "spoken": "into",
+     "s": 193.178,
+     "e": 193.623
+    },
+    {
+     "shown": "months.",
+     "spoken": "months.",
+     "s": 193.623,
+     "e": 193.878
+    }
+   ]
+  },
+  {
+   "i": 49,
+   "speaker": "narrator",
+   "s": 194.508,
+   "e": 197.186,
+   "shown": "Bobo continued watering the little plant.",
+   "spoken": "Bobo continued watering the little plant.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 194.538,
+     "e": 195.013
+    },
+    {
+     "shown": "continued",
+     "spoken": "continued",
+     "s": 195.013,
+     "e": 195.69
+    },
+    {
+     "shown": "watering",
+     "spoken": "watering",
+     "s": 195.69,
+     "e": 196.368
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 196.368,
+     "e": 196.64
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 196.64,
+     "e": 196.913
+    },
+    {
+     "shown": "plant.",
+     "spoken": "plant.",
+     "s": 196.913,
+     "e": 197.186
+    }
+   ]
+  },
+  {
+   "i": 50,
+   "speaker": "narrator",
+   "s": 197.786,
+   "e": 203.396,
+   "shown": "He protected it from strong winds, gave it care, and watched it grow taller and taller.",
+   "spoken": "He protected it from strong winds, gave it care, and watched it grow taller and taller.",
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 197.816,
+     "e": 198.074
+    },
+    {
+     "shown": "protected",
+     "spoken": "protected",
+     "s": 198.074,
+     "e": 198.714
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 198.714,
+     "e": 198.972
+    },
+    {
+     "shown": "from",
+     "spoken": "from",
+     "s": 198.972,
+     "e": 199.23
+    },
+    {
+     "shown": "strong",
+     "spoken": "strong",
+     "s": 199.23,
+     "e": 199.488
+    },
+    {
+     "shown": "winds,",
+     "spoken": "winds,",
+     "s": 199.488,
+     "e": 199.746
+    },
+    {
+     "shown": "gave",
+     "spoken": "gave",
+     "s": 200.056,
+     "e": 200.293
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 200.293,
+     "e": 200.53
+    },
+    {
+     "shown": "care,",
+     "spoken": "care,",
+     "s": 200.53,
+     "e": 200.766
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 201.256,
+     "e": 201.485
+    },
+    {
+     "shown": "watched",
+     "spoken": "watched",
+     "s": 201.485,
+     "e": 201.883
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 201.883,
+     "e": 202.112
+    },
+    {
+     "shown": "grow",
+     "spoken": "grow",
+     "s": 202.112,
+     "e": 202.341
+    },
+    {
+     "shown": "taller",
+     "spoken": "taller",
+     "s": 202.341,
+     "e": 202.739
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 202.739,
+     "e": 202.968
+    },
+    {
+     "shown": "taller.",
+     "spoken": "taller.",
+     "s": 202.968,
+     "e": 203.366
+    }
+   ]
+  },
+  {
+   "i": 51,
+   "speaker": "narrator",
+   "s": 203.996,
+   "e": 207.216,
+   "shown": "One beautiful morning, something magical happened!",
+   "spoken": "One beautiful morning, something magical happened!",
+   "words": [
+    {
+     "shown": "One",
+     "spoken": "One",
+     "s": 204.026,
+     "e": 204.264
+    },
+    {
+     "shown": "beautiful",
+     "spoken": "beautiful",
+     "s": 204.264,
+     "e": 204.853
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 204.853,
+     "e": 205.266
+    },
+    {
+     "shown": "something",
+     "spoken": "something",
+     "s": 205.566,
+     "e": 206.106
+    },
+    {
+     "shown": "magical",
+     "spoken": "magical",
+     "s": 206.106,
+     "e": 206.646
+    },
+    {
+     "shown": "happened!",
+     "spoken": "happened!",
+     "s": 206.646,
+     "e": 207.186
+    }
+   ]
+  },
+  {
+   "i": 52,
+   "speaker": "narrator",
+   "s": 207.816,
+   "e": 210.776,
+   "shown": "The little plant had become a magnificent tree!",
+   "spoken": "The little plant had become a magnificent tree!",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 207.846,
+     "e": 208.111
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 208.111,
+     "e": 208.375
+    },
+    {
+     "shown": "plant",
+     "spoken": "plant",
+     "s": 208.375,
+     "e": 208.64
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 208.64,
+     "e": 208.904
+    },
+    {
+     "shown": "become",
+     "spoken": "become",
+     "s": 208.904,
+     "e": 209.365
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 209.365,
+     "e": 209.629
+    },
+    {
+     "shown": "magnificent",
+     "spoken": "magnificent",
+     "s": 209.629,
+     "e": 210.482
+    },
+    {
+     "shown": "tree!",
+     "spoken": "tree!",
+     "s": 210.482,
+     "e": 210.746
+    }
+   ]
+  },
+  {
+   "i": 53,
+   "speaker": "narrator",
+   "s": 211.376,
+   "e": 214.683,
+   "shown": "Its branches were covered with beautiful pink flowers.",
+   "spoken": "Its branches were covered with beautiful pink flowers.",
+   "words": [
+    {
+     "shown": "Its",
+     "spoken": "Its",
+     "s": 211.406,
+     "e": 211.669
+    },
+    {
+     "shown": "branches",
+     "spoken": "branches",
+     "s": 211.669,
+     "e": 212.128
+    },
+    {
+     "shown": "were",
+     "spoken": "were",
+     "s": 212.128,
+     "e": 212.391
+    },
+    {
+     "shown": "covered",
+     "spoken": "covered",
+     "s": 212.391,
+     "e": 213.044
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 213.044,
+     "e": 213.308
+    },
+    {
+     "shown": "beautiful",
+     "spoken": "beautiful",
+     "s": 213.308,
+     "e": 213.961
+    },
+    {
+     "shown": "pink",
+     "spoken": "pink",
+     "s": 213.961,
+     "e": 214.224
+    },
+    {
+     "shown": "flowers.",
+     "spoken": "flowers.",
+     "s": 214.224,
+     "e": 214.683
+    }
+   ]
+  },
+  {
+   "i": 54,
+   "speaker": "narrator",
+   "s": 215.283,
+   "e": 220.808,
+   "shown": "Colourful butterflies danced around it, and little birds built their nests in its branches.",
+   "spoken": "Colourful butterflies danced around it, and little birds built their nests in its branches.",
+   "words": [
+    {
+     "shown": "Colourful",
+     "spoken": "Colourful",
+     "s": 215.303,
+     "e": 215.905
+    },
+    {
+     "shown": "butterflies",
+     "spoken": "butterflies",
+     "s": 215.905,
+     "e": 216.506
+    },
+    {
+     "shown": "danced",
+     "spoken": "danced",
+     "s": 216.506,
+     "e": 216.928
+    },
+    {
+     "shown": "around",
+     "spoken": "around",
+     "s": 216.928,
+     "e": 217.35
+    },
+    {
+     "shown": "it,",
+     "spoken": "it,",
+     "s": 217.35,
+     "e": 217.593
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 218.043,
+     "e": 218.327
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 218.327,
+     "e": 218.611
+    },
+    {
+     "shown": "birds",
+     "spoken": "birds",
+     "s": 218.611,
+     "e": 218.895
+    },
+    {
+     "shown": "built",
+     "spoken": "built",
+     "s": 218.895,
+     "e": 219.178
+    },
+    {
+     "shown": "their",
+     "spoken": "their",
+     "s": 219.178,
+     "e": 219.462
+    },
+    {
+     "shown": "nests",
+     "spoken": "nests",
+     "s": 219.462,
+     "e": 219.746
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 219.746,
+     "e": 220.03
+    },
+    {
+     "shown": "its",
+     "spoken": "its",
+     "s": 220.03,
+     "e": 220.314
+    },
+    {
+     "shown": "branches.",
+     "spoken": "branches.",
+     "s": 220.314,
+     "e": 220.808
+    }
+   ]
+  },
+  {
+   "i": 55,
+   "speaker": "narrator",
+   "s": 221.408,
+   "e": 223.308,
+   "shown": "All the animals gathered around.",
+   "spoken": "All the animals gathered around.",
+   "words": [
+    {
+     "shown": "All",
+     "spoken": "All",
+     "s": 221.438,
+     "e": 221.65
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 221.65,
+     "e": 221.861
+    },
+    {
+     "shown": "animals",
+     "spoken": "animals",
+     "s": 221.861,
+     "e": 222.386
+    },
+    {
+     "shown": "gathered",
+     "spoken": "gathered",
+     "s": 222.386,
+     "e": 222.91
+    },
+    {
+     "shown": "around.",
+     "spoken": "around.",
+     "s": 222.91,
+     "e": 223.278
+    }
+   ]
+  },
+  {
+   "i": 56,
+   "speaker": "rocky",
+   "s": 223.908,
+   "e": 226.968,
+   "shown": "Bobo! Look what your little seed has become!",
+   "spoken": "Bobo! Look what your little seed has become!",
+   "words": [
+    {
+     "shown": "Bobo!",
+     "spoken": "Bobo!",
+     "s": 223.938,
+     "e": 224.489
+    },
+    {
+     "shown": "Look",
+     "spoken": "Look",
+     "s": 224.489,
+     "e": 224.805
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 224.805,
+     "e": 225.122
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "s": 225.122,
+     "e": 225.438
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 225.438,
+     "e": 225.755
+    },
+    {
+     "shown": "seed",
+     "spoken": "seed",
+     "s": 225.755,
+     "e": 226.071
+    },
+    {
+     "shown": "has",
+     "spoken": "has",
+     "s": 226.071,
+     "e": 226.387
+    },
+    {
+     "shown": "become!",
+     "spoken": "become!",
+     "s": 226.387,
+     "e": 226.938
+    }
+   ]
+  },
+  {
+   "i": 57,
+   "speaker": "bobo",
+   "s": 227.568,
+   "e": 230.658,
+   "shown": "It's even more beautiful than I imagined!",
+   "spoken": "It's even more beautiful than I imagined!",
+   "words": [
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "s": 227.598,
+     "e": 227.863
+    },
+    {
+     "shown": "even",
+     "spoken": "even",
+     "s": 227.863,
+     "e": 228.324
+    },
+    {
+     "shown": "more",
+     "spoken": "more",
+     "s": 228.324,
+     "e": 228.589
+    },
+    {
+     "shown": "beautiful",
+     "spoken": "beautiful",
+     "s": 228.589,
+     "e": 229.246
+    },
+    {
+     "shown": "than",
+     "spoken": "than",
+     "s": 229.246,
+     "e": 229.51
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 229.51,
+     "e": 229.775
+    },
+    {
+     "shown": "imagined!",
+     "spoken": "imagined!",
+     "s": 229.775,
+     "e": 230.628
+    }
+   ]
+  },
+  {
+   "i": 58,
+   "speaker": "narrator",
+   "s": 231.258,
+   "e": 232.248,
+   "shown": "And guess what?",
+   "spoken": "And guess what?",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 231.288,
+     "e": 231.598
+    },
+    {
+     "shown": "guess",
+     "spoken": "guess",
+     "s": 231.598,
+     "e": 231.908
+    },
+    {
+     "shown": "what?",
+     "spoken": "what?",
+     "s": 231.908,
+     "e": 232.218
+    }
+   ]
+  },
+  {
+   "i": 59,
+   "speaker": "narrator",
+   "s": 232.848,
+   "e": 239.803,
+   "shown": "The tree gave shade to tired animals, shelter to little birds, and happiness to everyone in the forest.",
+   "spoken": "The tree gave shade to tired animals, shelter to little birds, and happiness to everyone in the forest.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 232.878,
+     "e": 233.139
+    },
+    {
+     "shown": "tree",
+     "spoken": "tree",
+     "s": 233.139,
+     "e": 233.401
+    },
+    {
+     "shown": "gave",
+     "spoken": "gave",
+     "s": 233.401,
+     "e": 233.662
+    },
+    {
+     "shown": "shade",
+     "spoken": "shade",
+     "s": 233.662,
+     "e": 233.923
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 233.923,
+     "e": 234.185
+    },
+    {
+     "shown": "tired",
+     "spoken": "tired",
+     "s": 234.185,
+     "e": 234.64
+    },
+    {
+     "shown": "animals,",
+     "spoken": "animals,",
+     "s": 234.64,
+     "e": 235.288
+    },
+    {
+     "shown": "shelter",
+     "spoken": "shelter",
+     "s": 235.758,
+     "e": 236.316
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 236.316,
+     "e": 236.637
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 236.637,
+     "e": 236.958
+    },
+    {
+     "shown": "birds,",
+     "spoken": "birds,",
+     "s": 236.958,
+     "e": 237.278
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 237.608,
+     "e": 237.813
+    },
+    {
+     "shown": "happiness",
+     "spoken": "happiness",
+     "s": 237.813,
+     "e": 238.322
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 238.322,
+     "e": 238.527
+    },
+    {
+     "shown": "everyone",
+     "spoken": "everyone",
+     "s": 238.527,
+     "e": 239.036
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 239.036,
+     "e": 239.241
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 239.241,
+     "e": 239.446
+    },
+    {
+     "shown": "forest.",
+     "spoken": "forest.",
+     "s": 239.446,
+     "e": 239.803
+    }
+   ]
+  },
+  {
+   "i": 60,
+   "speaker": "narrator",
+   "s": 240.403,
+   "e": 247.336,
+   "shown": "Bobo realised that one tiny seed, with a little patience and lots of care, could make a BIG difference.",
+   "spoken": "Bobo realised that one tiny seed, with a little patience and lots of care, could make a big difference.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 240.433,
+     "e": 240.942
+    },
+    {
+     "shown": "realised",
+     "spoken": "realised",
+     "s": 240.942,
+     "e": 241.667
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 241.667,
+     "e": 241.959
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 241.959,
+     "e": 242.252
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 242.252,
+     "e": 242.761
+    },
+    {
+     "shown": "seed,",
+     "spoken": "seed,",
+     "s": 242.761,
+     "e": 243.053
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 243.463,
+     "e": 243.702
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 243.702,
+     "e": 243.941
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 243.941,
+     "e": 244.18
+    },
+    {
+     "shown": "patience",
+     "spoken": "patience",
+     "s": 244.18,
+     "e": 244.596
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 244.596,
+     "e": 244.836
+    },
+    {
+     "shown": "lots",
+     "spoken": "lots",
+     "s": 244.836,
+     "e": 245.075
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 245.075,
+     "e": 245.314
+    },
+    {
+     "shown": "care,",
+     "spoken": "care,",
+     "s": 245.314,
+     "e": 245.553
+    },
+    {
+     "shown": "could",
+     "spoken": "could",
+     "s": 245.963,
+     "e": 246.175
+    },
+    {
+     "shown": "make",
+     "spoken": "make",
+     "s": 246.175,
+     "e": 246.387
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 246.387,
+     "e": 246.598
+    },
+    {
+     "shown": "BIG",
+     "spoken": "big",
+     "s": 246.598,
+     "e": 246.81
+    },
+    {
+     "shown": "difference.",
+     "spoken": "difference.",
+     "s": 246.81,
+     "e": 247.336
+    }
+   ]
+  },
+  {
+   "i": 61,
+   "speaker": "narrator",
+   "s": 247.936,
+   "e": 251.756,
+   "shown": "And so, little friends, Bobo learned a very important lesson.",
+   "spoken": "And so, little friends, Bobo learned a very important lesson.",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 247.966,
+     "e": 248.226
+    },
+    {
+     "shown": "so,",
+     "spoken": "so,",
+     "s": 248.226,
+     "e": 248.487
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 248.487,
+     "e": 248.747
+    },
+    {
+     "shown": "friends,",
+     "spoken": "friends,",
+     "s": 248.747,
+     "e": 249.007
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 249.007,
+     "e": 249.461
+    },
+    {
+     "shown": "learned",
+     "spoken": "learned",
+     "s": 249.461,
+     "e": 249.914
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 249.914,
+     "e": 250.174
+    },
+    {
+     "shown": "very",
+     "spoken": "very",
+     "s": 250.174,
+     "e": 250.627
+    },
+    {
+     "shown": "important",
+     "spoken": "important",
+     "s": 250.627,
+     "e": 251.273
+    },
+    {
+     "shown": "lesson.",
+     "spoken": "lesson.",
+     "s": 251.273,
+     "e": 251.726
+    }
+   ]
+  },
+  {
+   "i": 62,
+   "speaker": "narrator",
+   "s": 252.356,
+   "e": 254.836,
+   "shown": "Sometimes, our dreams may seem small.",
+   "spoken": "Sometimes, our dreams may seem small.",
+   "words": [
+    {
+     "shown": "Sometimes,",
+     "spoken": "Sometimes,",
+     "s": 252.386,
+     "e": 253.196
+    },
+    {
+     "shown": "our",
+     "spoken": "our",
+     "s": 253.426,
+     "e": 253.702
+    },
+    {
+     "shown": "dreams",
+     "spoken": "dreams",
+     "s": 253.702,
+     "e": 253.978
+    },
+    {
+     "shown": "may",
+     "spoken": "may",
+     "s": 253.978,
+     "e": 254.254
+    },
+    {
+     "shown": "seem",
+     "spoken": "seem",
+     "s": 254.254,
+     "e": 254.53
+    },
+    {
+     "shown": "small.",
+     "spoken": "small.",
+     "s": 254.53,
+     "e": 254.806
+    }
+   ]
+  },
+  {
+   "i": 63,
+   "speaker": "narrator",
+   "s": 255.436,
+   "e": 258.296,
+   "shown": "Sometimes, we may not see results immediately.",
+   "spoken": "Sometimes, we may not see results immediately.",
+   "words": [
+    {
+     "shown": "Sometimes,",
+     "spoken": "Sometimes,",
+     "s": 255.466,
+     "e": 256.266
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 256.506,
+     "e": 256.688
+    },
+    {
+     "shown": "may",
+     "spoken": "may",
+     "s": 256.688,
+     "e": 256.869
+    },
+    {
+     "shown": "not",
+     "spoken": "not",
+     "s": 256.869,
+     "e": 257.05
+    },
+    {
+     "shown": "see",
+     "spoken": "see",
+     "s": 257.05,
+     "e": 257.232
+    },
+    {
+     "shown": "results",
+     "spoken": "results",
+     "s": 257.232,
+     "e": 257.547
+    },
+    {
+     "shown": "immediately.",
+     "spoken": "immediately.",
+     "s": 257.547,
+     "e": 258.266
+    }
+   ]
+  },
+  {
+   "i": 64,
+   "speaker": "narrator",
+   "s": 258.896,
+   "e": 263.896,
+   "shown": "But if we keep trying, stay patient, and never give up, wonderful things can happen!",
+   "spoken": "But if we keep trying, stay patient, and never give up, wonderful things can happen!",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 258.926,
+     "e": 259.19
+    },
+    {
+     "shown": "if",
+     "spoken": "if",
+     "s": 259.19,
+     "e": 259.454
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 259.454,
+     "e": 259.719
+    },
+    {
+     "shown": "keep",
+     "spoken": "keep",
+     "s": 259.719,
+     "e": 259.983
+    },
+    {
+     "shown": "trying,",
+     "spoken": "trying,",
+     "s": 259.983,
+     "e": 260.247
+    },
+    {
+     "shown": "stay",
+     "spoken": "stay",
+     "s": 260.247,
+     "e": 260.511
+    },
+    {
+     "shown": "patient,",
+     "spoken": "patient,",
+     "s": 260.511,
+     "e": 260.971
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 260.971,
+     "e": 261.235
+    },
+    {
+     "shown": "never",
+     "spoken": "never",
+     "s": 261.235,
+     "e": 261.695
+    },
+    {
+     "shown": "give",
+     "spoken": "give",
+     "s": 261.695,
+     "e": 261.959
+    },
+    {
+     "shown": "up,",
+     "spoken": "up,",
+     "s": 261.959,
+     "e": 262.223
+    },
+    {
+     "shown": "wonderful",
+     "spoken": "wonderful",
+     "s": 262.223,
+     "e": 262.878
+    },
+    {
+     "shown": "things",
+     "spoken": "things",
+     "s": 262.878,
+     "e": 263.142
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 263.142,
+     "e": 263.406
+    },
+    {
+     "shown": "happen!",
+     "spoken": "happen!",
+     "s": 263.406,
+     "e": 263.866
+    }
+   ]
+  },
+  {
+   "i": 65,
+   "speaker": "bobo",
+   "s": 264.496,
+   "e": 267.776,
+   "shown": "Hey, little explorers! Do you have a dream?",
+   "spoken": "Hey, little explorers! Do you have a dream?",
+   "words": [
+    {
+     "shown": "Hey,",
+     "spoken": "Hey,",
+     "s": 264.526,
+     "e": 264.866
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 264.866,
+     "e": 265.205
+    },
+    {
+     "shown": "explorers!",
+     "spoken": "explorers!",
+     "s": 265.205,
+     "e": 266.048
+    },
+    {
+     "shown": "Do",
+     "spoken": "Do",
+     "s": 266.048,
+     "e": 266.388
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 266.388,
+     "e": 266.727
+    },
+    {
+     "shown": "have",
+     "spoken": "have",
+     "s": 266.727,
+     "e": 267.067
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 267.067,
+     "e": 267.407
+    },
+    {
+     "shown": "dream?",
+     "spoken": "dream?",
+     "s": 267.407,
+     "e": 267.746
+    }
+   ]
+  },
+  {
+   "i": 66,
+   "speaker": "bobo",
+   "s": 268.376,
+   "e": 272.316,
+   "shown": "Remember, don't give up just because something takes time.",
+   "spoken": "Remember, don't give up just because something takes time.",
+   "words": [
+    {
+     "shown": "Remember,",
+     "spoken": "Remember,",
+     "s": 268.406,
+     "e": 269.076
+    },
+    {
+     "shown": "don't",
+     "spoken": "don't",
+     "s": 269.296,
+     "e": 269.569
+    },
+    {
+     "shown": "give",
+     "spoken": "give",
+     "s": 269.569,
+     "e": 269.842
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 269.842,
+     "e": 270.114
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 270.114,
+     "e": 270.387
+    },
+    {
+     "shown": "because",
+     "spoken": "because",
+     "s": 270.387,
+     "e": 270.862
+    },
+    {
+     "shown": "something",
+     "spoken": "something",
+     "s": 270.862,
+     "e": 271.539
+    },
+    {
+     "shown": "takes",
+     "spoken": "takes",
+     "s": 271.539,
+     "e": 272.013
+    },
+    {
+     "shown": "time.",
+     "spoken": "time.",
+     "s": 272.013,
+     "e": 272.286
+    }
+   ]
+  },
+  {
+   "i": 67,
+   "speaker": "bobo",
+   "s": 272.916,
+   "e": 277.066,
+   "shown": "Keep learning, keep trying, and keep believing in yourself!",
+   "spoken": "Keep learning, keep trying, and keep believing in yourself!",
+   "words": [
+    {
+     "shown": "Keep",
+     "spoken": "Keep",
+     "s": 272.946,
+     "e": 273.288
+    },
+    {
+     "shown": "learning,",
+     "spoken": "learning,",
+     "s": 273.288,
+     "e": 273.883
+    },
+    {
+     "shown": "keep",
+     "spoken": "keep",
+     "s": 273.883,
+     "e": 274.225
+    },
+    {
+     "shown": "trying,",
+     "spoken": "trying,",
+     "s": 274.225,
+     "e": 274.567
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 274.567,
+     "e": 274.909
+    },
+    {
+     "shown": "keep",
+     "spoken": "keep",
+     "s": 274.909,
+     "e": 275.251
+    },
+    {
+     "shown": "believing",
+     "spoken": "believing",
+     "s": 275.251,
+     "e": 276.099
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 276.099,
+     "e": 276.441
+    },
+    {
+     "shown": "yourself!",
+     "spoken": "yourself!",
+     "s": 276.441,
+     "e": 277.036
+    }
+   ]
+  },
+  {
+   "i": 68,
+   "speaker": "narrator",
+   "s": 277.666,
+   "e": 279.286,
+   "shown": "So, what did we learn today?",
+   "spoken": "So, what did we learn today?",
+   "words": [
+    {
+     "shown": "So,",
+     "spoken": "So,",
+     "s": 277.696,
+     "e": 278.136
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 278.246,
+     "e": 278.422
+    },
+    {
+     "shown": "did",
+     "spoken": "did",
+     "s": 278.422,
+     "e": 278.598
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 278.598,
+     "e": 278.774
+    },
+    {
+     "shown": "learn",
+     "spoken": "learn",
+     "s": 278.774,
+     "e": 278.95
+    },
+    {
+     "shown": "today?",
+     "spoken": "today?",
+     "s": 278.95,
+     "e": 279.256
+    }
+   ]
+  },
+  {
+   "i": 69,
+   "speaker": "bobo",
+   "s": 279.886,
+   "e": 281.726,
+   "shown": "Great things take time!",
+   "spoken": "Great things take time!",
+   "words": [
+    {
+     "shown": "Great",
+     "spoken": "Great",
+     "s": 279.916,
+     "e": 280.361
+    },
+    {
+     "shown": "things",
+     "spoken": "things",
+     "s": 280.361,
+     "e": 280.806
+    },
+    {
+     "shown": "take",
+     "spoken": "take",
+     "s": 280.806,
+     "e": 281.251
+    },
+    {
+     "shown": "time!",
+     "spoken": "time!",
+     "s": 281.251,
+     "e": 281.696
+    }
+   ]
+  },
+  {
+   "i": 70,
+   "speaker": "narrator",
+   "s": 282.326,
+   "e": 285.066,
+   "shown": "And that's the end of today's magical adventure!",
+   "spoken": "And that's the end of today's magical adventure!",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 282.356,
+     "e": 282.585
+    },
+    {
+     "shown": "that's",
+     "spoken": "that's",
+     "s": 282.585,
+     "e": 282.814
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 282.814,
+     "e": 283.043
+    },
+    {
+     "shown": "end",
+     "spoken": "end",
+     "s": 283.043,
+     "e": 283.272
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 283.272,
+     "e": 283.501
+    },
+    {
+     "shown": "today's",
+     "spoken": "today's",
+     "s": 283.501,
+     "e": 283.9
+    },
+    {
+     "shown": "magical",
+     "spoken": "magical",
+     "s": 283.9,
+     "e": 284.468
+    },
+    {
+     "shown": "adventure!",
+     "spoken": "adventure!",
+     "s": 284.468,
+     "e": 285.036
+    }
+   ]
+  },
+  {
+   "i": 71,
+   "speaker": "narrator",
+   "s": 285.666,
+   "e": 291.996,
+   "shown": "If you enjoyed this story, don't forget to LIKE, SUBSCRIBE, and come back for another adventure with me!",
+   "spoken": "If you enjoyed this story, don't forget to like, subscribe, and come back for another adventure with me!",
+   "words": [
+    {
+     "shown": "If",
+     "spoken": "If",
+     "s": 285.696,
+     "e": 285.921
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 285.921,
+     "e": 286.147
+    },
+    {
+     "shown": "enjoyed",
+     "spoken": "enjoyed",
+     "s": 286.147,
+     "e": 286.539
+    },
+    {
+     "shown": "this",
+     "spoken": "this",
+     "s": 286.539,
+     "e": 286.764
+    },
+    {
+     "shown": "story,",
+     "spoken": "story,",
+     "s": 286.764,
+     "e": 287.156
+    },
+    {
+     "shown": "don't",
+     "spoken": "don't",
+     "s": 287.616,
+     "e": 287.844
+    },
+    {
+     "shown": "forget",
+     "spoken": "forget",
+     "s": 287.844,
+     "e": 288.241
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 288.241,
+     "e": 288.468
+    },
+    {
+     "shown": "LIKE,",
+     "spoken": "like,",
+     "s": 288.468,
+     "e": 288.696
+    },
+    {
+     "shown": "SUBSCRIBE,",
+     "spoken": "subscribe,",
+     "s": 288.906,
+     "e": 289.746
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 289.926,
+     "e": 290.112
+    },
+    {
+     "shown": "come",
+     "spoken": "come",
+     "s": 290.112,
+     "e": 290.298
+    },
+    {
+     "shown": "back",
+     "spoken": "back",
+     "s": 290.298,
+     "e": 290.484
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 290.484,
+     "e": 290.67
+    },
+    {
+     "shown": "another",
+     "spoken": "another",
+     "s": 290.67,
+     "e": 291.132
+    },
+    {
+     "shown": "adventure",
+     "spoken": "adventure",
+     "s": 291.132,
+     "e": 291.594
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 291.594,
+     "e": 291.78
+    },
+    {
+     "shown": "me!",
+     "spoken": "me!",
+     "s": 291.78,
+     "e": 291.966
+    }
+   ]
+  },
+  {
+   "i": 72,
+   "speaker": "bobo",
+   "s": 292.596,
+   "e": 297.826,
+   "shown": "Bye-bye, little explorers! See you in our next magical story!",
+   "spoken": "Bye-bye, little explorers! See you in our next magical story!",
+   "words": [
+    {
+     "shown": "Bye-bye,",
+     "spoken": "Bye-bye,",
+     "s": 292.626,
+     "e": 294.476
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 294.596,
+     "e": 294.622
+    },
+    {
+     "shown": "explorers!",
+     "spoken": "explorers!",
+     "s": 294.622,
+     "e": 294.686
+    },
+    {
+     "shown": "See",
+     "spoken": "See",
+     "s": 295.176,
+     "e": 295.46
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 295.46,
+     "e": 295.744
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 295.744,
+     "e": 296.028
+    },
+    {
+     "shown": "our",
+     "spoken": "our",
+     "s": 296.028,
+     "e": 296.313
+    },
+    {
+     "shown": "next",
+     "spoken": "next",
+     "s": 296.313,
+     "e": 296.597
+    },
+    {
+     "shown": "magical",
+     "spoken": "magical",
+     "s": 296.597,
+     "e": 297.302
+    },
+    {
+     "shown": "story!",
+     "spoken": "story!",
+     "s": 297.302,
+     "e": 297.796
+    }
+   ]
+  }
+ ]
+}

@@ -19,7 +19,10 @@ Read `HOW-THE-VIDEOS-ARE-MADE.txt` (all of it), `src/cast.json`, `src/ep/e01.tsx
 
 ## 1. Pick today's story
 - Read `channel/history.json` (everything made) and `channel/ideas.json`.
-- Next episode number = highest eNN in `src/scripts.json` + 1.
+- Next episode number = highest eNN in `src/scripts.json` + 1. Ignore `xNN` entries: those are the 16:9 "Bobo the Story Explorer"
+  long videos (made on request, tracked in `channel/explorer-history.json`), not daily Shorts.
+- Bobo is now "Bobo the Story Explorer" in every video: baby bear in a blue hoodie + yellow backpack (drawn automatically),
+  curious, funny, kind and adventurous, calls viewers "little explorers". Rocky (grey rabbit) is also in the cast now.
 - Choose: an unused idea, or a fresh premise you invent. Rules: a different lesson than the last 2 episodes; a different
   main character than yesterday; at least one place or time of day (sunset/night/room) not used in the last 2 episodes;
   a different opening hook type than yesterday (Discovery / Problem / Wish / Surprise / Question / Challenge).
