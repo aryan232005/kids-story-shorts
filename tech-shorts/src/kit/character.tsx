@@ -27,7 +27,9 @@ export const Character: React.FC<{
   specs?: "eyes" | "head"; specsColor?: string;
   /** optional: custom arm angles [left, right] in degrees (overrides pose), hide both arms (draw your own), tilt ears outward (deg). */
   arms?: [number, number]; noArms?: boolean; earTilt?: number;
-}> = ({ id, x, y, size = 1, mood = "happy", pose = "idle", face = "right", holding, look = [0, 0], walk, talk, at, out, jump, specs, specsColor = "#dc2626", arms, noArms, earTilt = 0 }) => {
+  /** optional knitted scarf around the neck (color), e.g. scarf="#a855f7". */
+  scarf?: string;
+}> = ({ id, x, y, size = 1, mood = "happy", pose = "idle", face = "right", holding, look = [0, 0], walk, talk, at, out, jump, specs, specsColor = "#dc2626", arms, noArms, earTilt = 0, scarf }) => {
   const f = useCurrentFrame(); const { fps } = useVideoConfig(); const ctx = useContext(LineContext);
   const c = CAST[id]; if (!c) return <div style={{ position: "absolute", left: x - 150, top: y - 200, color: "red", fontSize: 50 }}>no cast "{id}"</div>;
   const species = c.species ?? "bunny", col = c.color, dark = shade(col, -0.35), light = shade(col, 0.55);
@@ -183,9 +185,26 @@ export const Character: React.FC<{
             {specs && <Specs on={specs} color={specsColor} />}
             {mood === "sleepy" && <text x={150} y={40} fontSize={30} fontWeight={900} fill="#64748b" fontFamily="Rubik">z</text>}
           </g></g>
+          {scarf && <Scarf color={scarf} sway={Math.sin(f / 12 + seed) * 5} />}
         </g>
       </svg>
     </div>
+  );
+};
+
+/** A lumpy hand-knitted scarf in the character's 200x270 space: a collar under the chin plus one hanging end with fringe. */
+const Scarf: React.FC<{ color: string; sway: number }> = ({ color, sway }) => {
+  const d = shade(color, -0.35), l = shade(color, 0.45);
+  return (
+    <g>
+      <g transform={`rotate(${sway} 122 186)`}>
+        <path d="M110 182 L136 180 L142 248 L116 250 Z" fill={color} stroke={d} strokeWidth={3} strokeLinejoin="round" />
+        {[200, 222].map((yy) => <path key={yy} d={`M${113 + (yy - 182) * 0.05} ${yy} L${138 + (yy - 182) * 0.09} ${yy - 1}`} stroke={l} strokeWidth={6} />)}
+        {[118, 125, 132, 139].map((fx) => <line key={fx} x1={fx} y1={249} x2={fx + 1} y2={262} stroke={d} strokeWidth={3} strokeLinecap="round" />)}
+      </g>
+      <path d="M46 158 Q100 194 154 158 L158 182 Q100 218 42 182 Z" fill={color} stroke={d} strokeWidth={3} strokeLinejoin="round" />
+      {[[56, 172], [78, 184], [100, 190], [122, 184], [144, 172]].map(([cx, cy], i) => <ellipse key={i} cx={cx} cy={cy} rx={9} ry={11} fill={i % 2 ? l : shade(color, 0.15)} stroke={d} strokeWidth={2} />)}
+    </g>
   );
 };
 

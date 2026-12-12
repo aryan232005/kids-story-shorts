@@ -226,5 +226,23 @@
   ],
   "style": "storybook bright",
   "music": "upbeat"
+ },
+ {
+  "episode": "e14",
+  "date": "2026-12-12",
+  "title": "Fizz and the Lumpy Scarf",
+  "lesson": "gratitude (every gift has love inside: say thank you)",
+  "cast": [
+   "fizz",
+   "mimi",
+   "bobo"
+  ],
+  "hook": "Wish",
+  "places": [
+   "Fizz's cosy room at night (twinkly lights, snow past the window, potted pine)",
+   "snowy hill outside Fizz's house at night (moon, stars, wind)"
+  ],
+  "style": "storybook chapters",
+  "music": "chill"
  }
 ]

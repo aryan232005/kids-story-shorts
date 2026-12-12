@@ -1,0 +1,1026 @@
+{
+ "episode": "e14",
+ "fps": 60,
+ "total": 49.31,
+ "voice": "voice/e14.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "narrator",
+   "s": 0,
+   "e": 3.61,
+   "shown": "Fizz wished for a shiny bell. But his gift went... squish!",
+   "spoken": "Fizz wished for a shiny bell. But his gift went... squish!",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 0.03,
+     "e": 0.237
+    },
+    {
+     "shown": "wished",
+     "spoken": "wished",
+     "s": 0.237,
+     "e": 0.598
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 0.598,
+     "e": 0.805
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 0.805,
+     "e": 1.012
+    },
+    {
+     "shown": "shiny",
+     "spoken": "shiny",
+     "s": 1.012,
+     "e": 1.373
+    },
+    {
+     "shown": "bell.",
+     "spoken": "bell.",
+     "s": 1.373,
+     "e": 1.58
+    },
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 1.86,
+     "e": 2.085
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 2.085,
+     "e": 2.31
+    },
+    {
+     "shown": "gift",
+     "spoken": "gift",
+     "s": 2.31,
+     "e": 2.535
+    },
+    {
+     "shown": "went...",
+     "spoken": "went...",
+     "s": 2.535,
+     "e": 2.76
+    },
+    {
+     "shown": "squish!",
+     "spoken": "squish!",
+     "s": 3.05,
+     "e": 3.58
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "narrator",
+   "s": 3.91,
+   "e": 6.41,
+   "shown": "It was gift night at Fizz's cosy house.",
+   "spoken": "It was gift night at Fizz's cosy house.",
+   "words": [
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 3.94,
+     "e": 4.219
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 4.219,
+     "e": 4.498
+    },
+    {
+     "shown": "gift",
+     "spoken": "gift",
+     "s": 4.498,
+     "e": 4.777
+    },
+    {
+     "shown": "night",
+     "spoken": "night",
+     "s": 4.777,
+     "e": 5.057
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 5.057,
+     "e": 5.336
+    },
+    {
+     "shown": "Fizz's",
+     "spoken": "Fizz's",
+     "s": 5.336,
+     "e": 5.615
+    },
+    {
+     "shown": "cosy",
+     "spoken": "cosy",
+     "s": 5.615,
+     "e": 6.101
+    },
+    {
+     "shown": "house.",
+     "spoken": "house.",
+     "s": 6.101,
+     "e": 6.38
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "mimi",
+   "s": 6.71,
+   "e": 9.17,
+   "shown": "I made it myself, Fizz. Open it!",
+   "spoken": "I made it myself, Fizz. Open it!",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 6.74,
+     "e": 7.023
+    },
+    {
+     "shown": "made",
+     "spoken": "made",
+     "s": 7.023,
+     "e": 7.306
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 7.306,
+     "e": 7.589
+    },
+    {
+     "shown": "myself,",
+     "spoken": "myself,",
+     "s": 7.589,
+     "e": 8.081
+    },
+    {
+     "shown": "Fizz.",
+     "spoken": "Fizz.",
+     "s": 8.081,
+     "e": 8.364
+    },
+    {
+     "shown": "Open",
+     "spoken": "Open",
+     "s": 8.364,
+     "e": 8.857
+    },
+    {
+     "shown": "it!",
+     "spoken": "it!",
+     "s": 8.857,
+     "e": 9.14
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 9.47,
+   "e": 12.91,
+   "shown": "Out came a scarf. Long, lumpy, and very purple!",
+   "spoken": "Out came a scarf. Long, lumpy, and very purple!",
+   "words": [
+    {
+     "shown": "Out",
+     "spoken": "Out",
+     "s": 9.5,
+     "e": 9.822
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 9.822,
+     "e": 10.145
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 10.145,
+     "e": 10.467
+    },
+    {
+     "shown": "scarf.",
+     "spoken": "scarf.",
+     "s": 10.467,
+     "e": 10.79
+    },
+    {
+     "shown": "Long,",
+     "spoken": "Long,",
+     "s": 10.79,
+     "e": 11.112
+    },
+    {
+     "shown": "lumpy,",
+     "spoken": "lumpy,",
+     "s": 11.112,
+     "e": 11.674
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 11.674,
+     "e": 11.996
+    },
+    {
+     "shown": "very",
+     "spoken": "very",
+     "s": 11.996,
+     "e": 12.558
+    },
+    {
+     "shown": "purple!",
+     "spoken": "purple!",
+     "s": 12.558,
+     "e": 12.88
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "narrator",
+   "s": 13.21,
+   "e": 16.35,
+   "shown": "Fizz frowned. It wasn't the shiny bell he wished for.",
+   "spoken": "Fizz frowned. It wasn't the shiny bell he wished for.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 13.24,
+     "e": 13.536
+    },
+    {
+     "shown": "frowned.",
+     "spoken": "frowned.",
+     "s": 13.536,
+     "e": 14.05
+    },
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 14.41,
+     "e": 14.611
+    },
+    {
+     "shown": "wasn't",
+     "spoken": "wasn't",
+     "s": 14.611,
+     "e": 14.813
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 14.813,
+     "e": 15.014
+    },
+    {
+     "shown": "shiny",
+     "spoken": "shiny",
+     "s": 15.014,
+     "e": 15.365
+    },
+    {
+     "shown": "bell",
+     "spoken": "bell",
+     "s": 15.365,
+     "e": 15.566
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 15.566,
+     "e": 15.768
+    },
+    {
+     "shown": "wished",
+     "spoken": "wished",
+     "s": 15.768,
+     "e": 16.119
+    },
+    {
+     "shown": "for.",
+     "spoken": "for.",
+     "s": 16.119,
+     "e": 16.32
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "fizz",
+   "s": 16.65,
+   "e": 17.82,
+   "shown": "Um... I don't really...",
+   "spoken": "Um... I don't really...",
+   "words": [
+    {
+     "shown": "Um...",
+     "spoken": "Um...",
+     "s": 16.68,
+     "e": 16.914
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 16.914,
+     "e": 17.148
+    },
+    {
+     "shown": "don't",
+     "spoken": "don't",
+     "s": 17.148,
+     "e": 17.382
+    },
+    {
+     "shown": "really...",
+     "spoken": "really...",
+     "s": 17.382,
+     "e": 17.79
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 18.12,
+   "e": 21.813,
+   "shown": "Then he saw Mimi's shy smile, and bits of yarn on her paws.",
+   "spoken": "Then he saw Mimi's shy smile, and bits of yarn on her paws.",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 18.15,
+     "e": 18.411
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 18.411,
+     "e": 18.672
+    },
+    {
+     "shown": "saw",
+     "spoken": "saw",
+     "s": 18.672,
+     "e": 18.933
+    },
+    {
+     "shown": "Mimi's",
+     "spoken": "Mimi's",
+     "s": 18.933,
+     "e": 19.388
+    },
+    {
+     "shown": "shy",
+     "spoken": "shy",
+     "s": 19.388,
+     "e": 19.649
+    },
+    {
+     "shown": "smile,",
+     "spoken": "smile,",
+     "s": 19.649,
+     "e": 19.91
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 20.28,
+     "e": 20.499
+    },
+    {
+     "shown": "bits",
+     "spoken": "bits",
+     "s": 20.499,
+     "e": 20.718
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 20.718,
+     "e": 20.937
+    },
+    {
+     "shown": "yarn",
+     "spoken": "yarn",
+     "s": 20.937,
+     "e": 21.156
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 21.156,
+     "e": 21.375
+    },
+    {
+     "shown": "her",
+     "spoken": "her",
+     "s": 21.375,
+     "e": 21.594
+    },
+    {
+     "shown": "paws.",
+     "spoken": "paws.",
+     "s": 21.594,
+     "e": 21.813
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "fizz",
+   "s": 22.113,
+   "e": 23.533,
+   "shown": "Did you make this just for me?",
+   "spoken": "Did you make this just for me?",
+   "words": [
+    {
+     "shown": "Did",
+     "spoken": "Did",
+     "s": 22.143,
+     "e": 22.338
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 22.338,
+     "e": 22.532
+    },
+    {
+     "shown": "make",
+     "spoken": "make",
+     "s": 22.532,
+     "e": 22.726
+    },
+    {
+     "shown": "this",
+     "spoken": "this",
+     "s": 22.726,
+     "e": 22.92
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 22.92,
+     "e": 23.115
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 23.115,
+     "e": 23.309
+    },
+    {
+     "shown": "me?",
+     "spoken": "me?",
+     "s": 23.309,
+     "e": 23.503
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "mimi",
+   "s": 23.833,
+   "e": 26.203,
+   "shown": "Every stitch! It took me a whole week.",
+   "spoken": "Every stitch! It took me a whole week.",
+   "words": [
+    {
+     "shown": "Every",
+     "spoken": "Every",
+     "s": 23.863,
+     "e": 24.25
+    },
+    {
+     "shown": "stitch!",
+     "spoken": "stitch!",
+     "s": 24.25,
+     "e": 24.62
+    },
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 24.7,
+     "e": 24.941
+    },
+    {
+     "shown": "took",
+     "spoken": "took",
+     "s": 24.941,
+     "e": 25.183
+    },
+    {
+     "shown": "me",
+     "spoken": "me",
+     "s": 25.183,
+     "e": 25.424
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 25.424,
+     "e": 25.569
+    },
+    {
+     "shown": "whole",
+     "spoken": "whole",
+     "s": 25.569,
+     "e": 25.81
+    },
+    {
+     "shown": "week.",
+     "spoken": "week.",
+     "s": 25.81,
+     "e": 26.1
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "fizz",
+   "s": 26.503,
+   "e": 28.273,
+   "shown": "Thank you, Mimi. That's a lot of love!",
+   "spoken": "Thank you, Mimi. That's a lot of love!",
+   "words": [
+    {
+     "shown": "Thank",
+     "spoken": "Thank",
+     "s": 26.533,
+     "e": 26.729
+    },
+    {
+     "shown": "you,",
+     "spoken": "you,",
+     "s": 26.729,
+     "e": 26.925
+    },
+    {
+     "shown": "Mimi.",
+     "spoken": "Mimi.",
+     "s": 26.925,
+     "e": 27.265
+    },
+    {
+     "shown": "That's",
+     "spoken": "That's",
+     "s": 27.265,
+     "e": 27.461
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 27.461,
+     "e": 27.656
+    },
+    {
+     "shown": "lot",
+     "spoken": "lot",
+     "s": 27.656,
+     "e": 27.852
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 27.852,
+     "e": 28.048
+    },
+    {
+     "shown": "love!",
+     "spoken": "love!",
+     "s": 28.048,
+     "e": 28.243
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 28.573,
+   "e": 32.643,
+   "shown": "That night, they stepped outside to watch the snow. Whoosh, went the wind!",
+   "spoken": "That night, they stepped outside to watch the snow. Whoosh, went the wind!",
+   "words": [
+    {
+     "shown": "That",
+     "spoken": "That",
+     "s": 28.603,
+     "e": 28.88
+    },
+    {
+     "shown": "night,",
+     "spoken": "night,",
+     "s": 28.88,
+     "e": 29.157
+    },
+    {
+     "shown": "they",
+     "spoken": "they",
+     "s": 29.157,
+     "e": 29.434
+    },
+    {
+     "shown": "stepped",
+     "spoken": "stepped",
+     "s": 29.434,
+     "e": 29.916
+    },
+    {
+     "shown": "outside",
+     "spoken": "outside",
+     "s": 29.916,
+     "e": 30.398
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 30.398,
+     "e": 30.675
+    },
+    {
+     "shown": "watch",
+     "spoken": "watch",
+     "s": 30.675,
+     "e": 30.952
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 30.952,
+     "e": 31.229
+    },
+    {
+     "shown": "snow.",
+     "spoken": "snow.",
+     "s": 31.229,
+     "e": 31.506
+    },
+    {
+     "shown": "Whoosh,",
+     "spoken": "Whoosh,",
+     "s": 31.506,
+     "e": 31.783
+    },
+    {
+     "shown": "went",
+     "spoken": "went",
+     "s": 31.783,
+     "e": 32.06
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 32.06,
+     "e": 32.336
+    },
+    {
+     "shown": "wind!",
+     "spoken": "wind!",
+     "s": 32.336,
+     "e": 32.613
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "bobo",
+   "s": 32.943,
+   "e": 34.973,
+   "shown": "Brrr! My nose is so cold!",
+   "spoken": "Burr! My nose is so cold!",
+   "words": [
+    {
+     "shown": "Brrr!",
+     "spoken": "Burr!",
+     "s": 32.973,
+     "e": 33.302
+    },
+    {
+     "shown": "My",
+     "spoken": "My",
+     "s": 33.302,
+     "e": 33.63
+    },
+    {
+     "shown": "nose",
+     "spoken": "nose",
+     "s": 33.63,
+     "e": 33.958
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 33.958,
+     "e": 34.287
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 34.287,
+     "e": 34.615
+    },
+    {
+     "shown": "cold!",
+     "spoken": "cold!",
+     "s": 34.615,
+     "e": 34.943
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "narrator",
+   "s": 35.273,
+   "e": 39.113,
+   "shown": "Fizz unwound the scarf. It was long enough to snuggle all three!",
+   "spoken": "Fizz unwound the scarf. It was long enough to snuggle all three!",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 35.303,
+     "e": 35.609
+    },
+    {
+     "shown": "unwound",
+     "spoken": "unwound",
+     "s": 35.609,
+     "e": 36.142
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 36.142,
+     "e": 36.447
+    },
+    {
+     "shown": "scarf.",
+     "spoken": "scarf.",
+     "s": 36.447,
+     "e": 36.753
+    },
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 37.133,
+     "e": 37.356
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 37.356,
+     "e": 37.58
+    },
+    {
+     "shown": "long",
+     "spoken": "long",
+     "s": 37.58,
+     "e": 37.803
+    },
+    {
+     "shown": "enough",
+     "spoken": "enough",
+     "s": 37.803,
+     "e": 38.191
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 38.191,
+     "e": 38.414
+    },
+    {
+     "shown": "snuggle",
+     "spoken": "snuggle",
+     "s": 38.414,
+     "e": 38.637
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 38.637,
+     "e": 38.86
+    },
+    {
+     "shown": "three!",
+     "spoken": "three!",
+     "s": 38.86,
+     "e": 39.083
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "fizz",
+   "s": 39.413,
+   "e": 41.803,
+   "shown": "Lumpy, purple, and super cosy. I love it!",
+   "spoken": "Lumpy, purple, and super cosy. I love it!",
+   "words": [
+    {
+     "shown": "Lumpy,",
+     "spoken": "Lumpy,",
+     "s": 39.443,
+     "e": 39.84
+    },
+    {
+     "shown": "purple,",
+     "spoken": "purple,",
+     "s": 39.84,
+     "e": 40.068
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 40.068,
+     "e": 40.296
+    },
+    {
+     "shown": "super",
+     "spoken": "super",
+     "s": 40.296,
+     "e": 40.693
+    },
+    {
+     "shown": "cosy.",
+     "spoken": "cosy.",
+     "s": 40.693,
+     "e": 41.09
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 41.09,
+     "e": 41.317
+    },
+    {
+     "shown": "love",
+     "spoken": "love",
+     "s": 41.317,
+     "e": 41.545
+    },
+    {
+     "shown": "it!",
+     "spoken": "it!",
+     "s": 41.545,
+     "e": 41.773
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "narrator",
+   "s": 42.103,
+   "e": 44.803,
+   "shown": "Every gift has love inside. Say thank you!",
+   "spoken": "Every gift has love inside. Say thank you!",
+   "words": [
+    {
+     "shown": "Every",
+     "spoken": "Every",
+     "s": 42.133,
+     "e": 42.632
+    },
+    {
+     "shown": "gift",
+     "spoken": "gift",
+     "s": 42.632,
+     "e": 42.832
+    },
+    {
+     "shown": "has",
+     "spoken": "has",
+     "s": 42.832,
+     "e": 43.033
+    },
+    {
+     "shown": "love",
+     "spoken": "love",
+     "s": 43.033,
+     "e": 43.234
+    },
+    {
+     "shown": "inside.",
+     "spoken": "inside.",
+     "s": 43.234,
+     "e": 43.583
+    },
+    {
+     "shown": "Say",
+     "spoken": "Say",
+     "s": 43.913,
+     "e": 44.2
+    },
+    {
+     "shown": "thank",
+     "spoken": "thank",
+     "s": 44.2,
+     "e": 44.487
+    },
+    {
+     "shown": "you!",
+     "spoken": "you!",
+     "s": 44.487,
+     "e": 44.773
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "bobo",
+   "s": 45.103,
+   "e": 49.31,
+   "shown": "What would YOU say, little explorers, if your gift went squish?",
+   "spoken": "What would YOU say, little explorers, if your gift went squish?",
+   "words": [
+    {
+     "shown": "What",
+     "spoken": "What",
+     "s": 45.133,
+     "e": 45.468
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 45.468,
+     "e": 45.803
+    },
+    {
+     "shown": "YOU",
+     "spoken": "YOU",
+     "s": 45.803,
+     "e": 46.137
+    },
+    {
+     "shown": "say,",
+     "spoken": "say,",
+     "s": 46.137,
+     "e": 46.472
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 46.472,
+     "e": 46.806
+    },
+    {
+     "shown": "explorers,",
+     "spoken": "explorers,",
+     "s": 46.806,
+     "e": 47.637
+    },
+    {
+     "shown": "if",
+     "spoken": "if",
+     "s": 47.637,
+     "e": 47.971
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "s": 47.971,
+     "e": 48.306
+    },
+    {
+     "shown": "gift",
+     "spoken": "gift",
+     "s": 48.306,
+     "e": 48.641
+    },
+    {
+     "shown": "went",
+     "spoken": "went",
+     "s": 48.641,
+     "e": 48.975
+    },
+    {
+     "shown": "squish?",
+     "spoken": "squish?",
+     "s": 48.975,
+     "e": 49.31
+    }
+   ]
+  }
+ ]
+}
