@@ -23,7 +23,7 @@ const Rocky: React.FC<Who> = (p) => <Character id="rocky" x={400} y={GY} size={0
 
 /* ============================== the forest ============================== */
 
-type Time = "day" | "morning" | "sunset";
+export type Time = "day" | "morning" | "sunset";
 const SKIES: Record<Time, [string, string]> = { day: ["#7dd3fc", "#e0f2fe"], morning: ["#fdba74", "#fef3c7"], sunset: ["#fb923c", "#fde68a"] };
 
 const FLOWERS: [number, number, string][] = Array.from({ length: 22 }, (_, i) => [((i * 389) % 1880) + 20, 770 + ((i * 53) % 90), ["#f472b6", "#facc15", "#a78bfa", "#fb7185", "#ffffff"][i % 5]]);
@@ -136,7 +136,7 @@ const Plot: React.FC<PlotProps> = ({ x = PX, g = 0, bloom = 0, hole = 0, seedIn,
 };
 
 /** The whole forest clearing. storm 0..1 darkens the sky; wind 0..1 bends the trees. */
-const World: React.FC<{ time?: Time; storm?: number; wind?: number; scroll?: number; oldTree?: boolean; glint?: number; plot?: PlotProps; sun?: boolean }> =
+export const World: React.FC<{ time?: Time; storm?: number; wind?: number; scroll?: number; oldTree?: boolean; glint?: number; plot?: PlotProps; sun?: boolean }> =
   ({ time = "day", storm = 0, wind = 0, scroll = 0, oldTree, glint, plot, sun = true }) => {
     const f = useCurrentFrame(); const [a, b] = SKIES[time];
     const bend = wind * (6 + Math.sin(f / 5) * 4);
@@ -170,7 +170,7 @@ const World: React.FC<{ time?: Time; storm?: number; wind?: number; scroll?: num
 /* ============================== little helpers ============================== */
 
 /** Music notes floating up from a point. */
-const Notes: React.FC<{ x: number; y: number; at?: number }> = ({ x, y, at = 0 }) => {
+export const Notes: React.FC<{ x: number; y: number; at?: number }> = ({ x, y, at = 0 }) => {
   const f = useCurrentFrame(); if (f < at) return null;
   return <>{[0, 1, 2, 3].map((i) => {
     const t = ((f - at) / 60 + i / 4) % 1;
@@ -181,7 +181,7 @@ const Notes: React.FC<{ x: number; y: number; at?: number }> = ({ x, y, at = 0 }
 };
 
 /** Butterflies fluttering around a centre point. */
-const Butterflies: React.FC<{ cx: number; cy: number; at?: number; n?: number; spread?: number }> = ({ cx, cy, at = 0, n = 6, spread = 320 }) => {
+export const Butterflies: React.FC<{ cx: number; cy: number; at?: number; n?: number; spread?: number }> = ({ cx, cy, at = 0, n = 6, spread = 320 }) => {
   const f = useCurrentFrame(); if (f < at) return null;
   const p = ease(f, at, 30);
   return <>{Array.from({ length: n }, (_, i) => {
@@ -196,7 +196,7 @@ const Butterflies: React.FC<{ cx: number; cy: number; at?: number; n?: number; s
 };
 
 /** A little round bird (sitting in a nest when `nest`). */
-const Bird: React.FC<{ x: number; y: number; color?: string; nest?: boolean; at?: number; flyFrom?: [number, number] }> = ({ x, y, color = "#60a5fa", nest, at = 0, flyFrom }) => {
+export const Bird: React.FC<{ x: number; y: number; color?: string; nest?: boolean; at?: number; flyFrom?: [number, number] }> = ({ x, y, color = "#60a5fa", nest, at = 0, flyFrom }) => {
   const f = useCurrentFrame(); if (f < at) return null;
   const p = flyFrom ? ease(f, at, 40) : 1;
   const bx = flyFrom ? flyFrom[0] + (x - flyFrom[0]) * p : x, by = flyFrom ? flyFrom[1] + (y - flyFrom[1]) * p - Math.sin(p * Math.PI) * 60 : y;
@@ -212,7 +212,7 @@ const Bird: React.FC<{ x: number; y: number; color?: string; nest?: boolean; at?
 };
 
 /** Wooden title sign: "Bobo the Story Explorer". */
-const TitleSign: React.FC<{ x?: number; y?: number; scale?: number; at?: number }> = ({ x = 1380, y = 330, scale = 1, at }) => (
+export const TitleSign: React.FC<{ x?: number; y?: number; scale?: number; at?: number }> = ({ x = 1380, y = 330, scale = 1, at }) => (
   <Pop at={at} from="up">
     <div style={{ position: "absolute", left: x - 360 * scale, top: y - 190 * scale, width: 720 * scale, transform: `rotate(-3deg)` }}>
       <div style={{ background: "linear-gradient(180deg,#c2783a,#92400e)", border: `${10 * scale}px solid #5b2a0b`, borderRadius: 34 * scale, padding: `${18 * scale}px ${20 * scale}px ${26 * scale}px`, textAlign: "center", boxShadow: "0 14px 0 rgba(0,0,0,0.18)" }}>
@@ -224,7 +224,7 @@ const TitleSign: React.FC<{ x?: number; y?: number; scale?: number; at?: number 
 );
 
 /** A little calendar page. */
-const Cal: React.FC<{ x: number; y: number; label: string; at?: number; color?: string }> = ({ x, y, label, at, color = "#ef4444" }) => (
+export const Cal: React.FC<{ x: number; y: number; label: string; at?: number; color?: string }> = ({ x, y, label, at, color = "#ef4444" }) => (
   <Pop at={at} from="down">
     <div style={{ position: "absolute", left: x - 150, top: y - 110, width: 300, borderRadius: 26, overflow: "hidden", background: "white", border: "6px solid #334155", boxShadow: "0 10px 0 rgba(0,0,0,0.15)", textAlign: "center", fontFamily: "Rubik", fontWeight: 900 }}>
       <div style={{ background: color, height: 52 }} />
@@ -252,7 +252,7 @@ const Seed: React.FC<{ x: number; y: number; size?: number; at?: number; glow?: 
 };
 
 /** Close-up of the garden patch: the world scaled around the patch. */
-const Close: React.FC<{ to?: number; at?: number; dur?: number; cx?: number; cy?: number; children: React.ReactNode }> = ({ to = 1.8, at = 0, dur = 30, cx = PX, cy = GY - 80, children }) => {
+export const Close: React.FC<{ to?: number; at?: number; dur?: number; cx?: number; cy?: number; children: React.ReactNode }> = ({ to = 1.8, at = 0, dur = 30, cx = PX, cy = GY - 80, children }) => {
   const f = useCurrentFrame(); const s = 1 + (to - 1) * ease(f, at, dur);
   return <AbsoluteFill style={{ transform: `scale(${s})`, transformOrigin: `${cx}px ${cy}px` }}>{children}</AbsoluteFill>;
 };

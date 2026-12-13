@@ -72,5 +72,33 @@
   "speed": 0.88,
   "outfit": "shawl",
   "personality": "Bobo's wise, gentle grandmother bear (round glasses, pink shawl); appears in memories"
+ },
+ "lulu": {
+  "name": "Lulu",
+  "species": "bunny",
+  "color": "#fde68a",
+  "voice": "af_nicole",
+  "pitch": 1.15,
+  "speed": 0.95,
+  "accessory": "flower",
+  "personality": "small, shy yellow bunny, new to the forest; Bobo's first friend in x02 (pink flower on her ear)"
+ },
+ "squirrel": {
+  "name": "Squirrel",
+  "species": "squirrel",
+  "color": "#b45309",
+  "voice": "am_liam",
+  "pitch": 1.22,
+  "speed": 1.05,
+  "personality": "bouncy little squirrel at the playground"
+ },
+ "deer": {
+  "name": "Little Deer",
+  "species": "deer",
+  "color": "#d6a36a",
+  "voice": "af_bella",
+  "pitch": 1.15,
+  "speed": 1.0,
+  "personality": "gentle little fawn, a bit shy"
  }
 }

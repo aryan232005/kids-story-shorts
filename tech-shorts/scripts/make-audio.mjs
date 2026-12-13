@@ -22,6 +22,7 @@ export const MOODS = {
   e13: { mood: "upbeat", seed: 1791 },
   e14: { mood: "chill", seed: 1913 },
   x01: { mood: "gentle", seed: 2101 }, // Bobo the Story Explorer ep 1 (16:9, ~5 min)
+  x02: { mood: "playful", seed: 2237 }, // Bobo the Story Explorer ep 2 (16:9)
 };
 
 import { existsSync, statSync } from "node:fs";

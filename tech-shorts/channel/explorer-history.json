@@ -24,5 +24,29 @@
   ],
   "music": "gentle",
   "script": "Aryan's own script (signature greeting added as line 0)"
+ },
+ {
+  "episode": "x02",
+  "date": "2026-12-13",
+  "series": "Bobo the Story Explorer",
+  "format": "16:9, 4:56",
+  "title": "Bobo and the Little Friend Nobody Noticed",
+  "lesson": "be kind, include everyone, never let anyone feel alone",
+  "cast": [
+   "bobo",
+   "lulu",
+   "squirrel",
+   "deer",
+   "pip",
+   "rocky",
+   "tula"
+  ],
+  "places": [
+   "forest morning",
+   "playground with swings, slide and a big tree",
+   "playground at sunset"
+  ],
+  "music": "playful",
+  "script": "Aryan's own script (Watermelon Kids); greeting added, 'overalls' -> 'hoodie', Mimi -> Lulu (new yellow bunny), speech tags dropped"
  }
 ]

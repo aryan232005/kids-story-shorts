@@ -15,5 +15,6 @@ import e12 from "./e12";
 import e13 from "./e13";
 import e14 from "./e14";
 import x01 from "./x01";
+import x02 from "./x02";
 
-export const episodes: Record<string, EpisodeDef> = { e01, e02, e03, e04, e05, e06, e07, e08, e09, e10, e11, e12, e13, e14, x01 };
+export const episodes: Record<string, EpisodeDef> = { e01, e02, e03, e04, e05, e06, e07, e08, e09, e10, e11, e12, e13, e14, x01, x02 };
