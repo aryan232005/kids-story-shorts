@@ -1,0 +1,1062 @@
+{
+ "episode": "e15",
+ "fps": 60,
+ "total": 54.04,
+ "voice": "voice/e15.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "narrator",
+   "s": 0,
+   "e": 2.72,
+   "shown": "Mimi found a tiny light, blinking in a puddle!",
+   "spoken": "Mimi found a tiny light, blinking in a puddle!",
+   "words": [
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 0.03,
+     "e": 0.436
+    },
+    {
+     "shown": "found",
+     "spoken": "found",
+     "s": 0.436,
+     "e": 0.669
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 0.669,
+     "e": 0.901
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 0.901,
+     "e": 1.307
+    },
+    {
+     "shown": "light,",
+     "spoken": "light,",
+     "s": 1.307,
+     "e": 1.54
+    },
+    {
+     "shown": "blinking",
+     "spoken": "blinking",
+     "s": 1.84,
+     "e": 2.152
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 2.152,
+     "e": 2.331
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 2.331,
+     "e": 2.511
+    },
+    {
+     "shown": "puddle!",
+     "spoken": "puddle!",
+     "s": 2.511,
+     "e": 2.69
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "narrator",
+   "s": 3.02,
+   "e": 7.34,
+   "shown": "Plip, plop. The rain had stopped. Mimi and Bobo were splashing home.",
+   "spoken": "Plip, plop. The rain had stopped. Mimi and Bobo were splashing home.",
+   "words": [
+    {
+     "shown": "Plip,",
+     "spoken": "Plip,",
+     "s": 3.04,
+     "e": 3.23
+    },
+    {
+     "shown": "plop.",
+     "spoken": "plop.",
+     "s": 3.35,
+     "e": 3.74
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 3.91,
+     "e": 4.131
+    },
+    {
+     "shown": "rain",
+     "spoken": "rain",
+     "s": 4.131,
+     "e": 4.353
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 4.353,
+     "e": 4.574
+    },
+    {
+     "shown": "stopped.",
+     "spoken": "stopped.",
+     "s": 4.574,
+     "e": 4.96
+    },
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 5.39,
+     "e": 5.796
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 5.796,
+     "e": 6.03
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 6.03,
+     "e": 6.436
+    },
+    {
+     "shown": "were",
+     "spoken": "were",
+     "s": 6.436,
+     "e": 6.67
+    },
+    {
+     "shown": "splashing",
+     "spoken": "splashing",
+     "s": 6.67,
+     "e": 7.076
+    },
+    {
+     "shown": "home.",
+     "spoken": "home.",
+     "s": 7.076,
+     "e": 7.31
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "mimi",
+   "s": 7.64,
+   "e": 11.05,
+   "shown": "Look, Bobo! A little firefly. Its wings are all wet!",
+   "spoken": "Look, Bobo! A little firefly. Its wings are all wet!",
+   "words": [
+    {
+     "shown": "Look,",
+     "spoken": "Look,",
+     "s": 7.67,
+     "e": 7.944
+    },
+    {
+     "shown": "Bobo!",
+     "spoken": "Bobo!",
+     "s": 7.944,
+     "e": 8.421
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 8.421,
+     "e": 8.695
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 8.695,
+     "e": 8.969
+    },
+    {
+     "shown": "firefly.",
+     "spoken": "firefly.",
+     "s": 8.969,
+     "e": 9.65
+    },
+    {
+     "shown": "Its",
+     "spoken": "Its",
+     "s": 9.65,
+     "e": 9.924
+    },
+    {
+     "shown": "wings",
+     "spoken": "wings",
+     "s": 9.924,
+     "e": 10.198
+    },
+    {
+     "shown": "are",
+     "spoken": "are",
+     "s": 10.198,
+     "e": 10.472
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 10.472,
+     "e": 10.746
+    },
+    {
+     "shown": "wet!",
+     "spoken": "wet!",
+     "s": 10.746,
+     "e": 11.02
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "bobo",
+   "s": 11.35,
+   "e": 13.74,
+   "shown": "It's so tiny. Can we even help?",
+   "spoken": "It's so tiny. Can we even help?",
+   "words": [
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "s": 11.38,
+     "e": 11.655
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 11.655,
+     "e": 11.929
+    },
+    {
+     "shown": "tiny.",
+     "spoken": "tiny.",
+     "s": 11.929,
+     "e": 12.408
+    },
+    {
+     "shown": "Can",
+     "spoken": "Can",
+     "s": 12.408,
+     "e": 12.682
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 12.682,
+     "e": 12.957
+    },
+    {
+     "shown": "even",
+     "spoken": "even",
+     "s": 12.957,
+     "e": 13.435
+    },
+    {
+     "shown": "help?",
+     "spoken": "help?",
+     "s": 13.435,
+     "e": 13.71
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "mimi",
+   "s": 14.04,
+   "e": 16.53,
+   "shown": "I'm small too. Small friends matter!",
+   "spoken": "I'm small too. Small friends matter!",
+   "words": [
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 14.07,
+     "e": 14.583
+    },
+    {
+     "shown": "small",
+     "spoken": "small",
+     "s": 14.583,
+     "e": 15.097
+    },
+    {
+     "shown": "too.",
+     "spoken": "too.",
+     "s": 15.097,
+     "e": 15.61
+    },
+    {
+     "shown": "Small",
+     "spoken": "Small",
+     "s": 15.72,
+     "e": 15.929
+    },
+    {
+     "shown": "friends",
+     "spoken": "friends",
+     "s": 15.929,
+     "e": 16.137
+    },
+    {
+     "shown": "matter!",
+     "spoken": "matter!",
+     "s": 16.137,
+     "e": 16.5
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "narrator",
+   "s": 16.83,
+   "e": 19.98,
+   "shown": "Mimi slid a leaf under it. Gently... up it came!",
+   "spoken": "Mimi slid a leaf under it. Gently... up it came!",
+   "words": [
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 16.86,
+     "e": 17.167
+    },
+    {
+     "shown": "slid",
+     "spoken": "slid",
+     "s": 17.167,
+     "e": 17.344
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 17.344,
+     "e": 17.52
+    },
+    {
+     "shown": "leaf",
+     "spoken": "leaf",
+     "s": 17.52,
+     "e": 17.696
+    },
+    {
+     "shown": "under",
+     "spoken": "under",
+     "s": 17.696,
+     "e": 18.004
+    },
+    {
+     "shown": "it.",
+     "spoken": "it.",
+     "s": 18.004,
+     "e": 18.18
+    },
+    {
+     "shown": "Gently...",
+     "spoken": "Gently...",
+     "s": 18.46,
+     "e": 19.04
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 19.31,
+     "e": 19.523
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 19.523,
+     "e": 19.737
+    },
+    {
+     "shown": "came!",
+     "spoken": "came!",
+     "s": 19.737,
+     "e": 19.95
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 20.28,
+   "e": 22.78,
+   "shown": "She set it on a dry flower, and they waited.",
+   "spoken": "She set it on a dry flower, and they waited.",
+   "words": [
+    {
+     "shown": "She",
+     "spoken": "She",
+     "s": 20.31,
+     "e": 20.505
+    },
+    {
+     "shown": "set",
+     "spoken": "set",
+     "s": 20.505,
+     "e": 20.7
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 20.7,
+     "e": 20.895
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 20.895,
+     "e": 21.09
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 21.09,
+     "e": 21.285
+    },
+    {
+     "shown": "dry",
+     "spoken": "dry",
+     "s": 21.285,
+     "e": 21.48
+    },
+    {
+     "shown": "flower,",
+     "spoken": "flower,",
+     "s": 21.48,
+     "e": 21.82
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 22.09,
+     "e": 22.266
+    },
+    {
+     "shown": "they",
+     "spoken": "they",
+     "s": 22.266,
+     "e": 22.443
+    },
+    {
+     "shown": "waited.",
+     "spoken": "waited.",
+     "s": 22.443,
+     "e": 22.75
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 23.08,
+   "e": 27.3,
+   "shown": "Blink, blink! The firefly flew up, did a happy loop, and zoomed away.",
+   "spoken": "Blink, blink! The firefly flew up, did a happy loop, and zoomed away.",
+   "words": [
+    {
+     "shown": "Blink,",
+     "spoken": "Blink,",
+     "s": 23.11,
+     "e": 23.359
+    },
+    {
+     "shown": "blink!",
+     "spoken": "blink!",
+     "s": 23.359,
+     "e": 23.608
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 23.608,
+     "e": 23.857
+    },
+    {
+     "shown": "firefly",
+     "spoken": "firefly",
+     "s": 23.857,
+     "e": 24.475
+    },
+    {
+     "shown": "flew",
+     "spoken": "flew",
+     "s": 24.475,
+     "e": 24.724
+    },
+    {
+     "shown": "up,",
+     "spoken": "up,",
+     "s": 24.724,
+     "e": 24.973
+    },
+    {
+     "shown": "did",
+     "spoken": "did",
+     "s": 24.973,
+     "e": 25.222
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 25.222,
+     "e": 25.471
+    },
+    {
+     "shown": "happy",
+     "spoken": "happy",
+     "s": 25.471,
+     "e": 25.905
+    },
+    {
+     "shown": "loop,",
+     "spoken": "loop,",
+     "s": 25.905,
+     "e": 26.154
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 26.154,
+     "e": 26.403
+    },
+    {
+     "shown": "zoomed",
+     "spoken": "zoomed",
+     "s": 26.403,
+     "e": 26.836
+    },
+    {
+     "shown": "away.",
+     "spoken": "away.",
+     "s": 26.836,
+     "e": 27.27
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 27.6,
+   "e": 30.46,
+   "shown": "But soon the sun was gone, and the path got dark.",
+   "spoken": "But soon the sun was gone, and the path got dark.",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 27.63,
+     "e": 27.853
+    },
+    {
+     "shown": "soon",
+     "spoken": "soon",
+     "s": 27.853,
+     "e": 28.077
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 28.077,
+     "e": 28.3
+    },
+    {
+     "shown": "sun",
+     "spoken": "sun",
+     "s": 28.3,
+     "e": 28.523
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 28.523,
+     "e": 28.747
+    },
+    {
+     "shown": "gone,",
+     "spoken": "gone,",
+     "s": 28.747,
+     "e": 28.97
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 29.26,
+     "e": 29.494
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 29.494,
+     "e": 29.728
+    },
+    {
+     "shown": "path",
+     "spoken": "path",
+     "s": 29.728,
+     "e": 29.962
+    },
+    {
+     "shown": "got",
+     "spoken": "got",
+     "s": 29.962,
+     "e": 30.196
+    },
+    {
+     "shown": "dark.",
+     "spoken": "dark.",
+     "s": 30.196,
+     "e": 30.43
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "bobo",
+   "s": 30.76,
+   "e": 32.36,
+   "shown": "Hmm. Which way is home?",
+   "spoken": "Hmm. Which way is home?",
+   "words": [
+    {
+     "shown": "Hmm.",
+     "spoken": "Hmm.",
+     "s": 30.79,
+     "e": 31.098
+    },
+    {
+     "shown": "Which",
+     "spoken": "Which",
+     "s": 31.098,
+     "e": 31.406
+    },
+    {
+     "shown": "way",
+     "spoken": "way",
+     "s": 31.406,
+     "e": 31.714
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 31.714,
+     "e": 32.022
+    },
+    {
+     "shown": "home?",
+     "spoken": "home?",
+     "s": 32.022,
+     "e": 32.33
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 32.66,
+   "e": 35.74,
+   "shown": "Then something blinked. Then another. Then a hundred more!",
+   "spoken": "Then something blinked. Then another. Then a hundred more!",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 32.69,
+     "e": 32.885
+    },
+    {
+     "shown": "something",
+     "spoken": "something",
+     "s": 32.885,
+     "e": 33.37
+    },
+    {
+     "shown": "blinked.",
+     "spoken": "blinked.",
+     "s": 33.37,
+     "e": 33.71
+    },
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 33.93,
+     "e": 34.091
+    },
+    {
+     "shown": "another.",
+     "spoken": "another.",
+     "s": 34.091,
+     "e": 34.49
+    },
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 34.78,
+     "e": 34.976
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 34.976,
+     "e": 35.172
+    },
+    {
+     "shown": "hundred",
+     "spoken": "hundred",
+     "s": 35.172,
+     "e": 35.514
+    },
+    {
+     "shown": "more!",
+     "spoken": "more!",
+     "s": 35.514,
+     "e": 35.71
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "narrator",
+   "s": 36.04,
+   "e": 38.82,
+   "shown": "The little firefly came back, with all its friends!",
+   "spoken": "The little firefly came back, with all its friends!",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 36.07,
+     "e": 36.305
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 36.305,
+     "e": 36.539
+    },
+    {
+     "shown": "firefly",
+     "spoken": "firefly",
+     "s": 36.539,
+     "e": 37.121
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 37.121,
+     "e": 37.355
+    },
+    {
+     "shown": "back,",
+     "spoken": "back,",
+     "s": 37.355,
+     "e": 37.59
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 37.76,
+     "e": 38.018
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 38.018,
+     "e": 38.275
+    },
+    {
+     "shown": "its",
+     "spoken": "its",
+     "s": 38.275,
+     "e": 38.533
+    },
+    {
+     "shown": "friends!",
+     "spoken": "friends!",
+     "s": 38.533,
+     "e": 38.79
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "narrator",
+   "s": 39.12,
+   "e": 42.83,
+   "shown": "They glowed along the path like tiny lanterns, all the way home.",
+   "spoken": "They glowed along the path like tiny lanterns, all the way home.",
+   "words": [
+    {
+     "shown": "They",
+     "spoken": "They",
+     "s": 39.15,
+     "e": 39.374
+    },
+    {
+     "shown": "glowed",
+     "spoken": "glowed",
+     "s": 39.374,
+     "e": 39.765
+    },
+    {
+     "shown": "along",
+     "spoken": "along",
+     "s": 39.765,
+     "e": 40.156
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 40.156,
+     "e": 40.38
+    },
+    {
+     "shown": "path",
+     "spoken": "path",
+     "s": 40.38,
+     "e": 40.604
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 40.604,
+     "e": 40.829
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 40.829,
+     "e": 41.219
+    },
+    {
+     "shown": "lanterns,",
+     "spoken": "lanterns,",
+     "s": 41.219,
+     "e": 41.61
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 41.95,
+     "e": 42.163
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 42.163,
+     "e": 42.375
+    },
+    {
+     "shown": "way",
+     "spoken": "way",
+     "s": 42.375,
+     "e": 42.588
+    },
+    {
+     "shown": "home.",
+     "spoken": "home.",
+     "s": 42.588,
+     "e": 42.8
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "bobo",
+   "s": 43.13,
+   "e": 45.74,
+   "shown": "Wow! Tiny friends make a big glow!",
+   "spoken": "Wow! Tiny friends make a big glow!",
+   "words": [
+    {
+     "shown": "Wow!",
+     "spoken": "Wow!",
+     "s": 43.16,
+     "e": 43.63
+    },
+    {
+     "shown": "Tiny",
+     "spoken": "Tiny",
+     "s": 43.81,
+     "e": 44.301
+    },
+    {
+     "shown": "friends",
+     "spoken": "friends",
+     "s": 44.301,
+     "e": 44.583
+    },
+    {
+     "shown": "make",
+     "spoken": "make",
+     "s": 44.583,
+     "e": 44.864
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 44.864,
+     "e": 45.146
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 45.146,
+     "e": 45.428
+    },
+    {
+     "shown": "glow!",
+     "spoken": "glow!",
+     "s": 45.428,
+     "e": 45.71
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "narrator",
+   "s": 46.04,
+   "e": 50.5,
+   "shown": "Big or small, everyone matters. A little kindness shines so bright!",
+   "spoken": "Big or small, everyone matters. A little kindness shines so bright!",
+   "words": [
+    {
+     "shown": "Big",
+     "spoken": "Big",
+     "s": 46.07,
+     "e": 46.443
+    },
+    {
+     "shown": "or",
+     "spoken": "or",
+     "s": 46.443,
+     "e": 46.817
+    },
+    {
+     "shown": "small,",
+     "spoken": "small,",
+     "s": 46.817,
+     "e": 47.19
+    },
+    {
+     "shown": "everyone",
+     "spoken": "everyone",
+     "s": 47.32,
+     "e": 47.855
+    },
+    {
+     "shown": "matters.",
+     "spoken": "matters.",
+     "s": 47.855,
+     "e": 48.23
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 48.67,
+     "e": 48.911
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 48.911,
+     "e": 49.151
+    },
+    {
+     "shown": "kindness",
+     "spoken": "kindness",
+     "s": 49.151,
+     "e": 49.57
+    },
+    {
+     "shown": "shines",
+     "spoken": "shines",
+     "s": 49.57,
+     "e": 49.989
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 49.989,
+     "e": 50.229
+    },
+    {
+     "shown": "bright!",
+     "spoken": "bright!",
+     "s": 50.229,
+     "e": 50.47
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "bobo",
+   "s": 50.8,
+   "e": 54.04,
+   "shown": "Little explorers, would YOU help a tiny friend?",
+   "spoken": "Little explorers, would you help a tiny friend?",
+   "words": [
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 50.83,
+     "e": 51.195
+    },
+    {
+     "shown": "explorers,",
+     "spoken": "explorers,",
+     "s": 51.195,
+     "e": 52.1
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 52.32,
+     "e": 52.571
+    },
+    {
+     "shown": "YOU",
+     "spoken": "you",
+     "s": 52.571,
+     "e": 52.821
+    },
+    {
+     "shown": "help",
+     "spoken": "help",
+     "s": 52.821,
+     "e": 53.072
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 53.072,
+     "e": 53.323
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 53.323,
+     "e": 53.759
+    },
+    {
+     "shown": "friend?",
+     "spoken": "friend?",
+     "s": 53.759,
+     "e": 54.01
+    }
+   ]
+  }
+ ]
+}
