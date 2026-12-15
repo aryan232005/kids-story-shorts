@@ -1,0 +1,1014 @@
+{
+ "episode": "e16",
+ "fps": 60,
+ "total": 53.016,
+ "voice": "voice/e16.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "narrator",
+   "s": 0,
+   "e": 2.77,
+   "shown": "Plop! Rocky's snow bunny fell over. Again!",
+   "spoken": "Plop! Rocky's snow bunny fell over. Again!",
+   "words": [
+    {
+     "shown": "Plop!",
+     "spoken": "Plop!",
+     "s": 0.02,
+     "e": 0.293
+    },
+    {
+     "shown": "Rocky's",
+     "spoken": "Rocky's",
+     "s": 0.293,
+     "e": 0.768
+    },
+    {
+     "shown": "snow",
+     "spoken": "snow",
+     "s": 0.768,
+     "e": 1.041
+    },
+    {
+     "shown": "bunny",
+     "spoken": "bunny",
+     "s": 1.041,
+     "e": 1.517
+    },
+    {
+     "shown": "fell",
+     "spoken": "fell",
+     "s": 1.517,
+     "e": 1.79
+    },
+    {
+     "shown": "over.",
+     "spoken": "over.",
+     "s": 1.79,
+     "e": 2.265
+    },
+    {
+     "shown": "Again!",
+     "spoken": "Again!",
+     "s": 2.265,
+     "e": 2.74
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "narrator",
+   "s": 3.07,
+   "e": 5.98,
+   "shown": "It was a bright, snowy morning on Hoppleberry Hill.",
+   "spoken": "It was a bright, snowy morning on Hoppleberry Hill.",
+   "words": [
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 3.1,
+     "e": 3.285
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 3.285,
+     "e": 3.47
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 3.47,
+     "e": 3.655
+    },
+    {
+     "shown": "bright,",
+     "spoken": "bright,",
+     "s": 3.655,
+     "e": 3.84
+    },
+    {
+     "shown": "snowy",
+     "spoken": "snowy",
+     "s": 4.02,
+     "e": 4.406
+    },
+    {
+     "shown": "morning",
+     "spoken": "morning",
+     "s": 4.406,
+     "e": 4.792
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 4.792,
+     "e": 5.014
+    },
+    {
+     "shown": "Hoppleberry",
+     "spoken": "Hoppleberry",
+     "s": 5.014,
+     "e": 5.728
+    },
+    {
+     "shown": "Hill.",
+     "spoken": "Hill.",
+     "s": 5.728,
+     "e": 5.95
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "rocky",
+   "s": 6.28,
+   "e": 9.59,
+   "shown": "I keep making mistakes. I'm no good at this!",
+   "spoken": "I keep making mistakes. I'm no good at this!",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 6.31,
+     "e": 6.6
+    },
+    {
+     "shown": "keep",
+     "spoken": "keep",
+     "s": 6.6,
+     "e": 6.889
+    },
+    {
+     "shown": "making",
+     "spoken": "making",
+     "s": 6.889,
+     "e": 7.393
+    },
+    {
+     "shown": "mistakes.",
+     "spoken": "mistakes.",
+     "s": 7.393,
+     "e": 8.112
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 8.112,
+     "e": 8.402
+    },
+    {
+     "shown": "no",
+     "spoken": "no",
+     "s": 8.402,
+     "e": 8.691
+    },
+    {
+     "shown": "good",
+     "spoken": "good",
+     "s": 8.691,
+     "e": 8.981
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 8.981,
+     "e": 9.27
+    },
+    {
+     "shown": "this!",
+     "spoken": "this!",
+     "s": 9.27,
+     "e": 9.56
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 9.89,
+   "e": 12.97,
+   "shown": "Crunch, crunch. Bobo came stomping through the snow.",
+   "spoken": "Crunch, crunch. Bobo came stomping through the snow.",
+   "words": [
+    {
+     "shown": "Crunch,",
+     "spoken": "Crunch,",
+     "s": 9.92,
+     "e": 10.239
+    },
+    {
+     "shown": "crunch.",
+     "spoken": "crunch.",
+     "s": 10.239,
+     "e": 10.557
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 10.557,
+     "e": 11.111
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 11.111,
+     "e": 11.43
+    },
+    {
+     "shown": "stomping",
+     "spoken": "stomping",
+     "s": 11.43,
+     "e": 11.984
+    },
+    {
+     "shown": "through",
+     "spoken": "through",
+     "s": 11.984,
+     "e": 12.303
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 12.303,
+     "e": 12.621
+    },
+    {
+     "shown": "snow.",
+     "spoken": "snow.",
+     "s": 12.621,
+     "e": 12.94
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "bobo",
+   "s": 13.27,
+   "e": 16.59,
+   "shown": "Mistakes aren't bad, Rocky. They help us learn!",
+   "spoken": "Mistakes aren't bad, Rocky. They help us learn!",
+   "words": [
+    {
+     "shown": "Mistakes",
+     "spoken": "Mistakes",
+     "s": 13.3,
+     "e": 14.038
+    },
+    {
+     "shown": "aren't",
+     "spoken": "aren't",
+     "s": 14.038,
+     "e": 14.556
+    },
+    {
+     "shown": "bad,",
+     "spoken": "bad,",
+     "s": 14.556,
+     "e": 14.853
+    },
+    {
+     "shown": "Rocky.",
+     "spoken": "Rocky.",
+     "s": 14.853,
+     "e": 15.371
+    },
+    {
+     "shown": "They",
+     "spoken": "They",
+     "s": 15.371,
+     "e": 15.668
+    },
+    {
+     "shown": "help",
+     "spoken": "help",
+     "s": 15.668,
+     "e": 15.965
+    },
+    {
+     "shown": "us",
+     "spoken": "us",
+     "s": 15.965,
+     "e": 16.263
+    },
+    {
+     "shown": "learn!",
+     "spoken": "learn!",
+     "s": 16.263,
+     "e": 16.56
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "rocky",
+   "s": 16.89,
+   "e": 18.7,
+   "shown": "How can a mistake help?",
+   "spoken": "How can a mistake help?",
+   "words": [
+    {
+     "shown": "How",
+     "spoken": "How",
+     "s": 16.92,
+     "e": 17.225
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 17.225,
+     "e": 17.53
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 17.53,
+     "e": 17.835
+    },
+    {
+     "shown": "mistake",
+     "spoken": "mistake",
+     "s": 17.835,
+     "e": 18.365
+    },
+    {
+     "shown": "help?",
+     "spoken": "help?",
+     "s": 18.365,
+     "e": 18.67
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "bobo",
+   "s": 19,
+   "e": 21.6,
+   "shown": "Let's look closely. Why did it fall?",
+   "spoken": "Let's look closely. Why did it fall?",
+   "words": [
+    {
+     "shown": "Let's",
+     "spoken": "Let's",
+     "s": 19.03,
+     "e": 19.304
+    },
+    {
+     "shown": "look",
+     "spoken": "look",
+     "s": 19.304,
+     "e": 19.579
+    },
+    {
+     "shown": "closely.",
+     "spoken": "closely.",
+     "s": 19.579,
+     "e": 20.26
+    },
+    {
+     "shown": "Why",
+     "spoken": "Why",
+     "s": 20.54,
+     "e": 20.797
+    },
+    {
+     "shown": "did",
+     "spoken": "did",
+     "s": 20.797,
+     "e": 21.055
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 21.055,
+     "e": 21.313
+    },
+    {
+     "shown": "fall?",
+     "spoken": "fall?",
+     "s": 21.313,
+     "e": 21.57
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 21.9,
+   "e": 25.027,
+   "shown": "The bottom ball was tiny. The top ball was huge!",
+   "spoken": "The bottom ball was tiny. The top ball was huge!",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 21.93,
+     "e": 22.2
+    },
+    {
+     "shown": "bottom",
+     "spoken": "bottom",
+     "s": 22.2,
+     "e": 22.669
+    },
+    {
+     "shown": "ball",
+     "spoken": "ball",
+     "s": 22.669,
+     "e": 22.939
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 22.939,
+     "e": 23.209
+    },
+    {
+     "shown": "tiny.",
+     "spoken": "tiny.",
+     "s": 23.209,
+     "e": 23.678
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 23.678,
+     "e": 23.948
+    },
+    {
+     "shown": "top",
+     "spoken": "top",
+     "s": 23.948,
+     "e": 24.218
+    },
+    {
+     "shown": "ball",
+     "spoken": "ball",
+     "s": 24.218,
+     "e": 24.488
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 24.488,
+     "e": 24.758
+    },
+    {
+     "shown": "huge!",
+     "spoken": "huge!",
+     "s": 24.758,
+     "e": 25.027
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "rocky",
+   "s": 25.327,
+   "e": 28.577,
+   "shown": "Oh! Big ball at the bottom, small ball on top!",
+   "spoken": "Oh! Big ball at the bottom, small ball on top!",
+   "words": [
+    {
+     "shown": "Oh!",
+     "spoken": "Oh!",
+     "s": 25.357,
+     "e": 25.654
+    },
+    {
+     "shown": "Big",
+     "spoken": "Big",
+     "s": 25.654,
+     "e": 25.951
+    },
+    {
+     "shown": "ball",
+     "spoken": "ball",
+     "s": 25.951,
+     "e": 26.248
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 26.248,
+     "e": 26.545
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 26.545,
+     "e": 26.842
+    },
+    {
+     "shown": "bottom,",
+     "spoken": "bottom,",
+     "s": 26.842,
+     "e": 27.359
+    },
+    {
+     "shown": "small",
+     "spoken": "small",
+     "s": 27.359,
+     "e": 27.656
+    },
+    {
+     "shown": "ball",
+     "spoken": "ball",
+     "s": 27.656,
+     "e": 27.953
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 27.953,
+     "e": 28.25
+    },
+    {
+     "shown": "top!",
+     "spoken": "top!",
+     "s": 28.25,
+     "e": 28.547
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 28.877,
+   "e": 32.356,
+   "shown": "Roll, roll, roll! Rocky made a giant bottom ball.",
+   "spoken": "Roll, roll, roll! Rocky made a giant bottom ball.",
+   "words": [
+    {
+     "shown": "Roll,",
+     "spoken": "Roll,",
+     "s": 28.907,
+     "e": 29.236
+    },
+    {
+     "shown": "roll,",
+     "spoken": "roll,",
+     "s": 29.236,
+     "e": 29.565
+    },
+    {
+     "shown": "roll!",
+     "spoken": "roll!",
+     "s": 29.565,
+     "e": 29.894
+    },
+    {
+     "shown": "Rocky",
+     "spoken": "Rocky",
+     "s": 29.894,
+     "e": 30.467
+    },
+    {
+     "shown": "made",
+     "spoken": "made",
+     "s": 30.467,
+     "e": 30.796
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 30.796,
+     "e": 31.125
+    },
+    {
+     "shown": "giant",
+     "spoken": "giant",
+     "s": 31.125,
+     "e": 31.454
+    },
+    {
+     "shown": "bottom",
+     "spoken": "bottom",
+     "s": 31.454,
+     "e": 32.027
+    },
+    {
+     "shown": "ball.",
+     "spoken": "ball.",
+     "s": 32.027,
+     "e": 32.356
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 32.656,
+   "e": 35.666,
+   "shown": "Then a middle ball, and a little head. It stood up tall!",
+   "spoken": "Then a middle ball, and a little head. It stood up tall!",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 32.686,
+     "e": 32.911
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 32.911,
+     "e": 33.136
+    },
+    {
+     "shown": "middle",
+     "spoken": "middle",
+     "s": 33.136,
+     "e": 33.361
+    },
+    {
+     "shown": "ball,",
+     "spoken": "ball,",
+     "s": 33.361,
+     "e": 33.586
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 33.676,
+     "e": 33.843
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 33.843,
+     "e": 34.011
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 34.011,
+     "e": 34.178
+    },
+    {
+     "shown": "head.",
+     "spoken": "head.",
+     "s": 34.178,
+     "e": 34.346
+    },
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 34.786,
+     "e": 34.998
+    },
+    {
+     "shown": "stood",
+     "spoken": "stood",
+     "s": 34.998,
+     "e": 35.211
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 35.211,
+     "e": 35.423
+    },
+    {
+     "shown": "tall!",
+     "spoken": "tall!",
+     "s": 35.423,
+     "e": 35.636
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "narrator",
+   "s": 35.966,
+   "e": 38.666,
+   "shown": "But the snowy ears flopped down. Flop!",
+   "spoken": "But the snowy ears flopped down. Flop!",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 35.996,
+     "e": 36.307
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 36.307,
+     "e": 36.619
+    },
+    {
+     "shown": "snowy",
+     "spoken": "snowy",
+     "s": 36.619,
+     "e": 37.16
+    },
+    {
+     "shown": "ears",
+     "spoken": "ears",
+     "s": 37.16,
+     "e": 37.472
+    },
+    {
+     "shown": "flopped",
+     "spoken": "flopped",
+     "s": 37.472,
+     "e": 38.013
+    },
+    {
+     "shown": "down.",
+     "spoken": "down.",
+     "s": 38.013,
+     "e": 38.325
+    },
+    {
+     "shown": "Flop!",
+     "spoken": "Flop!",
+     "s": 38.325,
+     "e": 38.636
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "rocky",
+   "s": 38.966,
+   "e": 42.156,
+   "shown": "Ha! Another oops. What can I learn this time?",
+   "spoken": "Ha! Another oops. What can I learn this time?",
+   "words": [
+    {
+     "shown": "Ha!",
+     "spoken": "Ha!",
+     "s": 38.996,
+     "e": 39.295
+    },
+    {
+     "shown": "Another",
+     "spoken": "Another",
+     "s": 39.295,
+     "e": 40.036
+    },
+    {
+     "shown": "oops.",
+     "spoken": "oops.",
+     "s": 40.036,
+     "e": 40.334
+    },
+    {
+     "shown": "What",
+     "spoken": "What",
+     "s": 40.334,
+     "e": 40.633
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 40.633,
+     "e": 40.932
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 40.932,
+     "e": 41.23
+    },
+    {
+     "shown": "learn",
+     "spoken": "learn",
+     "s": 41.23,
+     "e": 41.529
+    },
+    {
+     "shown": "this",
+     "spoken": "this",
+     "s": 41.529,
+     "e": 41.827
+    },
+    {
+     "shown": "time?",
+     "spoken": "time?",
+     "s": 41.827,
+     "e": 42.126
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 42.456,
+   "e": 45.776,
+   "shown": "He pushed a stick inside each ear. Now they stood up straight!",
+   "spoken": "He pushed a stick inside each ear. Now they stood up straight!",
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 42.486,
+     "e": 42.681
+    },
+    {
+     "shown": "pushed",
+     "spoken": "pushed",
+     "s": 42.681,
+     "e": 43.019
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 43.019,
+     "e": 43.214
+    },
+    {
+     "shown": "stick",
+     "spoken": "stick",
+     "s": 43.214,
+     "e": 43.408
+    },
+    {
+     "shown": "inside",
+     "spoken": "inside",
+     "s": 43.408,
+     "e": 43.747
+    },
+    {
+     "shown": "each",
+     "spoken": "each",
+     "s": 43.747,
+     "e": 43.941
+    },
+    {
+     "shown": "ear.",
+     "spoken": "ear.",
+     "s": 43.941,
+     "e": 44.136
+    },
+    {
+     "shown": "Now",
+     "spoken": "Now",
+     "s": 44.516,
+     "e": 44.762
+    },
+    {
+     "shown": "they",
+     "spoken": "they",
+     "s": 44.762,
+     "e": 45.008
+    },
+    {
+     "shown": "stood",
+     "spoken": "stood",
+     "s": 45.008,
+     "e": 45.254
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 45.254,
+     "e": 45.5
+    },
+    {
+     "shown": "straight!",
+     "spoken": "straight!",
+     "s": 45.5,
+     "e": 45.746
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "narrator",
+   "s": 46.076,
+   "e": 49.126,
+   "shown": "Every oops can teach you something new. So keep trying!",
+   "spoken": "Every oops can teach you something new. So keep trying!",
+   "words": [
+    {
+     "shown": "Every",
+     "spoken": "Every",
+     "s": 46.106,
+     "e": 46.532
+    },
+    {
+     "shown": "oops",
+     "spoken": "oops",
+     "s": 46.532,
+     "e": 46.704
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 46.704,
+     "e": 46.875
+    },
+    {
+     "shown": "teach",
+     "spoken": "teach",
+     "s": 46.875,
+     "e": 47.047
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 47.047,
+     "e": 47.218
+    },
+    {
+     "shown": "something",
+     "spoken": "something",
+     "s": 47.218,
+     "e": 47.644
+    },
+    {
+     "shown": "new.",
+     "spoken": "new.",
+     "s": 47.644,
+     "e": 47.816
+    },
+    {
+     "shown": "So",
+     "spoken": "So",
+     "s": 48.116,
+     "e": 48.443
+    },
+    {
+     "shown": "keep",
+     "spoken": "keep",
+     "s": 48.443,
+     "e": 48.769
+    },
+    {
+     "shown": "trying!",
+     "spoken": "trying!",
+     "s": 48.769,
+     "e": 49.096
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "bobo",
+   "s": 49.426,
+   "e": 53.016,
+   "shown": "Little explorers, what did YOUR last oops teach you?",
+   "spoken": "Little explorers, what did your last oops teach you?",
+   "words": [
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 49.456,
+     "e": 49.812
+    },
+    {
+     "shown": "explorers,",
+     "spoken": "explorers,",
+     "s": 49.812,
+     "e": 50.696
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 51.026,
+     "e": 51.306
+    },
+    {
+     "shown": "did",
+     "spoken": "did",
+     "s": 51.306,
+     "e": 51.586
+    },
+    {
+     "shown": "YOUR",
+     "spoken": "your",
+     "s": 51.586,
+     "e": 51.866
+    },
+    {
+     "shown": "last",
+     "spoken": "last",
+     "s": 51.866,
+     "e": 52.146
+    },
+    {
+     "shown": "oops",
+     "spoken": "oops",
+     "s": 52.146,
+     "e": 52.426
+    },
+    {
+     "shown": "teach",
+     "spoken": "teach",
+     "s": 52.426,
+     "e": 52.706
+    },
+    {
+     "shown": "you?",
+     "spoken": "you?",
+     "s": 52.706,
+     "e": 52.986
+    }
+   ]
+  }
+ ]
+}

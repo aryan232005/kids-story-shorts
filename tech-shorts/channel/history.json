@@ -261,5 +261,21 @@
   ],
   "style": "storybook pastel",
   "music": "lullaby"
+ },
+ {
+  "episode": "e16",
+  "date": "2026-12-15",
+  "title": "Rocky and the Wobbly Snow Bunny",
+  "lesson": "mistakes help us learn (every oops can teach you something new; keep trying)",
+  "cast": [
+   "rocky",
+   "bobo"
+  ],
+  "hook": "Problem",
+  "places": [
+   "snowy yard on Hoppleberry Hill on a bright sunny morning (snowy pines, snow-roofed houses on the far hill, village sign)"
+  ],
+  "style": "storybook bright",
+  "music": "playful"
  }
 ]
