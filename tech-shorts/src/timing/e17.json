@@ -1,0 +1,1040 @@
+{
+ "episode": "e17",
+ "fps": 60,
+ "total": 51.069,
+ "voice": "voice/e17.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "narrator",
+   "s": 0,
+   "e": 2.91,
+   "shown": "Psst! Little Deer is hiding here. Can you spot her?",
+   "spoken": "Psst! Little Deer is hiding here. Can you spot her?",
+   "words": [
+    {
+     "shown": "Psst!",
+     "spoken": "Psst!",
+     "s": 0.03,
+     "e": 0.295
+    },
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 0.295,
+     "e": 0.561
+    },
+    {
+     "shown": "Deer",
+     "spoken": "Deer",
+     "s": 0.561,
+     "e": 0.826
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 0.826,
+     "e": 1.091
+    },
+    {
+     "shown": "hiding",
+     "spoken": "hiding",
+     "s": 1.091,
+     "e": 1.553
+    },
+    {
+     "shown": "here.",
+     "spoken": "here.",
+     "s": 1.553,
+     "e": 1.819
+    },
+    {
+     "shown": "Can",
+     "spoken": "Can",
+     "s": 1.819,
+     "e": 2.084
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 2.084,
+     "e": 2.349
+    },
+    {
+     "shown": "spot",
+     "spoken": "spot",
+     "s": 2.349,
+     "e": 2.615
+    },
+    {
+     "shown": "her?",
+     "spoken": "her?",
+     "s": 2.615,
+     "e": 2.88
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "narrator",
+   "s": 3.21,
+   "e": 8.15,
+   "shown": "It was a sunny afternoon in the little wood by Bobo's house. Time for hide-and-seek!",
+   "spoken": "It was a sunny afternoon in the little wood by Bobo's house. Time for hide-and-seek!",
+   "words": [
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 3.24,
+     "e": 3.491
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 3.491,
+     "e": 3.742
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 3.742,
+     "e": 3.993
+    },
+    {
+     "shown": "sunny",
+     "spoken": "sunny",
+     "s": 3.993,
+     "e": 4.43
+    },
+    {
+     "shown": "afternoon",
+     "spoken": "afternoon",
+     "s": 4.43,
+     "e": 5.053
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 5.053,
+     "e": 5.304
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 5.304,
+     "e": 5.555
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 5.555,
+     "e": 5.805
+    },
+    {
+     "shown": "wood",
+     "spoken": "wood",
+     "s": 5.805,
+     "e": 6.056
+    },
+    {
+     "shown": "by",
+     "spoken": "by",
+     "s": 6.056,
+     "e": 6.307
+    },
+    {
+     "shown": "Bobo's",
+     "spoken": "Bobo's",
+     "s": 6.307,
+     "e": 6.744
+    },
+    {
+     "shown": "house.",
+     "spoken": "house.",
+     "s": 6.744,
+     "e": 6.995
+    },
+    {
+     "shown": "Time",
+     "spoken": "Time",
+     "s": 6.995,
+     "e": 7.246
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 7.246,
+     "e": 7.497
+    },
+    {
+     "shown": "hide-and-seek!",
+     "spoken": "hide-and-seek!",
+     "s": 7.497,
+     "e": 8.12
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "fizz",
+   "s": 8.45,
+   "e": 10.77,
+   "shown": "I always win. Nobody hides better than me!",
+   "spoken": "I always win. Nobody hides better than me!",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 8.48,
+     "e": 8.702
+    },
+    {
+     "shown": "always",
+     "spoken": "always",
+     "s": 8.702,
+     "e": 9.088
+    },
+    {
+     "shown": "win.",
+     "spoken": "win.",
+     "s": 9.088,
+     "e": 9.31
+    },
+    {
+     "shown": "Nobody",
+     "spoken": "Nobody",
+     "s": 9.41,
+     "e": 9.824
+    },
+    {
+     "shown": "hides",
+     "spoken": "hides",
+     "s": 9.824,
+     "e": 10.115
+    },
+    {
+     "shown": "better",
+     "spoken": "better",
+     "s": 10.115,
+     "e": 10.406
+    },
+    {
+     "shown": "than",
+     "spoken": "than",
+     "s": 10.406,
+     "e": 10.573
+    },
+    {
+     "shown": "me!",
+     "spoken": "me!",
+     "s": 10.573,
+     "e": 10.74
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "bobo",
+   "s": 11.07,
+   "e": 14.61,
+   "shown": "One, two, three... ten! Ready or not, here I come!",
+   "spoken": "One, two, three... ten! Ready or not, here I come!",
+   "words": [
+    {
+     "shown": "One,",
+     "spoken": "One,",
+     "s": 11.1,
+     "e": 11.424
+    },
+    {
+     "shown": "two,",
+     "spoken": "two,",
+     "s": 11.424,
+     "e": 11.748
+    },
+    {
+     "shown": "three...",
+     "spoken": "three...",
+     "s": 11.748,
+     "e": 12.072
+    },
+    {
+     "shown": "ten!",
+     "spoken": "ten!",
+     "s": 12.072,
+     "e": 12.396
+    },
+    {
+     "shown": "Ready",
+     "spoken": "Ready",
+     "s": 12.396,
+     "e": 12.96
+    },
+    {
+     "shown": "or",
+     "spoken": "or",
+     "s": 12.96,
+     "e": 13.284
+    },
+    {
+     "shown": "not,",
+     "spoken": "not,",
+     "s": 13.284,
+     "e": 13.608
+    },
+    {
+     "shown": "here",
+     "spoken": "here",
+     "s": 13.608,
+     "e": 13.932
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 13.932,
+     "e": 14.256
+    },
+    {
+     "shown": "come!",
+     "spoken": "come!",
+     "s": 14.256,
+     "e": 14.58
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "narrator",
+   "s": 14.91,
+   "e": 18.59,
+   "shown": "Fizz hid behind a big tree. But his fluffy tail stuck out!",
+   "spoken": "Fizz hid behind a big tree. But his fluffy tail stuck out!",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 14.94,
+     "e": 15.176
+    },
+    {
+     "shown": "hid",
+     "spoken": "hid",
+     "s": 15.176,
+     "e": 15.412
+    },
+    {
+     "shown": "behind",
+     "spoken": "behind",
+     "s": 15.412,
+     "e": 15.822
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 15.822,
+     "e": 16.058
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 16.058,
+     "e": 16.294
+    },
+    {
+     "shown": "tree.",
+     "spoken": "tree.",
+     "s": 16.294,
+     "e": 16.53
+    },
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 16.97,
+     "e": 17.206
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 17.206,
+     "e": 17.442
+    },
+    {
+     "shown": "fluffy",
+     "spoken": "fluffy",
+     "s": 17.442,
+     "e": 17.852
+    },
+    {
+     "shown": "tail",
+     "spoken": "tail",
+     "s": 17.852,
+     "e": 18.088
+    },
+    {
+     "shown": "stuck",
+     "spoken": "stuck",
+     "s": 18.088,
+     "e": 18.324
+    },
+    {
+     "shown": "out!",
+     "spoken": "out!",
+     "s": 18.324,
+     "e": 18.56
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "bobo",
+   "s": 18.89,
+   "e": 21.28,
+   "shown": "An orange tail! Found you, Fizz!",
+   "spoken": "An orange tail! Found you, Fizz!",
+   "words": [
+    {
+     "shown": "An",
+     "spoken": "An",
+     "s": 18.92,
+     "e": 19.266
+    },
+    {
+     "shown": "orange",
+     "spoken": "orange",
+     "s": 19.266,
+     "e": 19.867
+    },
+    {
+     "shown": "tail!",
+     "spoken": "tail!",
+     "s": 19.867,
+     "e": 20.213
+    },
+    {
+     "shown": "Found",
+     "spoken": "Found",
+     "s": 20.213,
+     "e": 20.559
+    },
+    {
+     "shown": "you,",
+     "spoken": "you,",
+     "s": 20.559,
+     "e": 20.904
+    },
+    {
+     "shown": "Fizz!",
+     "spoken": "Fizz!",
+     "s": 20.904,
+     "e": 21.25
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 21.58,
+   "e": 24.03,
+   "shown": "But where was Little Deer? They looked high and low.",
+   "spoken": "But where was Little Deer? They looked high and low.",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 21.61,
+     "e": 21.782
+    },
+    {
+     "shown": "where",
+     "spoken": "where",
+     "s": 21.782,
+     "e": 21.954
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 21.954,
+     "e": 22.126
+    },
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 22.126,
+     "e": 22.298
+    },
+    {
+     "shown": "Deer?",
+     "spoken": "Deer?",
+     "s": 22.298,
+     "e": 22.47
+    },
+    {
+     "shown": "They",
+     "spoken": "They",
+     "s": 22.77,
+     "e": 22.984
+    },
+    {
+     "shown": "looked",
+     "spoken": "looked",
+     "s": 22.984,
+     "e": 23.357
+    },
+    {
+     "shown": "high",
+     "spoken": "high",
+     "s": 23.357,
+     "e": 23.571
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 23.571,
+     "e": 23.786
+    },
+    {
+     "shown": "low.",
+     "spoken": "low.",
+     "s": 23.786,
+     "e": 24
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "fizz",
+   "s": 24.33,
+   "e": 26.5,
+   "shown": "Humph! Little Deer is winning. I wanted to win!",
+   "spoken": "Humph! Little Deer is winning. I wanted to win!",
+   "words": [
+    {
+     "shown": "Humph!",
+     "spoken": "Humph!",
+     "s": 24.36,
+     "e": 24.561
+    },
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 24.561,
+     "e": 24.763
+    },
+    {
+     "shown": "Deer",
+     "spoken": "Deer",
+     "s": 24.763,
+     "e": 24.964
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 24.964,
+     "e": 25.165
+    },
+    {
+     "shown": "winning.",
+     "spoken": "winning.",
+     "s": 25.165,
+     "e": 25.516
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 25.516,
+     "e": 25.717
+    },
+    {
+     "shown": "wanted",
+     "spoken": "wanted",
+     "s": 25.717,
+     "e": 26.067
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 26.067,
+     "e": 26.269
+    },
+    {
+     "shown": "win!",
+     "spoken": "win!",
+     "s": 26.269,
+     "e": 26.47
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 26.8,
+   "e": 30.68,
+   "shown": "Tee-hee! The sunny leaves giggled. Little Deer was there all along!",
+   "spoken": "Tee-hee! The sunny leaves giggled. Little Deer was there all along!",
+   "words": [
+    {
+     "shown": "Tee-hee!",
+     "spoken": "Tee-hee!",
+     "s": 26.83,
+     "e": 27.35
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 27.51,
+     "e": 27.703
+    },
+    {
+     "shown": "sunny",
+     "spoken": "sunny",
+     "s": 27.703,
+     "e": 28.039
+    },
+    {
+     "shown": "leaves",
+     "spoken": "leaves",
+     "s": 28.039,
+     "e": 28.374
+    },
+    {
+     "shown": "giggled.",
+     "spoken": "giggled.",
+     "s": 28.374,
+     "e": 28.71
+    },
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 29.16,
+     "e": 29.381
+    },
+    {
+     "shown": "Deer",
+     "spoken": "Deer",
+     "s": 29.381,
+     "e": 29.602
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 29.602,
+     "e": 29.823
+    },
+    {
+     "shown": "there",
+     "spoken": "there",
+     "s": 29.823,
+     "e": 30.044
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 30.044,
+     "e": 30.265
+    },
+    {
+     "shown": "along!",
+     "spoken": "along!",
+     "s": 30.265,
+     "e": 30.65
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 30.98,
+   "e": 34.14,
+   "shown": "Her white spots looked just like little spots of sunlight.",
+   "spoken": "Her white spots looked just like little spots of sunlight.",
+   "words": [
+    {
+     "shown": "Her",
+     "spoken": "Her",
+     "s": 31.01,
+     "e": 31.28
+    },
+    {
+     "shown": "white",
+     "spoken": "white",
+     "s": 31.28,
+     "e": 31.55
+    },
+    {
+     "shown": "spots",
+     "spoken": "spots",
+     "s": 31.55,
+     "e": 31.82
+    },
+    {
+     "shown": "looked",
+     "spoken": "looked",
+     "s": 31.82,
+     "e": 32.29
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 32.29,
+     "e": 32.56
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 32.56,
+     "e": 32.83
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 32.83,
+     "e": 33.1
+    },
+    {
+     "shown": "spots",
+     "spoken": "spots",
+     "s": 33.1,
+     "e": 33.37
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 33.37,
+     "e": 33.64
+    },
+    {
+     "shown": "sunlight.",
+     "spoken": "sunlight.",
+     "s": 33.64,
+     "e": 34.11
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 34.44,
+   "e": 37.84,
+   "shown": "Fizz took a big breath. His grumpy feeling melted away.",
+   "spoken": "Fizz took a big breath. His grumpy feeling melted away.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 34.47,
+     "e": 34.694
+    },
+    {
+     "shown": "took",
+     "spoken": "took",
+     "s": 34.694,
+     "e": 34.918
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 34.918,
+     "e": 35.142
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 35.142,
+     "e": 35.366
+    },
+    {
+     "shown": "breath.",
+     "spoken": "breath.",
+     "s": 35.366,
+     "e": 35.59
+    },
+    {
+     "shown": "His",
+     "spoken": "His",
+     "s": 35.99,
+     "e": 36.219
+    },
+    {
+     "shown": "grumpy",
+     "spoken": "grumpy",
+     "s": 36.219,
+     "e": 36.616
+    },
+    {
+     "shown": "feeling",
+     "spoken": "feeling",
+     "s": 36.616,
+     "e": 37.014
+    },
+    {
+     "shown": "melted",
+     "spoken": "melted",
+     "s": 37.014,
+     "e": 37.412
+    },
+    {
+     "shown": "away.",
+     "spoken": "away.",
+     "s": 37.412,
+     "e": 37.81
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "fizz",
+   "s": 38.14,
+   "e": 40.37,
+   "shown": "Wow, Little Deer! That was the best hiding ever!",
+   "spoken": "Wow, Little Deer! That was the best hiding ever!",
+   "words": [
+    {
+     "shown": "Wow,",
+     "spoken": "Wow,",
+     "s": 38.17,
+     "e": 38.377
+    },
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 38.377,
+     "e": 38.584
+    },
+    {
+     "shown": "Deer!",
+     "spoken": "Deer!",
+     "s": 38.584,
+     "e": 38.791
+    },
+    {
+     "shown": "That",
+     "spoken": "That",
+     "s": 38.791,
+     "e": 38.998
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 38.998,
+     "e": 39.205
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 39.205,
+     "e": 39.412
+    },
+    {
+     "shown": "best",
+     "spoken": "best",
+     "s": 39.412,
+     "e": 39.619
+    },
+    {
+     "shown": "hiding",
+     "spoken": "hiding",
+     "s": 39.619,
+     "e": 39.98
+    },
+    {
+     "shown": "ever!",
+     "spoken": "ever!",
+     "s": 39.98,
+     "e": 40.34
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "deer",
+   "s": 40.67,
+   "e": 43.739,
+   "shown": "Thanks, Fizz! Let's play again. You hide first!",
+   "spoken": "Thanks, Fizz! Let's play again. You hide first!",
+   "words": [
+    {
+     "shown": "Thanks,",
+     "spoken": "Thanks,",
+     "s": 40.7,
+     "e": 41.048
+    },
+    {
+     "shown": "Fizz!",
+     "spoken": "Fizz!",
+     "s": 41.048,
+     "e": 41.395
+    },
+    {
+     "shown": "Let's",
+     "spoken": "Let's",
+     "s": 41.395,
+     "e": 41.743
+    },
+    {
+     "shown": "play",
+     "spoken": "play",
+     "s": 41.743,
+     "e": 42.091
+    },
+    {
+     "shown": "again.",
+     "spoken": "again.",
+     "s": 42.091,
+     "e": 42.696
+    },
+    {
+     "shown": "You",
+     "spoken": "You",
+     "s": 42.696,
+     "e": 43.044
+    },
+    {
+     "shown": "hide",
+     "spoken": "hide",
+     "s": 43.044,
+     "e": 43.392
+    },
+    {
+     "shown": "first!",
+     "spoken": "first!",
+     "s": 43.392,
+     "e": 43.739
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 44.039,
+   "e": 47.039,
+   "shown": "Cheer when your friend wins. Then everyone has fun!",
+   "spoken": "Cheer when your friend wins. Then everyone has fun!",
+   "words": [
+    {
+     "shown": "Cheer",
+     "spoken": "Cheer",
+     "s": 44.069,
+     "e": 44.345
+    },
+    {
+     "shown": "when",
+     "spoken": "when",
+     "s": 44.345,
+     "e": 44.621
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "s": 44.621,
+     "e": 44.897
+    },
+    {
+     "shown": "friend",
+     "spoken": "friend",
+     "s": 44.897,
+     "e": 45.173
+    },
+    {
+     "shown": "wins.",
+     "spoken": "wins.",
+     "s": 45.173,
+     "e": 45.449
+    },
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 45.789,
+     "e": 46.012
+    },
+    {
+     "shown": "everyone",
+     "spoken": "everyone",
+     "s": 46.012,
+     "e": 46.564
+    },
+    {
+     "shown": "has",
+     "spoken": "has",
+     "s": 46.564,
+     "e": 46.787
+    },
+    {
+     "shown": "fun!",
+     "spoken": "fun!",
+     "s": 46.787,
+     "e": 47.009
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "bobo",
+   "s": 47.339,
+   "e": 51.069,
+   "shown": "Little explorers, would YOU cheer for a friend who wins?",
+   "spoken": "Little explorers, would you cheer for a friend who wins?",
+   "words": [
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 47.369,
+     "e": 47.723
+    },
+    {
+     "shown": "explorers,",
+     "spoken": "explorers,",
+     "s": 47.723,
+     "e": 48.599
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 48.899,
+     "e": 49.167
+    },
+    {
+     "shown": "YOU",
+     "spoken": "you",
+     "s": 49.167,
+     "e": 49.434
+    },
+    {
+     "shown": "cheer",
+     "spoken": "cheer",
+     "s": 49.434,
+     "e": 49.702
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 49.702,
+     "e": 49.969
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 49.969,
+     "e": 50.237
+    },
+    {
+     "shown": "friend",
+     "spoken": "friend",
+     "s": 50.237,
+     "e": 50.504
+    },
+    {
+     "shown": "who",
+     "spoken": "who",
+     "s": 50.504,
+     "e": 50.772
+    },
+    {
+     "shown": "wins?",
+     "spoken": "wins?",
+     "s": 50.772,
+     "e": 51.039
+    }
+   ]
+  }
+ ]
+}

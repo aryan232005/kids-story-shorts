@@ -277,5 +277,22 @@
   ],
   "style": "storybook bright",
   "music": "playful"
+ },
+ {
+  "episode": "e17",
+  "date": "2026-12-16",
+  "title": "Fizz and the Best Hiding Spot",
+  "lesson": "be a good sport (cheer when your friend wins; then everyone has fun)",
+  "cast": [
+   "fizz",
+   "deer",
+   "bobo"
+  ],
+  "hook": "Challenge",
+  "places": [
+   "sunny little wood by Bobo's house in the afternoon (sunbeams, dappled light, golden leafy bushes, big tree trunk)"
+  ],
+  "style": "storybook chapters",
+  "music": "curious"
  }
 ]
