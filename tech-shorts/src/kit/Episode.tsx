@@ -21,6 +21,7 @@ export type EpisodeDef = {
   musicVolume?: number;                     // default 0.12
   world?: "story" | "box";                  // story = sky + hills default background (kids stories). box = paper grid.
   wide?: boolean;                           // 16:9 landscape (1920x1080) for long videos (Bobo the Story Explorer). Default = 9:16 Short.
+  vfocus?: (number | [number, number, string?] | undefined)[]; // wide episodes, vertical cut, per line: x to centre on (default 960), or [x, scale, colour under the picture]
 };
 /** Frame size of an episode: 1080x1920 Short, or 1920x1080 when wide. */
 export const dims = (def: { wide?: boolean }) => (def.wide ? { width: 1920, height: 1080 } : { width: 1080, height: 1920 });
@@ -171,6 +172,43 @@ export const EpisodeVideo: React.FC<{ def: EpisodeDef }> = ({ def }) => {
       {hasFile(def.timing.voice) && <Audio src={staticFile(def.timing.voice)} />}
       {hasFile(music) && <Audio src={staticFile(music)} volume={def.musicVolume ?? 0.12} />}
     </AbsoluteFill>
+  );
+};
+
+/**
+ * Vertical (9:16, 1080x1920) cut of a WIDE episode: the 16:9 picture (no captions) big in the middle,
+ * the title on top, phone-size captions below. Same voice + music. Pan per line with def.vfocus.
+ */
+export const VERTICAL_SCALE = 0.72;
+export const VerticalVideo: React.FC<{ def: EpisodeDef; title: string }> = ({ def, title }) => {
+  useFonts();
+  const f = useCurrentFrame(); const frames = lineFrames(def.timing);
+  const accent = def.accent ?? C.yellow; const look = makeLook(false, accent);
+  let li = 0; frames.forEach((fr, i) => { if (f >= fr.from) li = i; });
+  const vf = def.vfocus?.[li]; const [cx, S, under] = Array.isArray(vf) ? [vf[0], vf[1], vf[2]] : [vf ?? 960, VERTICAL_SCALE, undefined];
+  const PW = 1920 * S, PH = 1080 * VERTICAL_SCALE, TOP = 320;
+  const left = Math.min(0, Math.max(1080 - PW, 540 - cx * S));
+  const music = `music/${def.id}.wav`;
+  return (
+    <LookContext.Provider value={look}>
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, #fdf2f8 0%, #f5f3ff 45%, #ede9fe 100%)", overflow: "hidden" }}>
+        <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, opacity: 0.5 }}>
+          {Array.from({ length: 40 }, (_, i) => <circle key={i} cx={(i * 263) % 1080} cy={(i * 467) % 1920} r={6 + (i % 4) * 3} fill={i % 3 ? "#f9a8d4" : "#c4b5fd"} opacity={0.5} />)}
+        </svg>
+        <div style={{ position: "absolute", top: 50, left: 0, width: 1080, display: "flex", flexDirection: "column", alignItems: "center", gap: 14 }}>
+          <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 40, color: "white", background: "#7c3aed", borderRadius: 40, padding: "6px 30px", letterSpacing: 1 }}>Hoppleberry Hill</div>
+          <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 78, lineHeight: 1.05, textAlign: "center", maxWidth: 980, color: col(accent), WebkitTextStroke: "12px #1e1b4b", paintOrder: "stroke fill" }}>{title}</div>
+        </div>
+        <div style={{ position: "absolute", left: 0, top: TOP, width: 1080, height: PH, overflow: "hidden", background: under ?? "#1e2a55", boxShadow: "0 18px 40px rgba(30,27,75,0.25)", borderTop: "8px solid white", borderBottom: "8px solid white", boxSizing: "content-box" }}>
+          <div style={{ position: "absolute", left, top: 0, width: 1920, height: 1080, transform: `scale(${S})`, transformOrigin: "0 0" }}>
+            <EpisodeBody def={def} captions={false} />
+          </div>
+        </div>
+        <div style={{ position: "absolute", inset: 0, top: TOP + PH + 70 - 1372 }}><Captions t={def.timing} accent={accent} /></div>
+      </AbsoluteFill>
+      {hasFile(def.timing.voice) && <Audio src={staticFile(def.timing.voice)} />}
+      {hasFile(music) && <Audio src={staticFile(music)} volume={def.musicVolume ?? 0.12} />}
+    </LookContext.Provider>
   );
 };
 

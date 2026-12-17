@@ -2,11 +2,12 @@ import React from "react";
 import { Composition } from "remotion";
 import { episodes } from "./ep";
 import scriptsJson from "./scripts.json";
-import { EpisodeVideo, Sheet, dims, durationOf, sheetSize } from "./kit/Episode";
+import { EpisodeVideo, VerticalVideo, Sheet, dims, durationOf, sheetSize } from "./kit/Episode";
 import { Logo, Banner } from "./brand/Brand";
 
 // Props must stay JSON (Remotion serializes them), so compositions get the episode id and look it up here.
 const Video: React.FC<{ ep: string }> = ({ ep }) => <EpisodeVideo def={episodes[ep]} />;
+const Vertical: React.FC<{ ep: string }> = ({ ep }) => <VerticalVideo def={episodes[ep]} title={(scriptsJson as Record<string, { title: string }>)[ep]?.title ?? ep} />;
 const SheetOf: React.FC<{ ep: string; count: number }> = ({ ep, count }) => <Sheet def={episodes[ep]} count={count} />;
 
 const scripts = scriptsJson as Record<string, { slug: string; title: string; lines: string[] }>;
@@ -21,6 +22,7 @@ export const Root: React.FC = () => (
       <React.Fragment key={def.id}>
         <Composition id={`${def.id}-${slugify(scripts[def.id]?.slug ?? "untitled")}`} component={Video}
           durationInFrames={durationOf(def.timing)} fps={60} {...dims(def)} defaultProps={{ ep: def.id }} />
+        {def.wide && <Composition id={`${def.id}-vertical`} component={Vertical} durationInFrames={durationOf(def.timing)} fps={60} width={1080} height={1920} defaultProps={{ ep: def.id }} />}
         <Composition id={`sheet-${def.id}`} component={SheetOf} durationInFrames={durationOf(def.timing)} fps={60} {...sheetSize(36, def.wide)}
           defaultProps={{ ep: def.id, count: 36 }}
           calculateMetadata={({ props }) => sheetSize(props.count, episodes[props.ep]?.wide)} />

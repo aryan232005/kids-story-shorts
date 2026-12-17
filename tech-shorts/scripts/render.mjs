@@ -1,4 +1,4 @@
-// node scripts/render.mjs eNN  ->  out/eNN-<slug>.mp4  (1080x1920, 60 fps, H.264 + AAC)
+// node scripts/render.mjs eNN [--vertical]  ->  out/eNN-<slug>.mp4  (1080x1920, 60 fps, H.264 + AAC)
 import { join } from "node:path";
 import { mkdirSync, statSync } from "node:fs";
 import { ROOT, needEpisode, slugify, bundleProject, browserExecutable } from "./lib.mjs";
@@ -7,10 +7,11 @@ const ep = process.argv[2];
 const s = needEpisode(ep);
 const { renderMedia, selectComposition } = await import("@remotion/renderer");
 const serveUrl = await bundleProject();
-const id = `${ep}-${slugify(s.slug)}`, inputProps = { ep };
+const vertical = process.argv.includes("--vertical"); // wide episode -> 9:16 cut, out/eNN-<slug>-vertical.mp4
+const id = vertical ? `${ep}-vertical` : `${ep}-${slugify(s.slug)}`, inputProps = { ep };
 const composition = await selectComposition({ serveUrl, id, inputProps, browserExecutable: browserExecutable() });
 mkdirSync(join(ROOT, "out"), { recursive: true });
-const outputLocation = join(ROOT, "out", `${ep}-${s.slug}.mp4`);
+const outputLocation = join(ROOT, "out", `${ep}-${s.slug}${vertical ? "-vertical" : ""}.mp4`);
 let last = -1;
 await renderMedia({
   serveUrl, composition, inputProps, outputLocation, codec: "h264", crf: 20, audioCodec: "aac", audioBitrate: "192k",

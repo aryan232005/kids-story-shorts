@@ -542,5 +542,7 @@ export default episode({
   wide: true,
   accent: "#f472b6",
   flags: { pastel: true },
+  // vertical (9:16) cut: where to centre the picture on each line (the 16:9 video is unchanged)
+  vfocus: [700, 760, 900, 960, 960, 860, 960, 980, 1000, 960, 890, 910, 960, 960, [850, 0.64], [960, 0.58]],
   scenes: [S0, S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15],
 });
