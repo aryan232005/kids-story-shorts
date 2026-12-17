@@ -103,5 +103,7 @@ export const ICONS: Record<string, (p: P) => React.ReactNode> = {
   blossomtree: () => <><rect x="44" y="56" width="12" height="38" rx="4" fill="#92400e" /><circle cx="50" cy="40" r="30" fill="#4ade80" stroke="#15803d" strokeWidth="3" />{[[38, 30], [58, 26], [66, 44], [44, 50], [30, 44], [52, 38]].map(([x, y]) => <circle key={x * y} cx={x} cy={y} r="6" fill="#f9a8d4" stroke="#db2777" strokeWidth="1.5" />)}</>,
   bell: ({ c, d }) => <><path d="M50 10 Q76 12 78 46 Q80 66 90 74 H10 Q20 66 22 46 Q24 12 50 10 Z" fill={c} stroke={d} strokeWidth="4" strokeLinejoin="round" /><circle cx="50" cy="84" r="9" fill={d} /><circle cx="50" cy="8" r="5" fill={d} /></>,
   redball: (p) => ICONS.ball(p),
+  // bubble wand: handle at the top (in the paw), soapy ring at the bottom (points out along the arm)
+  wand: ({ c, d }) => <><rect x="45" y="0" width="10" height="62" rx="5" fill={c} stroke={d} strokeWidth="2.5" /><circle cx="50" cy="80" r="18" fill="#e0f2fe" fillOpacity="0.55" stroke={c} strokeWidth="7" /><circle cx="50" cy="80" r="18" fill="none" stroke={d} strokeWidth="2" /><path d="M42 72 Q46 68 52 68" stroke="white" strokeWidth="3" fill="none" strokeLinecap="round" /></>,
 };
 export const iconNames = Object.keys(ICONS);

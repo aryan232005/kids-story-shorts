@@ -294,5 +294,24 @@
   ],
   "style": "storybook chapters",
   "music": "curious"
+ },
+ {
+  "episode": "e18",
+  "date": "2026-12-17",
+  "title": "Pip and the Lantern Promise",
+  "lesson": "keep your promises (a promise is a promise, even when something fun comes along)",
+  "cast": [
+   "pip",
+   "bobo",
+   "tula"
+  ],
+  "hook": "Surprise",
+  "places": [
+   "bubble meadow by Bobo's house in the golden late afternoon, turning to sunset (Lantern Night sign, far-off Lantern Hill)",
+   "Lantern Hill at dusk turning to a starry night (big lantern tree, village lights below, moon)"
+  ],
+  "style": "storybook pastel",
+  "music": "gentle",
+  "format": "16:9, 1920x1080"
  }
 ]

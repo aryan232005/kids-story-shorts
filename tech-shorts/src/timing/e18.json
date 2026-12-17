@@ -1,0 +1,1050 @@
+{
+ "episode": "e18",
+ "fps": 60,
+ "total": 55.896,
+ "voice": "voice/e18.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "narrator",
+   "s": 0,
+   "e": 2.93,
+   "shown": "Pop! A giant bubble popped right on Pip's nose!",
+   "spoken": "Pop! A giant bubble popped right on Pip's nose!",
+   "words": [
+    {
+     "shown": "Pop!",
+     "spoken": "Pop!",
+     "s": 0.03,
+     "e": 0.41
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 0.58,
+     "e": 0.845
+    },
+    {
+     "shown": "giant",
+     "spoken": "giant",
+     "s": 0.845,
+     "e": 1.111
+    },
+    {
+     "shown": "bubble",
+     "spoken": "bubble",
+     "s": 1.111,
+     "e": 1.376
+    },
+    {
+     "shown": "popped",
+     "spoken": "popped",
+     "s": 1.376,
+     "e": 1.838
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 1.838,
+     "e": 2.104
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 2.104,
+     "e": 2.369
+    },
+    {
+     "shown": "Pip's",
+     "spoken": "Pip's",
+     "s": 2.369,
+     "e": 2.635
+    },
+    {
+     "shown": "nose!",
+     "spoken": "nose!",
+     "s": 2.635,
+     "e": 2.9
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "bobo",
+   "s": 3.23,
+   "e": 6.24,
+   "shown": "Hee hee! Come and chase bubbles with me, Pip!",
+   "spoken": "Hee hee! Come and chase bubbles with me, Pip!",
+   "words": [
+    {
+     "shown": "Hee",
+     "spoken": "Hee",
+     "s": 3.26,
+     "e": 3.595
+    },
+    {
+     "shown": "hee!",
+     "spoken": "hee!",
+     "s": 3.595,
+     "e": 3.93
+    },
+    {
+     "shown": "Come",
+     "spoken": "Come",
+     "s": 4.17,
+     "e": 4.456
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 4.456,
+     "e": 4.743
+    },
+    {
+     "shown": "chase",
+     "spoken": "chase",
+     "s": 4.743,
+     "e": 5.029
+    },
+    {
+     "shown": "bubbles",
+     "spoken": "bubbles",
+     "s": 5.029,
+     "e": 5.527
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 5.527,
+     "e": 5.814
+    },
+    {
+     "shown": "me,",
+     "spoken": "me,",
+     "s": 5.814,
+     "e": 6.1
+    },
+    {
+     "shown": "Pip!",
+     "spoken": "Pip!",
+     "s": 6.19,
+     "e": 6.21
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 6.54,
+   "e": 8.95,
+   "shown": "Pip wanted to. But she had made a promise.",
+   "spoken": "Pip wanted to. But she had made a promise.",
+   "words": [
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 6.57,
+     "e": 6.813
+    },
+    {
+     "shown": "wanted",
+     "spoken": "wanted",
+     "s": 6.813,
+     "e": 7.237
+    },
+    {
+     "shown": "to.",
+     "spoken": "to.",
+     "s": 7.237,
+     "e": 7.48
+    },
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 7.77,
+     "e": 7.941
+    },
+    {
+     "shown": "she",
+     "spoken": "she",
+     "s": 7.941,
+     "e": 8.111
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 8.111,
+     "e": 8.282
+    },
+    {
+     "shown": "made",
+     "spoken": "made",
+     "s": 8.282,
+     "e": 8.452
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 8.452,
+     "e": 8.623
+    },
+    {
+     "shown": "promise.",
+     "spoken": "promise.",
+     "s": 8.623,
+     "e": 8.92
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "pip",
+   "s": 9.25,
+   "e": 12.86,
+   "shown": "I promised to help Tula hang lanterns for Lantern Night.",
+   "spoken": "I promised to help Tula hang lanterns for Lantern Night.",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 9.28,
+     "e": 9.539
+    },
+    {
+     "shown": "promised",
+     "spoken": "promised",
+     "s": 9.539,
+     "e": 10.182
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 10.182,
+     "e": 10.441
+    },
+    {
+     "shown": "help",
+     "spoken": "help",
+     "s": 10.441,
+     "e": 10.7
+    },
+    {
+     "shown": "Tula",
+     "spoken": "Tula",
+     "s": 10.7,
+     "e": 11.151
+    },
+    {
+     "shown": "hang",
+     "spoken": "hang",
+     "s": 11.151,
+     "e": 11.41
+    },
+    {
+     "shown": "lanterns",
+     "spoken": "lanterns",
+     "s": 11.41,
+     "e": 11.861
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 11.861,
+     "e": 12.12
+    },
+    {
+     "shown": "Lantern",
+     "spoken": "Lantern",
+     "s": 12.12,
+     "e": 12.571
+    },
+    {
+     "shown": "Night.",
+     "spoken": "Night.",
+     "s": 12.571,
+     "e": 12.83
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "pip",
+   "s": 13.16,
+   "e": 15.63,
+   "shown": "But... just one bubble. Then I'll go.",
+   "spoken": "But... just one bubble. Then I'll go.",
+   "words": [
+    {
+     "shown": "But...",
+     "spoken": "But...",
+     "s": 13.19,
+     "e": 13.6
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 13.71,
+     "e": 14.03
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 14.03,
+     "e": 14.35
+    },
+    {
+     "shown": "bubble.",
+     "spoken": "bubble.",
+     "s": 14.35,
+     "e": 14.67
+    },
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 14.76,
+     "e": 15.04
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 15.04,
+     "e": 15.32
+    },
+    {
+     "shown": "go.",
+     "spoken": "go.",
+     "s": 15.32,
+     "e": 15.6
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "narrator",
+   "s": 15.93,
+   "e": 19.06,
+   "shown": "One bubble became ten. Pip hopped and giggled.",
+   "spoken": "One bubble became ten. Pip hopped and giggled.",
+   "words": [
+    {
+     "shown": "One",
+     "spoken": "One",
+     "s": 15.96,
+     "e": 16.251
+    },
+    {
+     "shown": "bubble",
+     "spoken": "bubble",
+     "s": 16.251,
+     "e": 16.542
+    },
+    {
+     "shown": "became",
+     "spoken": "became",
+     "s": 16.542,
+     "e": 17.049
+    },
+    {
+     "shown": "ten.",
+     "spoken": "ten.",
+     "s": 17.049,
+     "e": 17.34
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 17.7,
+     "e": 17.943
+    },
+    {
+     "shown": "hopped",
+     "spoken": "hopped",
+     "s": 17.943,
+     "e": 18.365
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 18.365,
+     "e": 18.608
+    },
+    {
+     "shown": "giggled.",
+     "spoken": "giggled.",
+     "s": 18.608,
+     "e": 19.03
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 19.36,
+   "e": 22.47,
+   "shown": "Then the sky turned orange. The sun was going down.",
+   "spoken": "Then the sky turned orange. The sun was going down.",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 19.39,
+     "e": 19.611
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 19.611,
+     "e": 19.831
+    },
+    {
+     "shown": "sky",
+     "spoken": "sky",
+     "s": 19.831,
+     "e": 20.052
+    },
+    {
+     "shown": "turned",
+     "spoken": "turned",
+     "s": 20.052,
+     "e": 20.436
+    },
+    {
+     "shown": "orange.",
+     "spoken": "orange.",
+     "s": 20.436,
+     "e": 20.82
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 21.22,
+     "e": 21.464
+    },
+    {
+     "shown": "sun",
+     "spoken": "sun",
+     "s": 21.464,
+     "e": 21.708
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 21.708,
+     "e": 21.952
+    },
+    {
+     "shown": "going",
+     "spoken": "going",
+     "s": 21.952,
+     "e": 22.196
+    },
+    {
+     "shown": "down.",
+     "spoken": "down.",
+     "s": 22.196,
+     "e": 22.44
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "pip",
+   "s": 22.77,
+   "e": 25.43,
+   "shown": "Oh no! Tula's lanterns! I promised!",
+   "spoken": "Oh no! Tula's lanterns! I promised!",
+   "words": [
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 22.8,
+     "e": 23.09
+    },
+    {
+     "shown": "no!",
+     "spoken": "no!",
+     "s": 23.09,
+     "e": 23.38
+    },
+    {
+     "shown": "Tula's",
+     "spoken": "Tula's",
+     "s": 23.38,
+     "e": 23.885
+    },
+    {
+     "shown": "lanterns!",
+     "spoken": "lanterns!",
+     "s": 23.885,
+     "e": 24.39
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 24.39,
+     "e": 24.68
+    },
+    {
+     "shown": "promised!",
+     "spoken": "promised!",
+     "s": 24.68,
+     "e": 25.4
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 25.73,
+   "e": 29.62,
+   "shown": "Up on the hill, Tula was hanging lanterns all alone. Slowly.",
+   "spoken": "Up on the hill, Tula was hanging lanterns all alone. Slowly.",
+   "words": [
+    {
+     "shown": "Up",
+     "spoken": "Up",
+     "s": 25.76,
+     "e": 25.938
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 25.938,
+     "e": 26.115
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 26.115,
+     "e": 26.293
+    },
+    {
+     "shown": "hill,",
+     "spoken": "hill,",
+     "s": 26.293,
+     "e": 26.47
+    },
+    {
+     "shown": "Tula",
+     "spoken": "Tula",
+     "s": 26.59,
+     "e": 26.973
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 26.973,
+     "e": 27.192
+    },
+    {
+     "shown": "hanging",
+     "spoken": "hanging",
+     "s": 27.192,
+     "e": 27.575
+    },
+    {
+     "shown": "lanterns",
+     "spoken": "lanterns",
+     "s": 27.575,
+     "e": 27.958
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 27.958,
+     "e": 28.177
+    },
+    {
+     "shown": "alone.",
+     "spoken": "alone.",
+     "s": 28.177,
+     "e": 28.56
+    },
+    {
+     "shown": "Slowly.",
+     "spoken": "Slowly.",
+     "s": 28.98,
+     "e": 29.59
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "pip",
+   "s": 29.92,
+   "e": 33.03,
+   "shown": "Tula, I'm sorry I'm late. I'm here to help now.",
+   "spoken": "Tula, I'm sorry I'm late. I'm here to help now.",
+   "words": [
+    {
+     "shown": "Tula,",
+     "spoken": "Tula,",
+     "s": 29.95,
+     "e": 30.412
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 30.412,
+     "e": 30.678
+    },
+    {
+     "shown": "sorry",
+     "spoken": "sorry",
+     "s": 30.678,
+     "e": 31.14
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 31.14,
+     "e": 31.406
+    },
+    {
+     "shown": "late.",
+     "spoken": "late.",
+     "s": 31.406,
+     "e": 31.672
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 31.672,
+     "e": 31.937
+    },
+    {
+     "shown": "here",
+     "spoken": "here",
+     "s": 31.937,
+     "e": 32.203
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 32.203,
+     "e": 32.469
+    },
+    {
+     "shown": "help",
+     "spoken": "help",
+     "s": 32.469,
+     "e": 32.734
+    },
+    {
+     "shown": "now.",
+     "spoken": "now.",
+     "s": 32.734,
+     "e": 33
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "tula",
+   "s": 33.33,
+   "e": 37.01,
+   "shown": "I'm glad you came, Pip. I saved the high ones for you!",
+   "spoken": "I'm glad you came, Pip. I saved the high ones for you!",
+   "words": [
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 33.36,
+     "e": 33.629
+    },
+    {
+     "shown": "glad",
+     "spoken": "glad",
+     "s": 33.629,
+     "e": 33.897
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 33.897,
+     "e": 34.166
+    },
+    {
+     "shown": "came,",
+     "spoken": "came,",
+     "s": 34.166,
+     "e": 34.434
+    },
+    {
+     "shown": "Pip.",
+     "spoken": "Pip.",
+     "s": 34.434,
+     "e": 34.703
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 34.703,
+     "e": 34.971
+    },
+    {
+     "shown": "saved",
+     "spoken": "saved",
+     "s": 34.971,
+     "e": 35.439
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 35.439,
+     "e": 35.707
+    },
+    {
+     "shown": "high",
+     "spoken": "high",
+     "s": 35.707,
+     "e": 35.976
+    },
+    {
+     "shown": "ones",
+     "spoken": "ones",
+     "s": 35.976,
+     "e": 36.443
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 36.443,
+     "e": 36.711
+    },
+    {
+     "shown": "you!",
+     "spoken": "you!",
+     "s": 36.711,
+     "e": 36.98
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "narrator",
+   "s": 37.31,
+   "e": 40,
+   "shown": "Hop! Hop! Pip hung lantern after lantern.",
+   "spoken": "Hop! Hop! Pip hung lantern after lantern.",
+   "words": [
+    {
+     "shown": "Hop!",
+     "spoken": "Hop!",
+     "s": 37.34,
+     "e": 37.625
+    },
+    {
+     "shown": "Hop!",
+     "spoken": "Hop!",
+     "s": 37.625,
+     "e": 37.91
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 37.91,
+     "e": 38.196
+    },
+    {
+     "shown": "hung",
+     "spoken": "hung",
+     "s": 38.196,
+     "e": 38.481
+    },
+    {
+     "shown": "lantern",
+     "spoken": "lantern",
+     "s": 38.481,
+     "e": 38.977
+    },
+    {
+     "shown": "after",
+     "spoken": "after",
+     "s": 38.977,
+     "e": 39.474
+    },
+    {
+     "shown": "lantern.",
+     "spoken": "lantern.",
+     "s": 39.474,
+     "e": 39.97
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "bobo",
+   "s": 40.3,
+   "e": 42.848,
+   "shown": "I'll help too! The bubbles can wait!",
+   "spoken": "I'll help too! The bubbles can wait!",
+   "words": [
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 40.33,
+     "e": 40.65
+    },
+    {
+     "shown": "help",
+     "spoken": "help",
+     "s": 40.65,
+     "e": 40.97
+    },
+    {
+     "shown": "too!",
+     "spoken": "too!",
+     "s": 40.97,
+     "e": 41.29
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 41.49,
+     "e": 41.776
+    },
+    {
+     "shown": "bubbles",
+     "spoken": "bubbles",
+     "s": 41.776,
+     "e": 42.275
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 42.275,
+     "e": 42.562
+    },
+    {
+     "shown": "wait!",
+     "spoken": "wait!",
+     "s": 42.562,
+     "e": 42.848
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 43.148,
+   "e": 46.458,
+   "shown": "As the stars came out, every lantern began to glow.",
+   "spoken": "As the stars came out, every lantern began to glow.",
+   "words": [
+    {
+     "shown": "As",
+     "spoken": "As",
+     "s": 43.178,
+     "e": 43.438
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 43.438,
+     "e": 43.698
+    },
+    {
+     "shown": "stars",
+     "spoken": "stars",
+     "s": 43.698,
+     "e": 43.958
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 43.958,
+     "e": 44.218
+    },
+    {
+     "shown": "out,",
+     "spoken": "out,",
+     "s": 44.218,
+     "e": 44.478
+    },
+    {
+     "shown": "every",
+     "spoken": "every",
+     "s": 44.838,
+     "e": 45.334
+    },
+    {
+     "shown": "lantern",
+     "spoken": "lantern",
+     "s": 45.334,
+     "e": 45.681
+    },
+    {
+     "shown": "began",
+     "spoken": "began",
+     "s": 45.681,
+     "e": 46.029
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 46.029,
+     "e": 46.228
+    },
+    {
+     "shown": "glow.",
+     "spoken": "glow.",
+     "s": 46.228,
+     "e": 46.428
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "tula",
+   "s": 46.758,
+   "e": 51.148,
+   "shown": "A promise is a promise, even when something fun comes along.",
+   "spoken": "A promise is a promise, even when something fun comes along.",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 46.788,
+     "e": 47.057
+    },
+    {
+     "shown": "promise",
+     "spoken": "promise",
+     "s": 47.057,
+     "e": 47.524
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 47.524,
+     "e": 47.792
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 47.792,
+     "e": 48.061
+    },
+    {
+     "shown": "promise,",
+     "spoken": "promise,",
+     "s": 48.061,
+     "e": 48.528
+    },
+    {
+     "shown": "even",
+     "spoken": "even",
+     "s": 48.688,
+     "e": 49.124
+    },
+    {
+     "shown": "when",
+     "spoken": "when",
+     "s": 49.124,
+     "e": 49.375
+    },
+    {
+     "shown": "something",
+     "spoken": "something",
+     "s": 49.375,
+     "e": 49.996
+    },
+    {
+     "shown": "fun",
+     "spoken": "fun",
+     "s": 49.996,
+     "e": 50.246
+    },
+    {
+     "shown": "comes",
+     "spoken": "comes",
+     "s": 50.246,
+     "e": 50.682
+    },
+    {
+     "shown": "along.",
+     "spoken": "along.",
+     "s": 50.682,
+     "e": 51.118
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "bobo",
+   "s": 51.448,
+   "e": 55.896,
+   "shown": "Little explorers, would YOU chase the bubbles, or keep your promise?",
+   "spoken": "Little explorers, would you chase the bubbles, or keep your promise?",
+   "words": [
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 51.478,
+     "e": 51.795
+    },
+    {
+     "shown": "explorers,",
+     "spoken": "explorers,",
+     "s": 51.795,
+     "e": 52.58
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 52.58,
+     "e": 52.896
+    },
+    {
+     "shown": "YOU",
+     "spoken": "you",
+     "s": 52.896,
+     "e": 53.213
+    },
+    {
+     "shown": "chase",
+     "spoken": "chase",
+     "s": 53.213,
+     "e": 53.529
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 53.529,
+     "e": 53.845
+    },
+    {
+     "shown": "bubbles,",
+     "spoken": "bubbles,",
+     "s": 53.845,
+     "e": 54.396
+    },
+    {
+     "shown": "or",
+     "spoken": "or",
+     "s": 54.396,
+     "e": 54.713
+    },
+    {
+     "shown": "keep",
+     "spoken": "keep",
+     "s": 54.713,
+     "e": 55.029
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "s": 55.029,
+     "e": 55.346
+    },
+    {
+     "shown": "promise?",
+     "spoken": "promise?",
+     "s": 55.346,
+     "e": 55.896
+    }
+   ]
+  }
+ ]
+}
