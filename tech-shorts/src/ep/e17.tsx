@@ -553,6 +553,7 @@ export default episode({
   world: "story",
   accent: "#fb923c",
   flags: { progress: true, chapters: true },
+  thumb: { frame: 2850, title: "Can you spot Little Deer?", color: "#fb923c" },
   scenes: [S0, S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14],
   chapters: [{ from: 0, title: "Hide-and-seek" }, { from: 6, title: "Where is she?" }, { from: 10, title: "Fizz's choice" }, { from: 13, title: "The lesson" }],
 });

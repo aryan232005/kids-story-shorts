@@ -60,8 +60,9 @@ A7. The last line runs back into line 0, so its final scene should look like lin
 A8. No brand logos, no real people, no copied artwork, and NEVER a known/licensed character (no Peppa, Bluey,
     Disney, Pokemon...). Only our own cast and kit drawings.
 
-A8b. Two formats. eNN = daily video: since 2026-12-17 ALSO 16:9 1920x1080 (episode({ ..., wide: true }), see DAILY-RUN.md;
-     e01-e17 were 9:16 Shorts and the y numbers above describe that old layout). xNN = "Bobo the Story Explorer" long video, 16:9 (1920x1080),
+A8b. Two formats, made EVERY DAY for the same story (see DAILY-RUN.md, from 2026-12-18):
+     eNN = the daily 9:16 Short, 1080x1920, 45-60 s (everything above). (e18 was a one-off 16:9 daily.)
+     xNN = the daily "Bobo the Story Explorer" long video, 16:9 (1920x1080),
      ~5 min: episode({ ..., wide: true }). In wide episodes feet stand on y≈800, captions own y 846-1046, and the kit's
      Backdrop/Hills/Room/Rain are 1080-wide, so draw wide scenery in the episode (see src/ep/x01.tsx: World, Plot, Rain, Wind).
      Long videos keep the user's script words, one scene per line, and go in channel/explorer-history.json, not history.json.
@@ -122,6 +123,11 @@ Episode file skeleton
   </>; };
   ...
   export default episode({ id: "eNN", timing, accent: "#facc15", flags: {}, scenes: [S0, S1, ...] });
+
+Thumbnails (src/kit/thumb.tsx)
+  episode({ ..., thumb: { art: MyThumbArt, title: "Where is Little Deer?", sub: "Can you spot her?", side: "left" } })
+  (or thumb: { frame: <global frame>, ... } to use a clean frame of the video)
+  node scripts/thumb.mjs eNN   ->  out/thumbs/eNN-thumb.jpg  (9:16 -> 1080x1920 cover, 16:9 -> 1280x720 YouTube thumbnail)
 
 Useful commands
   npm run studio                         live preview of every episode in the browser (Remotion Studio)

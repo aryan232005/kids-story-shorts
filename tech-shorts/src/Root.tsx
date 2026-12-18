@@ -4,10 +4,12 @@ import { episodes } from "./ep";
 import scriptsJson from "./scripts.json";
 import { EpisodeVideo, VerticalVideo, Sheet, dims, durationOf, sheetSize } from "./kit/Episode";
 import { Logo, Banner } from "./brand/Brand";
+import { Thumbnail } from "./kit/thumb";
 
 // Props must stay JSON (Remotion serializes them), so compositions get the episode id and look it up here.
 const Video: React.FC<{ ep: string }> = ({ ep }) => <EpisodeVideo def={episodes[ep]} />;
 const Vertical: React.FC<{ ep: string }> = ({ ep }) => <VerticalVideo def={episodes[ep]} title={(scriptsJson as Record<string, { title: string }>)[ep]?.title ?? ep} />;
+const ThumbOf: React.FC<{ ep: string; frame: number }> = ({ ep }) => <Thumbnail def={episodes[ep]} />;
 const SheetOf: React.FC<{ ep: string; count: number }> = ({ ep, count }) => <Sheet def={episodes[ep]} count={count} />;
 
 const scripts = scriptsJson as Record<string, { slug: string; title: string; lines: string[] }>;
@@ -22,6 +24,7 @@ export const Root: React.FC = () => (
       <React.Fragment key={def.id}>
         <Composition id={`${def.id}-${slugify(scripts[def.id]?.slug ?? "untitled")}`} component={Video}
           durationInFrames={durationOf(def.timing)} fps={60} {...dims(def)} defaultProps={{ ep: def.id }} />
+        <Composition id={`thumb-${def.id}`} component={ThumbOf} durationInFrames={durationOf(def.timing)} fps={60} {...dims(def)} defaultProps={{ ep: def.id, frame: def.thumb?.frame ?? 0 }} />
         {def.wide && <Composition id={`${def.id}-vertical`} component={Vertical} durationInFrames={durationOf(def.timing)} fps={60} width={1080} height={1920} defaultProps={{ ep: def.id }} />}
         <Composition id={`sheet-${def.id}`} component={SheetOf} durationInFrames={durationOf(def.timing)} fps={60} {...sheetSize(36, def.wide)}
           defaultProps={{ ep: def.id, count: 36 }}

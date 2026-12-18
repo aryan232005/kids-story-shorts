@@ -1,21 +1,25 @@
 # Daily story run (cloud)
 
-You are making ONE new animated kids' story video (ages 6-10) for Aryan's channel **Hoppleberry Hill**
-(tagline: "Tiny stories with big hearts"; the cast lives in the meadow-town of Hoppleberry Hill), from start to finished MP4.
-This repo is the whole studio. Work in `tech-shorts/` (paths below are relative to it). Be the writer, the safety reviewer, the animator and the editor.
-Quality bar: something a parent would happily show their kid, and that doesn't look like yesterday's video.
+Every day you make ONE new animated kids' story (ages 6-10) for Aryan's channel **Hoppleberry Hill**
+(tagline: "Tiny stories with big hearts"; the cast lives in the meadow-town of Hoppleberry Hill) and deliver it as
+**two finished videos, two thumbnails and two sets of captions** (Aryan's standing request, from 2026-12-18):
 
-## FORMAT (Aryan's standing request, from 2026-12-17): every daily video is 16:9 LANDSCAPE, 1920x1080
-- Build every daily `eNN` episode with `episode({ ..., wide: true })` -> 1920x1080, 60 fps. Never make a 9:16 (1080x1920) daily again.
-- Wide layout (Part A8b of the guide): feet stand on `GY = 800`; art lives in y 60..830 and x 80..1840; captions own y 846-1046;
-  the kit's Backdrop/Hills/Room/Rain are only 1080 wide, so draw full-width scenery in the episode or reuse the wide `World`,
-  `Butterflies`, `Bird`, `Notes` from `src/ep/x01.tsx` (see how `src/ep/x02.tsx` imports them). Use `<Txt maxWidth={1760}>`
-  so short labels stay on one line; text 56-110 px. Spread characters across the width (e.g. x 600 / 1000 / 1350, size 0.6-0.8).
-- Study `src/ep/x02.tsx` (wide) in addition to e01 and the newest eNN before writing scenes.
-- Length stays 40-58 s (12-16 lines) unless Aryan asks otherwise. Contact sheet and render work the same; check
-  `out/eNN-<slug>.mp4` is 1920x1080 with ffprobe before delivering.
-- A 16:9 video is not a YouTube Short (Shorts must be vertical or square): it uploads as a normal video, so do NOT put
-  `#shorts` in the metadata and don't call it a Short in the title/description.
+| | SHORT (`eNN`) | LONG (`xNN`, series "Bobo the Story Explorer") |
+|---|---|---|
+| Frame | 9:16 vertical, 1080x1920 (YouTube Shorts + Instagram Reels) | 16:9 landscape, 1920x1080 (normal YouTube video) |
+| Length | 45-60 s, never 60 s or more (target 45-57 s) | about 5 min (4:30-5:30) |
+| Script | 12-16 lines, 110-150 words | 65-95 lines, 620-760 words; line 0 = Bobo's greeting |
+| Thumbnail | 1080x1920 cover (`out/thumbs/eNN-thumb.jpg`) | 1280x720 (`out/thumbs/xNN-thumb.jpg`) |
+| Captions | `channel/metadata/eNN.txt` (YouTube + Instagram) | `channel/metadata/xNN.txt` (YouTube + Instagram) |
+| History | `channel/history.json` | `channel/explorer-history.json` |
+
+Both videos tell the SAME story on the same day: the long one is the full, rich version; the Short is its own tight
+retelling with its own hook (written for 9:16, not a cut of the long video). Captions and thumbnails must be different
+for each video (no copy-paste between them, and none reused from earlier days).
+
+This repo is the whole studio. Work in `tech-shorts/` (paths below are relative to it). Be the writer, the safety reviewer,
+the animator and the editor. Quality bar: something a parent would happily show their kid, and that doesn't look like
+yesterday's videos. The whole run takes about 3-4 hours (the long render alone is ~50 min on this 2-core machine), so keep moving.
 
 ## 0. Setup (about 3 min)
 ```bash
@@ -27,56 +31,115 @@ curl -sL -o models/kokoro-v1.0.int8.onnx https://github.com/thewh1teagle/kokoro-
 curl -sL -o models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
 export REMOTION_BROWSER=$(command -v google-chrome || command -v chromium || true)
 ```
-Read `HOW-THE-VIDEOS-ARE-MADE.txt` (all of it), `src/cast.json`, `src/ep/e01.tsx`, the two newest `src/ep/eNN.tsx`
-and `src/ep/x02.tsx` (the 16:9 layout every daily now uses).
+Read `HOW-THE-VIDEOS-ARE-MADE.txt` (all of it), `src/cast.json`, `src/ep/e01.tsx`, the newest 9:16 Short (`src/ep/e17.tsx`
+or newer non-wide eNN), `src/ep/x01.tsx` + `src/ep/x02.tsx` (the 16:9 long-video layout) and `src/kit/thumb.tsx`.
 
 ## 1. Pick today's story
-- Read `channel/history.json` (everything made) and `channel/ideas.json`.
-- Next episode number = highest eNN in `src/scripts.json` + 1. Ignore `xNN` entries: those are the 16:9 "Bobo the Story Explorer"
-  long videos (made on request, tracked in `channel/explorer-history.json`), not daily Shorts.
-- Bobo is now "Bobo the Story Explorer" in every video: baby bear in a blue hoodie + yellow backpack (drawn automatically),
-  curious, funny, kind and adventurous, calls viewers "little explorers". Rocky (grey rabbit) is also in the cast now.
-- Choose: an unused idea, or a fresh premise you invent. Rules: a different lesson than the last 2 episodes; a different
-  main character than yesterday; at least one place or time of day (sunset/night/room) not used in the last 2 episodes;
+- Read `channel/history.json`, `channel/explorer-history.json` and `channel/ideas.json`.
+- Numbers: Short = highest `eNN` in `src/scripts.json` + 1; long = highest `xNN` + 1.
+- Bobo is "Bobo the Story Explorer" in every video: baby bear in a blue hoodie + yellow backpack (drawn automatically),
+  curious, funny, kind and adventurous, calls viewers "little explorers". Rocky (grey rabbit) and Little Deer are in the cast too.
+- Choose: an unused idea, or a fresh premise you invent. Rules (vs. the last 2 days): a different lesson; a different
+  main character than yesterday; at least one place or time of day (sunset/night/room) not used in the last 2 days;
   a different opening hook type than yesterday (Discovery / Problem / Wish / Surprise / Question / Challenge).
-- Optional, max 3 web searches: look for popular kids' story Shorts themes for inspiration. Never copy a story,
-  characters or names from them, and never use known/licensed characters.
+- The premise must be rich enough for 5 minutes: a want, 2-3 tries or obstacles, a feeling, a turn, a warm ending.
+- Optional, max 3 web searches for inspiration. Never copy a story, characters or names, never use known/licensed characters.
 
-## 2. Write the script
-Follow `../BitsLogicReelAutomation/prompts/script.md` exactly (fill in the cast from `src/cast.json`;
-100-150 words, 12-16 lines, "Name: ..." for dialogue). Choose a kebab-case slug and a title with the main character's name.
+## 2. Write both scripts
+- SHORT `eNN`: follow `../BitsLogicReelAutomation/prompts/script.md` exactly (cast from `src/cast.json`; 110-150 words,
+  12-16 lines, "Name: ..." for dialogue). Title with the main character's name, kebab-case slug.
+- LONG `xNN`: same story, same rules for words, kindness and safety as script.md, plus:
+  - Line 0 is always Bobo's greeting: "Bobo: Hello, my little explorers! Bobo is back with another magical story. Are you ready? Let's begin!"
+  - 65-95 lines, 620-760 words (~5 min at the kids' pace). Short lines (max ~14 words), about half narration, half dialogue.
+  - Shape: greeting -> scene-setting (place, time, who) -> the want/problem -> 2-3 tries, each a little different, with
+    feelings -> the turn -> the happy ending -> Bobo says the lesson in one warm sentence -> Bobo asks the little explorers
+    one gentle question -> a short goodbye ("Bye-bye, little explorers! See you in the next story!").
+  - Its own title (can extend the Short's, e.g. "Pip and the Lantern Promise | Full Story"), its own slug.
+  - Read `src/scripts.json` -> `x01` and `x02` for the tone and pacing.
 
-## 3. Kid-safety review (do it honestly, as a separate pass)
-Re-read the script against `../BitsLogicReelAutomation/prompts/factcheck.md`. Fix every major issue, then check again.
+## 3. Kid-safety review (do it honestly, as a separate pass, for BOTH scripts)
+Re-read each script against `../BitsLogicReelAutomation/prompts/factcheck.md`. Fix every major issue, then check again.
 Web-search any real-world fact (e.g. what turtles eat). If you can't make it clearly safe, pick another story.
 
-## 4. Build
-Add the episode to `src/scripts.json` as `{ "slug", "title", "lesson", "lines" }`, then:
+## 4. Build the LONG video first (`xNN`, 16:9)
+Add it to `src/scripts.json` as `{ "slug", "title", "lesson", "lines" }`, then:
 ```bash
-node scripts/make-voice.mjs eNN --engine py      # 40-58 s target; adjust --speed 0.85-1.0 if needed
-# add eNN to MOODS in scripts/make-audio.mjs (fitting kids mood, NEW seed), then:
-node scripts/make-audio.mjs eNN
+node scripts/make-voice.mjs xNN --engine py      # target 270-330 s; adjust --speed 0.85-1.0 if needed
+# add xNN to MOODS in scripts/make-audio.mjs (fitting kids mood, NEW seed), then:
+node scripts/make-audio.mjs xNN
 ```
-Write `src/ep/eNN.tsx` (world: "story", wide: true, one scene per line, Part A + A8b + Part C of the guide), register it in
-`src/ep/index.ts`, run `npx tsc --noEmit` until clean.
-Pick a style, rotating vs. history: storybook bright `{}` / storybook pastel `{ pastel: true }` / storybook chapters
-`{ progress: true, chapters: true }`.
-
-## 5. Check every frame
-`node scripts/sheet.mjs eNN 36`, then open `out/review/eNN.jpg` and look at every cell. Fix anything empty, cut off,
-overlapping, off-model, scary, or not matching its line (rule A10, C3, C6). Repeat until clean (max 4 rounds). Then render
-a couple of single frames full size with `npx remotion still ...` to check faces and text up close.
-
-## 6. Render and package
+Write `src/ep/xNN.tsx`: `episode({ id, timing, world: "story", wide: true, scenes, thumb })`, one scene per line.
+- Wide layout (guide A8b): feet on `GY = 800`; art in y 60..830 and x 80..1840; captions own y 846-1046. The kit's
+  Backdrop/Hills/Room/Rain are only 1080 wide: draw full-width scenery or reuse `World`, `Butterflies`, `Bird`, `Notes`, `Close`
+  from `src/ep/x01.tsx` (see how `x02.tsx` imports them). `<Txt maxWidth={1760}>`, text 56-110 px, characters size 0.55-0.85.
+- 80+ scenes: build a few parameterised scene helpers (a "Talk" shot, a "Walk" shot, a close-up) plus special scenes for the
+  big moments, so every line still SHOWS what it says (C3) and something moves every ~1.5 s. Vary shots: wide / two-shot / close-up.
+- Put props you'll reuse in the Short (the story's hero object, a special tree, a sign...) as exported components in
+  `src/ep/xNN.tsx` drawn around their own x, y, scale, so `eNN.tsx` can import them.
+Register in `src/ep/index.ts`, `npx tsc --noEmit` until clean.
+Check: `node scripts/sheet.mjs xNN 72`, open `out/review/xNN.jpg`, look at every cell, fix (A10, C3, C6), max 4 rounds;
+then a few full-size stills (`npx remotion still src/index.ts xNN-<slug> out/review/f.png --frame=<n>`).
+Start the render IN THE BACKGROUND (it takes ~50 min; a foreground command would time out):
 ```bash
-node scripts/render.mjs eNN        # ~8-10 min
+nohup node scripts/render.mjs xNN > out/render-xNN.log 2>&1 &
 ```
-Write `channel/metadata/eNN.txt` in the same format as `channel/metadata/e02.txt`, following `../BitsLogicReelAutomation/prompts/caption.md` (TITLE, DESCRIPTION,
-TAGS, and "Audience: Made for kids"), but without `#shorts` (16:9 videos are regular videos, not Shorts).
-Add `"format": "16:9, 1920x1080"` to the history.json entry. Append the episode to `channel/history.json`; mark the idea used in `ideas.json`.
 
-## 7. Save and deliver
-- `git add -A && git commit -m "eNN: <title>"` and `git push` (the MP4 is not committed; out/ is ignored).
-- Send Aryan the MP4 and the metadata file with SendUserFile, plus one short message: title, lesson, cast, and
-  "Watch it fully before uploading. Set Audience: Made for kids."
-- If anything failed and you could not finish, still push what you have and tell him exactly where it stopped.
+## 5. Build the SHORT while the long one renders (`eNN`, 9:16)
+Add it to `src/scripts.json`, `node scripts/make-voice.mjs eNN --engine py` (45-57 s; it must stay under 60 s),
+add `eNN` to MOODS (same mood family as xNN is fine, NEW seed), `node scripts/make-audio.mjs eNN`.
+Write `src/ep/eNN.tsx` the classic 9:16 way (world: "story", NOT wide; Part A + Part C of the guide; art y 170-1380,
+captions below; first and last scene alike for the loop), importing the long video's props where it helps.
+Style, rotating vs. history: storybook bright `{}` / pastel `{ pastel: true }` / chapters `{ progress: true, chapters: true }`.
+Register, `npx tsc --noEmit`, `node scripts/sheet.mjs eNN 36`, check every cell, fix, full-size stills.
+When `out/render-xNN.log` shows `render:` (check with `tail -c 300 out/render-xNN.log`), render the Short:
+`node scripts/render.mjs eNN` (~10 min). Don't run both renders at once (2 cores).
+
+## 6. Thumbnails (one per video, each different)
+Add `thumb: { ... }` to both episodes (see `src/kit/thumb.tsx`):
+- Best: `art` = a small component drawn just for the thumbnail: the main character BIG (size 1.1-1.5) with a strong,
+  clear emotion, the story's hero prop, the scenery behind, NO stickers or text in the art. Or `frame` = a clean video frame.
+- `title` 2-5 big words that make a parent/kid curious (not the full video title), optional `sub` sticker (2-4 words),
+  `side` (wide only) = the side the title sits on, so characters are on the other side.
+- The long thumbnail and the Short cover must use different pictures and different words.
+```bash
+node scripts/thumb.mjs xNN    # -> out/thumbs/xNN-thumb.jpg  1280x720 (YouTube, < 2 MB)
+node scripts/thumb.mjs eNN    # -> out/thumbs/eNN-thumb.jpg  1080x1920 (Shorts / Reels cover)
+```
+Open both images and fix anything hidden, cut off or hard to read at phone size (the long thumb is often seen ~300 px wide).
+
+## 7. Captions (YouTube + Instagram, unique for each video)
+Write `channel/metadata/eNN.txt` (Short) and `channel/metadata/xNN.txt` (long) in this format, following
+`../BitsLogicReelAutomation/prompts/caption.md` for the YouTube part:
+```
+TITLE
+<under 55 characters (long: under 70), main character's name, one emoji max>
+
+DESCRIPTION
+<1-2 lines teasing the story>
+Lesson: <for parents>
+<hashtags: Short -> 3-5 incl. #shorts #kidsstories ; long -> 3-5 incl. #kidsstories #bedtimestory, NO #shorts>
+
+TAGS
+<8-12 search phrases parents type, comma separated, ending with Hoppleberry Hill>
+
+AUDIENCE
+Yes, it's made for kids
+
+INSTAGRAM CAPTION
+<written for parents: a hook line, 2-3 short lines about the story, "Lesson: ...", a soft call to action for parents
+ (e.g. "Save this for story time 💛"), then 6-10 hashtags (e.g. #kidsstories #storytime #bedtimestories #moralstories
+ #animatedstory #parentingtips + 2-3 story-specific). Under 2,200 characters. Never ask children to comment, follow or DM.>
+```
+The Short and the long captions must be written separately (different hook, wording and hashtags), and differ from earlier days.
+
+## 8. History, save, deliver
+- `channel/history.json` += `{ episode: "eNN", date, title, lesson, cast, hook, places, style, music, format: "9:16, 1080x1920", long: "xNN" }`
+- `channel/explorer-history.json` += `{ episode: "xNN", date, series: "Bobo the Story Explorer", format: "16:9, m:ss", title, lesson, cast, places, music, short: "eNN", script: "daily run" }`
+- Mark the idea used in `ideas.json` (or add it as used).
+- Verify with ffprobe: `out/eNN-<slug>.mp4` is 1080x1920 and < 60 s; `out/xNN-<slug>.mp4` is 1920x1080 and ~5 min; both have audio.
+- `git add -A && git commit -m "eNN + xNN: <title>"` and `git push` (MP4s and thumbnails are not committed; out/ is ignored).
+- Send Aryan with SendUserFile: both MP4s, both thumbnails, both metadata files. Then one short SendUserMessage: the title,
+  the lesson, the cast, which file is the Short and which the long video, and
+  "Watch both fully before uploading. Set Audience: Made for kids on YouTube."
+- If anything failed and you could not finish, still push what you have, deliver whatever is finished (e.g. the Short
+  with its thumbnail and captions), and tell him exactly which step stopped and why.

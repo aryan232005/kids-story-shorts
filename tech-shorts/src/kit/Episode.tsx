@@ -22,6 +22,16 @@ export type EpisodeDef = {
   world?: "story" | "box";                  // story = sky + hills default background (kids stories). box = paper grid.
   wide?: boolean;                           // 16:9 landscape (1920x1080) for long videos (Bobo the Story Explorer). Default = 9:16 Short.
   vfocus?: (number | [number, number, string?] | undefined)[]; // wide episodes, vertical cut, per line: x to centre on (default 960), or [x, scale, colour under the picture]
+  /** Thumbnail (YouTube / Instagram cover): see src/kit/thumb.tsx and scripts/thumb.mjs. */
+  thumb?: ThumbDef;
+};
+export type ThumbDef = {
+  frame?: number;          // global frame of the video to freeze as the picture (pick one with no stickers on screen)
+  art?: React.FC;          // OR: custom art drawn for the thumbnail (same frame size as the video; no useLine() inside)
+  title: string;           // 2-5 big words, e.g. "Where is Little Deer?"
+  sub?: string;            // optional small sticker, e.g. "Can you spot her?"
+  side?: "left" | "right"; // wide thumbs: which side the title sits on (put the characters on the other side)
+  color?: string;          // title colour (default: the episode accent)
 };
 /** Frame size of an episode: 1080x1920 Short, or 1920x1080 when wide. */
 export const dims = (def: { wide?: boolean }) => (def.wide ? { width: 1920, height: 1080 } : { width: 1080, height: 1920 });
@@ -128,7 +138,7 @@ const MissingScene: React.FC<{ i: number }> = ({ i }) => (
 );
 
 /** The visual body (no audio). Used by the video and the contact sheet. */
-export const EpisodeBody: React.FC<{ def: EpisodeDef; captions?: boolean }> = ({ def, captions = true }) => {
+export const EpisodeBody: React.FC<{ def: EpisodeDef; captions?: boolean; overlays?: boolean }> = ({ def, captions = true, overlays = true }) => {
   useFonts();
   const { timing: t, flags = {} } = def; const accent = def.accent ?? (flags.neon ? "#22d3ee" : C.yellow);
   const look = makeLook(!!flags.neon, accent); const frames = lineFrames(t);
@@ -146,8 +156,8 @@ export const EpisodeBody: React.FC<{ def: EpisodeDef; captions?: boolean }> = ({
             </Sequence>
           );
         })}
-        {flags.chapters && <Chapters def={def} frames={frames} />}
-        {flags.progress && <Progress total={durationOf(t)} accent={accent} />}
+        {overlays && flags.chapters && <Chapters def={def} frames={frames} />}
+        {overlays && flags.progress && <Progress total={durationOf(t)} accent={accent} />}
         {captions && <Captions t={t} accent={accent} wide={def.wide} />}
       </AbsoluteFill>
     </LookContext.Provider>
