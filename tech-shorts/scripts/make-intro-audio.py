@@ -5,7 +5,7 @@
 import numpy as np, soundfile as sf, os
 
 SR = 48000
-DUR = 6.0
+DUR = 7.0
 N = int(SR * DUR)
 L = np.zeros(N); R = np.zeros(N)
 rng = np.random.default_rng(7)
@@ -72,20 +72,21 @@ def thud(d=0.35):
 
 # ---- the jingle: 120 bpm, C major. C (0-2 s) F (2-3) G (3-4) C (4-6) ----
 B = 0.5
-chords = [(0.0, 2.0, [48, 52, 55]), (2.0, 1.0, [53, 57, 60]), (3.0, 1.0, [55, 59, 62]), (4.0, 2.0, [48, 52, 55, 60])]
+chords = [(0.0, 2.0, [48, 52, 55]), (2.0, 1.0, [53, 57, 60]), (3.0, 1.0, [55, 59, 62]), (4.0, 1.0, [48, 52, 55, 60]), (5.0, 1.0, [53, 57, 60]), (6.0, 1.0, [48, 52, 55, 60])]
 for t0, d, ms in chords:
     add(t0, pad([m + 12 for m in ms], d + 0.4), 0.05)
     add(t0, bass(ms[0] - 12, min(d, 1.0) * 0.95), 0.32)
     if d > 1: add(t0 + 1.0, bass(ms[0] - 12 + (7 if t0 < 4 else 0), 0.95), 0.3)
 # melody (beats, midi): bouncy, ends on a bright high C
 mel = [(0, 76), (0.5, 79), (1, 84), (1.5, 79), (2, 81), (2.5, 79), (3, 76), (3.5, 79),
-       (4, 77), (4.5, 81), (5, 84), (5.5, 81), (6, 79), (6.5, 83), (7, 86), (7.5, 83), (8, 84)]
+       (4, 77), (4.5, 81), (5, 84), (5.5, 81), (6, 79), (6.5, 83), (7, 86), (7.5, 83), (8, 84),
+       (9, 79), (9.5, 81), (10, 84), (10.5, 88), (11, 86), (12, 91)]   # little tag under the tagline
 for b, m in mel:
-    add(b * B, marimba(m, 0.9 if b == 8 else 0.45), 0.22 if b < 8 else 0.3, 0.15)
+    add(b * B, marimba(m, 1.2 if b >= 12 else 0.9 if b == 8 else 0.45), 0.22 if b not in (8, 12) else 0.3, 0.15)
     add(b * B, marimba(m - 12, 0.4), 0.06, -0.2)
-for b in range(1, 8):
+for b in range(1, 12):
     add(b * B * 2 - B, clap(), 0.16, 0.1)      # claps on 2 and 4
-for b in (0, 2, 4, 6, 8):
+for b in (0, 2, 4, 6, 8, 10, 12):
     add(b * B, kick(), 0.35)
 
 # ---- sound effects (times match src/brand/Intro.tsx) ----
@@ -99,6 +100,10 @@ for i in range(4):                              # "Kids" letters pop, bigger
     add(2.85 + i * 0.12, pop(88 + [0, 4, 7, 12][i], 0.16), 0.16, -0.2 + i * 0.13)
 for i, m in enumerate([96, 100, 103, 108, 103, 108]):   # sparkle when the watermelon peeks up / heart
     add(3.55 + i * 0.06, bell(m, 1.0), 0.05, 0.4 - i * 0.15)
+
+add(3.9, pop(91, 0.16), 0.16, -0.2)             # tagline: "Stories for kids"
+add(4.3, pop(96, 0.18), 0.18, 0.2)              # "Let's have fun and learn!"
+for i, m in enumerate([100, 103, 108]): add(4.32 + i * 0.05, bell(m, 0.9), 0.04, 0.2)
 
 # master: gentle lowpass, normalize, fade out
 mix = np.stack([L, R], 1)

@@ -1,6 +1,6 @@
 // The channel intro that opens every long video: Watermelon Kids' watermelon buddy jumps in, the wooden
 // "Watermelon Kids" sign drops, the letters pop, the watermelon peeks over the sign and gives a thumbs up.
-// 1920x1080, 60 fps, 6 s, with its own jingle + sound effects (scripts/make-intro-audio.py -> public/intro/intro-music.wav).
+// 1920x1080, 60 fps, 7 s, tagline "Stories for kids · Let's have fun and learn!", with its own jingle + sound effects (scripts/make-intro-audio.py -> public/intro/intro-music.wav).
 //   Render:  node scripts/make-intro.mjs   ->  assets/intro/intro.mp4   (scripts/add-intro.mjs puts it in front of every xNN)
 // The sound-effect times in make-intro-audio.py match the frames below (60 fps): keep them in sync.
 import React from "react";
@@ -8,7 +8,7 @@ import { AbsoluteFill, Audio, interpolate, spring, staticFile, useCurrentFrame, 
 import { useFonts } from "../kit/Episode";
 import { FONT } from "../kit/theme";
 
-export const INTRO_FRAMES = 360;
+export const INTRO_FRAMES = 420; // 7 s
 const W = 1920, H = 1080, GY = 930;
 const FULL: React.CSSProperties = { position: "absolute", inset: 0, overflow: "visible" };
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -181,6 +181,23 @@ const Letter: React.FC<{ ch: string; at: number; size: number; color: string; st
   );
 };
 
+/* ---------------- the tagline ribbon (under the sign) ---------------- */
+
+const TAG1 = 234, TAG2 = 258; // 3.9 s and 4.3 s (pops in make-intro-audio.py)
+const Tagline: React.FC = () => {
+  const f = useCurrentFrame(); const { fps } = useVideoConfig();
+  if (f < TAG1) return null;
+  const p1 = spring({ frame: f - TAG1, fps, config: { damping: 10, stiffness: 160 } });
+  const p2 = f < TAG2 ? 0 : spring({ frame: f - TAG2, fps, config: { damping: 9, stiffness: 160 } });
+  const bob = Math.sin(f / 14) * 4;
+  return (
+    <div style={{ position: "absolute", left: 0, width: W, top: 940 + bob, display: "flex", justifyContent: "center", alignItems: "center", gap: 22, fontFamily: FONT, fontWeight: 900 }}>
+      <div style={{ transform: `scale(${p1}) rotate(-2deg)`, fontSize: 58, color: "white", background: "#7c3aed", borderRadius: 999, padding: "8px 34px", border: "7px solid white", boxShadow: "0 10px 24px rgba(30,27,75,0.3)", whiteSpace: "nowrap" }}>Stories for kids</div>
+      <div style={{ transform: `scale(${p2}) rotate(2deg)`, fontSize: 64, color: "#facc15", WebkitTextStroke: "14px #1e1b4b", paintOrder: "stroke fill", whiteSpace: "nowrap", textShadow: "0 6px 0 #1e1b4b" }}>Let's have fun and learn!</div>
+    </div>
+  );
+};
+
 /* ---------------- the intro ---------------- */
 
 const KIDS = ["#2563eb", "#16a34a", "#f59e0b", "#9333ea"];
@@ -216,7 +233,7 @@ export const Intro: React.FC = () => {
   const shake = f >= THUD && f < THUD + 14 ? Math.sin((f - THUD) * 2.4) * (14 - (f - THUD)) : 0;
 
   // ending: gentle push-in, then a white flash into the story
-  const zoom = interpolate(f, [280, INTRO_FRAMES], [1, 1.12], clamp);
+  const zoom = interpolate(f, [300, INTRO_FRAMES], [1, 1.08], clamp);
   const white = interpolate(f, [INTRO_FRAMES - 18, INTRO_FRAMES - 2], [0, 1], clamp);
 
   const melon = <Melon x={mx} y={my} s={peeking ? 1.25 : 1.2} rot={rot} squash={squash} armL={armL} armR={armR} wink={wink} thumb={f >= 250} look={peeking ? [0, 0.2] : [0.6, 0]} legs={!peeking || f < PEEK + 6} />;
@@ -269,6 +286,7 @@ export const Intro: React.FC = () => {
           </svg>;
         })()}
       </AbsoluteFill>
+      <Tagline />
       <AbsoluteFill style={{ background: "white", opacity: white }} />
       <Audio src={staticFile("intro/intro-music.wav")} />
     </AbsoluteFill>

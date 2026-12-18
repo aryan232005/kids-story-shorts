@@ -1,4 +1,4 @@
-// node scripts/make-intro.mjs  ->  assets/intro/intro.mp4  (1920x1080, 60 fps, 6 s, with jingle)
+// node scripts/make-intro.mjs  ->  assets/intro/intro.mp4  (1920x1080, 60 fps, 7 s, with jingle)
 // Re-run only if src/brand/Intro.tsx or scripts/make-intro-audio.py change. scripts/add-intro.mjs then puts
 // assets/intro/intro.mp4 in front of every long xNN video (render.mjs does that automatically).
 import { join } from "node:path";
