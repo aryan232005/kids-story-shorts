@@ -115,7 +115,7 @@ mix *= 0.89
 
 # ---- voice (Kokoro TTS, same engine as the episodes; models/ from DAILY-RUN step 0) ----
 # "Watermelon Kids!" as the sign's letters finish, then the tagline as it pops in. Music ducks under the voice.
-VOICE, SPEED = "af_heart", 1.0
+VOICE, SPEED, PITCH = "af_sky", 1.05, 1.18  # young, bright voice (like Pip): pitched up by resampling, same pace
 LINES = [(2.75, "Watermelon Kids!"), (3.95, "Stories for kids! Let's have fun and learn!")]
 here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 mdir = os.environ.get("KOKORO_MODELS", os.path.join(here, "models"))
@@ -123,10 +123,11 @@ from kokoro_onnx import Kokoro
 k = Kokoro(os.path.join(mdir, "kokoro-v1.0.int8.onnx"), os.path.join(mdir, "voices-v1.0.bin"))
 voice = np.zeros(N); duck = np.ones(N)
 for t0, text in LINES:
-    v, vsr = k.create(text, voice=VOICE, speed=SPEED, lang="en-us")
+    v, vsr = k.create(text, voice=VOICE, speed=SPEED / PITCH, lang="en-us")
     v = np.asarray(v, dtype=np.float64)
     nz = np.nonzero(np.abs(v) > 0.01)[0]; v = v[nz[0]: nz[-1] + 1] if len(nz) else v   # trim silence
-    v = np.interp(np.arange(int(len(v) * SR / vsr)) * vsr / SR, np.arange(len(v)), v)  # 24 kHz -> 48 kHz
+    step = vsr * PITCH / SR                                                        # 24 kHz -> 48 kHz, played PITCH x faster
+    v = np.interp(np.arange(int(len(v) / step)) * step, np.arange(len(v)), v)
     a = int(t0 * SR); v = v[: N - a]
     voice[a:a + len(v)] += v / (np.max(np.abs(v)) + 1e-9)
     d0, d1 = max(0, a - int(0.08 * SR)), min(N, a + len(v) + int(0.15 * SR))
