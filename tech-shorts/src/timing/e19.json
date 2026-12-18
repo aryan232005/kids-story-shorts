@@ -1,0 +1,1004 @@
+{
+ "episode": "e19",
+ "fps": 60,
+ "total": 56.603,
+ "voice": "voice/e19.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "narrator",
+   "s": 0,
+   "e": 3.17,
+   "shown": "Pitter-patter! Oh no! Rain on Rocky's picnic day!",
+   "spoken": "Pitter-patter! Oh no! Rain on Rocky's picnic day!",
+   "words": [
+    {
+     "shown": "Pitter-patter!",
+     "spoken": "Pitter-patter!",
+     "s": 0.03,
+     "e": 0.63
+    },
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 0.73,
+     "e": 0.98
+    },
+    {
+     "shown": "no!",
+     "spoken": "no!",
+     "s": 0.98,
+     "e": 1.23
+    },
+    {
+     "shown": "Rain",
+     "spoken": "Rain",
+     "s": 1.59,
+     "e": 1.829
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 1.829,
+     "e": 2.068
+    },
+    {
+     "shown": "Rocky's",
+     "spoken": "Rocky's",
+     "s": 2.068,
+     "e": 2.485
+    },
+    {
+     "shown": "picnic",
+     "spoken": "picnic",
+     "s": 2.485,
+     "e": 2.901
+    },
+    {
+     "shown": "day!",
+     "spoken": "day!",
+     "s": 2.901,
+     "e": 3.14
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "narrator",
+   "s": 3.47,
+   "e": 8.058,
+   "shown": "Rocky had packed carrot sandwiches, berries and honey cookies for his friends.",
+   "spoken": "Rocky had packed carrot sandwiches, berries and honey cookies for his friends.",
+   "words": [
+    {
+     "shown": "Rocky",
+     "spoken": "Rocky",
+     "s": 3.5,
+     "e": 3.87
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 3.87,
+     "e": 4.083
+    },
+    {
+     "shown": "packed",
+     "spoken": "packed",
+     "s": 4.083,
+     "e": 4.453
+    },
+    {
+     "shown": "carrot",
+     "spoken": "carrot",
+     "s": 4.453,
+     "e": 4.823
+    },
+    {
+     "shown": "sandwiches,",
+     "spoken": "sandwiches,",
+     "s": 4.823,
+     "e": 5.35
+    },
+    {
+     "shown": "berries",
+     "spoken": "berries",
+     "s": 5.71,
+     "e": 6.153
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 6.153,
+     "e": 6.408
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 6.408,
+     "e": 6.851
+    },
+    {
+     "shown": "cookies",
+     "spoken": "cookies",
+     "s": 6.851,
+     "e": 7.294
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 7.294,
+     "e": 7.549
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 7.549,
+     "e": 7.803
+    },
+    {
+     "shown": "friends.",
+     "spoken": "friends.",
+     "s": 7.803,
+     "e": 8.058
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "rocky",
+   "s": 8.358,
+   "e": 12.098,
+   "shown": "Rain, rain, go away! My picnic has to be perfect!",
+   "spoken": "Rain, rain, go away! My picnic has to be perfect!",
+   "words": [
+    {
+     "shown": "Rain,",
+     "spoken": "Rain,",
+     "s": 8.378,
+     "e": 8.68
+    },
+    {
+     "shown": "rain,",
+     "spoken": "rain,",
+     "s": 8.68,
+     "e": 8.982
+    },
+    {
+     "shown": "go",
+     "spoken": "go",
+     "s": 8.982,
+     "e": 9.284
+    },
+    {
+     "shown": "away!",
+     "spoken": "away!",
+     "s": 9.284,
+     "e": 9.809
+    },
+    {
+     "shown": "My",
+     "spoken": "My",
+     "s": 9.809,
+     "e": 10.111
+    },
+    {
+     "shown": "picnic",
+     "spoken": "picnic",
+     "s": 10.111,
+     "e": 10.637
+    },
+    {
+     "shown": "has",
+     "spoken": "has",
+     "s": 10.637,
+     "e": 10.939
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 10.939,
+     "e": 11.241
+    },
+    {
+     "shown": "be",
+     "spoken": "be",
+     "s": 11.241,
+     "e": 11.542
+    },
+    {
+     "shown": "perfect!",
+     "spoken": "perfect!",
+     "s": 11.542,
+     "e": 12.068
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 12.398,
+   "e": 15.708,
+   "shown": "So he tried a picnic outside, under his big umbrella.",
+   "spoken": "So he tried a picnic outside, under his big umbrella.",
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "s": 12.428,
+     "e": 12.655
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 12.655,
+     "e": 12.882
+    },
+    {
+     "shown": "tried",
+     "spoken": "tried",
+     "s": 12.882,
+     "e": 13.11
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 13.11,
+     "e": 13.337
+    },
+    {
+     "shown": "picnic",
+     "spoken": "picnic",
+     "s": 13.337,
+     "e": 13.732
+    },
+    {
+     "shown": "outside,",
+     "spoken": "outside,",
+     "s": 13.732,
+     "e": 14.128
+    },
+    {
+     "shown": "under",
+     "spoken": "under",
+     "s": 14.478,
+     "e": 14.814
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 14.814,
+     "e": 15.007
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 15.007,
+     "e": 15.199
+    },
+    {
+     "shown": "umbrella.",
+     "spoken": "umbrella.",
+     "s": 15.199,
+     "e": 15.678
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "narrator",
+   "s": 16.008,
+   "e": 20.548,
+   "shown": "Whoosh! The wind flipped his umbrella inside out. Squish went the blanket!",
+   "spoken": "Whoosh! The wind flipped his umbrella inside out. Squish went the blanket!",
+   "words": [
+    {
+     "shown": "Whoosh!",
+     "spoken": "Whoosh!",
+     "s": 16.038,
+     "e": 16.518
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 16.648,
+     "e": 16.861
+    },
+    {
+     "shown": "wind",
+     "spoken": "wind",
+     "s": 16.861,
+     "e": 17.074
+    },
+    {
+     "shown": "flipped",
+     "spoken": "flipped",
+     "s": 17.074,
+     "e": 17.444
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 17.444,
+     "e": 17.657
+    },
+    {
+     "shown": "umbrella",
+     "spoken": "umbrella",
+     "s": 17.657,
+     "e": 18.185
+    },
+    {
+     "shown": "inside",
+     "spoken": "inside",
+     "s": 18.185,
+     "e": 18.555
+    },
+    {
+     "shown": "out.",
+     "spoken": "out.",
+     "s": 18.555,
+     "e": 18.768
+    },
+    {
+     "shown": "Squish",
+     "spoken": "Squish",
+     "s": 19.188,
+     "e": 19.469
+    },
+    {
+     "shown": "went",
+     "spoken": "went",
+     "s": 19.469,
+     "e": 19.749
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 19.749,
+     "e": 20.03
+    },
+    {
+     "shown": "blanket!",
+     "spoken": "blanket!",
+     "s": 20.03,
+     "e": 20.518
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "rocky",
+   "s": 20.848,
+   "e": 22.778,
+   "shown": "My picnic is ruined!",
+   "spoken": "My picnic is ruined!",
+   "words": [
+    {
+     "shown": "My",
+     "spoken": "My",
+     "s": 20.878,
+     "e": 21.219
+    },
+    {
+     "shown": "picnic",
+     "spoken": "picnic",
+     "s": 21.219,
+     "e": 21.813
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 21.813,
+     "e": 22.154
+    },
+    {
+     "shown": "ruined!",
+     "spoken": "ruined!",
+     "s": 22.154,
+     "e": 22.748
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "bobo",
+   "s": 23.078,
+   "e": 26.778,
+   "shown": "When the path changes, explorers find a new path!",
+   "spoken": "When the path changes, explorers find a new path!",
+   "words": [
+    {
+     "shown": "When",
+     "spoken": "When",
+     "s": 23.108,
+     "e": 23.397
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 23.397,
+     "e": 23.686
+    },
+    {
+     "shown": "path",
+     "spoken": "path",
+     "s": 23.686,
+     "e": 23.975
+    },
+    {
+     "shown": "changes,",
+     "spoken": "changes,",
+     "s": 23.975,
+     "e": 24.478
+    },
+    {
+     "shown": "explorers",
+     "spoken": "explorers",
+     "s": 24.878,
+     "e": 25.594
+    },
+    {
+     "shown": "find",
+     "spoken": "find",
+     "s": 25.594,
+     "e": 25.882
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 25.882,
+     "e": 26.171
+    },
+    {
+     "shown": "new",
+     "spoken": "new",
+     "s": 26.171,
+     "e": 26.459
+    },
+    {
+     "shown": "path!",
+     "spoken": "path!",
+     "s": 26.459,
+     "e": 26.748
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "deer",
+   "s": 27.078,
+   "e": 29.548,
+   "shown": "Let's make a meadow, right here inside!",
+   "spoken": "Let's make a meadow, right here inside!",
+   "words": [
+    {
+     "shown": "Let's",
+     "spoken": "Let's",
+     "s": 27.098,
+     "e": 27.311
+    },
+    {
+     "shown": "make",
+     "spoken": "make",
+     "s": 27.311,
+     "e": 27.524
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 27.524,
+     "e": 27.737
+    },
+    {
+     "shown": "meadow,",
+     "spoken": "meadow,",
+     "s": 27.737,
+     "e": 28.108
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 28.458,
+     "e": 28.741
+    },
+    {
+     "shown": "here",
+     "spoken": "here",
+     "s": 28.741,
+     "e": 29.025
+    },
+    {
+     "shown": "inside!",
+     "spoken": "inside!",
+     "s": 29.025,
+     "e": 29.518
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 29.848,
+   "e": 34.138,
+   "shown": "Paper flowers, a soft green blanket, and a big smiling paper sun.",
+   "spoken": "Paper flowers, a soft green blanket, and a big smiling paper sun.",
+   "words": [
+    {
+     "shown": "Paper",
+     "spoken": "Paper",
+     "s": 29.878,
+     "e": 30.348
+    },
+    {
+     "shown": "flowers,",
+     "spoken": "flowers,",
+     "s": 30.348,
+     "e": 30.818
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 31.128,
+     "e": 31.396
+    },
+    {
+     "shown": "soft",
+     "spoken": "soft",
+     "s": 31.396,
+     "e": 31.664
+    },
+    {
+     "shown": "green",
+     "spoken": "green",
+     "s": 31.664,
+     "e": 31.932
+    },
+    {
+     "shown": "blanket,",
+     "spoken": "blanket,",
+     "s": 31.932,
+     "e": 32.398
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 32.638,
+     "e": 32.834
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 32.834,
+     "e": 33.031
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 33.031,
+     "e": 33.227
+    },
+    {
+     "shown": "smiling",
+     "spoken": "smiling",
+     "s": 33.227,
+     "e": 33.569
+    },
+    {
+     "shown": "paper",
+     "spoken": "paper",
+     "s": 33.569,
+     "e": 33.912
+    },
+    {
+     "shown": "sun.",
+     "spoken": "sun.",
+     "s": 33.912,
+     "e": 34.108
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 34.438,
+   "e": 37.458,
+   "shown": "Rocky giggled. A picnic in the inside meadow!",
+   "spoken": "Rocky giggled. A picnic in the inside meadow!",
+   "words": [
+    {
+     "shown": "Rocky",
+     "spoken": "Rocky",
+     "s": 34.468,
+     "e": 34.898
+    },
+    {
+     "shown": "giggled.",
+     "spoken": "giggled.",
+     "s": 34.898,
+     "e": 35.328
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 35.658,
+     "e": 35.873
+    },
+    {
+     "shown": "picnic",
+     "spoken": "picnic",
+     "s": 35.873,
+     "e": 36.248
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 36.248,
+     "e": 36.463
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 36.463,
+     "e": 36.679
+    },
+    {
+     "shown": "inside",
+     "spoken": "inside",
+     "s": 36.679,
+     "e": 37.053
+    },
+    {
+     "shown": "meadow!",
+     "spoken": "meadow!",
+     "s": 37.053,
+     "e": 37.428
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "rocky",
+   "s": 37.758,
+   "e": 40.078,
+   "shown": "Hey! The rain sounds like a drum!",
+   "spoken": "Hey! The rain sounds like a drum!",
+   "words": [
+    {
+     "shown": "Hey!",
+     "spoken": "Hey!",
+     "s": 37.788,
+     "e": 38.188
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 38.298,
+     "e": 38.59
+    },
+    {
+     "shown": "rain",
+     "spoken": "rain",
+     "s": 38.59,
+     "e": 38.881
+    },
+    {
+     "shown": "sounds",
+     "spoken": "sounds",
+     "s": 38.881,
+     "e": 39.173
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 39.173,
+     "e": 39.465
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 39.465,
+     "e": 39.756
+    },
+    {
+     "shown": "drum!",
+     "spoken": "drum!",
+     "s": 39.756,
+     "e": 40.048
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "narrator",
+   "s": 40.378,
+   "e": 44.238,
+   "shown": "Pots and spoons! Tap-tap, boom-boom! A rainy day band!",
+   "spoken": "Pots and spoons! Tap-tap, boom-boom! A rainy day band!",
+   "words": [
+    {
+     "shown": "Pots",
+     "spoken": "Pots",
+     "s": 40.408,
+     "e": 40.765
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 40.765,
+     "e": 41.121
+    },
+    {
+     "shown": "spoons!",
+     "spoken": "spoons!",
+     "s": 41.121,
+     "e": 41.478
+    },
+    {
+     "shown": "Tap-tap,",
+     "spoken": "Tap-tap,",
+     "s": 41.818,
+     "e": 42.288
+    },
+    {
+     "shown": "boom-boom!",
+     "spoken": "boom-boom!",
+     "s": 42.418,
+     "e": 43.008
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 43.118,
+     "e": 43.348
+    },
+    {
+     "shown": "rainy",
+     "spoken": "rainy",
+     "s": 43.348,
+     "e": 43.748
+    },
+    {
+     "shown": "day",
+     "spoken": "day",
+     "s": 43.748,
+     "e": 43.978
+    },
+    {
+     "shown": "band!",
+     "spoken": "band!",
+     "s": 43.978,
+     "e": 44.208
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "narrator",
+   "s": 44.538,
+   "e": 48.593,
+   "shown": "Then the rain stopped. A rainbow! Splash went the shiny puddles!",
+   "spoken": "Then the rain stopped. A rainbow! Splash went the shiny puddles!",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 44.568,
+     "e": 44.787
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 44.787,
+     "e": 45.007
+    },
+    {
+     "shown": "rain",
+     "spoken": "rain",
+     "s": 45.007,
+     "e": 45.226
+    },
+    {
+     "shown": "stopped.",
+     "spoken": "stopped.",
+     "s": 45.226,
+     "e": 45.608
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 45.978,
+     "e": 46.219
+    },
+    {
+     "shown": "rainbow!",
+     "spoken": "rainbow!",
+     "s": 46.219,
+     "e": 46.638
+    },
+    {
+     "shown": "Splash",
+     "spoken": "Splash",
+     "s": 46.848,
+     "e": 47.117
+    },
+    {
+     "shown": "went",
+     "spoken": "went",
+     "s": 47.117,
+     "e": 47.386
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 47.386,
+     "e": 47.656
+    },
+    {
+     "shown": "shiny",
+     "spoken": "shiny",
+     "s": 47.656,
+     "e": 48.124
+    },
+    {
+     "shown": "puddles!",
+     "spoken": "puddles!",
+     "s": 48.124,
+     "e": 48.593
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 48.893,
+   "e": 52.713,
+   "shown": "When plans change, make a new plan. Fun can find you anywhere!",
+   "spoken": "When plans change, make a new plan. Fun can find you anywhere!",
+   "words": [
+    {
+     "shown": "When",
+     "spoken": "When",
+     "s": 48.923,
+     "e": 49.202
+    },
+    {
+     "shown": "plans",
+     "spoken": "plans",
+     "s": 49.202,
+     "e": 49.48
+    },
+    {
+     "shown": "change,",
+     "spoken": "change,",
+     "s": 49.48,
+     "e": 49.759
+    },
+    {
+     "shown": "make",
+     "spoken": "make",
+     "s": 49.759,
+     "e": 50.038
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 50.038,
+     "e": 50.317
+    },
+    {
+     "shown": "new",
+     "spoken": "new",
+     "s": 50.317,
+     "e": 50.596
+    },
+    {
+     "shown": "plan.",
+     "spoken": "plan.",
+     "s": 50.596,
+     "e": 50.875
+    },
+    {
+     "shown": "Fun",
+     "spoken": "Fun",
+     "s": 50.875,
+     "e": 51.154
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 51.154,
+     "e": 51.433
+    },
+    {
+     "shown": "find",
+     "spoken": "find",
+     "s": 51.433,
+     "e": 51.712
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 51.712,
+     "e": 51.991
+    },
+    {
+     "shown": "anywhere!",
+     "spoken": "anywhere!",
+     "s": 51.991,
+     "e": 52.683
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "bobo",
+   "s": 53.013,
+   "e": 56.603,
+   "shown": "Little explorers, what would YOU do on a rainy day?",
+   "spoken": "Little explorers, what would you do on a rainy day?",
+   "words": [
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 53.043,
+     "e": 53.41
+    },
+    {
+     "shown": "explorers,",
+     "spoken": "explorers,",
+     "s": 53.41,
+     "e": 54.323
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 54.673,
+     "e": 54.89
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 54.89,
+     "e": 55.107
+    },
+    {
+     "shown": "YOU",
+     "spoken": "you",
+     "s": 55.107,
+     "e": 55.325
+    },
+    {
+     "shown": "do",
+     "spoken": "do",
+     "s": 55.325,
+     "e": 55.542
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 55.542,
+     "e": 55.76
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 55.76,
+     "e": 55.977
+    },
+    {
+     "shown": "rainy",
+     "spoken": "rainy",
+     "s": 55.977,
+     "e": 56.355
+    },
+    {
+     "shown": "day?",
+     "spoken": "day?",
+     "s": 56.355,
+     "e": 56.573
+    }
+   ]
+  }
+ ]
+}

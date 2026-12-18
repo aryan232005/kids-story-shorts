@@ -48,5 +48,28 @@
   ],
   "music": "playful",
   "script": "Aryan's own script (Watermelon Kids); greeting added, 'overalls' -> 'hoodie', Mimi -> Lulu (new yellow bunny), speech tags dropped"
+ },
+ {
+  "episode": "x03",
+  "date": "2026-12-18",
+  "series": "Bobo the Story Explorer",
+  "format": "16:9, 4:47",
+  "title": "Rocky and the Rainy Day Picnic | Full Story",
+  "lesson": "when plans change, make a new plan; fun can find you anywhere",
+  "cast": [
+   "rocky",
+   "bobo",
+   "deer",
+   "tula"
+  ],
+  "places": [
+   "Rocky's round house on Hoppleberry Hill, sunny morning turning grey and rainy",
+   "the garden in the rain (umbrella flips inside out)",
+   "Rocky's cosy room turned into an inside meadow",
+   "the garden after the rain with a rainbow and puddles"
+  ],
+  "music": "playful",
+  "short": "e19",
+  "script": "daily run"
  }
 ]

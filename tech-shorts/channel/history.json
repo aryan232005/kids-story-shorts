@@ -313,5 +313,26 @@
   "style": "storybook pastel",
   "music": "gentle",
   "format": "16:9, 1920x1080"
+ },
+ {
+  "episode": "e19",
+  "date": "2026-12-18",
+  "title": "Rocky and the Rainy Picnic",
+  "lesson": "when plans change, make a new plan (fun can find you anywhere)",
+  "cast": [
+   "rocky",
+   "bobo",
+   "deer",
+   "tula"
+  ],
+  "hook": "Problem",
+  "places": [
+   "Rocky's round house and garden on Hoppleberry Hill on a grey, rainy morning (umbrella flips inside out, soggy picnic blanket)",
+   "Rocky's cosy room with a round window, turned into an inside meadow (paper flowers, green blanket, smiling paper sun), then the garden with a rainbow and puddles"
+  ],
+  "style": "storybook bright",
+  "music": "upbeat",
+  "format": "9:16, 1080x1920",
+  "long": "x03"
  }
 ]

@@ -27,6 +27,8 @@ export const MOODS = {
   e18: { mood: "gentle", seed: 2591 }, // lantern promise: warm sunset into a glowing lantern night
   x01: { mood: "gentle", seed: 2101 }, // Bobo the Story Explorer ep 1 (16:9, ~5 min)
   x02: { mood: "playful", seed: 2237 }, // Bobo the Story Explorer ep 2 (16:9)
+  x03: { mood: "playful", seed: 2719 }, // rainy day picnic (16:9, ~5 min): bouncy, pitter-patter fun
+  e19: { mood: "upbeat", seed: 2857 }, // rainy picnic Short: quick and cheerful
 };
 
 import { existsSync, statSync } from "node:fs";

@@ -29,7 +29,9 @@ export const Character: React.FC<{
   arms?: [number, number]; noArms?: boolean; earTilt?: number;
   /** optional knitted scarf around the neck (color), e.g. scarf="#a855f7". */
   scarf?: string;
-}> = ({ id, x, y, size = 1, mood = "happy", pose = "idle", face = "right", holding, look = [0, 0], walk, talk, at, out, jump, specs, specsColor = "#dc2626", arms, noArms, earTilt = 0, scarf }) => {
+  /** optional rain boots (color), a floppy sun hat (color) and a fluffy towel over the shoulders (color). */
+  boots?: string; hat?: string; towel?: string;
+}> = ({ id, x, y, size = 1, mood = "happy", pose = "idle", face = "right", holding, look = [0, 0], walk, talk, at, out, jump, specs, specsColor = "#dc2626", arms, noArms, earTilt = 0, scarf, boots, hat, towel }) => {
   const f = useCurrentFrame(); const { fps } = useVideoConfig(); const ctx = useContext(LineContext);
   const c = CAST[id]; if (!c) return <div style={{ position: "absolute", left: x - 150, top: y - 200, color: "red", fontSize: 50 }}>no cast "{id}"</div>;
   const species = c.species ?? "bunny", col = c.color, dark = shade(col, -0.35), light = shade(col, 0.55);
@@ -191,10 +193,13 @@ export const Character: React.FC<{
             {mouthEl()}
             {explorer && <><path d="M91 121 Q100 116 109 121 Q109 130 100 133 Q91 130 91 121 Z" fill="#3b2314" /><ellipse cx={96.5} cy={121.5} rx={3.2} ry={1.8} fill="white" opacity={0.85} /></>}
             {specs && <Specs on={specs} color={specsColor} />}
+            {hat && <SunHat color={hat} />}
             {mood === "sleepy" && <text x={150} y={40} fontSize={30} fontWeight={900} fill="#64748b" fontFamily="Rubik">z</text>}
           </g></g>
           {scarf && <Scarf color={scarf} sway={Math.sin(f / 12 + seed) * 5} />}
+          {towel && <Towel color={towel} />}
         </g>
+        {boots && [76 - step, 124 + step].map((bx, i) => <Boot key={i} x={bx} color={boots} />)}
       </svg>
     </div>
   );
@@ -212,6 +217,43 @@ const Scarf: React.FC<{ color: string; sway: number }> = ({ color, sway }) => {
       </g>
       <path d="M46 158 Q100 194 154 158 L158 182 Q100 218 42 182 Z" fill={color} stroke={d} strokeWidth={3} strokeLinejoin="round" />
       {[[56, 172], [78, 184], [100, 190], [122, 184], [144, 172]].map(([cx, cy], i) => <ellipse key={i} cx={cx} cy={cy} rx={9} ry={11} fill={i % 2 ? l : shade(color, 0.15)} stroke={d} strokeWidth={2} />)}
+    </g>
+  );
+};
+
+/** A floppy sun hat on top of the head (200x270 space). */
+const SunHat: React.FC<{ color: string }> = ({ color }) => {
+  const d = shade(color, -0.35);
+  return (
+    <g transform="rotate(-6 100 50)">
+      <ellipse cx={100} cy={52} rx={86} ry={18} fill={color} stroke={d} strokeWidth={3} />
+      <path d="M58 52 Q60 6 100 6 Q140 6 142 52 Z" fill={color} stroke={d} strokeWidth={3} strokeLinejoin="round" />
+      <path d="M60 42 Q100 52 140 42 L141 52 Q100 60 59 52 Z" fill="#f472b6" />
+      <circle cx={132} cy={46} r={8} fill="#fde047" stroke="#ca8a04" strokeWidth={2} />
+    </g>
+  );
+};
+
+/** A fluffy striped towel over the shoulders (200x270 space). */
+const Towel: React.FC<{ color: string }> = ({ color }) => {
+  const d = shade(color, -0.3), l = shade(color, 0.5);
+  return (
+    <g>
+      <path d="M36 156 Q100 196 164 156 L170 238 Q152 248 138 238 L134 190 Q100 208 66 190 L62 238 Q48 248 30 238 Z" fill={color} stroke={d} strokeWidth={3} strokeLinejoin="round" />
+      <path d="M33 214 L64 214 M136 214 L168 214" stroke={l} strokeWidth={8} />
+      <path d="M44 170 Q100 200 156 170" stroke={l} strokeWidth={6} fill="none" strokeLinecap="round" />
+    </g>
+  );
+};
+
+/** A shiny rain boot on one foot (200x270 space, x = foot centre). */
+const Boot: React.FC<{ x: number; color: string }> = ({ x, color }) => {
+  const d = shade(color, -0.35);
+  return (
+    <g>
+      <path d={`M${x - 16} 228 H${x + 14} V250 Q${x + 34} 250 ${x + 34} 262 H${x - 20} Z`} fill={color} stroke={d} strokeWidth={3} strokeLinejoin="round" />
+      <rect x={x - 19} y={224} width={36} height={9} rx={4} fill={shade(color, 0.3)} stroke={d} strokeWidth={2.5} />
+      <path d={`M${x - 9} 236 V248`} stroke="white" strokeWidth={4} strokeLinecap="round" opacity={0.6} />
     </g>
   );
 };
