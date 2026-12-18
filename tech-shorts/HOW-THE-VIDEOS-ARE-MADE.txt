@@ -65,7 +65,8 @@ A8b. Two formats, made EVERY DAY for the same story (see DAILY-RUN.md, from 2026
      xNN = the daily "Bobo the Story Explorer" long video, 16:9 (1920x1080),
      ~5 min: episode({ ..., wide: true }). In wide episodes feet stand on y≈800, captions own y 846-1046, and the kit's
      Backdrop/Hills/Room/Rain are 1080-wide, so draw wide scenery in the episode (see src/ep/x01.tsx: World, Plot, Rain, Wind).
-     Long videos keep the user's script words, one scene per line, and go in channel/explorer-history.json, not history.json.
+     Long videos keep the words in src/scripts.json (Aryan's own when he gives a script), one scene per line, and go in
+     channel/explorer-history.json, not history.json.
 
 A9. Experiment flags (set by the pipeline, put them in episode({ flags: {...} })):
       pastel: true    softer, lighter storybook colors
