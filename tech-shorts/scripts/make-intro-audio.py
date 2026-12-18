@@ -1,5 +1,5 @@
 # python3 scripts/make-intro-audio.py  ->  public/intro/intro-music.wav
-# The channel intro's sound: a short, happy 120 bpm jingle (marimba melody, bass, claps) with sound effects
+# The channel intro's sound: a voice ("Watermelon Kids! Stories for kids! Let's have fun and learn!") over a short, happy 120 bpm jingle (marimba melody, bass, claps) with sound effects
 # synced to the picture in src/brand/Intro.tsx (roll-in whoosh, boing landing, sign thud, letter pops, sparkle).
 # Pure synthesis (numpy), so it is 100% original and the same every time. Keep the times in sync with Intro.tsx.
 import numpy as np, soundfile as sf, os
@@ -112,6 +112,29 @@ for c in range(2):
     for i in range(N): y += a * (col[i] - y); col[i] = y
 mix /= np.max(np.abs(mix)) + 1e-9
 mix *= 0.89
+
+# ---- voice (Kokoro TTS, same engine as the episodes; models/ from DAILY-RUN step 0) ----
+# "Watermelon Kids!" as the sign's letters finish, then the tagline as it pops in. Music ducks under the voice.
+VOICE, SPEED = "af_heart", 1.0
+LINES = [(2.75, "Watermelon Kids!"), (3.95, "Stories for kids! Let's have fun and learn!")]
+here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+mdir = os.environ.get("KOKORO_MODELS", os.path.join(here, "models"))
+from kokoro_onnx import Kokoro
+k = Kokoro(os.path.join(mdir, "kokoro-v1.0.int8.onnx"), os.path.join(mdir, "voices-v1.0.bin"))
+voice = np.zeros(N); duck = np.ones(N)
+for t0, text in LINES:
+    v, vsr = k.create(text, voice=VOICE, speed=SPEED, lang="en-us")
+    v = np.asarray(v, dtype=np.float64)
+    nz = np.nonzero(np.abs(v) > 0.01)[0]; v = v[nz[0]: nz[-1] + 1] if len(nz) else v   # trim silence
+    v = np.interp(np.arange(int(len(v) * SR / vsr)) * vsr / SR, np.arange(len(v)), v)  # 24 kHz -> 48 kHz
+    a = int(t0 * SR); v = v[: N - a]
+    voice[a:a + len(v)] += v / (np.max(np.abs(v)) + 1e-9)
+    d0, d1 = max(0, a - int(0.08 * SR)), min(N, a + len(v) + int(0.15 * SR))
+    duck[d0:d1] = np.minimum(duck[d0:d1], 0.45)
+    print(f"  voice {t0:.2f}-{t0 + len(v) / SR:.2f} s: {text}")
+duck = np.convolve(duck, np.ones(int(0.06 * SR)) / int(0.06 * SR), "same")      # smooth the ducking
+mix = mix * duck[:, None] + voice[:, None] * 0.8
+mix /= max(1.0, np.max(np.abs(mix)) / 0.95)
 fade = int(0.5 * SR); mix[-fade:] *= np.linspace(1, 0, fade)[:, None]
 os.makedirs(os.path.join(os.path.dirname(__file__), "..", "public", "intro"), exist_ok=True)
 out = os.path.join(os.path.dirname(__file__), "..", "public", "intro", "intro-music.wav")

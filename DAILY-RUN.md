@@ -83,7 +83,7 @@ Start the render IN THE BACKGROUND (it takes ~50 min; a foreground command would
 ```bash
 nohup node scripts/render.mjs xNN > out/render-xNN.log 2>&1 &
 ```
-render.mjs then puts the channel intro `assets/intro/intro.mp4` (7 s animated "Watermelon Kids" intro, tagline "Stories for kids · Let's have fun and learn!", with its own
+render.mjs then puts the channel intro `assets/intro/intro.mp4` (7 s animated "Watermelon Kids" intro, tagline "Stories for kids · Let's have fun and learn!" on screen and spoken, with its own
 jingle, made by `node scripts/make-intro.mjs` from `src/brand/Intro.tsx`) in front of the long video automatically
 (log line `intro: added ...`). Every long video must start with it; the Short never gets it. Don't re-make or change the
 intro unless Aryan asks. If he sends his own intro video, save it as `assets/intro/intro.mp4` (replacing ours).
