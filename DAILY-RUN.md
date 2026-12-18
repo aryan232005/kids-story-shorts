@@ -83,6 +83,9 @@ Start the render IN THE BACKGROUND (it takes ~50 min; a foreground command would
 ```bash
 nohup node scripts/render.mjs xNN > out/render-xNN.log 2>&1 &
 ```
+render.mjs then puts Aryan's channel intro (the "Watermelon Kids" intro in `assets/intro/`, ~5 s) in front of the long
+video automatically (log line `intro: added ...`). Every long video must start with it; the Short never gets it.
+If he sends a new intro, save it as `assets/intro/intro.mp4` (an MP4/MOV wins over the GIF).
 
 ## 5. Build the SHORT while the long one renders (`eNN`, 9:16)
 Add it to `src/scripts.json`, `node scripts/make-voice.mjs eNN --engine py` (45-57 s; it must stay under 60 s),
@@ -136,7 +139,7 @@ The Short and the long captions must be written separately (different hook, word
 - `channel/history.json` += `{ episode: "eNN", date, title, lesson, cast, hook, places, style, music, format: "9:16, 1080x1920", long: "xNN" }`
 - `channel/explorer-history.json` += `{ episode: "xNN", date, series: "Bobo the Story Explorer", format: "16:9, m:ss", title, lesson, cast, places, music, short: "eNN", script: "daily run" }`
 - Mark the idea used in `ideas.json` (or add it as used).
-- Verify with ffprobe: `out/eNN-<slug>.mp4` is 1080x1920 and < 60 s; `out/xNN-<slug>.mp4` is 1920x1080 and ~5 min; both have audio.
+- Verify with ffprobe: `out/eNN-<slug>.mp4` is 1080x1920 and < 60 s; `out/xNN-<slug>.mp4` is 1920x1080, ~5 min and starts with the intro; both have audio.
 - `git add -A && git commit -m "eNN + xNN: <title>"` and `git push` (MP4s and thumbnails are not committed; out/ is ignored).
 - Send Aryan with SendUserFile: both MP4s, both thumbnails, both metadata files. Then one short SendUserMessage: the title,
   the lesson, the cast, which file is the Short and which the long video, and
