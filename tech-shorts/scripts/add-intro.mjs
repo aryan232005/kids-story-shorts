@@ -21,7 +21,9 @@ const hasAudio = probe(src, ["-select_streams", "a", "-show_entries", "stream=in
 const dur = parseFloat(probe(src, ["-show_entries", "format=duration"])) || 5;
 
 const intro = join(ROOT, "out", `${ep}-intro.mp4`);
-const fit = "[0:v]fps=60,split[a][b];" +
+const [iw, ih] = probe(src, ["-select_streams", "v:0", "-show_entries", "stream=width,height"]).split("\n").map(Number);
+const ready = iw === 1920 && ih === 1080; // our own intro (scripts/make-intro.mjs) is already 16:9 with its own ending
+const fit = ready ? "[0:v]fps=60,format=yuvj420p[v]" : "[0:v]fps=60,split[a][b];" +
   "[a]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,boxblur=30:3,eq=brightness=-0.04[bg];" +
   "[b]scale=-2:1080:flags=lanczos[fg];[bg][fg]overlay=(W-w)/2:0," +
   `zoompan=z='1+0.04*on/${Math.round(dur * 60)}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1920x1080:fps=60,` +

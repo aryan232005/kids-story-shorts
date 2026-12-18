@@ -83,9 +83,10 @@ Start the render IN THE BACKGROUND (it takes ~50 min; a foreground command would
 ```bash
 nohup node scripts/render.mjs xNN > out/render-xNN.log 2>&1 &
 ```
-render.mjs then puts Aryan's channel intro (the "Watermelon Kids" intro in `assets/intro/`, ~5 s) in front of the long
-video automatically (log line `intro: added ...`). Every long video must start with it; the Short never gets it.
-If he sends a new intro, save it as `assets/intro/intro.mp4` (an MP4/MOV wins over the GIF).
+render.mjs then puts the channel intro `assets/intro/intro.mp4` (6 s animated "Watermelon Kids" intro with its own
+jingle, made by `node scripts/make-intro.mjs` from `src/brand/Intro.tsx`) in front of the long video automatically
+(log line `intro: added ...`). Every long video must start with it; the Short never gets it. Don't re-make or change the
+intro unless Aryan asks. If he sends his own intro video, save it as `assets/intro/intro.mp4` (replacing ours).
 
 ## 5. Build the SHORT while the long one renders (`eNN`, 9:16)
 Add it to `src/scripts.json`, `node scripts/make-voice.mjs eNN --engine py` (45-57 s; it must stay under 60 s),
