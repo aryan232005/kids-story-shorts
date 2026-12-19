@@ -1,0 +1,1032 @@
+{
+ "episode": "e20",
+ "fps": 60,
+ "total": 54.569,
+ "voice": "voice/e20.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "deer",
+   "s": 0,
+   "e": 3.024,
+   "shown": "I wish I had a special something, just like my friends!",
+   "spoken": "I wish I had a special something, just like my friends!",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 0.03,
+     "e": 0.2
+    },
+    {
+     "shown": "wish",
+     "spoken": "wish",
+     "s": 0.2,
+     "e": 0.37
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 0.37,
+     "e": 0.541
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 0.541,
+     "e": 0.711
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 0.711,
+     "e": 0.881
+    },
+    {
+     "shown": "special",
+     "spoken": "special",
+     "s": 0.881,
+     "e": 1.178
+    },
+    {
+     "shown": "something,",
+     "spoken": "something,",
+     "s": 1.178,
+     "e": 1.6
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 1.93,
+     "e": 2.203
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 2.203,
+     "e": 2.477
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 2.477,
+     "e": 2.75
+    },
+    {
+     "shown": "friends!",
+     "spoken": "friends!",
+     "s": 2.75,
+     "e": 3.024
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "narrator",
+   "s": 3.324,
+   "e": 7.292,
+   "shown": "Rocky jumped high. Bobo climbed a log. Fizz zoomed fast.",
+   "spoken": "Rocky jumped high. Bobo climbed a log. Fizz zoomed fast.",
+   "words": [
+    {
+     "shown": "Rocky",
+     "spoken": "Rocky",
+     "s": 3.354,
+     "e": 3.758
+    },
+    {
+     "shown": "jumped",
+     "spoken": "jumped",
+     "s": 3.758,
+     "e": 4.162
+    },
+    {
+     "shown": "high.",
+     "spoken": "high.",
+     "s": 4.162,
+     "e": 4.394
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 4.564,
+     "e": 4.926
+    },
+    {
+     "shown": "climbed",
+     "spoken": "climbed",
+     "s": 4.926,
+     "e": 5.288
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 5.288,
+     "e": 5.496
+    },
+    {
+     "shown": "log.",
+     "spoken": "log.",
+     "s": 5.496,
+     "e": 5.704
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 6.044,
+     "e": 6.377
+    },
+    {
+     "shown": "zoomed",
+     "spoken": "zoomed",
+     "s": 6.377,
+     "e": 6.958
+    },
+    {
+     "shown": "fast.",
+     "spoken": "fast.",
+     "s": 6.958,
+     "e": 7.292
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 7.592,
+   "e": 11.862,
+   "shown": "So Little Deer tried to jump. Wobble, wobble... flump! Into the clover.",
+   "spoken": "So Little Deer tried to jump. Wobble, wobble... flump! Into the clover.",
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "s": 7.622,
+     "e": 7.934
+    },
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 7.934,
+     "e": 8.246
+    },
+    {
+     "shown": "Deer",
+     "spoken": "Deer",
+     "s": 8.246,
+     "e": 8.559
+    },
+    {
+     "shown": "tried",
+     "spoken": "tried",
+     "s": 8.559,
+     "e": 8.871
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 8.871,
+     "e": 9.183
+    },
+    {
+     "shown": "jump.",
+     "spoken": "jump.",
+     "s": 9.183,
+     "e": 9.495
+    },
+    {
+     "shown": "Wobble,",
+     "spoken": "Wobble,",
+     "s": 9.495,
+     "e": 9.808
+    },
+    {
+     "shown": "wobble...",
+     "spoken": "wobble...",
+     "s": 9.808,
+     "e": 10.12
+    },
+    {
+     "shown": "flump!",
+     "spoken": "flump!",
+     "s": 10.12,
+     "e": 10.432
+    },
+    {
+     "shown": "Into",
+     "spoken": "Into",
+     "s": 10.432,
+     "e": 10.976
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 10.976,
+     "e": 11.288
+    },
+    {
+     "shown": "clover.",
+     "spoken": "clover.",
+     "s": 11.288,
+     "e": 11.832
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 12.162,
+   "e": 15.402,
+   "shown": "She tried to climb. Slip! Her hooves slid right down.",
+   "spoken": "She tried to climb. Slip! Her hooves slid right down.",
+   "words": [
+    {
+     "shown": "She",
+     "spoken": "She",
+     "s": 12.192,
+     "e": 12.419
+    },
+    {
+     "shown": "tried",
+     "spoken": "tried",
+     "s": 12.419,
+     "e": 12.647
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 12.647,
+     "e": 12.874
+    },
+    {
+     "shown": "climb.",
+     "spoken": "climb.",
+     "s": 12.874,
+     "e": 13.102
+    },
+    {
+     "shown": "Slip!",
+     "spoken": "Slip!",
+     "s": 13.282,
+     "e": 13.672
+    },
+    {
+     "shown": "Her",
+     "spoken": "Her",
+     "s": 13.942,
+     "e": 14.191
+    },
+    {
+     "shown": "hooves",
+     "spoken": "hooves",
+     "s": 14.191,
+     "e": 14.624
+    },
+    {
+     "shown": "slid",
+     "spoken": "slid",
+     "s": 14.624,
+     "e": 14.874
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 14.874,
+     "e": 15.123
+    },
+    {
+     "shown": "down.",
+     "spoken": "down.",
+     "s": 15.123,
+     "e": 15.372
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "narrator",
+   "s": 15.702,
+   "e": 18.972,
+   "shown": "She tried to zoom. Around and around... Whoa, twirly!",
+   "spoken": "She tried to zoom. Around and around... Whoa, twirly!",
+   "words": [
+    {
+     "shown": "She",
+     "spoken": "She",
+     "s": 15.732,
+     "e": 16.018
+    },
+    {
+     "shown": "tried",
+     "spoken": "tried",
+     "s": 16.018,
+     "e": 16.304
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 16.304,
+     "e": 16.59
+    },
+    {
+     "shown": "zoom.",
+     "spoken": "zoom.",
+     "s": 16.59,
+     "e": 16.876
+    },
+    {
+     "shown": "Around",
+     "spoken": "Around",
+     "s": 16.876,
+     "e": 17.374
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 17.374,
+     "e": 17.66
+    },
+    {
+     "shown": "around...",
+     "spoken": "around...",
+     "s": 17.66,
+     "e": 18.158
+    },
+    {
+     "shown": "Whoa,",
+     "spoken": "Whoa,",
+     "s": 18.158,
+     "e": 18.444
+    },
+    {
+     "shown": "twirly!",
+     "spoken": "twirly!",
+     "s": 18.444,
+     "e": 18.942
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "deer",
+   "s": 19.272,
+   "e": 20.652,
+   "shown": "I'm just not good at anything.",
+   "spoken": "I'm just not good at anything.",
+   "words": [
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 19.302,
+     "e": 19.478
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 19.478,
+     "e": 19.655
+    },
+    {
+     "shown": "not",
+     "spoken": "not",
+     "s": 19.655,
+     "e": 19.831
+    },
+    {
+     "shown": "good",
+     "spoken": "good",
+     "s": 19.831,
+     "e": 20.007
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 20.007,
+     "e": 20.184
+    },
+    {
+     "shown": "anything.",
+     "spoken": "anything.",
+     "s": 20.184,
+     "e": 20.622
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 20.952,
+   "e": 23.222,
+   "shown": "She sat by the pond, quiet and still.",
+   "spoken": "She sat by the pond, quiet and still.",
+   "words": [
+    {
+     "shown": "She",
+     "spoken": "She",
+     "s": 20.982,
+     "e": 21.196
+    },
+    {
+     "shown": "sat",
+     "spoken": "sat",
+     "s": 21.196,
+     "e": 21.41
+    },
+    {
+     "shown": "by",
+     "spoken": "by",
+     "s": 21.41,
+     "e": 21.624
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 21.624,
+     "e": 21.838
+    },
+    {
+     "shown": "pond,",
+     "spoken": "pond,",
+     "s": 21.838,
+     "e": 22.052
+    },
+    {
+     "shown": "quiet",
+     "spoken": "quiet",
+     "s": 22.282,
+     "e": 22.585
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 22.585,
+     "e": 22.888
+    },
+    {
+     "shown": "still.",
+     "spoken": "still.",
+     "s": 22.888,
+     "e": 23.192
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 23.522,
+   "e": 26.298,
+   "shown": "Then her friends spotted butterflies on the flowers!",
+   "spoken": "Then her friends spotted butterflies on the flowers!",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 23.552,
+     "e": 23.802
+    },
+    {
+     "shown": "her",
+     "spoken": "her",
+     "s": 23.802,
+     "e": 24.053
+    },
+    {
+     "shown": "friends",
+     "spoken": "friends",
+     "s": 24.053,
+     "e": 24.303
+    },
+    {
+     "shown": "spotted",
+     "spoken": "spotted",
+     "s": 24.303,
+     "e": 24.739
+    },
+    {
+     "shown": "butterflies",
+     "spoken": "butterflies",
+     "s": 24.739,
+     "e": 25.361
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 25.361,
+     "e": 25.611
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 25.611,
+     "e": 25.862
+    },
+    {
+     "shown": "flowers!",
+     "spoken": "flowers!",
+     "s": 25.862,
+     "e": 26.298
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 26.598,
+   "e": 30.718,
+   "shown": "Rocky bounced. Bobo crunched a leaf. Fizz zoomed. Whoosh! Gone!",
+   "spoken": "Rocky bounced. Bobo crunched a leaf. Fizz zoomed. Whoosh! Gone!",
+   "words": [
+    {
+     "shown": "Rocky",
+     "spoken": "Rocky",
+     "s": 26.628,
+     "e": 27.038
+    },
+    {
+     "shown": "bounced.",
+     "spoken": "bounced.",
+     "s": 27.038,
+     "e": 27.448
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 27.708,
+     "e": 28.041
+    },
+    {
+     "shown": "crunched",
+     "spoken": "crunched",
+     "s": 28.041,
+     "e": 28.375
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 28.375,
+     "e": 28.566
+    },
+    {
+     "shown": "leaf.",
+     "spoken": "leaf.",
+     "s": 28.566,
+     "e": 28.758
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 28.928,
+     "e": 29.169
+    },
+    {
+     "shown": "zoomed.",
+     "spoken": "zoomed.",
+     "s": 29.169,
+     "e": 29.588
+    },
+    {
+     "shown": "Whoosh!",
+     "spoken": "Whoosh!",
+     "s": 29.798,
+     "e": 30.238
+    },
+    {
+     "shown": "Gone!",
+     "spoken": "Gone!",
+     "s": 30.328,
+     "e": 30.688
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 31.018,
+   "e": 34.879,
+   "shown": "But by the pond, a blue butterfly landed on Little Deer's nose.",
+   "spoken": "But by the pond, a blue butterfly landed on Little Deer's nose.",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 31.048,
+     "e": 31.258
+    },
+    {
+     "shown": "by",
+     "spoken": "by",
+     "s": 31.258,
+     "e": 31.468
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 31.468,
+     "e": 31.678
+    },
+    {
+     "shown": "pond,",
+     "spoken": "pond,",
+     "s": 31.678,
+     "e": 31.888
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 32.278,
+     "e": 32.532
+    },
+    {
+     "shown": "blue",
+     "spoken": "blue",
+     "s": 32.532,
+     "e": 32.787
+    },
+    {
+     "shown": "butterfly",
+     "spoken": "butterfly",
+     "s": 32.787,
+     "e": 33.418
+    },
+    {
+     "shown": "landed",
+     "spoken": "landed",
+     "s": 33.418,
+     "e": 33.861
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 33.861,
+     "e": 34.116
+    },
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 34.116,
+     "e": 34.37
+    },
+    {
+     "shown": "Deer's",
+     "spoken": "Deer's",
+     "s": 34.37,
+     "e": 34.625
+    },
+    {
+     "shown": "nose.",
+     "spoken": "nose.",
+     "s": 34.625,
+     "e": 34.879
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 35.179,
+   "e": 37.519,
+   "shown": "Then another, and another, all over her back!",
+   "spoken": "Then another, and another, all over her back!",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 35.209,
+     "e": 35.364
+    },
+    {
+     "shown": "another,",
+     "spoken": "another,",
+     "s": 35.364,
+     "e": 35.749
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 35.959,
+     "e": 36.114
+    },
+    {
+     "shown": "another,",
+     "spoken": "another,",
+     "s": 36.114,
+     "e": 36.499
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 36.619,
+     "e": 36.803
+    },
+    {
+     "shown": "over",
+     "spoken": "over",
+     "s": 36.803,
+     "e": 37.122
+    },
+    {
+     "shown": "her",
+     "spoken": "her",
+     "s": 37.122,
+     "e": 37.306
+    },
+    {
+     "shown": "back!",
+     "spoken": "back!",
+     "s": 37.306,
+     "e": 37.489
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "deer",
+   "s": 37.819,
+   "e": 41.369,
+   "shown": "Shh! Soft steps, slow breaths, stay very still.",
+   "spoken": "Shh! Soft steps, slow breaths, stay very still.",
+   "words": [
+    {
+     "shown": "Shh!",
+     "spoken": "Shh!",
+     "s": 37.839,
+     "e": 38.24
+    },
+    {
+     "shown": "Soft",
+     "spoken": "Soft",
+     "s": 38.24,
+     "e": 38.64
+    },
+    {
+     "shown": "steps,",
+     "spoken": "steps,",
+     "s": 38.64,
+     "e": 39.04
+    },
+    {
+     "shown": "slow",
+     "spoken": "slow",
+     "s": 39.04,
+     "e": 39.441
+    },
+    {
+     "shown": "breaths,",
+     "spoken": "breaths,",
+     "s": 39.441,
+     "e": 39.841
+    },
+    {
+     "shown": "stay",
+     "spoken": "stay",
+     "s": 39.841,
+     "e": 40.242
+    },
+    {
+     "shown": "very",
+     "spoken": "very",
+     "s": 40.242,
+     "e": 40.939
+    },
+    {
+     "shown": "still.",
+     "spoken": "still.",
+     "s": 40.939,
+     "e": 41.339
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "narrator",
+   "s": 41.669,
+   "e": 44.519,
+   "shown": "Her friends tiptoed close. The butterflies stayed!",
+   "spoken": "Her friends tiptoed close. The butterflies stayed!",
+   "words": [
+    {
+     "shown": "Her",
+     "spoken": "Her",
+     "s": 41.699,
+     "e": 41.988
+    },
+    {
+     "shown": "friends",
+     "spoken": "friends",
+     "s": 41.988,
+     "e": 42.277
+    },
+    {
+     "shown": "tiptoed",
+     "spoken": "tiptoed",
+     "s": 42.277,
+     "e": 42.78
+    },
+    {
+     "shown": "close.",
+     "spoken": "close.",
+     "s": 42.78,
+     "e": 43.069
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 43.359,
+     "e": 43.611
+    },
+    {
+     "shown": "butterflies",
+     "spoken": "butterflies",
+     "s": 43.611,
+     "e": 44.237
+    },
+    {
+     "shown": "stayed!",
+     "spoken": "stayed!",
+     "s": 44.237,
+     "e": 44.489
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "bobo",
+   "s": 44.819,
+   "e": 47.369,
+   "shown": "You're the best at being gentle, Little Deer!",
+   "spoken": "You're the best at being gentle, Little Deer!",
+   "words": [
+    {
+     "shown": "You're",
+     "spoken": "You're",
+     "s": 44.849,
+     "e": 45.119
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 45.119,
+     "e": 45.389
+    },
+    {
+     "shown": "best",
+     "spoken": "best",
+     "s": 45.389,
+     "e": 45.659
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 45.659,
+     "e": 45.929
+    },
+    {
+     "shown": "being",
+     "spoken": "being",
+     "s": 45.929,
+     "e": 46.199
+    },
+    {
+     "shown": "gentle,",
+     "spoken": "gentle,",
+     "s": 46.199,
+     "e": 46.469
+    },
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 46.719,
+     "e": 47.029
+    },
+    {
+     "shown": "Deer!",
+     "spoken": "Deer!",
+     "s": 47.029,
+     "e": 47.339
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "narrator",
+   "s": 47.669,
+   "e": 51.279,
+   "shown": "Everyone has their own special something. Yours is just right!",
+   "spoken": "Everyone has their own special something. Yours is just right!",
+   "words": [
+    {
+     "shown": "Everyone",
+     "spoken": "Everyone",
+     "s": 47.699,
+     "e": 48.205
+    },
+    {
+     "shown": "has",
+     "spoken": "has",
+     "s": 48.205,
+     "e": 48.409
+    },
+    {
+     "shown": "their",
+     "spoken": "their",
+     "s": 48.409,
+     "e": 48.614
+    },
+    {
+     "shown": "own",
+     "spoken": "own",
+     "s": 48.614,
+     "e": 48.818
+    },
+    {
+     "shown": "special",
+     "spoken": "special",
+     "s": 48.818,
+     "e": 49.173
+    },
+    {
+     "shown": "something.",
+     "spoken": "something.",
+     "s": 49.173,
+     "e": 49.679
+    },
+    {
+     "shown": "Yours",
+     "spoken": "Yours",
+     "s": 50.059,
+     "e": 50.357
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 50.357,
+     "e": 50.654
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 50.654,
+     "e": 50.952
+    },
+    {
+     "shown": "right!",
+     "spoken": "right!",
+     "s": 50.952,
+     "e": 51.249
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "bobo",
+   "s": 51.579,
+   "e": 54.569,
+   "shown": "Little explorers, what is YOUR special something?",
+   "spoken": "Little explorers, what is your special something?",
+   "words": [
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 51.609,
+     "e": 51.951
+    },
+    {
+     "shown": "explorers,",
+     "spoken": "explorers,",
+     "s": 51.951,
+     "e": 52.799
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 53.109,
+     "e": 53.307
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 53.307,
+     "e": 53.505
+    },
+    {
+     "shown": "YOUR",
+     "spoken": "your",
+     "s": 53.505,
+     "e": 53.703
+    },
+    {
+     "shown": "special",
+     "spoken": "special",
+     "s": 53.703,
+     "e": 54.048
+    },
+    {
+     "shown": "something?",
+     "spoken": "something?",
+     "s": 54.048,
+     "e": 54.539
+    }
+   ]
+  }
+ ]
+}

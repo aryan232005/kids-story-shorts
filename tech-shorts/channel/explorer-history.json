@@ -71,5 +71,27 @@
   "music": "playful",
   "short": "e19",
   "script": "daily run"
+ },
+ {
+  "episode": "x04",
+  "date": "2026-12-19",
+  "series": "Bobo the Story Explorer",
+  "format": "16:9, 4:49",
+  "title": "Little Deer and the Butterfly Secret | Full Story",
+  "lesson": "everyone has their own special something; your special is just right",
+  "cast": [
+   "deer",
+   "bobo",
+   "rocky",
+   "fizz"
+  ],
+  "places": [
+   "Butterfly Hollow on Hoppleberry Hill, a flowery dip by the pond, warm sunny late morning (Butterfly Day)",
+   "the low mossy log and the clover pile (Little Deer's tries)",
+   "the big round stone by the pond, glowing soft light (butterflies land on Little Deer)"
+  ],
+  "music": "gentle",
+  "short": "e20",
+  "script": "daily run"
  }
 ]

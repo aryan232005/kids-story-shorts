@@ -334,5 +334,25 @@
   "music": "upbeat",
   "format": "9:16, 1080x1920",
   "long": "x03"
+ },
+ {
+  "episode": "e20",
+  "date": "2026-12-19",
+  "title": "Little Deer and the Butterfly Secret",
+  "lesson": "everyone has their own special something (you don't have to be like your friends; yours is just right)",
+  "cast": [
+   "deer",
+   "bobo",
+   "rocky",
+   "fizz"
+  ],
+  "hook": "Wish",
+  "places": [
+   "Butterfly Hollow by the pond on a warm, sunny late morning (purple and pink flower clumps, a low mossy log, a big round grey stone at the pond, butterflies)"
+  ],
+  "style": "storybook chapters",
+  "music": "curious",
+  "format": "9:16, 1080x1920",
+  "long": "x04"
  }
 ]
