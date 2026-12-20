@@ -93,5 +93,29 @@
   "music": "gentle",
   "short": "e20",
   "script": "daily run"
+ },
+ {
+  "episode": "x05",
+  "date": "2026-12-20",
+  "series": "Bobo the Story Explorer",
+  "format": "16:9, 4:51",
+  "title": "Mimi and the Star Pond | Full Story",
+  "lesson": "your ideas matter, so say them out loud; good friends always listen",
+  "cast": [
+   "mimi",
+   "bobo",
+   "pip",
+   "rocky",
+   "tula",
+   "granny"
+  ],
+  "places": [
+   "Hoppleberry Hill on a cool, clear night (moon, twinkly stars, lit windows)",
+   "Bobo's back garden at night: cottage with Granny at the round window, a giant oak tree hiding the sky, fence and gate",
+   "the meadow pond at night: friends sit on the grass with Tula (not too close to the water), stars in the sky and in the pond, shooting stars"
+  ],
+  "music": "chill",
+  "short": "e21",
+  "script": "daily run"
  }
 ]

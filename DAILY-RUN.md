@@ -35,6 +35,22 @@ Read `HOW-THE-VIDEOS-ARE-MADE.txt` (all of it), `src/cast.json`, `src/ep/e01.tsx
 or newer non-wide eNN), `src/ep/x01.tsx` + `src/ep/x02.tsx` (the 16:9 long-video layout) and `src/kit/thumb.tsx`.
 
 ## 1. Pick today's story
+**From 2026-12-21: the Panchatantra series (Aryan's request, 2026-12-20).** Every daily story is a retelling of a
+Panchatantra tale (or, when a fitting one is used up, another classic public-domain moral tale such as Hitopadesha,
+Jataka or Aesop), told with the Hoppleberry Hill cast. Bobo the Story Explorer is in every video and introduces the tale
+("Today's story is a Panchatantra tale..."). Keep the tale's moral and story shape; give it our gentle Hoppleberry
+Hill setting.
+- New characters are welcome when the tale needs them (a crow, a monkey, a crocodile, a lion, a tortoise, geese,
+  a jackal...): add them to `src/cast.json` (name, species, color, a fitting Kokoro voice, pitch, speed, personality).
+  If `src/kit/character.tsx` has no drawing for that species, add one in the same style (a simple shape set, like the
+  existing species) and check it in a still before using it. Reuse a new character in later tales when it fits.
+- Kid-safe retelling: many original tales end with someone being eaten, killed or tricked cruelly. Always change
+  those endings (the lion gets lost and wanders away / learns a lesson, nobody is hurt, no one is laughed at). No
+  hunting, traps that hurt, or scary chases longer than one line.
+- Track the series: each history entry gets `"series": "Panchatantra"` and `"tale": "<traditional tale name>"`;
+  never repeat a tale already in history. Titles can name the tale, e.g. "The Monkey and the Crocodile | Panchatantra".
+- The variety rules below (lesson, main character, place/time, hook) still apply.
+
 - Read `channel/history.json`, `channel/explorer-history.json` and `channel/ideas.json`.
 - Numbers: Short = highest `eNN` in `src/scripts.json` + 1; long = highest `xNN` + 1.
 - Bobo is "Bobo the Story Explorer" in every video: baby bear in a blue hoodie + yellow backpack (drawn automatically),

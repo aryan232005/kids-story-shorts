@@ -1,0 +1,984 @@
+{
+ "episode": "e21",
+ "fps": 60,
+ "total": 53.462,
+ "voice": "voice/e21.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "mimi",
+   "s": 0,
+   "e": 3.26,
+   "shown": "Have you ever had a big idea... that nobody heard?",
+   "spoken": "Have you ever had a big idea... that nobody heard?",
+   "words": [
+    {
+     "shown": "Have",
+     "spoken": "Have",
+     "s": 0.03,
+     "e": 0.25
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 0.25,
+     "e": 0.471
+    },
+    {
+     "shown": "ever",
+     "spoken": "ever",
+     "s": 0.471,
+     "e": 0.855
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 0.855,
+     "e": 1.075
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 1.075,
+     "e": 1.296
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 1.296,
+     "e": 1.516
+    },
+    {
+     "shown": "idea...",
+     "spoken": "idea...",
+     "s": 1.516,
+     "e": 1.9
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 2.12,
+     "e": 2.368
+    },
+    {
+     "shown": "nobody",
+     "spoken": "nobody",
+     "s": 2.368,
+     "e": 2.982
+    },
+    {
+     "shown": "heard?",
+     "spoken": "heard?",
+     "s": 2.982,
+     "e": 3.23
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "narrator",
+   "s": 3.56,
+   "e": 7.12,
+   "shown": "It was Shooting Star Night, but a giant oak tree hid the sky.",
+   "spoken": "It was Shooting Star Night, but a giant oak tree hid the sky.",
+   "words": [
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 3.59,
+     "e": 3.82
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 3.82,
+     "e": 4.05
+    },
+    {
+     "shown": "Shooting",
+     "spoken": "Shooting",
+     "s": 4.05,
+     "e": 4.45
+    },
+    {
+     "shown": "Star",
+     "spoken": "Star",
+     "s": 4.45,
+     "e": 4.68
+    },
+    {
+     "shown": "Night,",
+     "spoken": "Night,",
+     "s": 4.68,
+     "e": 4.91
+    },
+    {
+     "shown": "but",
+     "spoken": "but",
+     "s": 5.28,
+     "e": 5.506
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 5.506,
+     "e": 5.732
+    },
+    {
+     "shown": "giant",
+     "spoken": "giant",
+     "s": 5.732,
+     "e": 5.959
+    },
+    {
+     "shown": "oak",
+     "spoken": "oak",
+     "s": 5.959,
+     "e": 6.185
+    },
+    {
+     "shown": "tree",
+     "spoken": "tree",
+     "s": 6.185,
+     "e": 6.411
+    },
+    {
+     "shown": "hid",
+     "spoken": "hid",
+     "s": 6.411,
+     "e": 6.637
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 6.637,
+     "e": 6.864
+    },
+    {
+     "shown": "sky.",
+     "spoken": "sky.",
+     "s": 6.864,
+     "e": 7.09
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 7.42,
+   "e": 10.65,
+   "shown": "Rocky jumped. Boing! Boing! All he saw was leaves.",
+   "spoken": "Rocky jumped. Boing! Boing! All he saw was leaves.",
+   "words": [
+    {
+     "shown": "Rocky",
+     "spoken": "Rocky",
+     "s": 7.45,
+     "e": 7.942
+    },
+    {
+     "shown": "jumped.",
+     "spoken": "jumped.",
+     "s": 7.942,
+     "e": 8.433
+    },
+    {
+     "shown": "Boing!",
+     "spoken": "Boing!",
+     "s": 8.433,
+     "e": 8.716
+    },
+    {
+     "shown": "Boing!",
+     "spoken": "Boing!",
+     "s": 8.716,
+     "e": 8.998
+    },
+    {
+     "shown": "All",
+     "spoken": "All",
+     "s": 8.998,
+     "e": 9.281
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 9.281,
+     "e": 9.563
+    },
+    {
+     "shown": "saw",
+     "spoken": "saw",
+     "s": 9.563,
+     "e": 9.846
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 9.846,
+     "e": 10.128
+    },
+    {
+     "shown": "leaves.",
+     "spoken": "leaves.",
+     "s": 10.128,
+     "e": 10.62
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "mimi",
+   "s": 10.95,
+   "e": 12.54,
+   "shown": "Um... I know a place...",
+   "spoken": "Um... I know a place...",
+   "words": [
+    {
+     "shown": "Um...",
+     "spoken": "Um...",
+     "s": 10.98,
+     "e": 11.286
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 11.286,
+     "e": 11.592
+    },
+    {
+     "shown": "know",
+     "spoken": "know",
+     "s": 11.592,
+     "e": 11.898
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 11.898,
+     "e": 12.204
+    },
+    {
+     "shown": "place...",
+     "spoken": "place...",
+     "s": 12.204,
+     "e": 12.51
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "narrator",
+   "s": 12.84,
+   "e": 16.22,
+   "shown": "Pip stretched her long ears up high. Still just leaves!",
+   "spoken": "Pip stretched her long ears up high. Still just leaves!",
+   "words": [
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 12.87,
+     "e": 13.109
+    },
+    {
+     "shown": "stretched",
+     "spoken": "stretched",
+     "s": 13.109,
+     "e": 13.525
+    },
+    {
+     "shown": "her",
+     "spoken": "her",
+     "s": 13.525,
+     "e": 13.764
+    },
+    {
+     "shown": "long",
+     "spoken": "long",
+     "s": 13.764,
+     "e": 14.003
+    },
+    {
+     "shown": "ears",
+     "spoken": "ears",
+     "s": 14.003,
+     "e": 14.242
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 14.242,
+     "e": 14.481
+    },
+    {
+     "shown": "high.",
+     "spoken": "high.",
+     "s": 14.481,
+     "e": 14.72
+    },
+    {
+     "shown": "Still",
+     "spoken": "Still",
+     "s": 15.12,
+     "e": 15.406
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 15.406,
+     "e": 15.692
+    },
+    {
+     "shown": "leaves!",
+     "spoken": "leaves!",
+     "s": 15.692,
+     "e": 16.19
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "narrator",
+   "s": 16.52,
+   "e": 20.87,
+   "shown": "Bobo tried his binoculars. A giant leaf! Everyone giggled.",
+   "spoken": "Bobo tried his binoculars. A giant leaf! Everyone giggled.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 16.55,
+     "e": 16.988
+    },
+    {
+     "shown": "tried",
+     "spoken": "tried",
+     "s": 16.988,
+     "e": 17.239
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 17.239,
+     "e": 17.49
+    },
+    {
+     "shown": "binoculars.",
+     "spoken": "binoculars.",
+     "s": 17.49,
+     "e": 18.3
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 18.68,
+     "e": 18.977
+    },
+    {
+     "shown": "giant",
+     "spoken": "giant",
+     "s": 18.977,
+     "e": 19.273
+    },
+    {
+     "shown": "leaf!",
+     "spoken": "leaf!",
+     "s": 19.273,
+     "e": 19.57
+    },
+    {
+     "shown": "Everyone",
+     "spoken": "Everyone",
+     "s": 19.86,
+     "e": 20.436
+    },
+    {
+     "shown": "giggled.",
+     "spoken": "giggled.",
+     "s": 20.436,
+     "e": 20.84
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "mimi",
+   "s": 21.17,
+   "e": 23.13,
+   "shown": "Excuse me... maybe we could...",
+   "spoken": "Excuse me... maybe we could...",
+   "words": [
+    {
+     "shown": "Excuse",
+     "spoken": "Excuse",
+     "s": 21.2,
+     "e": 21.776
+    },
+    {
+     "shown": "me...",
+     "spoken": "me...",
+     "s": 21.776,
+     "e": 22.107
+    },
+    {
+     "shown": "maybe",
+     "spoken": "maybe",
+     "s": 22.107,
+     "e": 22.438
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 22.438,
+     "e": 22.769
+    },
+    {
+     "shown": "could...",
+     "spoken": "could...",
+     "s": 22.769,
+     "e": 23.1
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 23.43,
+   "e": 26.85,
+   "shown": "Nobody heard Mimi's tiny voice. Her ears drooped.",
+   "spoken": "Nobody heard Mimi's tiny voice. Her ears drooped.",
+   "words": [
+    {
+     "shown": "Nobody",
+     "spoken": "Nobody",
+     "s": 23.46,
+     "e": 24.099
+    },
+    {
+     "shown": "heard",
+     "spoken": "heard",
+     "s": 24.099,
+     "e": 24.356
+    },
+    {
+     "shown": "Mimi's",
+     "spoken": "Mimi's",
+     "s": 24.356,
+     "e": 24.804
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 24.804,
+     "e": 25.253
+    },
+    {
+     "shown": "voice.",
+     "spoken": "voice.",
+     "s": 25.253,
+     "e": 25.51
+    },
+    {
+     "shown": "Her",
+     "spoken": "Her",
+     "s": 25.86,
+     "e": 26.117
+    },
+    {
+     "shown": "ears",
+     "spoken": "ears",
+     "s": 26.117,
+     "e": 26.373
+    },
+    {
+     "shown": "drooped.",
+     "spoken": "drooped.",
+     "s": 26.373,
+     "e": 26.82
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 27.15,
+   "e": 29.222,
+   "shown": "Then Mimi took a big, deep breath.",
+   "spoken": "Then Mimi took a big, deep breath.",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 27.18,
+     "e": 27.444
+    },
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 27.444,
+     "e": 27.903
+    },
+    {
+     "shown": "took",
+     "spoken": "took",
+     "s": 27.903,
+     "e": 28.167
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 28.167,
+     "e": 28.431
+    },
+    {
+     "shown": "big,",
+     "spoken": "big,",
+     "s": 28.431,
+     "e": 28.694
+    },
+    {
+     "shown": "deep",
+     "spoken": "deep",
+     "s": 28.694,
+     "e": 28.958
+    },
+    {
+     "shown": "breath.",
+     "spoken": "breath.",
+     "s": 28.958,
+     "e": 29.222
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "mimi",
+   "s": 29.522,
+   "e": 31.432,
+   "shown": "Friends! I have an idea!",
+   "spoken": "Friends! I have an idea!",
+   "words": [
+    {
+     "shown": "Friends!",
+     "spoken": "Friends!",
+     "s": 29.552,
+     "e": 29.874
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 29.874,
+     "e": 30.197
+    },
+    {
+     "shown": "have",
+     "spoken": "have",
+     "s": 30.197,
+     "e": 30.519
+    },
+    {
+     "shown": "an",
+     "spoken": "an",
+     "s": 30.519,
+     "e": 30.841
+    },
+    {
+     "shown": "idea!",
+     "spoken": "idea!",
+     "s": 30.841,
+     "e": 31.402
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 31.732,
+   "e": 33.302,
+   "shown": "Everyone stopped and listened.",
+   "spoken": "Everyone stopped and listened.",
+   "words": [
+    {
+     "shown": "Everyone",
+     "spoken": "Everyone",
+     "s": 31.762,
+     "e": 32.248
+    },
+    {
+     "shown": "stopped",
+     "spoken": "stopped",
+     "s": 32.248,
+     "e": 32.59
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 32.59,
+     "e": 32.786
+    },
+    {
+     "shown": "listened.",
+     "spoken": "listened.",
+     "s": 32.786,
+     "e": 33.272
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "mimi",
+   "s": 33.602,
+   "e": 37.552,
+   "shown": "The meadow pond! No trees, and the water is a mirror for the sky!",
+   "spoken": "The meadow pond! No trees, and the water is a mirror for the sky!",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 33.632,
+     "e": 33.875
+    },
+    {
+     "shown": "meadow",
+     "spoken": "meadow",
+     "s": 33.875,
+     "e": 34.299
+    },
+    {
+     "shown": "pond!",
+     "spoken": "pond!",
+     "s": 34.299,
+     "e": 34.542
+    },
+    {
+     "shown": "No",
+     "spoken": "No",
+     "s": 34.672,
+     "e": 35.707
+    },
+    {
+     "shown": "trees,",
+     "spoken": "trees,",
+     "s": 35.707,
+     "e": 36.742
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 36.832,
+     "e": 36.898
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 36.898,
+     "e": 36.964
+    },
+    {
+     "shown": "water",
+     "spoken": "water",
+     "s": 36.964,
+     "e": 37.078
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 37.078,
+     "e": 37.144
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 37.144,
+     "e": 37.21
+    },
+    {
+     "shown": "mirror",
+     "spoken": "mirror",
+     "s": 37.21,
+     "e": 37.325
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 37.325,
+     "e": 37.39
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 37.39,
+     "e": 37.456
+    },
+    {
+     "shown": "sky!",
+     "spoken": "sky!",
+     "s": 37.456,
+     "e": 37.522
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "narrator",
+   "s": 37.852,
+   "e": 41.832,
+   "shown": "Stars up high, stars down low... then zip! A shooting star!",
+   "spoken": "Stars up high, stars down low... then zip! A shooting star!",
+   "words": [
+    {
+     "shown": "Stars",
+     "spoken": "Stars",
+     "s": 37.882,
+     "e": 38.519
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 38.519,
+     "e": 39.155
+    },
+    {
+     "shown": "high,",
+     "spoken": "high,",
+     "s": 39.155,
+     "e": 39.792
+    },
+    {
+     "shown": "stars",
+     "spoken": "stars",
+     "s": 40.232,
+     "e": 40.382
+    },
+    {
+     "shown": "down",
+     "spoken": "down",
+     "s": 40.382,
+     "e": 40.532
+    },
+    {
+     "shown": "low...",
+     "spoken": "low...",
+     "s": 40.532,
+     "e": 40.682
+    },
+    {
+     "shown": "then",
+     "spoken": "then",
+     "s": 40.782,
+     "e": 40.797
+    },
+    {
+     "shown": "zip!",
+     "spoken": "zip!",
+     "s": 40.797,
+     "e": 40.812
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 40.902,
+     "e": 41.143
+    },
+    {
+     "shown": "shooting",
+     "spoken": "shooting",
+     "s": 41.143,
+     "e": 41.561
+    },
+    {
+     "shown": "star!",
+     "spoken": "star!",
+     "s": 41.561,
+     "e": 41.802
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "pip",
+   "s": 42.132,
+   "e": 44.412,
+   "shown": "Mimi, your idea was the best!",
+   "spoken": "Mimi, your idea was the best!",
+   "words": [
+    {
+     "shown": "Mimi,",
+     "spoken": "Mimi,",
+     "s": 42.162,
+     "e": 42.722
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "s": 42.862,
+     "e": 43.127
+    },
+    {
+     "shown": "idea",
+     "spoken": "idea",
+     "s": 43.127,
+     "e": 43.588
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 43.588,
+     "e": 43.852
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 43.852,
+     "e": 44.117
+    },
+    {
+     "shown": "best!",
+     "spoken": "best!",
+     "s": 44.117,
+     "e": 44.382
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "bobo",
+   "s": 44.712,
+   "e": 49.182,
+   "shown": "Your ideas matter, so say them out loud! Good friends listen.",
+   "spoken": "Your ideas matter, so say them out loud! Good friends listen.",
+   "words": [
+    {
+     "shown": "Your",
+     "spoken": "Your",
+     "s": 44.742,
+     "e": 45.329
+    },
+    {
+     "shown": "ideas",
+     "spoken": "ideas",
+     "s": 45.329,
+     "e": 46.35
+    },
+    {
+     "shown": "matter,",
+     "spoken": "matter,",
+     "s": 46.35,
+     "e": 47.372
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 47.472,
+     "e": 47.476
+    },
+    {
+     "shown": "say",
+     "spoken": "say",
+     "s": 47.476,
+     "e": 47.48
+    },
+    {
+     "shown": "them",
+     "spoken": "them",
+     "s": 47.48,
+     "e": 47.484
+    },
+    {
+     "shown": "out",
+     "spoken": "out",
+     "s": 47.484,
+     "e": 47.488
+    },
+    {
+     "shown": "loud!",
+     "spoken": "loud!",
+     "s": 47.488,
+     "e": 47.492
+    },
+    {
+     "shown": "Good",
+     "spoken": "Good",
+     "s": 47.962,
+     "e": 48.28
+    },
+    {
+     "shown": "friends",
+     "spoken": "friends",
+     "s": 48.28,
+     "e": 48.598
+    },
+    {
+     "shown": "listen.",
+     "spoken": "listen.",
+     "s": 48.598,
+     "e": 49.152
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "bobo",
+   "s": 49.482,
+   "e": 53.462,
+   "shown": "Little explorers, what big idea will YOU share today?",
+   "spoken": "Little explorers, what big idea will you share today?",
+   "words": [
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 49.512,
+     "e": 49.862
+    },
+    {
+     "shown": "explorers,",
+     "spoken": "explorers,",
+     "s": 49.862,
+     "e": 50.732
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 51.092,
+     "e": 51.368
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 51.368,
+     "e": 51.644
+    },
+    {
+     "shown": "idea",
+     "spoken": "idea",
+     "s": 51.644,
+     "e": 52.124
+    },
+    {
+     "shown": "will",
+     "spoken": "will",
+     "s": 52.124,
+     "e": 52.4
+    },
+    {
+     "shown": "YOU",
+     "spoken": "you",
+     "s": 52.4,
+     "e": 52.676
+    },
+    {
+     "shown": "share",
+     "spoken": "share",
+     "s": 52.676,
+     "e": 52.952
+    },
+    {
+     "shown": "today?",
+     "spoken": "today?",
+     "s": 52.952,
+     "e": 53.432
+    }
+   ]
+  }
+ ]
+}

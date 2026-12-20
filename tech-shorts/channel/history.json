@@ -354,5 +354,27 @@
   "music": "curious",
   "format": "9:16, 1080x1920",
   "long": "x04"
+ },
+ {
+  "episode": "e21",
+  "date": "2026-12-20",
+  "title": "Mimi and the Star Pond",
+  "lesson": "your ideas matter, so say them out loud (good friends listen)",
+  "cast": [
+   "mimi",
+   "bobo",
+   "rocky",
+   "pip",
+   "tula"
+  ],
+  "hook": "Question",
+  "places": [
+   "Bobo's back garden at night (a giant oak tree hides the sky, fence and garden gate; Rocky jumps, Pip stretches, Bobo's binoculars show one giant leaf)",
+   "the meadow pond under a starry night sky (stars up high and stars down low, a shooting star in the sky and in the water)"
+  ],
+  "style": "storybook pastel",
+  "music": "playful",
+  "format": "9:16, 1080x1920",
+  "long": "x05"
  }
 ]

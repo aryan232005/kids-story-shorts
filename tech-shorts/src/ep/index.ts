@@ -20,9 +20,11 @@ import e17 from "./e17";
 import e18 from "./e18";
 import e19 from "./e19";
 import e20 from "./e20";
+import e21 from "./e21";
 import x01 from "./x01";
 import x02 from "./x02";
 import x03 from "./x03";
 import x04 from "./x04";
+import x05 from "./x05";
 
-export const episodes: Record<string, EpisodeDef> = { e01, e02, e03, e04, e05, e06, e07, e08, e09, e10, e11, e12, e13, e14, e15, e16, e17, e18, e19, e20, x01, x02, x03, x04 };
+export const episodes: Record<string, EpisodeDef> = { e01, e02, e03, e04, e05, e06, e07, e08, e09, e10, e11, e12, e13, e14, e15, e16, e17, e18, e19, e20, e21, x01, x02, x03, x04, x05 };

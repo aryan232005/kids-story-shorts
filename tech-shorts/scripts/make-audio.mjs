@@ -31,6 +31,8 @@ export const MOODS = {
   e19: { mood: "upbeat", seed: 2857 }, // rainy picnic Short: quick and cheerful
   x04: { mood: "gentle", seed: 2963 }, // butterfly secret (16:9, ~5 min): soft, calm meadow, fluttery and kind
   e20: { mood: "curious", seed: 3089 }, // butterfly secret Short: light, tiptoe-y and bright
+  x05: { mood: "chill", seed: 3203 }, // star pond (16:9, ~5 min): cool clear night, soft and twinkly, a few giggles
+  e21: { mood: "playful", seed: 3331 }, // star pond Short: bouncy tries, then a twinkly starry finish
 };
 
 import { existsSync, statSync } from "node:fs";
