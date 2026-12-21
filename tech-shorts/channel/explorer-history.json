@@ -117,5 +117,39 @@
   "music": "chill",
   "short": "e21",
   "script": "daily run"
+ },
+ {
+  "episode": "x06",
+  "date": "2026-12-21",
+  "series": "Bobo the Story Explorer",
+  "tale_series": "Panchatantra",
+  "tale": "The Talkative Tortoise (the tortoise and the two geese)",
+  "format": "16:9, 4:37",
+  "title": "Kachu the Chatty Turtle | Panchatantra Full Story",
+  "lesson": "think before you speak; sometimes it's best to hold on and stay quiet",
+  "cast": [
+   "bobo",
+   "kachu",
+   "hansa",
+   "neela",
+   "pip",
+   "rocky",
+   "tula"
+  ],
+  "new_characters": [
+   "kachu",
+   "hansa",
+   "neela"
+  ],
+  "places": [
+   "the little pond by the old willow on a hot, dry summer afternoon (shrinking to a puddle, cracked mud, heat shimmer)",
+   "the same pond at pink-and-gold sunrise (take-off)",
+   "the sky at sunrise, flying just above the treetops over the patchwork meadow",
+   "the morning meadow with a big soft haystack (Bobo, Pip and Rocky on a morning walk)",
+   "Lily Lake in the morning (lily pads, pink flowers, Tula)"
+  ],
+  "music": "adventure",
+  "short": "e22",
+  "script": "daily run"
  }
 ]

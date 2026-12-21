@@ -1,0 +1,1044 @@
+{
+ "episode": "e22",
+ "fps": 60,
+ "total": 54.56,
+ "voice": "voice/e22.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "pip",
+   "s": 0,
+   "e": 2.43,
+   "shown": "Look up! Is that a turtle... flying?",
+   "spoken": "Look up! Is that a turtle... flying?",
+   "words": [
+    {
+     "shown": "Look",
+     "spoken": "Look",
+     "s": 0.03,
+     "e": 0.369
+    },
+    {
+     "shown": "up!",
+     "spoken": "up!",
+     "s": 0.369,
+     "e": 0.707
+    },
+    {
+     "shown": "Is",
+     "spoken": "Is",
+     "s": 0.707,
+     "e": 1.046
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 1.046,
+     "e": 1.384
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 1.384,
+     "e": 1.723
+    },
+    {
+     "shown": "turtle...",
+     "spoken": "turtle...",
+     "s": 1.723,
+     "e": 2.061
+    },
+    {
+     "shown": "flying?",
+     "spoken": "flying?",
+     "s": 2.061,
+     "e": 2.4
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "bobo",
+   "s": 2.73,
+   "e": 7.44,
+   "shown": "Yes! It's Kachu, in a Panchatantra tale. Here's how it happened!",
+   "spoken": "Yes! It's Kahchoo, in a Panchatantra tale. Here's how it happened!",
+   "words": [
+    {
+     "shown": "Yes!",
+     "spoken": "Yes!",
+     "s": 2.76,
+     "e": 3.047
+    },
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "s": 3.047,
+     "e": 3.335
+    },
+    {
+     "shown": "Kachu,",
+     "spoken": "Kahchoo,",
+     "s": 3.335,
+     "e": 3.835
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 3.835,
+     "e": 4.122
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 4.122,
+     "e": 4.409
+    },
+    {
+     "shown": "Panchatantra",
+     "spoken": "Panchatantra",
+     "s": 4.409,
+     "e": 5.335
+    },
+    {
+     "shown": "tale.",
+     "spoken": "tale.",
+     "s": 5.335,
+     "e": 5.622
+    },
+    {
+     "shown": "Here's",
+     "spoken": "Here's",
+     "s": 5.622,
+     "e": 6.122
+    },
+    {
+     "shown": "how",
+     "spoken": "how",
+     "s": 6.122,
+     "e": 6.41
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 6.41,
+     "e": 6.697
+    },
+    {
+     "shown": "happened!",
+     "spoken": "happened!",
+     "s": 6.697,
+     "e": 7.41
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 7.74,
+   "e": 11.87,
+   "shown": "Kachu the turtle loved to talk. But his little pond was drying up!",
+   "spoken": "Kahchoo the turtle loved to talk. But his little pond was drying up!",
+   "words": [
+    {
+     "shown": "Kachu",
+     "spoken": "Kahchoo",
+     "s": 7.77,
+     "e": 8.259
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 8.259,
+     "e": 8.54
+    },
+    {
+     "shown": "turtle",
+     "spoken": "turtle",
+     "s": 8.54,
+     "e": 8.821
+    },
+    {
+     "shown": "loved",
+     "spoken": "loved",
+     "s": 8.821,
+     "e": 9.311
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 9.311,
+     "e": 9.592
+    },
+    {
+     "shown": "talk.",
+     "spoken": "talk.",
+     "s": 9.592,
+     "e": 9.873
+    },
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 9.873,
+     "e": 10.154
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 10.154,
+     "e": 10.435
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 10.435,
+     "e": 10.716
+    },
+    {
+     "shown": "pond",
+     "spoken": "pond",
+     "s": 10.716,
+     "e": 10.997
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 10.997,
+     "e": 11.278
+    },
+    {
+     "shown": "drying",
+     "spoken": "drying",
+     "s": 11.278,
+     "e": 11.559
+    },
+    {
+     "shown": "up!",
+     "spoken": "up!",
+     "s": 11.559,
+     "e": 11.84
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 12.17,
+   "e": 16.12,
+   "shown": "His goose friends, Hansa and Neela, knew a big lake far away.",
+   "spoken": "His goose friends, Hansa and Neela, knew a big lake far away.",
+   "words": [
+    {
+     "shown": "His",
+     "spoken": "His",
+     "s": 12.2,
+     "e": 12.537
+    },
+    {
+     "shown": "goose",
+     "spoken": "goose",
+     "s": 12.537,
+     "e": 12.873
+    },
+    {
+     "shown": "friends,",
+     "spoken": "friends,",
+     "s": 12.873,
+     "e": 13.21
+    },
+    {
+     "shown": "Hansa",
+     "spoken": "Hansa",
+     "s": 13.39,
+     "e": 13.74
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 13.74,
+     "e": 13.94
+    },
+    {
+     "shown": "Neela,",
+     "spoken": "Neela,",
+     "s": 13.94,
+     "e": 14.29
+    },
+    {
+     "shown": "knew",
+     "spoken": "knew",
+     "s": 14.62,
+     "e": 14.838
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 14.838,
+     "e": 15.056
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 15.056,
+     "e": 15.274
+    },
+    {
+     "shown": "lake",
+     "spoken": "lake",
+     "s": 15.274,
+     "e": 15.492
+    },
+    {
+     "shown": "far",
+     "spoken": "far",
+     "s": 15.492,
+     "e": 15.71
+    },
+    {
+     "shown": "away.",
+     "spoken": "away.",
+     "s": 15.71,
+     "e": 16.09
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "kachu",
+   "s": 16.42,
+   "e": 19.35,
+   "shown": "Idea! You hold a stick, and I'll hold on with my mouth!",
+   "spoken": "Idea! You hold a stick, and I'll hold on with my mouth!",
+   "words": [
+    {
+     "shown": "Idea!",
+     "spoken": "Idea!",
+     "s": 16.45,
+     "e": 16.842
+    },
+    {
+     "shown": "You",
+     "spoken": "You",
+     "s": 16.842,
+     "e": 17.067
+    },
+    {
+     "shown": "hold",
+     "spoken": "hold",
+     "s": 17.067,
+     "e": 17.293
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 17.293,
+     "e": 17.518
+    },
+    {
+     "shown": "stick,",
+     "spoken": "stick,",
+     "s": 17.518,
+     "e": 17.743
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 17.743,
+     "e": 17.968
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 17.968,
+     "e": 18.194
+    },
+    {
+     "shown": "hold",
+     "spoken": "hold",
+     "s": 18.194,
+     "e": 18.419
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 18.419,
+     "e": 18.644
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 18.644,
+     "e": 18.869
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 18.869,
+     "e": 19.095
+    },
+    {
+     "shown": "mouth!",
+     "spoken": "mouth!",
+     "s": 19.095,
+     "e": 19.32
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "hansa",
+   "s": 19.65,
+   "e": 22.16,
+   "shown": "Clever! But don't say a word, or you'll let go!",
+   "spoken": "Clever! But don't say a word, or you'll let go!",
+   "words": [
+    {
+     "shown": "Clever!",
+     "spoken": "Clever!",
+     "s": 19.68,
+     "e": 20.077
+    },
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 20.077,
+     "e": 20.305
+    },
+    {
+     "shown": "don't",
+     "spoken": "don't",
+     "s": 20.305,
+     "e": 20.533
+    },
+    {
+     "shown": "say",
+     "spoken": "say",
+     "s": 20.533,
+     "e": 20.761
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 20.761,
+     "e": 20.989
+    },
+    {
+     "shown": "word,",
+     "spoken": "word,",
+     "s": 20.989,
+     "e": 21.218
+    },
+    {
+     "shown": "or",
+     "spoken": "or",
+     "s": 21.218,
+     "e": 21.446
+    },
+    {
+     "shown": "you'll",
+     "spoken": "you'll",
+     "s": 21.446,
+     "e": 21.674
+    },
+    {
+     "shown": "let",
+     "spoken": "let",
+     "s": 21.674,
+     "e": 21.902
+    },
+    {
+     "shown": "go!",
+     "spoken": "go!",
+     "s": 21.902,
+     "e": 22.13
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "kachu",
+   "s": 22.46,
+   "e": 24.72,
+   "shown": "Me? Quiet? Easy-peasy! I promise!",
+   "spoken": "Me? Quiet? Easy-peasy! I promise!",
+   "words": [
+    {
+     "shown": "Me?",
+     "spoken": "Me?",
+     "s": 22.49,
+     "e": 22.766
+    },
+    {
+     "shown": "Quiet?",
+     "spoken": "Quiet?",
+     "s": 22.766,
+     "e": 23.043
+    },
+    {
+     "shown": "Easy-peasy!",
+     "spoken": "Easy-peasy!",
+     "s": 23.043,
+     "e": 23.933
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 23.933,
+     "e": 24.209
+    },
+    {
+     "shown": "promise!",
+     "spoken": "promise!",
+     "s": 24.209,
+     "e": 24.69
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 25.02,
+   "e": 27.94,
+   "shown": "Chomp! Flap, flap! Up they flew, over the meadow.",
+   "spoken": "Chomp! Flap, flap! Up they flew, over the meadow.",
+   "words": [
+    {
+     "shown": "Chomp!",
+     "spoken": "Chomp!",
+     "s": 25.05,
+     "e": 25.323
+    },
+    {
+     "shown": "Flap,",
+     "spoken": "Flap,",
+     "s": 25.323,
+     "e": 25.596
+    },
+    {
+     "shown": "flap!",
+     "spoken": "flap!",
+     "s": 25.596,
+     "e": 25.869
+    },
+    {
+     "shown": "Up",
+     "spoken": "Up",
+     "s": 25.869,
+     "e": 26.141
+    },
+    {
+     "shown": "they",
+     "spoken": "they",
+     "s": 26.141,
+     "e": 26.414
+    },
+    {
+     "shown": "flew,",
+     "spoken": "flew,",
+     "s": 26.414,
+     "e": 26.687
+    },
+    {
+     "shown": "over",
+     "spoken": "over",
+     "s": 26.687,
+     "e": 27.162
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 27.162,
+     "e": 27.435
+    },
+    {
+     "shown": "meadow.",
+     "spoken": "meadow.",
+     "s": 27.435,
+     "e": 27.91
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "rocky",
+   "s": 28.24,
+   "e": 30.74,
+   "shown": "Wow! Who thought of that clever idea?",
+   "spoken": "Wow! Who thought of that clever idea?",
+   "words": [
+    {
+     "shown": "Wow!",
+     "spoken": "Wow!",
+     "s": 28.27,
+     "e": 28.558
+    },
+    {
+     "shown": "Who",
+     "spoken": "Who",
+     "s": 28.558,
+     "e": 28.845
+    },
+    {
+     "shown": "thought",
+     "spoken": "thought",
+     "s": 28.845,
+     "e": 29.133
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 29.133,
+     "e": 29.421
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 29.421,
+     "e": 29.708
+    },
+    {
+     "shown": "clever",
+     "spoken": "clever",
+     "s": 29.708,
+     "e": 30.209
+    },
+    {
+     "shown": "idea?",
+     "spoken": "idea?",
+     "s": 30.209,
+     "e": 30.71
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 31.04,
+   "e": 33.87,
+   "shown": "Kachu felt so proud. He just had to answer.",
+   "spoken": "Kahchoo felt so proud. He just had to answer.",
+   "words": [
+    {
+     "shown": "Kachu",
+     "spoken": "Kahchoo",
+     "s": 31.07,
+     "e": 31.551
+    },
+    {
+     "shown": "felt",
+     "spoken": "felt",
+     "s": 31.551,
+     "e": 31.827
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 31.827,
+     "e": 32.104
+    },
+    {
+     "shown": "proud.",
+     "spoken": "proud.",
+     "s": 32.104,
+     "e": 32.38
+    },
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 32.74,
+     "e": 32.932
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 32.932,
+     "e": 33.123
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 33.123,
+     "e": 33.315
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 33.315,
+     "e": 33.506
+    },
+    {
+     "shown": "answer.",
+     "spoken": "answer.",
+     "s": 33.506,
+     "e": 33.84
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "kachu",
+   "s": 34.17,
+   "e": 35.71,
+   "shown": "It was my ideeeaaa...!",
+   "spoken": "It was my eye-deeeeah...!",
+   "words": [
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 34.19,
+     "e": 34.504
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 34.504,
+     "e": 34.819
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 34.819,
+     "e": 35.133
+    },
+    {
+     "shown": "ideeeaaa...!",
+     "spoken": "eye-deeeeah...!",
+     "s": 35.133,
+     "e": 35.68
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "narrator",
+   "s": 36.01,
+   "e": 39.51,
+   "shown": "Oops! He let go! Plop! Right into a soft haystack.",
+   "spoken": "Oops! He let go! Plop! Right into a soft haystack.",
+   "words": [
+    {
+     "shown": "Oops!",
+     "spoken": "Oops!",
+     "s": 36.04,
+     "e": 36.34
+    },
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 36.34,
+     "e": 36.639
+    },
+    {
+     "shown": "let",
+     "spoken": "let",
+     "s": 36.639,
+     "e": 36.939
+    },
+    {
+     "shown": "go!",
+     "spoken": "go!",
+     "s": 36.939,
+     "e": 37.238
+    },
+    {
+     "shown": "Plop!",
+     "spoken": "Plop!",
+     "s": 37.238,
+     "e": 37.538
+    },
+    {
+     "shown": "Right",
+     "spoken": "Right",
+     "s": 37.538,
+     "e": 37.838
+    },
+    {
+     "shown": "into",
+     "spoken": "into",
+     "s": 37.838,
+     "e": 38.359
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 38.359,
+     "e": 38.659
+    },
+    {
+     "shown": "soft",
+     "spoken": "soft",
+     "s": 38.659,
+     "e": 38.958
+    },
+    {
+     "shown": "haystack.",
+     "spoken": "haystack.",
+     "s": 38.958,
+     "e": 39.48
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "kachu",
+   "s": 39.81,
+   "e": 42.05,
+   "shown": "I'm okay! Next time, I'll stay quiet.",
+   "spoken": "I'm okay! Next time, I'll stay quiet.",
+   "words": [
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 39.84,
+     "e": 40.122
+    },
+    {
+     "shown": "okay!",
+     "spoken": "okay!",
+     "s": 40.122,
+     "e": 40.612
+    },
+    {
+     "shown": "Next",
+     "spoken": "Next",
+     "s": 40.612,
+     "e": 40.893
+    },
+    {
+     "shown": "time,",
+     "spoken": "time,",
+     "s": 40.893,
+     "e": 41.175
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 41.175,
+     "e": 41.457
+    },
+    {
+     "shown": "stay",
+     "spoken": "stay",
+     "s": 41.457,
+     "e": 41.738
+    },
+    {
+     "shown": "quiet.",
+     "spoken": "quiet.",
+     "s": 41.738,
+     "e": 42.02
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 42.35,
+   "e": 46.81,
+   "shown": "This time, Kachu held on tight, all the way to Lily Lake. Splash!",
+   "spoken": "This time, Kahchoo held on tight, all the way to Lily Lake. Splash!",
+   "words": [
+    {
+     "shown": "This",
+     "spoken": "This",
+     "s": 42.38,
+     "e": 42.684
+    },
+    {
+     "shown": "time,",
+     "spoken": "time,",
+     "s": 42.684,
+     "e": 42.988
+    },
+    {
+     "shown": "Kachu",
+     "spoken": "Kahchoo",
+     "s": 42.988,
+     "e": 43.517
+    },
+    {
+     "shown": "held",
+     "spoken": "held",
+     "s": 43.517,
+     "e": 43.82
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 43.82,
+     "e": 44.124
+    },
+    {
+     "shown": "tight,",
+     "spoken": "tight,",
+     "s": 44.124,
+     "e": 44.428
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 44.428,
+     "e": 44.732
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 44.732,
+     "e": 45.036
+    },
+    {
+     "shown": "way",
+     "spoken": "way",
+     "s": 45.036,
+     "e": 45.34
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 45.34,
+     "e": 45.643
+    },
+    {
+     "shown": "Lily",
+     "spoken": "Lily",
+     "s": 45.643,
+     "e": 46.172
+    },
+    {
+     "shown": "Lake.",
+     "spoken": "Lake.",
+     "s": 46.172,
+     "e": 46.476
+    },
+    {
+     "shown": "Splash!",
+     "spoken": "Splash!",
+     "s": 46.476,
+     "e": 46.78
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "bobo",
+   "s": 47.11,
+   "e": 50.74,
+   "shown": "Think before you speak. Sometimes, quiet is best!",
+   "spoken": "Think before you speak. Sometimes, quiet is best!",
+   "words": [
+    {
+     "shown": "Think",
+     "spoken": "Think",
+     "s": 47.14,
+     "e": 47.385
+    },
+    {
+     "shown": "before",
+     "spoken": "before",
+     "s": 47.385,
+     "e": 47.811
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 47.811,
+     "e": 48.055
+    },
+    {
+     "shown": "speak.",
+     "spoken": "speak.",
+     "s": 48.055,
+     "e": 48.3
+    },
+    {
+     "shown": "Sometimes,",
+     "spoken": "Sometimes,",
+     "s": 48.39,
+     "e": 48.41
+    },
+    {
+     "shown": "quiet",
+     "spoken": "quiet",
+     "s": 48.8,
+     "e": 49.437
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 49.437,
+     "e": 50.073
+    },
+    {
+     "shown": "best!",
+     "spoken": "best!",
+     "s": 50.073,
+     "e": 50.71
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "bobo",
+   "s": 51.04,
+   "e": 54.56,
+   "shown": "Little explorers, could YOU stay quiet all the way?",
+   "spoken": "Little explorers, could you stay quiet all the way?",
+   "words": [
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 51.07,
+     "e": 51.426
+    },
+    {
+     "shown": "explorers,",
+     "spoken": "explorers,",
+     "s": 51.426,
+     "e": 52.31
+    },
+    {
+     "shown": "could",
+     "spoken": "could",
+     "s": 52.63,
+     "e": 52.901
+    },
+    {
+     "shown": "YOU",
+     "spoken": "you",
+     "s": 52.901,
+     "e": 53.173
+    },
+    {
+     "shown": "stay",
+     "spoken": "stay",
+     "s": 53.173,
+     "e": 53.444
+    },
+    {
+     "shown": "quiet",
+     "spoken": "quiet",
+     "s": 53.444,
+     "e": 53.716
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 53.716,
+     "e": 53.987
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 53.987,
+     "e": 54.259
+    },
+    {
+     "shown": "way?",
+     "spoken": "way?",
+     "s": 54.259,
+     "e": 54.53
+    }
+   ]
+  }
+ ]
+}

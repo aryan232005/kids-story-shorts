@@ -100,5 +100,34 @@
   "pitch": 1.15,
   "speed": 1.0,
   "personality": "gentle little fawn, a bit shy"
+ },
+ "kachu": {
+  "name": "Kachu",
+  "species": "turtle",
+  "color": "#a3e635",
+  "shell": "#0e7490",
+  "voice": "am_eric",
+  "pitch": 1.2,
+  "speed": 1.05,
+  "personality": "young, chatty little turtle who loves to talk (and to tell everyone his ideas); from the Panchatantra tale of the talkative tortoise (x06/e22)"
+ },
+ "hansa": {
+  "name": "Hansa",
+  "species": "goose",
+  "color": "#f8fafc",
+  "voice": "af_aoede",
+  "pitch": 1.02,
+  "speed": 0.95,
+  "personality": "calm, kind white goose, gives careful advice; Kachu's friend (Panchatantra, x06/e22)"
+ },
+ "neela": {
+  "name": "Neela",
+  "species": "goose",
+  "color": "#cbd5e1",
+  "accent": "#60a5fa",
+  "voice": "bf_isabella",
+  "pitch": 1.08,
+  "speed": 1.0,
+  "personality": "cheerful grey goose with a blue scarf-band of feathers, loves Kachu's stories; Kachu's friend (Panchatantra, x06/e22)"
  }
 }

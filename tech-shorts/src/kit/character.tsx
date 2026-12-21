@@ -10,7 +10,7 @@ import { springIn, ease } from "./motion";
 import { ICONS } from "./icons";
 import { shade } from "./theme";
 
-type CastMember = { name: string; species?: string; color: string; voice: string; outfit?: "explorer" | "shawl"; accessory?: "flower" };
+type CastMember = { name: string; species?: string; color: string; voice: string; outfit?: "explorer" | "shawl"; accessory?: "flower"; shell?: string; accent?: string };
 export const CAST = castJson as unknown as Record<string, CastMember>;
 
 export type Mood = "happy" | "sad" | "surprised" | "angry" | "worried" | "sleepy" | "excited" | "thinking" | "neutral";
@@ -101,7 +101,12 @@ export const Character: React.FC<{
       default: return <path d="M84 128 Q100 146 116 128" fill="none" stroke="#1e293b" strokeWidth={4.5} strokeLinecap="round" />;
     }
   };
-  const arm = (sx: number, ang: number, side: -1 | 1) => (
+  const arm = (sx: number, ang: number, side: -1 | 1) => species === "goose" ? (
+    <g transform={`rotate(${ang * -side} ${sx} 172)`}>
+      <path d={`M${sx - 14} 168 Q${sx - 20} 214 ${sx} 236 Q${sx + 20} 214 ${sx + 14} 168 Z`} fill={col} stroke={dark} strokeWidth={3} strokeLinejoin="round" />
+      <path d={`M${sx - 8} 206 l8 10 l8 -10 M${sx - 8} 192 l8 10 l8 -10`} fill="none" stroke={shade(col, -0.2)} strokeWidth={2.5} strokeLinecap="round" />
+    </g>
+  ) : (
     <g transform={`rotate(${ang * -side} ${sx} 172)`}>
       <rect x={sx - 11} y={168} width={22} height={58} rx={11} fill={explorer ? HOOD : col} stroke={explorer ? HOOD_D : dark} strokeWidth={3} />
       {explorer && <><rect x={sx - 12} y={208} width={24} height={8} rx={4} fill={HOOD_D} /><circle cx={sx} cy={224} r={11} fill={col} stroke={dark} strokeWidth={3} /></>}
@@ -117,6 +122,7 @@ export const Character: React.FC<{
       case "squirrel": return <g>{[60, 140].map((ex, i) => <g key={ex}><ellipse cx={ex} cy={52} rx={15} ry={22} fill={col} stroke={dark} strokeWidth={3} transform={`rotate(${i ? 18 : -18} ${ex} 52)`} /><ellipse cx={ex} cy={56} rx={7} ry={12} fill="#fecdd3" transform={`rotate(${i ? 18 : -18} ${ex} 56)`} /><path d={`M${ex - 4} 32 L${ex + (i ? 10 : -10)} 18 L${ex + 4} 32 Z`} fill={dark} /></g>)}</g>;
       case "deer": return <g>{[0, 1].map((i) => <g key={i}><ellipse cx={i ? 172 : 28} cy={84} rx={30} ry={13} fill={col} stroke={dark} strokeWidth={3} transform={`rotate(${i ? -24 : 24} ${i ? 172 : 28} 84)`} /><ellipse cx={i ? 172 : 28} cy={84} rx={18} ry={6} fill="#fecdd3" transform={`rotate(${i ? -24 : 24} ${i ? 172 : 28} 84)`} /><ellipse cx={i ? 118 : 82} cy={44} rx={7} ry={9} fill={dark} /></g>)}</g>;
       case "cat": return <g>{[0, 1].map((i) => <g key={i}><path d={i ? "M126 58 L152 26 L160 76 Z" : "M74 58 L48 26 L40 76 Z"} fill={col} stroke={dark} strokeWidth={3} strokeLinejoin="round" /><path d={i ? "M132 60 L148 40 L152 70 Z" : "M68 60 L52 40 L48 70 Z"} fill="#fecdd3" /></g>)}</g>;
+      case "goose": return <path d="M92 44 Q90 22 102 30 Q106 14 112 34 Q118 26 114 46 Z" fill={col} stroke={dark} strokeWidth={3} strokeLinejoin="round" />;
       default: return null;
     }
   };
@@ -126,12 +132,14 @@ export const Character: React.FC<{
     if (species === "cat") return <path d={`M142 226 C178 226 176 ${176 + sw} 188 ${150 + sw}`} fill="none" stroke={dark} strokeWidth={13} strokeLinecap="round" />;
     if (species === "squirrel") return <g transform={`rotate(${sw * 0.7} 140 230)`}><path d="M132 236 C196 240 214 170 188 120 C176 92 140 84 128 108 C150 104 168 118 164 140 C158 170 130 186 126 210 Z" fill={col} stroke={dark} strokeWidth={3} /><path d="M176 124 C190 150 186 190 160 212" stroke={light} strokeWidth={9} fill="none" strokeLinecap="round" opacity={0.7} /></g>;
     if (species === "deer") return <ellipse cx={150} cy={196} rx={11} ry={14} fill="white" stroke={dark} strokeWidth={2} />;
+    if (species === "goose") return <g transform={`rotate(${sw * 0.5} 146 214)`}><path d="M140 200 L182 186 L172 204 L188 210 L168 222 L140 230 Z" fill={col} stroke={dark} strokeWidth={3} strokeLinejoin="round" /></g>;
     if (species === "bunny") return <circle cx={152} cy={222} r={14} fill="white" stroke={dark} strokeWidth={2} />;
     return null;
   };
   const bodyEl = species === "turtle"
-    ? <g><ellipse cx={100} cy={204} rx={70} ry={50} fill="#a16207" stroke="#713f12" strokeWidth={4} />
-        <path d="M60 196 L80 176 H120 L140 196 L120 216 H80 Z" fill="#ca8a04" stroke="#713f12" strokeWidth={3} />
+    ? <g><ellipse cx={100} cy={204} rx={70} ry={50} fill={c.shell ?? "#a16207"} stroke={c.shell ? shade(c.shell, -0.4) : "#713f12"} strokeWidth={4} />
+        <path d="M60 196 L80 176 H120 L140 196 L120 216 H80 Z" fill={c.shell ? shade(c.shell, 0.3) : "#ca8a04"} stroke={c.shell ? shade(c.shell, -0.4) : "#713f12"} strokeWidth={3} />
+        {c.shell && [[48, 210], [152, 210], [100, 172]].map(([sx, sy]) => <circle key={sx} cx={sx} cy={sy} r={8} fill={shade(c.shell!, 0.3)} stroke={shade(c.shell!, -0.4)} strokeWidth={2} />)}
         <ellipse cx={100} cy={240} rx={60} ry={14} fill={light} /></g>
     : explorer
     ? <g>
@@ -143,6 +151,11 @@ export const Character: React.FC<{
         <circle cx={112} cy={186} r={11} fill={PACK} stroke={PACK_D} strokeWidth={2.5} />
         <ellipse cx={112} cy={189} rx={4.5} ry={3.6} fill={PACK_D} />
         {[[106, 182], [110, 179], [114, 179], [118, 182]].map(([tx, ty]) => <circle key={tx} cx={tx} cy={ty} r={1.8} fill={PACK_D} />)}
+      </g>
+    : species === "goose"
+    ? <g><ellipse cx={100} cy={204} rx={60} ry={54} fill={col} stroke={dark} strokeWidth={3} />
+        {[[84, 214], [100, 226], [116, 214], [100, 202]].map(([fx, fy]) => <path key={fx * fy} d={`M${fx - 9} ${fy} q9 9 18 0`} fill="none" stroke={shade(col, -0.18)} strokeWidth={3} strokeLinecap="round" />)}
+        {c.accent && <path d="M62 160 Q100 180 138 160 L140 172 Q100 194 60 172 Z" fill={c.accent} stroke={shade(c.accent, -0.35)} strokeWidth={3} strokeLinejoin="round" />}
       </g>
     : <g><ellipse cx={100} cy={200} rx={56} ry={56} fill={col} stroke={dark} strokeWidth={3} /><ellipse cx={100} cy={212} rx={34} ry={36} fill={light} />
         {species === "deer" && [[62, 178], [72, 200], [138, 180], [130, 204], [60, 222], [142, 226]].map(([sx, sy]) => <circle key={sx * sy} cx={sx} cy={sy} r={5} fill="white" opacity={0.9} />)}
@@ -163,8 +176,9 @@ export const Character: React.FC<{
       <svg width={W} height={H} viewBox="0 0 200 270" style={{ overflow: "visible", transform: face === "left" ? "scaleX(-1)" : undefined }}>
         <ellipse cx={100} cy={262} rx={62} ry={9} fill="rgba(30,41,59,0.18)" transform={`scale(${1 - hop / 400} 1)`} style={{ transformOrigin: "100px 262px" }} />
         {tail()}
-        <ellipse cx={76 - step} cy={252} rx={22} ry={12} fill={dark} />
-        <ellipse cx={124 + step} cy={252} rx={22} ry={12} fill={dark} />
+        {species === "goose" ? [76 - step, 124 + step].map((fx, i) => <path key={i} d={`M${fx - 22} 262 L${fx} 240 L${fx + 22} 262 Q${fx} 254 ${fx - 22} 262 Z`} fill="#f97316" stroke="#c2410c" strokeWidth={3} strokeLinejoin="round" />)
+          : <><ellipse cx={76 - step} cy={252} rx={22} ry={12} fill={dark} />
+        <ellipse cx={124 + step} cy={252} rx={22} ry={12} fill={dark} /></>}
         <g transform={`scale(1 ${breathe})`} style={{ transformOrigin: "100px 260px" }}>
           {packEl}
           {!noArms && arm(50, la, -1)}
@@ -189,8 +203,12 @@ export const Character: React.FC<{
 </>
               : <><circle cx={62} cy={124} r={10} fill="#fb7185" opacity={0.38} />
                   <circle cx={138} cy={124} r={10} fill="#fb7185" opacity={0.38} />
-                  <ellipse cx={100} cy={118} rx={species === "bear" ? 9 : 6} ry={species === "bear" ? 6 : 4.5} fill="#1e293b" /></>}
-            {mouthEl()}
+                  {species !== "goose" && <ellipse cx={100} cy={118} rx={species === "bear" ? 9 : 6} ry={species === "bear" ? 6 : 4.5} fill="#1e293b" />}</>}
+            {species === "goose" ? <g>
+                <path d={`M76 ${128 + mouth * 4} Q100 ${148 + mouth * 14} 124 ${128 + mouth * 4} Q100 ${136 + mouth * 8} 76 ${128 + mouth * 4} Z`} fill="#ea580c" stroke="#9a3412" strokeWidth={3} strokeLinejoin="round" />
+                <path d="M74 124 Q100 104 126 124 Q100 136 74 124 Z" fill="#fb923c" stroke="#9a3412" strokeWidth={3} strokeLinejoin="round" />
+                <circle cx={92} cy={118} r={2.5} fill="#9a3412" /><circle cx={108} cy={118} r={2.5} fill="#9a3412" />
+              </g> : mouthEl()}
             {explorer && <><path d="M91 121 Q100 116 109 121 Q109 130 100 133 Q91 130 91 121 Z" fill="#3b2314" /><ellipse cx={96.5} cy={121.5} rx={3.2} ry={1.8} fill="white" opacity={0.85} /></>}
             {specs && <Specs on={specs} color={specsColor} />}
             {hat && <SunHat color={hat} />}

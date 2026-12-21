@@ -376,5 +376,36 @@
   "music": "playful",
   "format": "9:16, 1080x1920",
   "long": "x05"
+ },
+ {
+  "episode": "e22",
+  "date": "2026-12-21",
+  "series": "Panchatantra",
+  "tale": "The Talkative Tortoise (the tortoise and the two geese)",
+  "title": "Kachu and the Flying Stick",
+  "lesson": "think before you speak (sometimes, quiet is best)",
+  "cast": [
+   "kachu",
+   "hansa",
+   "neela",
+   "bobo",
+   "pip",
+   "rocky"
+  ],
+  "new_characters": [
+   "kachu (chatty young turtle)",
+   "hansa (white goose)",
+   "neela (grey goose)"
+  ],
+  "hook": "Surprise",
+  "places": [
+   "the morning meadow under a big sky with a soft haystack (Pip and Rocky look up at the flying turtle)",
+   "Kachu's little pond by the old willow on a hot, dry day (it shrinks to a puddle, cracked mud)",
+   "Lily Lake (lily pads, splash)"
+  ],
+  "style": "storybook bright",
+  "music": "upbeat",
+  "format": "9:16, 1080x1920",
+  "long": "x06"
  }
 ]
