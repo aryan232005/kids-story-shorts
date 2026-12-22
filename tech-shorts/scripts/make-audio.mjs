@@ -35,6 +35,8 @@ export const MOODS = {
   e21: { mood: "playful", seed: 3331 }, // star pond Short: bouncy tries, then a twinkly starry finish
   x06: { mood: "adventure", seed: 3467 }, // Panchatantra #1, talkative turtle (16:9, ~5 min): hot pond, then a sunrise flight over the meadow
   e22: { mood: "upbeat", seed: 3593 }, // flying stick Short: bouncy, breezy flight, plop, splash
+  x07: { mood: "playful", seed: 3719 }, // Panchatantra #2, the Brahmin's dream (16:9, ~5 min): sunset den, a bouncy dream, a sticky splat, a sweet morning
+  e23: { mood: "playful", seed: 3851 }, // honey dream Short: dreamy, bouncy, splat, giggle
 };
 
 import { existsSync, statSync } from "node:fs";

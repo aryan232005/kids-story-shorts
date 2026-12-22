@@ -151,5 +151,33 @@
   "music": "adventure",
   "short": "e22",
   "script": "daily run"
+ },
+ {
+  "episode": "x07",
+  "date": "2026-12-22",
+  "series": "Bobo the Story Explorer",
+  "tale_series": "Panchatantra",
+  "tale": "The Brahmin's Dream (castles in the air / the pot of flour)",
+  "format": "16:9, 4:45",
+  "title": "Fizz's Big Honey Dream | Panchatantra Full Story",
+  "lesson": "big dreams are wonderful, but take good care of what you have today",
+  "cast": [
+   "bobo",
+   "fizz",
+   "granny",
+   "pip",
+   "mimi",
+   "rocky",
+   "deer"
+  ],
+  "places": [
+   "outside Fizz's round grassy den with a red door at golden SUNSET (Bobo brings Granny's honey)",
+   "inside the den: evening, then night by lamplight (shelf above the bed, the kick, the sticky splat)",
+   "the pastel dream world on clouds (seeds, a hundred berry bushes, pies, a shiny red cart, the bakery with a golden bell, the happy dance)",
+   "the den garden on a bright morning (washing line, garden table, honey cake; Granny helps with the oven)"
+  ],
+  "music": "playful",
+  "short": "e23",
+  "script": "daily run"
  }
 ]

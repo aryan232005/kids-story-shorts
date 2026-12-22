@@ -1,0 +1,5372 @@
+{
+ "episode": "x07",
+ "fps": 60,
+ "total": 277.329,
+ "voice": "voice/x07.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "bobo",
+   "s": 0,
+   "e": 8.33,
+   "shown": "Hello, my little explorers! Bobo is back with another magical story. Are you ready? Let's begin!",
+   "spoken": "Hello, my little explorers! Bobo is back with another magical story. Are you ready? Let's begin!",
+   "words": [
+    {
+     "shown": "Hello,",
+     "spoken": "Hello,",
+     "s": 0.03,
+     "e": 0.626
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 0.626,
+     "e": 0.969
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 0.969,
+     "e": 1.311
+    },
+    {
+     "shown": "explorers!",
+     "spoken": "explorers!",
+     "s": 1.311,
+     "e": 2.161
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 2.161,
+     "e": 2.757
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 2.757,
+     "e": 3.1
+    },
+    {
+     "shown": "back",
+     "spoken": "back",
+     "s": 3.1,
+     "e": 3.442
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 3.442,
+     "e": 3.784
+    },
+    {
+     "shown": "another",
+     "spoken": "another",
+     "s": 3.784,
+     "e": 4.634
+    },
+    {
+     "shown": "magical",
+     "spoken": "magical",
+     "s": 4.634,
+     "e": 5.484
+    },
+    {
+     "shown": "story.",
+     "spoken": "story.",
+     "s": 5.484,
+     "e": 6.08
+    },
+    {
+     "shown": "Are",
+     "spoken": "Are",
+     "s": 6.08,
+     "e": 6.423
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 6.423,
+     "e": 6.765
+    },
+    {
+     "shown": "ready?",
+     "spoken": "ready?",
+     "s": 6.765,
+     "e": 7.361
+    },
+    {
+     "shown": "Let's",
+     "spoken": "Let's",
+     "s": 7.361,
+     "e": 7.704
+    },
+    {
+     "shown": "begin!",
+     "spoken": "begin!",
+     "s": 7.704,
+     "e": 8.3
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "bobo",
+   "s": 8.73,
+   "e": 14.74,
+   "shown": "Today's story is a Panchatantra tale, a very old story from India.",
+   "spoken": "Today's story is a Panchatantra tale, a very old story from India.",
+   "words": [
+    {
+     "shown": "Today's",
+     "spoken": "Today's",
+     "s": 8.76,
+     "e": 9.338
+    },
+    {
+     "shown": "story",
+     "spoken": "story",
+     "s": 9.338,
+     "e": 9.916
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 9.916,
+     "e": 10.248
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 10.248,
+     "e": 10.579
+    },
+    {
+     "shown": "Panchatantra",
+     "spoken": "Panchatantra",
+     "s": 10.579,
+     "e": 11.649
+    },
+    {
+     "shown": "tale,",
+     "spoken": "tale,",
+     "s": 11.649,
+     "e": 11.981
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 11.981,
+     "e": 12.313
+    },
+    {
+     "shown": "very",
+     "spoken": "very",
+     "s": 12.313,
+     "e": 12.891
+    },
+    {
+     "shown": "old",
+     "spoken": "old",
+     "s": 12.891,
+     "e": 13.223
+    },
+    {
+     "shown": "story",
+     "spoken": "story",
+     "s": 13.223,
+     "e": 13.8
+    },
+    {
+     "shown": "from",
+     "spoken": "from",
+     "s": 13.8,
+     "e": 14.132
+    },
+    {
+     "shown": "India.",
+     "spoken": "India.",
+     "s": 14.132,
+     "e": 14.71
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "bobo",
+   "s": 15.14,
+   "e": 19.28,
+   "shown": "It's about a fox, a honey pot, and a very big dream!",
+   "spoken": "It's about a fox, a honey pot, and a very big dream!",
+   "words": [
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "s": 15.17,
+     "e": 15.37
+    },
+    {
+     "shown": "about",
+     "spoken": "about",
+     "s": 15.37,
+     "e": 15.719
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 15.719,
+     "e": 15.92
+    },
+    {
+     "shown": "fox,",
+     "spoken": "fox,",
+     "s": 15.92,
+     "e": 16.12
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 16.23,
+     "e": 16.267
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 16.267,
+     "e": 16.333
+    },
+    {
+     "shown": "pot,",
+     "spoken": "pot,",
+     "s": 16.333,
+     "e": 16.37
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 16.71,
+     "e": 17.152
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 17.152,
+     "e": 17.595
+    },
+    {
+     "shown": "very",
+     "spoken": "very",
+     "s": 17.595,
+     "e": 18.365
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 18.365,
+     "e": 18.808
+    },
+    {
+     "shown": "dream!",
+     "spoken": "dream!",
+     "s": 18.808,
+     "e": 19.25
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 19.68,
+   "e": 22.32,
+   "shown": "It was a golden evening on Hoppleberry Hill.",
+   "spoken": "It was a golden evening on Hoppleberry Hill.",
+   "words": [
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 19.71,
+     "e": 19.917
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 19.917,
+     "e": 20.125
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 20.125,
+     "e": 20.332
+    },
+    {
+     "shown": "golden",
+     "spoken": "golden",
+     "s": 20.332,
+     "e": 20.693
+    },
+    {
+     "shown": "evening",
+     "spoken": "evening",
+     "s": 20.693,
+     "e": 21.207
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 21.207,
+     "e": 21.415
+    },
+    {
+     "shown": "Hoppleberry",
+     "spoken": "Hoppleberry",
+     "s": 21.415,
+     "e": 22.083
+    },
+    {
+     "shown": "Hill.",
+     "spoken": "Hill.",
+     "s": 22.083,
+     "e": 22.29
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "narrator",
+   "s": 22.72,
+   "e": 26.509,
+   "shown": "The sun was going down, pink and orange, behind the hills.",
+   "spoken": "The sun was going down, pink and orange, behind the hills.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 22.75,
+     "e": 23.051
+    },
+    {
+     "shown": "sun",
+     "spoken": "sun",
+     "s": 23.051,
+     "e": 23.352
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 23.352,
+     "e": 23.653
+    },
+    {
+     "shown": "going",
+     "spoken": "going",
+     "s": 23.653,
+     "e": 23.955
+    },
+    {
+     "shown": "down,",
+     "spoken": "down,",
+     "s": 23.955,
+     "e": 24.256
+    },
+    {
+     "shown": "pink",
+     "spoken": "pink",
+     "s": 24.256,
+     "e": 24.557
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 24.557,
+     "e": 24.858
+    },
+    {
+     "shown": "orange,",
+     "spoken": "orange,",
+     "s": 24.858,
+     "e": 25.382
+    },
+    {
+     "shown": "behind",
+     "spoken": "behind",
+     "s": 25.382,
+     "e": 25.906
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 25.906,
+     "e": 26.208
+    },
+    {
+     "shown": "hills.",
+     "spoken": "hills.",
+     "s": 26.208,
+     "e": 26.509
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "narrator",
+   "s": 26.909,
+   "e": 30.009,
+   "shown": "Near the meadow stood a little round den with a red door.",
+   "spoken": "Near the meadow stood a little round den with a red door.",
+   "words": [
+    {
+     "shown": "Near",
+     "spoken": "Near",
+     "s": 26.939,
+     "e": 27.177
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 27.177,
+     "e": 27.416
+    },
+    {
+     "shown": "meadow",
+     "spoken": "meadow",
+     "s": 27.416,
+     "e": 27.831
+    },
+    {
+     "shown": "stood",
+     "spoken": "stood",
+     "s": 27.831,
+     "e": 28.07
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 28.07,
+     "e": 28.308
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 28.308,
+     "e": 28.547
+    },
+    {
+     "shown": "round",
+     "spoken": "round",
+     "s": 28.547,
+     "e": 28.786
+    },
+    {
+     "shown": "den",
+     "spoken": "den",
+     "s": 28.786,
+     "e": 29.024
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 29.024,
+     "e": 29.263
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 29.263,
+     "e": 29.501
+    },
+    {
+     "shown": "red",
+     "spoken": "red",
+     "s": 29.501,
+     "e": 29.74
+    },
+    {
+     "shown": "door.",
+     "spoken": "door.",
+     "s": 29.74,
+     "e": 29.979
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 30.409,
+   "e": 33.399,
+   "shown": "And in that den lived Fizz, the quick little fox.",
+   "spoken": "And in that den lived Fizz, the quick little fox.",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 30.439,
+     "e": 30.672
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 30.672,
+     "e": 30.904
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 30.904,
+     "e": 31.137
+    },
+    {
+     "shown": "den",
+     "spoken": "den",
+     "s": 31.137,
+     "e": 31.37
+    },
+    {
+     "shown": "lived",
+     "spoken": "lived",
+     "s": 31.37,
+     "e": 31.776
+    },
+    {
+     "shown": "Fizz,",
+     "spoken": "Fizz,",
+     "s": 31.776,
+     "e": 32.009
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 32.269,
+     "e": 32.544
+    },
+    {
+     "shown": "quick",
+     "spoken": "quick",
+     "s": 32.544,
+     "e": 32.819
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 32.819,
+     "e": 33.094
+    },
+    {
+     "shown": "fox.",
+     "spoken": "fox.",
+     "s": 33.094,
+     "e": 33.369
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 33.799,
+   "e": 37.599,
+   "shown": "Fizz was clever. Fizz was fast. And Fizz loved to dream.",
+   "spoken": "Fizz was clever. Fizz was fast. And Fizz loved to dream.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 33.829,
+     "e": 34.072
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 34.072,
+     "e": 34.315
+    },
+    {
+     "shown": "clever.",
+     "spoken": "clever.",
+     "s": 34.315,
+     "e": 34.739
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 35.029,
+     "e": 35.335
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 35.335,
+     "e": 35.642
+    },
+    {
+     "shown": "fast.",
+     "spoken": "fast.",
+     "s": 35.642,
+     "e": 35.949
+    },
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 36.189,
+     "e": 36.429
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 36.429,
+     "e": 36.669
+    },
+    {
+     "shown": "loved",
+     "spoken": "loved",
+     "s": 36.669,
+     "e": 37.088
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 37.088,
+     "e": 37.328
+    },
+    {
+     "shown": "dream.",
+     "spoken": "dream.",
+     "s": 37.328,
+     "e": 37.569
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 37.999,
+   "e": 40.379,
+   "shown": "Knock, knock! Someone was at the door.",
+   "spoken": "Knock, knock! Someone was at the door.",
+   "words": [
+    {
+     "shown": "Knock,",
+     "spoken": "Knock,",
+     "s": 38.029,
+     "e": 38.328
+    },
+    {
+     "shown": "knock!",
+     "spoken": "knock!",
+     "s": 38.328,
+     "e": 38.628
+    },
+    {
+     "shown": "Someone",
+     "spoken": "Someone",
+     "s": 38.628,
+     "e": 39.15
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 39.15,
+     "e": 39.45
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 39.45,
+     "e": 39.749
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 39.749,
+     "e": 40.049
+    },
+    {
+     "shown": "door.",
+     "spoken": "door.",
+     "s": 40.049,
+     "e": 40.349
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "bobo",
+   "s": 40.779,
+   "e": 43.089,
+   "shown": "Hello, Fizz! It's me, Bobo!",
+   "spoken": "Hello, Fizz! It's me, Bobo!",
+   "words": [
+    {
+     "shown": "Hello,",
+     "spoken": "Hello,",
+     "s": 40.809,
+     "e": 41.413
+    },
+    {
+     "shown": "Fizz!",
+     "spoken": "Fizz!",
+     "s": 41.413,
+     "e": 41.76
+    },
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "s": 41.76,
+     "e": 42.107
+    },
+    {
+     "shown": "me,",
+     "spoken": "me,",
+     "s": 42.107,
+     "e": 42.454
+    },
+    {
+     "shown": "Bobo!",
+     "spoken": "Bobo!",
+     "s": 42.454,
+     "e": 43.059
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 43.489,
+   "e": 46.739,
+   "shown": "Bobo held a round blue pot with a cloth on top.",
+   "spoken": "Bobo held a round blue pot with a cloth on top.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 43.519,
+     "e": 43.992
+    },
+    {
+     "shown": "held",
+     "spoken": "held",
+     "s": 43.992,
+     "e": 44.263
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 44.263,
+     "e": 44.535
+    },
+    {
+     "shown": "round",
+     "spoken": "round",
+     "s": 44.535,
+     "e": 44.807
+    },
+    {
+     "shown": "blue",
+     "spoken": "blue",
+     "s": 44.807,
+     "e": 45.078
+    },
+    {
+     "shown": "pot",
+     "spoken": "pot",
+     "s": 45.078,
+     "e": 45.35
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 45.35,
+     "e": 45.622
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 45.622,
+     "e": 45.894
+    },
+    {
+     "shown": "cloth",
+     "spoken": "cloth",
+     "s": 45.894,
+     "e": 46.165
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 46.165,
+     "e": 46.437
+    },
+    {
+     "shown": "top.",
+     "spoken": "top.",
+     "s": 46.437,
+     "e": 46.709
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "bobo",
+   "s": 47.139,
+   "e": 50.809,
+   "shown": "Thank you for helping me fix my garden fence today.",
+   "spoken": "Thank you for helping me fix my garden fence today.",
+   "words": [
+    {
+     "shown": "Thank",
+     "spoken": "Thank",
+     "s": 47.169,
+     "e": 47.464
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 47.464,
+     "e": 47.759
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 47.759,
+     "e": 48.055
+    },
+    {
+     "shown": "helping",
+     "spoken": "helping",
+     "s": 48.055,
+     "e": 48.569
+    },
+    {
+     "shown": "me",
+     "spoken": "me",
+     "s": 48.569,
+     "e": 48.864
+    },
+    {
+     "shown": "fix",
+     "spoken": "fix",
+     "s": 48.864,
+     "e": 49.16
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 49.16,
+     "e": 49.455
+    },
+    {
+     "shown": "garden",
+     "spoken": "garden",
+     "s": 49.455,
+     "e": 49.969
+    },
+    {
+     "shown": "fence",
+     "spoken": "fence",
+     "s": 49.969,
+     "e": 50.265
+    },
+    {
+     "shown": "today.",
+     "spoken": "today.",
+     "s": 50.265,
+     "e": 50.779
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "bobo",
+   "s": 51.209,
+   "e": 55.449,
+   "shown": "Granny's bees made extra honey. This pot is for you!",
+   "spoken": "Granny's bees made extra honey. This pot is for you!",
+   "words": [
+    {
+     "shown": "Granny's",
+     "spoken": "Granny's",
+     "s": 51.239,
+     "e": 51.795
+    },
+    {
+     "shown": "bees",
+     "spoken": "bees",
+     "s": 51.795,
+     "e": 52.115
+    },
+    {
+     "shown": "made",
+     "spoken": "made",
+     "s": 52.115,
+     "e": 52.435
+    },
+    {
+     "shown": "extra",
+     "spoken": "extra",
+     "s": 52.435,
+     "e": 52.992
+    },
+    {
+     "shown": "honey.",
+     "spoken": "honey.",
+     "s": 52.992,
+     "e": 53.549
+    },
+    {
+     "shown": "This",
+     "spoken": "This",
+     "s": 54.029,
+     "e": 54.307
+    },
+    {
+     "shown": "pot",
+     "spoken": "pot",
+     "s": 54.307,
+     "e": 54.585
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 54.585,
+     "e": 54.863
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 54.863,
+     "e": 55.141
+    },
+    {
+     "shown": "you!",
+     "spoken": "you!",
+     "s": 55.141,
+     "e": 55.419
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "fizz",
+   "s": 55.849,
+   "e": 58.369,
+   "shown": "A whole pot of honey? For me? Thank you, Bobo!",
+   "spoken": "A whole pot of honey? For me? Thank you, Bobo!",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 55.879,
+     "e": 56.093
+    },
+    {
+     "shown": "whole",
+     "spoken": "whole",
+     "s": 56.093,
+     "e": 56.307
+    },
+    {
+     "shown": "pot",
+     "spoken": "pot",
+     "s": 56.307,
+     "e": 56.521
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 56.521,
+     "e": 56.736
+    },
+    {
+     "shown": "honey?",
+     "spoken": "honey?",
+     "s": 56.736,
+     "e": 57.109
+    },
+    {
+     "shown": "For",
+     "spoken": "For",
+     "s": 57.109,
+     "e": 57.323
+    },
+    {
+     "shown": "me?",
+     "spoken": "me?",
+     "s": 57.323,
+     "e": 57.537
+    },
+    {
+     "shown": "Thank",
+     "spoken": "Thank",
+     "s": 57.537,
+     "e": 57.751
+    },
+    {
+     "shown": "you,",
+     "spoken": "you,",
+     "s": 57.751,
+     "e": 57.966
+    },
+    {
+     "shown": "Bobo!",
+     "spoken": "Bobo!",
+     "s": 57.966,
+     "e": 58.339
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "narrator",
+   "s": 58.769,
+   "e": 63.189,
+   "shown": "Fizz lifted the cloth and sniffed. Mmm! Sweet and golden.",
+   "spoken": "Fizz lifted the cloth and sniffed. Mmm! Sweet and golden.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 58.799,
+     "e": 59.053
+    },
+    {
+     "shown": "lifted",
+     "spoken": "lifted",
+     "s": 59.053,
+     "e": 59.495
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 59.495,
+     "e": 59.749
+    },
+    {
+     "shown": "cloth",
+     "spoken": "cloth",
+     "s": 59.749,
+     "e": 60.003
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 60.003,
+     "e": 60.257
+    },
+    {
+     "shown": "sniffed.",
+     "spoken": "sniffed.",
+     "s": 60.257,
+     "e": 60.699
+    },
+    {
+     "shown": "Mmm!",
+     "spoken": "Mmm!",
+     "s": 61.169,
+     "e": 61.779
+    },
+    {
+     "shown": "Sweet",
+     "spoken": "Sweet",
+     "s": 62.009,
+     "e": 62.316
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 62.316,
+     "e": 62.624
+    },
+    {
+     "shown": "golden.",
+     "spoken": "golden.",
+     "s": 62.624,
+     "e": 63.159
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "narrator",
+   "s": 63.589,
+   "e": 66.569,
+   "shown": "Bobo waved goodbye and hurried home for dinner.",
+   "spoken": "Bobo waved goodbye and hurried home for dinner.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 63.619,
+     "e": 64.053
+    },
+    {
+     "shown": "waved",
+     "spoken": "waved",
+     "s": 64.053,
+     "e": 64.487
+    },
+    {
+     "shown": "goodbye",
+     "spoken": "goodbye",
+     "s": 64.487,
+     "e": 64.922
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 64.922,
+     "e": 65.171
+    },
+    {
+     "shown": "hurried",
+     "spoken": "hurried",
+     "s": 65.171,
+     "e": 65.605
+    },
+    {
+     "shown": "home",
+     "spoken": "home",
+     "s": 65.605,
+     "e": 65.855
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 65.855,
+     "e": 66.104
+    },
+    {
+     "shown": "dinner.",
+     "spoken": "dinner.",
+     "s": 66.104,
+     "e": 66.539
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "speaker": "fizz",
+   "s": 66.969,
+   "e": 68.459,
+   "shown": "Now, where shall I keep my honey?",
+   "spoken": "Now, where shall I keep my honey?",
+   "words": [
+    {
+     "shown": "Now,",
+     "spoken": "Now,",
+     "s": 66.999,
+     "e": 67.183
+    },
+    {
+     "shown": "where",
+     "spoken": "where",
+     "s": 67.183,
+     "e": 67.368
+    },
+    {
+     "shown": "shall",
+     "spoken": "shall",
+     "s": 67.368,
+     "e": 67.553
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 67.553,
+     "e": 67.738
+    },
+    {
+     "shown": "keep",
+     "spoken": "keep",
+     "s": 67.738,
+     "e": 67.922
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 67.922,
+     "e": 68.107
+    },
+    {
+     "shown": "honey?",
+     "spoken": "honey?",
+     "s": 68.107,
+     "e": 68.429
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "speaker": "narrator",
+   "s": 68.859,
+   "e": 71.319,
+   "shown": "Above his bed, there was a little wooden shelf.",
+   "spoken": "Above his bed, there was a little wooden shelf.",
+   "words": [
+    {
+     "shown": "Above",
+     "spoken": "Above",
+     "s": 68.889,
+     "e": 69.275
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 69.275,
+     "e": 69.497
+    },
+    {
+     "shown": "bed,",
+     "spoken": "bed,",
+     "s": 69.497,
+     "e": 69.719
+    },
+    {
+     "shown": "there",
+     "spoken": "there",
+     "s": 69.979,
+     "e": 70.173
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 70.173,
+     "e": 70.367
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 70.367,
+     "e": 70.562
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 70.562,
+     "e": 70.756
+    },
+    {
+     "shown": "wooden",
+     "spoken": "wooden",
+     "s": 70.756,
+     "e": 71.094
+    },
+    {
+     "shown": "shelf.",
+     "spoken": "shelf.",
+     "s": 71.094,
+     "e": 71.289
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "speaker": "narrator",
+   "s": 71.719,
+   "e": 74.429,
+   "shown": "Fizz stood on tiptoe and put the pot on top.",
+   "spoken": "Fizz stood on tiptoe and put the pot on top.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 71.749,
+     "e": 71.995
+    },
+    {
+     "shown": "stood",
+     "spoken": "stood",
+     "s": 71.995,
+     "e": 72.242
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 72.242,
+     "e": 72.489
+    },
+    {
+     "shown": "tiptoe",
+     "spoken": "tiptoe",
+     "s": 72.489,
+     "e": 72.918
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 72.918,
+     "e": 73.165
+    },
+    {
+     "shown": "put",
+     "spoken": "put",
+     "s": 73.165,
+     "e": 73.412
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 73.412,
+     "e": 73.658
+    },
+    {
+     "shown": "pot",
+     "spoken": "pot",
+     "s": 73.658,
+     "e": 73.905
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 73.905,
+     "e": 74.152
+    },
+    {
+     "shown": "top.",
+     "spoken": "top.",
+     "s": 74.152,
+     "e": 74.399
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "speaker": "fizz",
+   "s": 74.829,
+   "e": 76.899,
+   "shown": "There! Safe and sound, right above my head.",
+   "spoken": "There! Safe and sound, right above my head.",
+   "words": [
+    {
+     "shown": "There!",
+     "spoken": "There!",
+     "s": 74.859,
+     "e": 75.089
+    },
+    {
+     "shown": "Safe",
+     "spoken": "Safe",
+     "s": 75.089,
+     "e": 75.319
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 75.319,
+     "e": 75.549
+    },
+    {
+     "shown": "sound,",
+     "spoken": "sound,",
+     "s": 75.549,
+     "e": 75.778
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 75.778,
+     "e": 76.008
+    },
+    {
+     "shown": "above",
+     "spoken": "above",
+     "s": 76.008,
+     "e": 76.409
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 76.409,
+     "e": 76.639
+    },
+    {
+     "shown": "head.",
+     "spoken": "head.",
+     "s": 76.639,
+     "e": 76.869
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "speaker": "narrator",
+   "s": 77.299,
+   "e": 80.489,
+   "shown": "Soon the sky grew dark, and the first star came out.",
+   "spoken": "Soon the sky grew dark, and the first star came out.",
+   "words": [
+    {
+     "shown": "Soon",
+     "spoken": "Soon",
+     "s": 77.329,
+     "e": 77.619
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 77.619,
+     "e": 77.909
+    },
+    {
+     "shown": "sky",
+     "spoken": "sky",
+     "s": 77.909,
+     "e": 78.199
+    },
+    {
+     "shown": "grew",
+     "spoken": "grew",
+     "s": 78.199,
+     "e": 78.489
+    },
+    {
+     "shown": "dark,",
+     "spoken": "dark,",
+     "s": 78.489,
+     "e": 78.779
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 79.059,
+     "e": 79.292
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 79.292,
+     "e": 79.525
+    },
+    {
+     "shown": "first",
+     "spoken": "first",
+     "s": 79.525,
+     "e": 79.759
+    },
+    {
+     "shown": "star",
+     "spoken": "star",
+     "s": 79.759,
+     "e": 79.992
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 79.992,
+     "e": 80.225
+    },
+    {
+     "shown": "out.",
+     "spoken": "out.",
+     "s": 80.225,
+     "e": 80.459
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "speaker": "narrator",
+   "s": 80.889,
+   "e": 84.219,
+   "shown": "Fizz put on his cosy nightcap and climbed into bed.",
+   "spoken": "Fizz put on his cosy nightcap and climbed into bed.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 80.919,
+     "e": 81.171
+    },
+    {
+     "shown": "put",
+     "spoken": "put",
+     "s": 81.171,
+     "e": 81.423
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 81.423,
+     "e": 81.675
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 81.675,
+     "e": 81.928
+    },
+    {
+     "shown": "cosy",
+     "spoken": "cosy",
+     "s": 81.928,
+     "e": 82.367
+    },
+    {
+     "shown": "nightcap",
+     "spoken": "nightcap",
+     "s": 82.367,
+     "e": 82.806
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 82.806,
+     "e": 83.058
+    },
+    {
+     "shown": "climbed",
+     "spoken": "climbed",
+     "s": 83.058,
+     "e": 83.497
+    },
+    {
+     "shown": "into",
+     "spoken": "into",
+     "s": 83.497,
+     "e": 83.936
+    },
+    {
+     "shown": "bed.",
+     "spoken": "bed.",
+     "s": 83.936,
+     "e": 84.189
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "speaker": "narrator",
+   "s": 84.619,
+   "e": 87.789,
+   "shown": "He looked up at the honey pot, shining in the lamplight.",
+   "spoken": "He looked up at the honey pot, shining in the lamplight.",
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 84.649,
+     "e": 84.816
+    },
+    {
+     "shown": "looked",
+     "spoken": "looked",
+     "s": 84.816,
+     "e": 85.108
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 85.108,
+     "e": 85.275
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 85.275,
+     "e": 85.442
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 85.442,
+     "e": 85.61
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 85.61,
+     "e": 85.901
+    },
+    {
+     "shown": "pot,",
+     "spoken": "pot,",
+     "s": 85.901,
+     "e": 86.069
+    },
+    {
+     "shown": "shining",
+     "spoken": "shining",
+     "s": 86.329,
+     "e": 86.783
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 86.783,
+     "e": 87.044
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 87.044,
+     "e": 87.305
+    },
+    {
+     "shown": "lamplight.",
+     "spoken": "lamplight.",
+     "s": 87.305,
+     "e": 87.759
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "speaker": "fizz",
+   "s": 88.189,
+   "e": 90.269,
+   "shown": "Hmm. What could I do with a whole pot of honey?",
+   "spoken": "Hmm. What could I do with a whole pot of honey?",
+   "words": [
+    {
+     "shown": "Hmm.",
+     "spoken": "Hmm.",
+     "s": 88.219,
+     "e": 88.391
+    },
+    {
+     "shown": "What",
+     "spoken": "What",
+     "s": 88.391,
+     "e": 88.563
+    },
+    {
+     "shown": "could",
+     "spoken": "could",
+     "s": 88.563,
+     "e": 88.735
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 88.735,
+     "e": 88.907
+    },
+    {
+     "shown": "do",
+     "spoken": "do",
+     "s": 88.907,
+     "e": 89.079
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 89.079,
+     "e": 89.251
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 89.251,
+     "e": 89.423
+    },
+    {
+     "shown": "whole",
+     "spoken": "whole",
+     "s": 89.423,
+     "e": 89.595
+    },
+    {
+     "shown": "pot",
+     "spoken": "pot",
+     "s": 89.595,
+     "e": 89.767
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 89.767,
+     "e": 89.939
+    },
+    {
+     "shown": "honey?",
+     "spoken": "honey?",
+     "s": 89.939,
+     "e": 90.239
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "speaker": "narrator",
+   "s": 90.669,
+   "e": 94.479,
+   "shown": "His eyes grew sleepy... and soon, he began to dream.",
+   "spoken": "His eyes grew sleepy... and soon, he began to dream.",
+   "words": [
+    {
+     "shown": "His",
+     "spoken": "His",
+     "s": 90.699,
+     "e": 90.983
+    },
+    {
+     "shown": "eyes",
+     "spoken": "eyes",
+     "s": 90.983,
+     "e": 91.268
+    },
+    {
+     "shown": "grew",
+     "spoken": "grew",
+     "s": 91.268,
+     "e": 91.553
+    },
+    {
+     "shown": "sleepy...",
+     "spoken": "sleepy...",
+     "s": 91.553,
+     "e": 92.049
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 92.559,
+     "e": 92.909
+    },
+    {
+     "shown": "soon,",
+     "spoken": "soon,",
+     "s": 92.909,
+     "e": 93.259
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 93.359,
+     "e": 93.589
+    },
+    {
+     "shown": "began",
+     "spoken": "began",
+     "s": 93.589,
+     "e": 93.989
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 93.989,
+     "e": 94.219
+    },
+    {
+     "shown": "dream.",
+     "spoken": "dream.",
+     "s": 94.219,
+     "e": 94.449
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "speaker": "fizz",
+   "s": 94.879,
+   "e": 97.889,
+   "shown": "First, I'll trade my honey for a big bag of berry seeds.",
+   "spoken": "First, I'll trade my honey for a big bag of berry seeds.",
+   "words": [
+    {
+     "shown": "First,",
+     "spoken": "First,",
+     "s": 94.909,
+     "e": 95.127
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 95.127,
+     "e": 95.346
+    },
+    {
+     "shown": "trade",
+     "spoken": "trade",
+     "s": 95.346,
+     "e": 95.565
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 95.565,
+     "e": 95.784
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 95.784,
+     "e": 96.165
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 96.165,
+     "e": 96.384
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 96.384,
+     "e": 96.602
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 96.602,
+     "e": 96.821
+    },
+    {
+     "shown": "bag",
+     "spoken": "bag",
+     "s": 96.821,
+     "e": 97.04
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 97.04,
+     "e": 97.259
+    },
+    {
+     "shown": "berry",
+     "spoken": "berry",
+     "s": 97.259,
+     "e": 97.64
+    },
+    {
+     "shown": "seeds.",
+     "spoken": "seeds.",
+     "s": 97.64,
+     "e": 97.859
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "speaker": "narrator",
+   "s": 98.289,
+   "e": 101.369,
+   "shown": "In his dream, a bag of seeds appeared. Pop!",
+   "spoken": "In his dream, a bag of seeds appeared. Pop!",
+   "words": [
+    {
+     "shown": "In",
+     "spoken": "In",
+     "s": 98.319,
+     "e": 99.029
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 99.029,
+     "e": 99.739
+    },
+    {
+     "shown": "dream,",
+     "spoken": "dream,",
+     "s": 99.739,
+     "e": 100.449
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 100.899,
+     "e": 100.945
+    },
+    {
+     "shown": "bag",
+     "spoken": "bag",
+     "s": 100.945,
+     "e": 100.991
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 100.991,
+     "e": 101.038
+    },
+    {
+     "shown": "seeds",
+     "spoken": "seeds",
+     "s": 101.038,
+     "e": 101.084
+    },
+    {
+     "shown": "appeared.",
+     "spoken": "appeared.",
+     "s": 101.084,
+     "e": 101.199
+    },
+    {
+     "shown": "Pop!",
+     "spoken": "Pop!",
+     "s": 101.289,
+     "e": 101.339
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "speaker": "fizz",
+   "s": 101.769,
+   "e": 103.579,
+   "shown": "I'll plant them all. Dig, dig, dig!",
+   "spoken": "I'll plant them all. Dig, dig, dig!",
+   "words": [
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 101.799,
+     "e": 102.049
+    },
+    {
+     "shown": "plant",
+     "spoken": "plant",
+     "s": 102.049,
+     "e": 102.299
+    },
+    {
+     "shown": "them",
+     "spoken": "them",
+     "s": 102.299,
+     "e": 102.549
+    },
+    {
+     "shown": "all.",
+     "spoken": "all.",
+     "s": 102.549,
+     "e": 102.799
+    },
+    {
+     "shown": "Dig,",
+     "spoken": "Dig,",
+     "s": 102.799,
+     "e": 103.049
+    },
+    {
+     "shown": "dig,",
+     "spoken": "dig,",
+     "s": 103.049,
+     "e": 103.299
+    },
+    {
+     "shown": "dig!",
+     "spoken": "dig!",
+     "s": 103.299,
+     "e": 103.549
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "speaker": "fizz",
+   "s": 103.979,
+   "e": 106.179,
+   "shown": "And they'll grow into a hundred berry bushes!",
+   "spoken": "And they'll grow into a hundred berry bushes!",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 104.009,
+     "e": 104.204
+    },
+    {
+     "shown": "they'll",
+     "spoken": "they'll",
+     "s": 104.204,
+     "e": 104.399
+    },
+    {
+     "shown": "grow",
+     "spoken": "grow",
+     "s": 104.399,
+     "e": 104.594
+    },
+    {
+     "shown": "into",
+     "spoken": "into",
+     "s": 104.594,
+     "e": 104.934
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 104.934,
+     "e": 105.129
+    },
+    {
+     "shown": "hundred",
+     "spoken": "hundred",
+     "s": 105.129,
+     "e": 105.469
+    },
+    {
+     "shown": "berry",
+     "spoken": "berry",
+     "s": 105.469,
+     "e": 105.809
+    },
+    {
+     "shown": "bushes!",
+     "spoken": "bushes!",
+     "s": 105.809,
+     "e": 106.149
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "speaker": "narrator",
+   "s": 106.579,
+   "e": 110.525,
+   "shown": "Green bushes popped up everywhere, full of shiny red berries.",
+   "spoken": "Green bushes popped up everywhere, full of shiny red berries.",
+   "words": [
+    {
+     "shown": "Green",
+     "spoken": "Green",
+     "s": 106.609,
+     "e": 106.824
+    },
+    {
+     "shown": "bushes",
+     "spoken": "bushes",
+     "s": 106.824,
+     "e": 107.198
+    },
+    {
+     "shown": "popped",
+     "spoken": "popped",
+     "s": 107.198,
+     "e": 107.572
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 107.572,
+     "e": 107.786
+    },
+    {
+     "shown": "everywhere,",
+     "spoken": "everywhere,",
+     "s": 107.786,
+     "e": 108.479
+    },
+    {
+     "shown": "full",
+     "spoken": "full",
+     "s": 108.849,
+     "e": 109.107
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 109.107,
+     "e": 109.366
+    },
+    {
+     "shown": "shiny",
+     "spoken": "shiny",
+     "s": 109.366,
+     "e": 109.816
+    },
+    {
+     "shown": "red",
+     "spoken": "red",
+     "s": 109.816,
+     "e": 110.075
+    },
+    {
+     "shown": "berries.",
+     "spoken": "berries.",
+     "s": 110.075,
+     "e": 110.525
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "speaker": "fizz",
+   "s": 110.925,
+   "e": 113.175,
+   "shown": "Then I'll pick the berries and bake berry pies!",
+   "spoken": "Then I'll pick the berries and bake berry pies!",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 110.955,
+     "e": 111.164
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 111.164,
+     "e": 111.373
+    },
+    {
+     "shown": "pick",
+     "spoken": "pick",
+     "s": 111.373,
+     "e": 111.582
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 111.582,
+     "e": 111.791
+    },
+    {
+     "shown": "berries",
+     "spoken": "berries",
+     "s": 111.791,
+     "e": 112.155
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 112.155,
+     "e": 112.364
+    },
+    {
+     "shown": "bake",
+     "spoken": "bake",
+     "s": 112.364,
+     "e": 112.573
+    },
+    {
+     "shown": "berry",
+     "spoken": "berry",
+     "s": 112.573,
+     "e": 112.936
+    },
+    {
+     "shown": "pies!",
+     "spoken": "pies!",
+     "s": 112.936,
+     "e": 113.145
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "speaker": "fizz",
+   "s": 113.575,
+   "e": 116.265,
+   "shown": "Big pies! Small pies! Pies with sparkly sugar!",
+   "spoken": "Big pies! Small pies! Pies with sparkly sugar!",
+   "words": [
+    {
+     "shown": "Big",
+     "spoken": "Big",
+     "s": 113.605,
+     "e": 113.883
+    },
+    {
+     "shown": "pies!",
+     "spoken": "pies!",
+     "s": 113.883,
+     "e": 114.16
+    },
+    {
+     "shown": "Small",
+     "spoken": "Small",
+     "s": 114.16,
+     "e": 114.437
+    },
+    {
+     "shown": "pies!",
+     "spoken": "pies!",
+     "s": 114.437,
+     "e": 114.715
+    },
+    {
+     "shown": "Pies",
+     "spoken": "Pies",
+     "s": 114.715,
+     "e": 114.992
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 114.992,
+     "e": 115.27
+    },
+    {
+     "shown": "sparkly",
+     "spoken": "sparkly",
+     "s": 115.27,
+     "e": 115.752
+    },
+    {
+     "shown": "sugar!",
+     "spoken": "sugar!",
+     "s": 115.752,
+     "e": 116.235
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "speaker": "narrator",
+   "s": 116.665,
+   "e": 119.815,
+   "shown": "In his dream, the pies stacked up higher and higher.",
+   "spoken": "In his dream, the pies stacked up higher and higher.",
+   "words": [
+    {
+     "shown": "In",
+     "spoken": "In",
+     "s": 116.695,
+     "e": 116.952
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 116.952,
+     "e": 117.209
+    },
+    {
+     "shown": "dream,",
+     "spoken": "dream,",
+     "s": 117.209,
+     "e": 117.465
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 117.745,
+     "e": 117.967
+    },
+    {
+     "shown": "pies",
+     "spoken": "pies",
+     "s": 117.967,
+     "e": 118.188
+    },
+    {
+     "shown": "stacked",
+     "spoken": "stacked",
+     "s": 118.188,
+     "e": 118.573
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 118.573,
+     "e": 118.794
+    },
+    {
+     "shown": "higher",
+     "spoken": "higher",
+     "s": 118.794,
+     "e": 119.179
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 119.179,
+     "e": 119.4
+    },
+    {
+     "shown": "higher.",
+     "spoken": "higher.",
+     "s": 119.4,
+     "e": 119.785
+    }
+   ]
+  },
+  {
+   "i": 33,
+   "speaker": "fizz",
+   "s": 120.215,
+   "e": 122.505,
+   "shown": "Everyone on Hoppleberry Hill will want one!",
+   "spoken": "Everyone on Hoppleberry Hill will want one!",
+   "words": [
+    {
+     "shown": "Everyone",
+     "spoken": "Everyone",
+     "s": 120.245,
+     "e": 120.762
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 120.762,
+     "e": 120.971
+    },
+    {
+     "shown": "Hoppleberry",
+     "spoken": "Hoppleberry",
+     "s": 120.971,
+     "e": 121.642
+    },
+    {
+     "shown": "Hill",
+     "spoken": "Hill",
+     "s": 121.642,
+     "e": 121.85
+    },
+    {
+     "shown": "will",
+     "spoken": "will",
+     "s": 121.85,
+     "e": 122.059
+    },
+    {
+     "shown": "want",
+     "spoken": "want",
+     "s": 122.059,
+     "e": 122.267
+    },
+    {
+     "shown": "one!",
+     "spoken": "one!",
+     "s": 122.267,
+     "e": 122.475
+    }
+   ]
+  },
+  {
+   "i": 34,
+   "speaker": "fizz",
+   "s": 122.905,
+   "e": 126.095,
+   "shown": "Pip will want one. Mimi will want two. Rocky will want ten!",
+   "spoken": "Pip will want one. Mimi will want two. Rocky will want ten!",
+   "words": [
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 122.935,
+     "e": 123.168
+    },
+    {
+     "shown": "will",
+     "spoken": "will",
+     "s": 123.168,
+     "e": 123.4
+    },
+    {
+     "shown": "want",
+     "spoken": "want",
+     "s": 123.4,
+     "e": 123.632
+    },
+    {
+     "shown": "one.",
+     "spoken": "one.",
+     "s": 123.632,
+     "e": 123.864
+    },
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 123.864,
+     "e": 124.268
+    },
+    {
+     "shown": "will",
+     "spoken": "will",
+     "s": 124.268,
+     "e": 124.5
+    },
+    {
+     "shown": "want",
+     "spoken": "want",
+     "s": 124.5,
+     "e": 124.733
+    },
+    {
+     "shown": "two.",
+     "spoken": "two.",
+     "s": 124.733,
+     "e": 124.965
+    },
+    {
+     "shown": "Rocky",
+     "spoken": "Rocky",
+     "s": 124.965,
+     "e": 125.369
+    },
+    {
+     "shown": "will",
+     "spoken": "will",
+     "s": 125.369,
+     "e": 125.601
+    },
+    {
+     "shown": "want",
+     "spoken": "want",
+     "s": 125.601,
+     "e": 125.833
+    },
+    {
+     "shown": "ten!",
+     "spoken": "ten!",
+     "s": 125.833,
+     "e": 126.065
+    }
+   ]
+  },
+  {
+   "i": 35,
+   "speaker": "narrator",
+   "s": 126.495,
+   "e": 130.175,
+   "shown": "Fizz smiled in his sleep. His dream grew bigger and bigger.",
+   "spoken": "Fizz smiled in his sleep. His dream grew bigger and bigger.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 126.525,
+     "e": 126.78
+    },
+    {
+     "shown": "smiled",
+     "spoken": "smiled",
+     "s": 126.78,
+     "e": 127.222
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 127.222,
+     "e": 127.477
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 127.477,
+     "e": 127.731
+    },
+    {
+     "shown": "sleep.",
+     "spoken": "sleep.",
+     "s": 127.731,
+     "e": 127.985
+    },
+    {
+     "shown": "His",
+     "spoken": "His",
+     "s": 128.415,
+     "e": 128.647
+    },
+    {
+     "shown": "dream",
+     "spoken": "dream",
+     "s": 128.647,
+     "e": 128.878
+    },
+    {
+     "shown": "grew",
+     "spoken": "grew",
+     "s": 128.878,
+     "e": 129.109
+    },
+    {
+     "shown": "bigger",
+     "spoken": "bigger",
+     "s": 129.109,
+     "e": 129.512
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 129.512,
+     "e": 129.743
+    },
+    {
+     "shown": "bigger.",
+     "spoken": "bigger.",
+     "s": 129.743,
+     "e": 130.145
+    }
+   ]
+  },
+  {
+   "i": 36,
+   "speaker": "fizz",
+   "s": 130.575,
+   "e": 133.445,
+   "shown": "Then I'll get a shiny red cart to carry all my pies!",
+   "spoken": "Then I'll get a shiny red cart to carry all my pies!",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 130.605,
+     "e": 130.814
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 130.814,
+     "e": 131.022
+    },
+    {
+     "shown": "get",
+     "spoken": "get",
+     "s": 131.022,
+     "e": 131.231
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 131.231,
+     "e": 131.439
+    },
+    {
+     "shown": "shiny",
+     "spoken": "shiny",
+     "s": 131.439,
+     "e": 131.802
+    },
+    {
+     "shown": "red",
+     "spoken": "red",
+     "s": 131.802,
+     "e": 132.01
+    },
+    {
+     "shown": "cart",
+     "spoken": "cart",
+     "s": 132.01,
+     "e": 132.219
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 132.219,
+     "e": 132.427
+    },
+    {
+     "shown": "carry",
+     "spoken": "carry",
+     "s": 132.427,
+     "e": 132.79
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 132.79,
+     "e": 132.998
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 132.998,
+     "e": 133.207
+    },
+    {
+     "shown": "pies!",
+     "spoken": "pies!",
+     "s": 133.207,
+     "e": 133.415
+    }
+   ]
+  },
+  {
+   "i": 37,
+   "speaker": "fizz",
+   "s": 133.845,
+   "e": 137.165,
+   "shown": "And then, I'll open the biggest bakery on Hoppleberry Hill!",
+   "spoken": "And then, I'll open the biggest bakery on Hoppleberry Hill!",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 133.875,
+     "e": 134.09
+    },
+    {
+     "shown": "then,",
+     "spoken": "then,",
+     "s": 134.09,
+     "e": 134.305
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 134.305,
+     "e": 134.519
+    },
+    {
+     "shown": "open",
+     "spoken": "open",
+     "s": 134.519,
+     "e": 134.893
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 134.893,
+     "e": 135.108
+    },
+    {
+     "shown": "biggest",
+     "spoken": "biggest",
+     "s": 135.108,
+     "e": 135.481
+    },
+    {
+     "shown": "bakery",
+     "spoken": "bakery",
+     "s": 135.481,
+     "e": 136.014
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 136.014,
+     "e": 136.229
+    },
+    {
+     "shown": "Hoppleberry",
+     "spoken": "Hoppleberry",
+     "s": 136.229,
+     "e": 136.921
+    },
+    {
+     "shown": "Hill!",
+     "spoken": "Hill!",
+     "s": 136.921,
+     "e": 137.135
+    }
+   ]
+  },
+  {
+   "i": 38,
+   "speaker": "narrator",
+   "s": 137.565,
+   "e": 141.745,
+   "shown": "A tall bakery grew, with a golden bell on top. Ding, ding!",
+   "spoken": "A tall bakery grew, with a golden bell on top. Ding, ding!",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 137.595,
+     "e": 137.807
+    },
+    {
+     "shown": "tall",
+     "spoken": "tall",
+     "s": 137.807,
+     "e": 138.019
+    },
+    {
+     "shown": "bakery",
+     "spoken": "bakery",
+     "s": 138.019,
+     "e": 138.544
+    },
+    {
+     "shown": "grew,",
+     "spoken": "grew,",
+     "s": 138.544,
+     "e": 138.755
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 138.875,
+     "e": 139.079
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 139.079,
+     "e": 139.282
+    },
+    {
+     "shown": "golden",
+     "spoken": "golden",
+     "s": 139.282,
+     "e": 139.636
+    },
+    {
+     "shown": "bell",
+     "spoken": "bell",
+     "s": 139.636,
+     "e": 139.839
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 139.839,
+     "e": 140.042
+    },
+    {
+     "shown": "top.",
+     "spoken": "top.",
+     "s": 140.042,
+     "e": 140.245
+    },
+    {
+     "shown": "Ding,",
+     "spoken": "Ding,",
+     "s": 140.725,
+     "e": 141.185
+    },
+    {
+     "shown": "ding!",
+     "spoken": "ding!",
+     "s": 141.315,
+     "e": 141.715
+    }
+   ]
+  },
+  {
+   "i": 39,
+   "speaker": "fizz",
+   "s": 142.145,
+   "e": 143.825,
+   "shown": "I'll call it Fizz's Famous Pies!",
+   "spoken": "I'll call it Fizz's Famous Pies!",
+   "words": [
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 142.175,
+     "e": 142.416
+    },
+    {
+     "shown": "call",
+     "spoken": "call",
+     "s": 142.416,
+     "e": 142.656
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 142.656,
+     "e": 142.896
+    },
+    {
+     "shown": "Fizz's",
+     "spoken": "Fizz's",
+     "s": 142.896,
+     "e": 143.137
+    },
+    {
+     "shown": "Famous",
+     "spoken": "Famous",
+     "s": 143.137,
+     "e": 143.555
+    },
+    {
+     "shown": "Pies!",
+     "spoken": "Pies!",
+     "s": 143.555,
+     "e": 143.795
+    }
+   ]
+  },
+  {
+   "i": 40,
+   "speaker": "fizz",
+   "s": 144.225,
+   "e": 146.205,
+   "shown": "Everyone will cheer. Hooray for Fizz!",
+   "spoken": "Everyone will cheer. Hooray for Fizz!",
+   "words": [
+    {
+     "shown": "Everyone",
+     "spoken": "Everyone",
+     "s": 144.255,
+     "e": 144.835
+    },
+    {
+     "shown": "will",
+     "spoken": "will",
+     "s": 144.835,
+     "e": 145.068
+    },
+    {
+     "shown": "cheer.",
+     "spoken": "cheer.",
+     "s": 145.068,
+     "e": 145.302
+    },
+    {
+     "shown": "Hooray",
+     "spoken": "Hooray",
+     "s": 145.302,
+     "e": 145.708
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 145.708,
+     "e": 145.942
+    },
+    {
+     "shown": "Fizz!",
+     "spoken": "Fizz!",
+     "s": 145.942,
+     "e": 146.175
+    }
+   ]
+  },
+  {
+   "i": 41,
+   "speaker": "fizz",
+   "s": 146.605,
+   "e": 148.375,
+   "shown": "And I'll do my famous happy dance!",
+   "spoken": "And I'll do my famous happy dance!",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 146.635,
+     "e": 146.837
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 146.837,
+     "e": 147.039
+    },
+    {
+     "shown": "do",
+     "spoken": "do",
+     "s": 147.039,
+     "e": 147.24
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 147.24,
+     "e": 147.442
+    },
+    {
+     "shown": "famous",
+     "spoken": "famous",
+     "s": 147.442,
+     "e": 147.793
+    },
+    {
+     "shown": "happy",
+     "spoken": "happy",
+     "s": 147.793,
+     "e": 148.144
+    },
+    {
+     "shown": "dance!",
+     "spoken": "dance!",
+     "s": 148.144,
+     "e": 148.345
+    }
+   ]
+  },
+  {
+   "i": 42,
+   "speaker": "fizz",
+   "s": 148.775,
+   "e": 150.865,
+   "shown": "A wiggle to the left! A wiggle to the right!",
+   "spoken": "A wiggle to the left! A wiggle to the right!",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 148.805,
+     "e": 149.008
+    },
+    {
+     "shown": "wiggle",
+     "spoken": "wiggle",
+     "s": 149.008,
+     "e": 149.211
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 149.211,
+     "e": 149.414
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 149.414,
+     "e": 149.617
+    },
+    {
+     "shown": "left!",
+     "spoken": "left!",
+     "s": 149.617,
+     "e": 149.82
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 149.82,
+     "e": 150.023
+    },
+    {
+     "shown": "wiggle",
+     "spoken": "wiggle",
+     "s": 150.023,
+     "e": 150.226
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 150.226,
+     "e": 150.429
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 150.429,
+     "e": 150.632
+    },
+    {
+     "shown": "right!",
+     "spoken": "right!",
+     "s": 150.632,
+     "e": 150.835
+    }
+   ]
+  },
+  {
+   "i": 43,
+   "speaker": "fizz",
+   "s": 151.265,
+   "e": 152.775,
+   "shown": "And one big, high, happy kick!",
+   "spoken": "And one big, high, happy kick!",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 151.295,
+     "e": 151.51
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 151.51,
+     "e": 151.726
+    },
+    {
+     "shown": "big,",
+     "spoken": "big,",
+     "s": 151.726,
+     "e": 151.941
+    },
+    {
+     "shown": "high,",
+     "spoken": "high,",
+     "s": 151.941,
+     "e": 152.156
+    },
+    {
+     "shown": "happy",
+     "spoken": "happy",
+     "s": 152.156,
+     "e": 152.53
+    },
+    {
+     "shown": "kick!",
+     "spoken": "kick!",
+     "s": 152.53,
+     "e": 152.745
+    }
+   ]
+  },
+  {
+   "i": 44,
+   "speaker": "narrator",
+   "s": 153.175,
+   "e": 156.315,
+   "shown": "Kick! Fizz kicked his leg up high, right in his bed.",
+   "spoken": "Kick! Fizz kicked his leg up high, right in his bed.",
+   "words": [
+    {
+     "shown": "Kick!",
+     "spoken": "Kick!",
+     "s": 153.205,
+     "e": 153.468
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 153.468,
+     "e": 153.73
+    },
+    {
+     "shown": "kicked",
+     "spoken": "kicked",
+     "s": 153.73,
+     "e": 154.187
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 154.187,
+     "e": 154.449
+    },
+    {
+     "shown": "leg",
+     "spoken": "leg",
+     "s": 154.449,
+     "e": 154.711
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 154.711,
+     "e": 154.974
+    },
+    {
+     "shown": "high,",
+     "spoken": "high,",
+     "s": 154.974,
+     "e": 155.236
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 155.236,
+     "e": 155.498
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 155.498,
+     "e": 155.761
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 155.761,
+     "e": 156.023
+    },
+    {
+     "shown": "bed.",
+     "spoken": "bed.",
+     "s": 156.023,
+     "e": 156.285
+    }
+   ]
+  },
+  {
+   "i": 45,
+   "speaker": "narrator",
+   "s": 156.715,
+   "e": 159.285,
+   "shown": "Thump! His foot bumped the wall under the shelf.",
+   "spoken": "Thump! His foot bumped the wall under the shelf.",
+   "words": [
+    {
+     "shown": "Thump!",
+     "spoken": "Thump!",
+     "s": 156.745,
+     "e": 157.155
+    },
+    {
+     "shown": "His",
+     "spoken": "His",
+     "s": 157.385,
+     "e": 157.583
+    },
+    {
+     "shown": "foot",
+     "spoken": "foot",
+     "s": 157.583,
+     "e": 157.78
+    },
+    {
+     "shown": "bumped",
+     "spoken": "bumped",
+     "s": 157.78,
+     "e": 158.123
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 158.123,
+     "e": 158.32
+    },
+    {
+     "shown": "wall",
+     "spoken": "wall",
+     "s": 158.32,
+     "e": 158.518
+    },
+    {
+     "shown": "under",
+     "spoken": "under",
+     "s": 158.518,
+     "e": 158.861
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 158.861,
+     "e": 159.058
+    },
+    {
+     "shown": "shelf.",
+     "spoken": "shelf.",
+     "s": 159.058,
+     "e": 159.255
+    }
+   ]
+  },
+  {
+   "i": 46,
+   "speaker": "narrator",
+   "s": 159.685,
+   "e": 163.265,
+   "shown": "The shelf shook. The honey pot wobbled. Wobble, wobble...",
+   "spoken": "The shelf shook. The honey pot wobbled. Wobble, wobble...",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 159.715,
+     "e": 160.051
+    },
+    {
+     "shown": "shelf",
+     "spoken": "shelf",
+     "s": 160.051,
+     "e": 160.387
+    },
+    {
+     "shown": "shook.",
+     "spoken": "shook.",
+     "s": 160.387,
+     "e": 160.723
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 160.723,
+     "e": 161.059
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 161.059,
+     "e": 161.643
+    },
+    {
+     "shown": "pot",
+     "spoken": "pot",
+     "s": 161.643,
+     "e": 161.979
+    },
+    {
+     "shown": "wobbled.",
+     "spoken": "wobbled.",
+     "s": 161.979,
+     "e": 162.564
+    },
+    {
+     "shown": "Wobble,",
+     "spoken": "Wobble,",
+     "s": 162.564,
+     "e": 162.9
+    },
+    {
+     "shown": "wobble...",
+     "spoken": "wobble...",
+     "s": 162.9,
+     "e": 163.235
+    }
+   ]
+  },
+  {
+   "i": 47,
+   "speaker": "narrator",
+   "s": 163.665,
+   "e": 166.535,
+   "shown": "Then the pot tipped over, and the cloth slipped off.",
+   "spoken": "Then the pot tipped over, and the cloth slipped off.",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 163.695,
+     "e": 163.893
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 163.893,
+     "e": 164.09
+    },
+    {
+     "shown": "pot",
+     "spoken": "pot",
+     "s": 164.09,
+     "e": 164.288
+    },
+    {
+     "shown": "tipped",
+     "spoken": "tipped",
+     "s": 164.288,
+     "e": 164.632
+    },
+    {
+     "shown": "over,",
+     "spoken": "over,",
+     "s": 164.632,
+     "e": 164.975
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 165.275,
+     "e": 165.49
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 165.49,
+     "e": 165.704
+    },
+    {
+     "shown": "cloth",
+     "spoken": "cloth",
+     "s": 165.704,
+     "e": 165.918
+    },
+    {
+     "shown": "slipped",
+     "spoken": "slipped",
+     "s": 165.918,
+     "e": 166.291
+    },
+    {
+     "shown": "off.",
+     "spoken": "off.",
+     "s": 166.291,
+     "e": 166.505
+    }
+   ]
+  },
+  {
+   "i": 48,
+   "speaker": "narrator",
+   "s": 166.935,
+   "e": 170.115,
+   "shown": "Drip... drip... splat! Sticky honey poured down.",
+   "spoken": "Drip... drip... splat! Sticky honey poured down.",
+   "words": [
+    {
+     "shown": "Drip...",
+     "spoken": "Drip...",
+     "s": 166.965,
+     "e": 167.304
+    },
+    {
+     "shown": "drip...",
+     "spoken": "drip...",
+     "s": 167.304,
+     "e": 167.642
+    },
+    {
+     "shown": "splat!",
+     "spoken": "splat!",
+     "s": 167.642,
+     "e": 167.98
+    },
+    {
+     "shown": "Sticky",
+     "spoken": "Sticky",
+     "s": 167.98,
+     "e": 168.569
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 168.569,
+     "e": 169.158
+    },
+    {
+     "shown": "poured",
+     "spoken": "poured",
+     "s": 169.158,
+     "e": 169.747
+    },
+    {
+     "shown": "down.",
+     "spoken": "down.",
+     "s": 169.747,
+     "e": 170.085
+    }
+   ]
+  },
+  {
+   "i": 49,
+   "speaker": "narrator",
+   "s": 170.515,
+   "e": 173.945,
+   "shown": "It landed on his nose, his ears, and his fluffy tail!",
+   "spoken": "It landed on his nose, his ears, and his fluffy tail!",
+   "words": [
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 170.545,
+     "e": 170.782
+    },
+    {
+     "shown": "landed",
+     "spoken": "landed",
+     "s": 170.782,
+     "e": 171.195
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 171.195,
+     "e": 171.432
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 171.432,
+     "e": 171.668
+    },
+    {
+     "shown": "nose,",
+     "spoken": "nose,",
+     "s": 171.668,
+     "e": 171.905
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 172.105,
+     "e": 172.44
+    },
+    {
+     "shown": "ears,",
+     "spoken": "ears,",
+     "s": 172.44,
+     "e": 172.775
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 172.915,
+     "e": 173.126
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 173.126,
+     "e": 173.337
+    },
+    {
+     "shown": "fluffy",
+     "spoken": "fluffy",
+     "s": 173.337,
+     "e": 173.704
+    },
+    {
+     "shown": "tail!",
+     "spoken": "tail!",
+     "s": 173.704,
+     "e": 173.915
+    }
+   ]
+  },
+  {
+   "i": 50,
+   "speaker": "narrator",
+   "s": 174.345,
+   "e": 175.955,
+   "shown": "Fizz woke up with a jump.",
+   "spoken": "Fizz woke up with a jump.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 174.375,
+     "e": 174.634
+    },
+    {
+     "shown": "woke",
+     "spoken": "woke",
+     "s": 174.634,
+     "e": 174.892
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 174.892,
+     "e": 175.15
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 175.15,
+     "e": 175.409
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 175.409,
+     "e": 175.667
+    },
+    {
+     "shown": "jump.",
+     "spoken": "jump.",
+     "s": 175.667,
+     "e": 175.925
+    }
+   ]
+  },
+  {
+   "i": 51,
+   "speaker": "fizz",
+   "s": 176.355,
+   "e": 178.525,
+   "shown": "Huh? Where's my bakery? Where are my pies?",
+   "spoken": "Huh? Where's my bakery? Where are my pies?",
+   "words": [
+    {
+     "shown": "Huh?",
+     "spoken": "Huh?",
+     "s": 176.385,
+     "e": 176.592
+    },
+    {
+     "shown": "Where's",
+     "spoken": "Where's",
+     "s": 176.592,
+     "e": 176.951
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 176.951,
+     "e": 177.157
+    },
+    {
+     "shown": "bakery?",
+     "spoken": "bakery?",
+     "s": 177.157,
+     "e": 177.67
+    },
+    {
+     "shown": "Where",
+     "spoken": "Where",
+     "s": 177.67,
+     "e": 177.876
+    },
+    {
+     "shown": "are",
+     "spoken": "are",
+     "s": 177.876,
+     "e": 178.083
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 178.083,
+     "e": 178.289
+    },
+    {
+     "shown": "pies?",
+     "spoken": "pies?",
+     "s": 178.289,
+     "e": 178.495
+    }
+   ]
+  },
+  {
+   "i": 52,
+   "speaker": "narrator",
+   "s": 178.925,
+   "e": 182.543,
+   "shown": "No bakery. No pies. No shiny red cart.",
+   "spoken": "No bakery. No pies. No shiny red cart.",
+   "words": [
+    {
+     "shown": "No",
+     "spoken": "No",
+     "s": 178.955,
+     "e": 179.214
+    },
+    {
+     "shown": "bakery.",
+     "spoken": "bakery.",
+     "s": 179.214,
+     "e": 179.855
+    },
+    {
+     "shown": "No",
+     "spoken": "No",
+     "s": 180.115,
+     "e": 180.495
+    },
+    {
+     "shown": "pies.",
+     "spoken": "pies.",
+     "s": 180.495,
+     "e": 180.875
+    },
+    {
+     "shown": "No",
+     "spoken": "No",
+     "s": 181.165,
+     "e": 181.456
+    },
+    {
+     "shown": "shiny",
+     "spoken": "shiny",
+     "s": 181.456,
+     "e": 181.962
+    },
+    {
+     "shown": "red",
+     "spoken": "red",
+     "s": 181.962,
+     "e": 182.253
+    },
+    {
+     "shown": "cart.",
+     "spoken": "cart.",
+     "s": 182.253,
+     "e": 182.543
+    }
+   ]
+  },
+  {
+   "i": 53,
+   "speaker": "narrator",
+   "s": 182.943,
+   "e": 185.683,
+   "shown": "Just one sticky fox, in one sticky bed.",
+   "spoken": "Just one sticky fox, in one sticky bed.",
+   "words": [
+    {
+     "shown": "Just",
+     "spoken": "Just",
+     "s": 182.973,
+     "e": 183.275
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 183.275,
+     "e": 183.577
+    },
+    {
+     "shown": "sticky",
+     "spoken": "sticky",
+     "s": 183.577,
+     "e": 184.102
+    },
+    {
+     "shown": "fox,",
+     "spoken": "fox,",
+     "s": 184.102,
+     "e": 184.403
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 184.613,
+     "e": 184.833
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 184.833,
+     "e": 185.052
+    },
+    {
+     "shown": "sticky",
+     "spoken": "sticky",
+     "s": 185.052,
+     "e": 185.434
+    },
+    {
+     "shown": "bed.",
+     "spoken": "bed.",
+     "s": 185.434,
+     "e": 185.653
+    }
+   ]
+  },
+  {
+   "i": 54,
+   "speaker": "narrator",
+   "s": 186.083,
+   "e": 189.143,
+   "shown": "Fizz looked up at the pot. It was almost empty.",
+   "spoken": "Fizz looked up at the pot. It was almost empty.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 186.113,
+     "e": 186.325
+    },
+    {
+     "shown": "looked",
+     "spoken": "looked",
+     "s": 186.325,
+     "e": 186.695
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 186.695,
+     "e": 186.907
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 186.907,
+     "e": 187.119
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 187.119,
+     "e": 187.331
+    },
+    {
+     "shown": "pot.",
+     "spoken": "pot.",
+     "s": 187.331,
+     "e": 187.543
+    },
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 187.893,
+     "e": 188.116
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 188.116,
+     "e": 188.338
+    },
+    {
+     "shown": "almost",
+     "spoken": "almost",
+     "s": 188.338,
+     "e": 188.726
+    },
+    {
+     "shown": "empty.",
+     "spoken": "empty.",
+     "s": 188.726,
+     "e": 189.113
+    }
+   ]
+  },
+  {
+   "i": 55,
+   "speaker": "fizz",
+   "s": 189.543,
+   "e": 192.653,
+   "shown": "Oh no! My honey! I was so busy dreaming about tomorrow...",
+   "spoken": "Oh no! My honey! I was so busy dreaming about tomorrow...",
+   "words": [
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 189.573,
+     "e": 189.771
+    },
+    {
+     "shown": "no!",
+     "spoken": "no!",
+     "s": 189.771,
+     "e": 189.968
+    },
+    {
+     "shown": "My",
+     "spoken": "My",
+     "s": 189.968,
+     "e": 190.166
+    },
+    {
+     "shown": "honey!",
+     "spoken": "honey!",
+     "s": 190.166,
+     "e": 190.51
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 190.51,
+     "e": 190.707
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 190.707,
+     "e": 190.905
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 190.905,
+     "e": 191.102
+    },
+    {
+     "shown": "busy",
+     "spoken": "busy",
+     "s": 191.102,
+     "e": 191.446
+    },
+    {
+     "shown": "dreaming",
+     "spoken": "dreaming",
+     "s": 191.446,
+     "e": 191.79
+    },
+    {
+     "shown": "about",
+     "spoken": "about",
+     "s": 191.79,
+     "e": 192.133
+    },
+    {
+     "shown": "tomorrow...",
+     "spoken": "tomorrow...",
+     "s": 192.133,
+     "e": 192.623
+    }
+   ]
+  },
+  {
+   "i": 56,
+   "speaker": "fizz",
+   "s": 193.053,
+   "e": 195.823,
+   "shown": "...that I forgot to take care of the honey I had today.",
+   "spoken": "...that I forgot to take care of the honey I had today.",
+   "words": [
+    {
+     "shown": "...that",
+     "spoken": "...that",
+     "s": 193.083,
+     "e": 193.274
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 193.274,
+     "e": 193.464
+    },
+    {
+     "shown": "forgot",
+     "spoken": "forgot",
+     "s": 193.464,
+     "e": 193.796
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 193.796,
+     "e": 193.987
+    },
+    {
+     "shown": "take",
+     "spoken": "take",
+     "s": 193.987,
+     "e": 194.177
+    },
+    {
+     "shown": "care",
+     "spoken": "care",
+     "s": 194.177,
+     "e": 194.368
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 194.368,
+     "e": 194.558
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 194.558,
+     "e": 194.749
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 194.749,
+     "e": 195.081
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 195.081,
+     "e": 195.271
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 195.271,
+     "e": 195.462
+    },
+    {
+     "shown": "today.",
+     "spoken": "today.",
+     "s": 195.462,
+     "e": 195.793
+    }
+   ]
+  },
+  {
+   "i": 57,
+   "speaker": "narrator",
+   "s": 196.223,
+   "e": 199.958,
+   "shown": "Fizz felt sad. A drop of honey slid down his nose.",
+   "spoken": "Fizz felt sad. A drop of honey slid down his nose.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 196.253,
+     "e": 196.59
+    },
+    {
+     "shown": "felt",
+     "spoken": "felt",
+     "s": 196.59,
+     "e": 196.927
+    },
+    {
+     "shown": "sad.",
+     "spoken": "sad.",
+     "s": 196.927,
+     "e": 197.263
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 197.703,
+     "e": 197.961
+    },
+    {
+     "shown": "drop",
+     "spoken": "drop",
+     "s": 197.961,
+     "e": 198.219
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 198.219,
+     "e": 198.477
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 198.477,
+     "e": 198.926
+    },
+    {
+     "shown": "slid",
+     "spoken": "slid",
+     "s": 198.926,
+     "e": 199.184
+    },
+    {
+     "shown": "down",
+     "spoken": "down",
+     "s": 199.184,
+     "e": 199.442
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 199.442,
+     "e": 199.7
+    },
+    {
+     "shown": "nose.",
+     "spoken": "nose.",
+     "s": 199.7,
+     "e": 199.958
+    }
+   ]
+  },
+  {
+   "i": 58,
+   "speaker": "narrator",
+   "s": 200.358,
+   "e": 202.978,
+   "shown": "He licked it. Mmm. It was still sweet.",
+   "spoken": "He licked it. Mmm. It was still sweet.",
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 200.388,
+     "e": 200.543
+    },
+    {
+     "shown": "licked",
+     "spoken": "licked",
+     "s": 200.543,
+     "e": 200.813
+    },
+    {
+     "shown": "it.",
+     "spoken": "it.",
+     "s": 200.813,
+     "e": 200.968
+    },
+    {
+     "shown": "Mmm.",
+     "spoken": "Mmm.",
+     "s": 201.098,
+     "e": 201.708
+    },
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 201.968,
+     "e": 202.213
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 202.213,
+     "e": 202.458
+    },
+    {
+     "shown": "still",
+     "spoken": "still",
+     "s": 202.458,
+     "e": 202.703
+    },
+    {
+     "shown": "sweet.",
+     "spoken": "sweet.",
+     "s": 202.703,
+     "e": 202.948
+    }
+   ]
+  },
+  {
+   "i": 59,
+   "speaker": "narrator",
+   "s": 203.378,
+   "e": 205.748,
+   "shown": "Fizz giggled. Then he laughed out loud.",
+   "spoken": "Fizz giggled. Then he laughed out loud.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 203.408,
+     "e": 203.707
+    },
+    {
+     "shown": "giggled.",
+     "spoken": "giggled.",
+     "s": 203.707,
+     "e": 204.228
+    },
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 204.518,
+     "e": 204.727
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 204.727,
+     "e": 204.936
+    },
+    {
+     "shown": "laughed",
+     "spoken": "laughed",
+     "s": 204.936,
+     "e": 205.3
+    },
+    {
+     "shown": "out",
+     "spoken": "out",
+     "s": 205.3,
+     "e": 205.509
+    },
+    {
+     "shown": "loud.",
+     "spoken": "loud.",
+     "s": 205.509,
+     "e": 205.718
+    }
+   ]
+  },
+  {
+   "i": 60,
+   "speaker": "fizz",
+   "s": 206.148,
+   "e": 207.828,
+   "shown": "Oh, Fizz! You silly, sticky fox!",
+   "spoken": "Oh, Fizz! You silly, sticky fox!",
+   "words": [
+    {
+     "shown": "Oh,",
+     "spoken": "Oh,",
+     "s": 206.178,
+     "e": 206.395
+    },
+    {
+     "shown": "Fizz!",
+     "spoken": "Fizz!",
+     "s": 206.395,
+     "e": 206.611
+    },
+    {
+     "shown": "You",
+     "spoken": "You",
+     "s": 206.611,
+     "e": 206.828
+    },
+    {
+     "shown": "silly,",
+     "spoken": "silly,",
+     "s": 206.828,
+     "e": 207.205
+    },
+    {
+     "shown": "sticky",
+     "spoken": "sticky",
+     "s": 207.205,
+     "e": 207.581
+    },
+    {
+     "shown": "fox!",
+     "spoken": "fox!",
+     "s": 207.581,
+     "e": 207.798
+    }
+   ]
+  },
+  {
+   "i": 61,
+   "speaker": "fizz",
+   "s": 208.228,
+   "e": 211.528,
+   "shown": "Next time, my honey goes on the table, not over my head!",
+   "spoken": "Next time, my honey goes on the table, not over my head!",
+   "words": [
+    {
+     "shown": "Next",
+     "spoken": "Next",
+     "s": 208.258,
+     "e": 208.498
+    },
+    {
+     "shown": "time,",
+     "spoken": "time,",
+     "s": 208.498,
+     "e": 208.739
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 208.739,
+     "e": 208.979
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 208.979,
+     "e": 209.397
+    },
+    {
+     "shown": "goes",
+     "spoken": "goes",
+     "s": 209.397,
+     "e": 209.638
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 209.638,
+     "e": 209.878
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 209.878,
+     "e": 210.118
+    },
+    {
+     "shown": "table,",
+     "spoken": "table,",
+     "s": 210.118,
+     "e": 210.359
+    },
+    {
+     "shown": "not",
+     "spoken": "not",
+     "s": 210.359,
+     "e": 210.599
+    },
+    {
+     "shown": "over",
+     "spoken": "over",
+     "s": 210.599,
+     "e": 211.017
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 211.017,
+     "e": 211.258
+    },
+    {
+     "shown": "head!",
+     "spoken": "head!",
+     "s": 211.258,
+     "e": 211.498
+    }
+   ]
+  },
+  {
+   "i": 62,
+   "speaker": "narrator",
+   "s": 211.928,
+   "e": 214.208,
+   "shown": "The next morning, the sun shone bright.",
+   "spoken": "The next morning, the sun shone bright.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 211.958,
+     "e": 212.175
+    },
+    {
+     "shown": "next",
+     "spoken": "next",
+     "s": 212.175,
+     "e": 212.391
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 212.391,
+     "e": 212.768
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 213.008,
+     "e": 213.301
+    },
+    {
+     "shown": "sun",
+     "spoken": "sun",
+     "s": 213.301,
+     "e": 213.593
+    },
+    {
+     "shown": "shone",
+     "spoken": "shone",
+     "s": 213.593,
+     "e": 213.886
+    },
+    {
+     "shown": "bright.",
+     "spoken": "bright.",
+     "s": 213.886,
+     "e": 214.178
+    }
+   ]
+  },
+  {
+   "i": 63,
+   "speaker": "narrator",
+   "s": 214.608,
+   "e": 217.949,
+   "shown": "Knock, knock! Bobo, Pip and Mimi came to visit.",
+   "spoken": "Knock, knock! Bobo, Pip and Mimi came to visit.",
+   "words": [
+    {
+     "shown": "Knock,",
+     "spoken": "Knock,",
+     "s": 214.638,
+     "e": 214.933
+    },
+    {
+     "shown": "knock!",
+     "spoken": "knock!",
+     "s": 214.933,
+     "e": 215.228
+    },
+    {
+     "shown": "Bobo,",
+     "spoken": "Bobo,",
+     "s": 215.228,
+     "e": 215.742
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 215.742,
+     "e": 216.037
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 216.037,
+     "e": 216.332
+    },
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 216.332,
+     "e": 216.845
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 216.845,
+     "e": 217.14
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 217.14,
+     "e": 217.435
+    },
+    {
+     "shown": "visit.",
+     "spoken": "visit.",
+     "s": 217.435,
+     "e": 217.949
+    }
+   ]
+  },
+  {
+   "i": 64,
+   "speaker": "pip",
+   "s": 218.349,
+   "e": 220.689,
+   "shown": "Fizz? Why are you so... shiny?",
+   "spoken": "Fizz? Why are you so... shiny?",
+   "words": [
+    {
+     "shown": "Fizz?",
+     "spoken": "Fizz?",
+     "s": 218.379,
+     "e": 218.489
+    },
+    {
+     "shown": "Why",
+     "spoken": "Why",
+     "s": 218.579,
+     "e": 218.889
+    },
+    {
+     "shown": "are",
+     "spoken": "are",
+     "s": 218.889,
+     "e": 219.199
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 219.199,
+     "e": 219.509
+    },
+    {
+     "shown": "so...",
+     "spoken": "so...",
+     "s": 219.509,
+     "e": 219.819
+    },
+    {
+     "shown": "shiny?",
+     "spoken": "shiny?",
+     "s": 219.989,
+     "e": 220.659
+    }
+   ]
+  },
+  {
+   "i": 65,
+   "speaker": "narrator",
+   "s": 221.089,
+   "e": 225.069,
+   "shown": "Fizz told them about his giant dream and his big, sticky kick.",
+   "spoken": "Fizz told them about his giant dream and his big, sticky kick.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 221.119,
+     "e": 221.409
+    },
+    {
+     "shown": "told",
+     "spoken": "told",
+     "s": 221.409,
+     "e": 221.7
+    },
+    {
+     "shown": "them",
+     "spoken": "them",
+     "s": 221.7,
+     "e": 221.991
+    },
+    {
+     "shown": "about",
+     "spoken": "about",
+     "s": 221.991,
+     "e": 222.497
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 222.497,
+     "e": 222.788
+    },
+    {
+     "shown": "giant",
+     "spoken": "giant",
+     "s": 222.788,
+     "e": 223.079
+    },
+    {
+     "shown": "dream",
+     "spoken": "dream",
+     "s": 223.079,
+     "e": 223.369
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 223.369,
+     "e": 223.66
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 223.66,
+     "e": 223.951
+    },
+    {
+     "shown": "big,",
+     "spoken": "big,",
+     "s": 223.951,
+     "e": 224.242
+    },
+    {
+     "shown": "sticky",
+     "spoken": "sticky",
+     "s": 224.242,
+     "e": 224.748
+    },
+    {
+     "shown": "kick.",
+     "spoken": "kick.",
+     "s": 224.748,
+     "e": 225.039
+    }
+   ]
+  },
+  {
+   "i": 66,
+   "speaker": "narrator",
+   "s": 225.469,
+   "e": 228.819,
+   "shown": "Nobody laughed at him. Bobo brought a warm towel.",
+   "spoken": "Nobody laughed at him. Bobo brought a warm towel.",
+   "words": [
+    {
+     "shown": "Nobody",
+     "spoken": "Nobody",
+     "s": 225.499,
+     "e": 225.985
+    },
+    {
+     "shown": "laughed",
+     "spoken": "laughed",
+     "s": 225.985,
+     "e": 226.327
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 226.327,
+     "e": 226.523
+    },
+    {
+     "shown": "him.",
+     "spoken": "him.",
+     "s": 226.523,
+     "e": 226.719
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 227.149,
+     "e": 227.589
+    },
+    {
+     "shown": "brought",
+     "spoken": "brought",
+     "s": 227.589,
+     "e": 227.842
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 227.842,
+     "e": 228.095
+    },
+    {
+     "shown": "warm",
+     "spoken": "warm",
+     "s": 228.095,
+     "e": 228.348
+    },
+    {
+     "shown": "towel.",
+     "spoken": "towel.",
+     "s": 228.348,
+     "e": 228.789
+    }
+   ]
+  },
+  {
+   "i": 67,
+   "speaker": "mimi",
+   "s": 229.219,
+   "e": 231.759,
+   "shown": "Don't worry, Fizz. We'll help you clean up!",
+   "spoken": "Don't worry, Fizz. We'll help you clean up!",
+   "words": [
+    {
+     "shown": "Don't",
+     "spoken": "Don't",
+     "s": 229.249,
+     "e": 229.519
+    },
+    {
+     "shown": "worry,",
+     "spoken": "worry,",
+     "s": 229.519,
+     "e": 229.989
+    },
+    {
+     "shown": "Fizz.",
+     "spoken": "Fizz.",
+     "s": 230.109,
+     "e": 231.569
+    },
+    {
+     "shown": "We'll",
+     "spoken": "We'll",
+     "s": 231.679,
+     "e": 231.689
+    },
+    {
+     "shown": "help",
+     "spoken": "help",
+     "s": 231.689,
+     "e": 231.699
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 231.699,
+     "e": 231.709
+    },
+    {
+     "shown": "clean",
+     "spoken": "clean",
+     "s": 231.709,
+     "e": 231.719
+    },
+    {
+     "shown": "up!",
+     "spoken": "up!",
+     "s": 231.719,
+     "e": 231.729
+    }
+   ]
+  },
+  {
+   "i": 68,
+   "speaker": "narrator",
+   "s": 232.159,
+   "e": 235.209,
+   "shown": "Together, they washed the blanket and hung it in the sun.",
+   "spoken": "Together, they washed the blanket and hung it in the sun.",
+   "words": [
+    {
+     "shown": "Together,",
+     "spoken": "Together,",
+     "s": 232.189,
+     "e": 232.72
+    },
+    {
+     "shown": "they",
+     "spoken": "they",
+     "s": 232.72,
+     "e": 232.934
+    },
+    {
+     "shown": "washed",
+     "spoken": "washed",
+     "s": 232.934,
+     "e": 233.307
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 233.307,
+     "e": 233.521
+    },
+    {
+     "shown": "blanket",
+     "spoken": "blanket",
+     "s": 233.521,
+     "e": 233.894
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 233.894,
+     "e": 234.108
+    },
+    {
+     "shown": "hung",
+     "spoken": "hung",
+     "s": 234.108,
+     "e": 234.322
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 234.322,
+     "e": 234.536
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 234.536,
+     "e": 234.75
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 234.75,
+     "e": 234.965
+    },
+    {
+     "shown": "sun.",
+     "spoken": "sun.",
+     "s": 234.965,
+     "e": 235.179
+    }
+   ]
+  },
+  {
+   "i": 69,
+   "speaker": "fizz",
+   "s": 235.609,
+   "e": 237.479,
+   "shown": "Look! There's still a little honey in the pot!",
+   "spoken": "Look! There's still a little honey in the pot!",
+   "words": [
+    {
+     "shown": "Look!",
+     "spoken": "Look!",
+     "s": 235.639,
+     "e": 235.811
+    },
+    {
+     "shown": "There's",
+     "spoken": "There's",
+     "s": 235.811,
+     "e": 236.112
+    },
+    {
+     "shown": "still",
+     "spoken": "still",
+     "s": 236.112,
+     "e": 236.285
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 236.285,
+     "e": 236.457
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 236.457,
+     "e": 236.63
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 236.63,
+     "e": 236.931
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 236.931,
+     "e": 237.103
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 237.103,
+     "e": 237.276
+    },
+    {
+     "shown": "pot!",
+     "spoken": "pot!",
+     "s": 237.276,
+     "e": 237.449
+    }
+   ]
+  },
+  {
+   "i": 70,
+   "speaker": "bobo",
+   "s": 237.879,
+   "e": 240.729,
+   "shown": "That's just enough for one small honey cake!",
+   "spoken": "That's just enough for one small honey cake!",
+   "words": [
+    {
+     "shown": "That's",
+     "spoken": "That's",
+     "s": 237.909,
+     "e": 238.203
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 238.203,
+     "e": 238.497
+    },
+    {
+     "shown": "enough",
+     "spoken": "enough",
+     "s": 238.497,
+     "e": 239.009
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 239.009,
+     "e": 239.304
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 239.304,
+     "e": 239.598
+    },
+    {
+     "shown": "small",
+     "spoken": "small",
+     "s": 239.598,
+     "e": 239.892
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 239.892,
+     "e": 240.404
+    },
+    {
+     "shown": "cake!",
+     "spoken": "cake!",
+     "s": 240.404,
+     "e": 240.699
+    }
+   ]
+  },
+  {
+   "i": 71,
+   "speaker": "fizz",
+   "s": 241.129,
+   "e": 243.939,
+   "shown": "Then let's bake it together, right now. Not tomorrow!",
+   "spoken": "Then let's bake it together, right now. Not tomorrow!",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 241.159,
+     "e": 241.389
+    },
+    {
+     "shown": "let's",
+     "spoken": "let's",
+     "s": 241.389,
+     "e": 241.618
+    },
+    {
+     "shown": "bake",
+     "spoken": "bake",
+     "s": 241.618,
+     "e": 241.848
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 241.848,
+     "e": 242.078
+    },
+    {
+     "shown": "together,",
+     "spoken": "together,",
+     "s": 242.078,
+     "e": 242.649
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 242.649,
+     "e": 242.878
+    },
+    {
+     "shown": "now.",
+     "spoken": "now.",
+     "s": 242.878,
+     "e": 243.108
+    },
+    {
+     "shown": "Not",
+     "spoken": "Not",
+     "s": 243.108,
+     "e": 243.338
+    },
+    {
+     "shown": "tomorrow!",
+     "spoken": "tomorrow!",
+     "s": 243.338,
+     "e": 243.909
+    }
+   ]
+  },
+  {
+   "i": 72,
+   "speaker": "narrator",
+   "s": 244.339,
+   "e": 247.969,
+   "shown": "They mixed and stirred, and Granny Bear helped with the oven.",
+   "spoken": "They mixed and stirred, and Granny Bear helped with the oven.",
+   "words": [
+    {
+     "shown": "They",
+     "spoken": "They",
+     "s": 244.369,
+     "e": 244.619
+    },
+    {
+     "shown": "mixed",
+     "spoken": "mixed",
+     "s": 244.619,
+     "e": 245.054
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 245.054,
+     "e": 245.304
+    },
+    {
+     "shown": "stirred,",
+     "spoken": "stirred,",
+     "s": 245.304,
+     "e": 245.739
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 246.109,
+     "e": 246.307
+    },
+    {
+     "shown": "Granny",
+     "spoken": "Granny",
+     "s": 246.307,
+     "e": 246.653
+    },
+    {
+     "shown": "Bear",
+     "spoken": "Bear",
+     "s": 246.653,
+     "e": 246.851
+    },
+    {
+     "shown": "helped",
+     "spoken": "helped",
+     "s": 246.851,
+     "e": 247.196
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 247.196,
+     "e": 247.395
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 247.395,
+     "e": 247.593
+    },
+    {
+     "shown": "oven.",
+     "spoken": "oven.",
+     "s": 247.593,
+     "e": 247.939
+    }
+   ]
+  },
+  {
+   "i": 73,
+   "speaker": "narrator",
+   "s": 248.369,
+   "e": 250.919,
+   "shown": "The cake was small, but warm and golden.",
+   "spoken": "The cake was small, but warm and golden.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 248.399,
+     "e": 248.649
+    },
+    {
+     "shown": "cake",
+     "spoken": "cake",
+     "s": 248.649,
+     "e": 248.899
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 248.899,
+     "e": 249.149
+    },
+    {
+     "shown": "small,",
+     "spoken": "small,",
+     "s": 249.149,
+     "e": 249.399
+    },
+    {
+     "shown": "but",
+     "spoken": "but",
+     "s": 249.649,
+     "e": 249.91
+    },
+    {
+     "shown": "warm",
+     "spoken": "warm",
+     "s": 249.91,
+     "e": 250.172
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 250.172,
+     "e": 250.433
+    },
+    {
+     "shown": "golden.",
+     "spoken": "golden.",
+     "s": 250.433,
+     "e": 250.889
+    }
+   ]
+  },
+  {
+   "i": 74,
+   "speaker": "narrator",
+   "s": 251.319,
+   "e": 254.169,
+   "shown": "Fizz cut it into pieces, one for everyone.",
+   "spoken": "Fizz cut it into pieces, one for everyone.",
+   "words": [
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 251.349,
+     "e": 251.582
+    },
+    {
+     "shown": "cut",
+     "spoken": "cut",
+     "s": 251.582,
+     "e": 251.815
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 251.815,
+     "e": 252.048
+    },
+    {
+     "shown": "into",
+     "spoken": "into",
+     "s": 252.048,
+     "e": 252.453
+    },
+    {
+     "shown": "pieces,",
+     "spoken": "pieces,",
+     "s": 252.453,
+     "e": 252.859
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 253.149,
+     "e": 253.37
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 253.37,
+     "e": 253.59
+    },
+    {
+     "shown": "everyone.",
+     "spoken": "everyone.",
+     "s": 253.59,
+     "e": 254.139
+    }
+   ]
+  },
+  {
+   "i": 75,
+   "speaker": "pip",
+   "s": 254.569,
+   "e": 256.889,
+   "shown": "Mmm! The yummiest cake ever!",
+   "spoken": "Mmm! The yummiest cake ever!",
+   "words": [
+    {
+     "shown": "Mmm!",
+     "spoken": "Mmm!",
+     "s": 254.599,
+     "e": 255.449
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 255.599,
+     "e": 255.829
+    },
+    {
+     "shown": "yummiest",
+     "spoken": "yummiest",
+     "s": 255.829,
+     "e": 256.229
+    },
+    {
+     "shown": "cake",
+     "spoken": "cake",
+     "s": 256.229,
+     "e": 256.459
+    },
+    {
+     "shown": "ever!",
+     "spoken": "ever!",
+     "s": 256.459,
+     "e": 256.859
+    }
+   ]
+  },
+  {
+   "i": 76,
+   "speaker": "fizz",
+   "s": 257.289,
+   "e": 260.489,
+   "shown": "Maybe one day, I'll have a bakery. Today, I have this cake.",
+   "spoken": "Maybe one day, I'll have a bakery. Today, I have this cake.",
+   "words": [
+    {
+     "shown": "Maybe",
+     "spoken": "Maybe",
+     "s": 257.319,
+     "e": 257.539
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 257.539,
+     "e": 257.76
+    },
+    {
+     "shown": "day,",
+     "spoken": "day,",
+     "s": 257.76,
+     "e": 257.981
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 257.981,
+     "e": 258.202
+    },
+    {
+     "shown": "have",
+     "spoken": "have",
+     "s": 258.202,
+     "e": 258.423
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 258.423,
+     "e": 258.643
+    },
+    {
+     "shown": "bakery.",
+     "spoken": "bakery.",
+     "s": 258.643,
+     "e": 259.191
+    },
+    {
+     "shown": "Today,",
+     "spoken": "Today,",
+     "s": 259.191,
+     "e": 259.576
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 259.576,
+     "e": 259.796
+    },
+    {
+     "shown": "have",
+     "spoken": "have",
+     "s": 259.796,
+     "e": 260.017
+    },
+    {
+     "shown": "this",
+     "spoken": "this",
+     "s": 260.017,
+     "e": 260.238
+    },
+    {
+     "shown": "cake.",
+     "spoken": "cake.",
+     "s": 260.238,
+     "e": 260.459
+    }
+   ]
+  },
+  {
+   "i": 77,
+   "speaker": "fizz",
+   "s": 260.889,
+   "e": 262.239,
+   "shown": "And best of all, I have you!",
+   "spoken": "And best of all, I have you!",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 260.919,
+     "e": 261.103
+    },
+    {
+     "shown": "best",
+     "spoken": "best",
+     "s": 261.103,
+     "e": 261.287
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 261.287,
+     "e": 261.472
+    },
+    {
+     "shown": "all,",
+     "spoken": "all,",
+     "s": 261.472,
+     "e": 261.656
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 261.656,
+     "e": 261.84
+    },
+    {
+     "shown": "have",
+     "spoken": "have",
+     "s": 261.84,
+     "e": 262.024
+    },
+    {
+     "shown": "you!",
+     "spoken": "you!",
+     "s": 262.024,
+     "e": 262.209
+    }
+   ]
+  },
+  {
+   "i": 78,
+   "speaker": "bobo",
+   "s": 262.639,
+   "e": 267.779,
+   "shown": "Big dreams are wonderful! But take good care of what you have today.",
+   "spoken": "Big dreams are wonderful! But take good care of what you have today.",
+   "words": [
+    {
+     "shown": "Big",
+     "spoken": "Big",
+     "s": 262.669,
+     "e": 262.997
+    },
+    {
+     "shown": "dreams",
+     "spoken": "dreams",
+     "s": 262.997,
+     "e": 263.325
+    },
+    {
+     "shown": "are",
+     "spoken": "are",
+     "s": 263.325,
+     "e": 263.654
+    },
+    {
+     "shown": "wonderful!",
+     "spoken": "wonderful!",
+     "s": 263.654,
+     "e": 264.469
+    },
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 265.029,
+     "e": 265.308
+    },
+    {
+     "shown": "take",
+     "spoken": "take",
+     "s": 265.308,
+     "e": 265.587
+    },
+    {
+     "shown": "good",
+     "spoken": "good",
+     "s": 265.587,
+     "e": 265.866
+    },
+    {
+     "shown": "care",
+     "spoken": "care",
+     "s": 265.866,
+     "e": 266.146
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 266.146,
+     "e": 266.425
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 266.425,
+     "e": 266.704
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 266.704,
+     "e": 266.983
+    },
+    {
+     "shown": "have",
+     "spoken": "have",
+     "s": 266.983,
+     "e": 267.263
+    },
+    {
+     "shown": "today.",
+     "spoken": "today.",
+     "s": 267.263,
+     "e": 267.749
+    }
+   ]
+  },
+  {
+   "i": 79,
+   "speaker": "bobo",
+   "s": 268.179,
+   "e": 272.889,
+   "shown": "Little explorers, what is YOUR big dream? What can you do today?",
+   "spoken": "Little explorers, what is your big dream? What can you do today?",
+   "words": [
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 268.209,
+     "e": 268.536
+    },
+    {
+     "shown": "explorers,",
+     "spoken": "explorers,",
+     "s": 268.536,
+     "e": 269.347
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 269.347,
+     "e": 269.674
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 269.674,
+     "e": 270.001
+    },
+    {
+     "shown": "YOUR",
+     "spoken": "your",
+     "s": 270.001,
+     "e": 270.328
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 270.328,
+     "e": 270.655
+    },
+    {
+     "shown": "dream?",
+     "spoken": "dream?",
+     "s": 270.655,
+     "e": 270.982
+    },
+    {
+     "shown": "What",
+     "spoken": "What",
+     "s": 270.982,
+     "e": 271.309
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 271.309,
+     "e": 271.636
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 271.636,
+     "e": 271.963
+    },
+    {
+     "shown": "do",
+     "spoken": "do",
+     "s": 271.963,
+     "e": 272.29
+    },
+    {
+     "shown": "today?",
+     "spoken": "today?",
+     "s": 272.29,
+     "e": 272.859
+    }
+   ]
+  },
+  {
+   "i": 80,
+   "speaker": "bobo",
+   "s": 273.289,
+   "e": 277.329,
+   "shown": "Bye-bye, little explorers! See you in the next story!",
+   "spoken": "Bye-bye, little explorers! See you in the next story!",
+   "words": [
+    {
+     "shown": "Bye-bye,",
+     "spoken": "Bye-bye,",
+     "s": 273.319,
+     "e": 273.898
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 273.898,
+     "e": 274.23
+    },
+    {
+     "shown": "explorers!",
+     "spoken": "explorers!",
+     "s": 274.23,
+     "e": 275.056
+    },
+    {
+     "shown": "See",
+     "spoken": "See",
+     "s": 275.056,
+     "e": 275.389
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 275.389,
+     "e": 275.721
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 275.721,
+     "e": 276.054
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 276.054,
+     "e": 276.387
+    },
+    {
+     "shown": "next",
+     "spoken": "next",
+     "s": 276.387,
+     "e": 276.72
+    },
+    {
+     "shown": "story!",
+     "spoken": "story!",
+     "s": 276.72,
+     "e": 277.299
+    }
+   ]
+  }
+ ]
+}

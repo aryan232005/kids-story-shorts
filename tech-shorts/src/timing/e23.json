@@ -1,0 +1,1050 @@
+{
+ "episode": "e23",
+ "fps": 60,
+ "total": 49.169,
+ "voice": "voice/e23.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "fizz",
+   "s": 0,
+   "e": 2.37,
+   "shown": "One pot of honey... and I'll be a famous baker!",
+   "spoken": "One pot of honey... and I'll be a famous baker!",
+   "words": [
+    {
+     "shown": "One",
+     "spoken": "One",
+     "s": 0.03,
+     "e": 0.216
+    },
+    {
+     "shown": "pot",
+     "spoken": "pot",
+     "s": 0.216,
+     "e": 0.401
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 0.401,
+     "e": 0.587
+    },
+    {
+     "shown": "honey...",
+     "spoken": "honey...",
+     "s": 0.587,
+     "e": 0.91
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 1.01,
+     "e": 1.188
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 1.188,
+     "e": 1.366
+    },
+    {
+     "shown": "be",
+     "spoken": "be",
+     "s": 1.366,
+     "e": 1.543
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 1.543,
+     "e": 1.721
+    },
+    {
+     "shown": "famous",
+     "spoken": "famous",
+     "s": 1.721,
+     "e": 2.031
+    },
+    {
+     "shown": "baker!",
+     "spoken": "baker!",
+     "s": 2.031,
+     "e": 2.34
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "bobo",
+   "s": 2.67,
+   "e": 6.22,
+   "shown": "That's Fizz, dreaming big in a Panchatantra tale!",
+   "spoken": "That's Fizz, dreaming big in a Panchatantra tale!",
+   "words": [
+    {
+     "shown": "That's",
+     "spoken": "That's",
+     "s": 2.7,
+     "e": 3.125
+    },
+    {
+     "shown": "Fizz,",
+     "spoken": "Fizz,",
+     "s": 3.125,
+     "e": 3.55
+    },
+    {
+     "shown": "dreaming",
+     "spoken": "dreaming",
+     "s": 3.76,
+     "e": 4.232
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 4.232,
+     "e": 4.503
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 4.503,
+     "e": 4.774
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 4.774,
+     "e": 5.045
+    },
+    {
+     "shown": "Panchatantra",
+     "spoken": "Panchatantra",
+     "s": 5.045,
+     "e": 5.919
+    },
+    {
+     "shown": "tale!",
+     "spoken": "tale!",
+     "s": 5.919,
+     "e": 6.19
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 6.52,
+   "e": 9.76,
+   "shown": "Bobo gave Fizz some honey. Fizz put it above his bed.",
+   "spoken": "Bobo gave Fizz some honey. Fizz put it above his bed.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 6.55,
+     "e": 6.945
+    },
+    {
+     "shown": "gave",
+     "spoken": "gave",
+     "s": 6.945,
+     "e": 7.172
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 7.172,
+     "e": 7.398
+    },
+    {
+     "shown": "some",
+     "spoken": "some",
+     "s": 7.398,
+     "e": 7.625
+    },
+    {
+     "shown": "honey.",
+     "spoken": "honey.",
+     "s": 7.625,
+     "e": 8.02
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 8.38,
+     "e": 8.58
+    },
+    {
+     "shown": "put",
+     "spoken": "put",
+     "s": 8.58,
+     "e": 8.781
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 8.781,
+     "e": 8.981
+    },
+    {
+     "shown": "above",
+     "spoken": "above",
+     "s": 8.981,
+     "e": 9.329
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 9.329,
+     "e": 9.53
+    },
+    {
+     "shown": "bed.",
+     "spoken": "bed.",
+     "s": 9.53,
+     "e": 9.73
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 10.06,
+   "e": 11.89,
+   "shown": "That night, Fizz began to dream.",
+   "spoken": "That night, Fizz began to dream.",
+   "words": [
+    {
+     "shown": "That",
+     "spoken": "That",
+     "s": 10.09,
+     "e": 10.315
+    },
+    {
+     "shown": "night,",
+     "spoken": "night,",
+     "s": 10.315,
+     "e": 10.54
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 10.66,
+     "e": 10.913
+    },
+    {
+     "shown": "began",
+     "spoken": "began",
+     "s": 10.913,
+     "e": 11.354
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 11.354,
+     "e": 11.607
+    },
+    {
+     "shown": "dream.",
+     "spoken": "dream.",
+     "s": 11.607,
+     "e": 11.86
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "fizz",
+   "s": 12.19,
+   "e": 14.79,
+   "shown": "I'll trade my honey for seeds, and grow berry bushes!",
+   "spoken": "I'll trade my honey for seeds, and grow berry bushes!",
+   "words": [
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 12.22,
+     "e": 12.428
+    },
+    {
+     "shown": "trade",
+     "spoken": "trade",
+     "s": 12.428,
+     "e": 12.636
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 12.636,
+     "e": 12.843
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 12.843,
+     "e": 13.205
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 13.205,
+     "e": 13.413
+    },
+    {
+     "shown": "seeds,",
+     "spoken": "seeds,",
+     "s": 13.413,
+     "e": 13.621
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 13.621,
+     "e": 13.829
+    },
+    {
+     "shown": "grow",
+     "spoken": "grow",
+     "s": 13.829,
+     "e": 14.036
+    },
+    {
+     "shown": "berry",
+     "spoken": "berry",
+     "s": 14.036,
+     "e": 14.398
+    },
+    {
+     "shown": "bushes!",
+     "spoken": "bushes!",
+     "s": 14.398,
+     "e": 14.76
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "fizz",
+   "s": 15.09,
+   "e": 17.9,
+   "shown": "I'll bake a hundred berry pies! Everyone will want one!",
+   "spoken": "I'll bake a hundred berry pies! Everyone will want one!",
+   "words": [
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 15.12,
+     "e": 15.334
+    },
+    {
+     "shown": "bake",
+     "spoken": "bake",
+     "s": 15.334,
+     "e": 15.548
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 15.548,
+     "e": 15.762
+    },
+    {
+     "shown": "hundred",
+     "spoken": "hundred",
+     "s": 15.762,
+     "e": 16.134
+    },
+    {
+     "shown": "berry",
+     "spoken": "berry",
+     "s": 16.134,
+     "e": 16.506
+    },
+    {
+     "shown": "pies!",
+     "spoken": "pies!",
+     "s": 16.506,
+     "e": 16.72
+    },
+    {
+     "shown": "Everyone",
+     "spoken": "Everyone",
+     "s": 16.82,
+     "e": 17.295
+    },
+    {
+     "shown": "will",
+     "spoken": "will",
+     "s": 17.295,
+     "e": 17.487
+    },
+    {
+     "shown": "want",
+     "spoken": "want",
+     "s": 17.487,
+     "e": 17.678
+    },
+    {
+     "shown": "one!",
+     "spoken": "one!",
+     "s": 17.678,
+     "e": 17.87
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "fizz",
+   "s": 18.2,
+   "e": 21.1,
+   "shown": "Then I'll open the biggest bakery on Hoppleberry Hill!",
+   "spoken": "Then I'll open the biggest bakery on Hoppleberry Hill!",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 18.23,
+     "e": 18.43
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 18.43,
+     "e": 18.63
+    },
+    {
+     "shown": "open",
+     "spoken": "open",
+     "s": 18.63,
+     "e": 18.979
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 18.979,
+     "e": 19.179
+    },
+    {
+     "shown": "biggest",
+     "spoken": "biggest",
+     "s": 19.179,
+     "e": 19.528
+    },
+    {
+     "shown": "bakery",
+     "spoken": "bakery",
+     "s": 19.528,
+     "e": 20.024
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 20.024,
+     "e": 20.225
+    },
+    {
+     "shown": "Hoppleberry",
+     "spoken": "Hoppleberry",
+     "s": 20.225,
+     "e": 20.87
+    },
+    {
+     "shown": "Hill!",
+     "spoken": "Hill!",
+     "s": 20.87,
+     "e": 21.07
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "fizz",
+   "s": 21.4,
+   "e": 22.99,
+   "shown": "And I'll do my famous happy kick!",
+   "spoken": "And I'll do my famous happy kick!",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 21.43,
+     "e": 21.61
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 21.61,
+     "e": 21.791
+    },
+    {
+     "shown": "do",
+     "spoken": "do",
+     "s": 21.791,
+     "e": 21.971
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 21.971,
+     "e": 22.152
+    },
+    {
+     "shown": "famous",
+     "spoken": "famous",
+     "s": 22.152,
+     "e": 22.466
+    },
+    {
+     "shown": "happy",
+     "spoken": "happy",
+     "s": 22.466,
+     "e": 22.78
+    },
+    {
+     "shown": "kick!",
+     "spoken": "kick!",
+     "s": 22.78,
+     "e": 22.96
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 23.29,
+   "e": 26.17,
+   "shown": "Kick! His foot bumped the wall. Wobble, wobble...",
+   "spoken": "Kick! His foot bumped the wall. Wobble, wobble...",
+   "words": [
+    {
+     "shown": "Kick!",
+     "spoken": "Kick!",
+     "s": 23.31,
+     "e": 23.634
+    },
+    {
+     "shown": "His",
+     "spoken": "His",
+     "s": 23.634,
+     "e": 23.958
+    },
+    {
+     "shown": "foot",
+     "spoken": "foot",
+     "s": 23.958,
+     "e": 24.281
+    },
+    {
+     "shown": "bumped",
+     "spoken": "bumped",
+     "s": 24.281,
+     "e": 24.845
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 24.845,
+     "e": 25.169
+    },
+    {
+     "shown": "wall.",
+     "spoken": "wall.",
+     "s": 25.169,
+     "e": 25.492
+    },
+    {
+     "shown": "Wobble,",
+     "spoken": "Wobble,",
+     "s": 25.492,
+     "e": 25.816
+    },
+    {
+     "shown": "wobble...",
+     "spoken": "wobble...",
+     "s": 25.816,
+     "e": 26.14
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 26.47,
+   "e": 29.969,
+   "shown": "Splat! The pot tipped over. Honey dripped all over Fizz!",
+   "spoken": "Splat! The pot tipped over. Honey dripped all over Fizz!",
+   "words": [
+    {
+     "shown": "Splat!",
+     "spoken": "Splat!",
+     "s": 26.5,
+     "e": 26.96
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 27.08,
+     "e": 27.255
+    },
+    {
+     "shown": "pot",
+     "spoken": "pot",
+     "s": 27.255,
+     "e": 27.43
+    },
+    {
+     "shown": "tipped",
+     "spoken": "tipped",
+     "s": 27.43,
+     "e": 27.735
+    },
+    {
+     "shown": "over.",
+     "spoken": "over.",
+     "s": 27.735,
+     "e": 28.04
+    },
+    {
+     "shown": "Honey",
+     "spoken": "Honey",
+     "s": 28.41,
+     "e": 28.786
+    },
+    {
+     "shown": "dripped",
+     "spoken": "dripped",
+     "s": 28.786,
+     "e": 29.161
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 29.161,
+     "e": 29.377
+    },
+    {
+     "shown": "over",
+     "spoken": "over",
+     "s": 29.377,
+     "e": 29.753
+    },
+    {
+     "shown": "Fizz!",
+     "spoken": "Fizz!",
+     "s": 29.753,
+     "e": 29.969
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "fizz",
+   "s": 30.269,
+   "e": 32.139,
+   "shown": "Huh? My bakery? My pies? My honey!",
+   "spoken": "Huh? My bakery? My pies? My honey!",
+   "words": [
+    {
+     "shown": "Huh?",
+     "spoken": "Huh?",
+     "s": 30.299,
+     "e": 30.495
+    },
+    {
+     "shown": "My",
+     "spoken": "My",
+     "s": 30.495,
+     "e": 30.691
+    },
+    {
+     "shown": "bakery?",
+     "spoken": "bakery?",
+     "s": 30.691,
+     "e": 31.178
+    },
+    {
+     "shown": "My",
+     "spoken": "My",
+     "s": 31.178,
+     "e": 31.374
+    },
+    {
+     "shown": "pies?",
+     "spoken": "pies?",
+     "s": 31.374,
+     "e": 31.571
+    },
+    {
+     "shown": "My",
+     "spoken": "My",
+     "s": 31.571,
+     "e": 31.767
+    },
+    {
+     "shown": "honey!",
+     "spoken": "honey!",
+     "s": 31.767,
+     "e": 32.109
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "fizz",
+   "s": 32.439,
+   "e": 35.609,
+   "shown": "I was so busy dreaming, I forgot to take care of my honey.",
+   "spoken": "I was so busy dreaming, I forgot to take care of my honey.",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 32.469,
+     "e": 32.675
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 32.675,
+     "e": 32.882
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 32.882,
+     "e": 33.089
+    },
+    {
+     "shown": "busy",
+     "spoken": "busy",
+     "s": 33.089,
+     "e": 33.449
+    },
+    {
+     "shown": "dreaming,",
+     "spoken": "dreaming,",
+     "s": 33.449,
+     "e": 33.809
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 33.929,
+     "e": 34.103
+    },
+    {
+     "shown": "forgot",
+     "spoken": "forgot",
+     "s": 34.103,
+     "e": 34.406
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 34.406,
+     "e": 34.58
+    },
+    {
+     "shown": "take",
+     "spoken": "take",
+     "s": 34.58,
+     "e": 34.754
+    },
+    {
+     "shown": "care",
+     "spoken": "care",
+     "s": 34.754,
+     "e": 34.928
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 34.928,
+     "e": 35.102
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 35.102,
+     "e": 35.276
+    },
+    {
+     "shown": "honey.",
+     "spoken": "honey.",
+     "s": 35.276,
+     "e": 35.579
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "narrator",
+   "s": 35.909,
+   "e": 38.179,
+   "shown": "A little honey was left. Fizz giggled.",
+   "spoken": "A little honey was left. Fizz giggled.",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 35.939,
+     "e": 36.151
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 36.151,
+     "e": 36.364
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 36.364,
+     "e": 36.734
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 36.734,
+     "e": 36.946
+    },
+    {
+     "shown": "left.",
+     "spoken": "left.",
+     "s": 36.946,
+     "e": 37.159
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 37.419,
+     "e": 37.685
+    },
+    {
+     "shown": "giggled.",
+     "spoken": "giggled.",
+     "s": 37.685,
+     "e": 38.149
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 38.479,
+   "e": 41.679,
+   "shown": "Next morning, Fizz baked a little honey cake to share.",
+   "spoken": "Next morning, Fizz baked a little honey cake to share.",
+   "words": [
+    {
+     "shown": "Next",
+     "spoken": "Next",
+     "s": 38.509,
+     "e": 38.786
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 38.786,
+     "e": 39.269
+    },
+    {
+     "shown": "Fizz",
+     "spoken": "Fizz",
+     "s": 39.579,
+     "e": 39.797
+    },
+    {
+     "shown": "baked",
+     "spoken": "baked",
+     "s": 39.797,
+     "e": 40.177
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 40.177,
+     "e": 40.395
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 40.395,
+     "e": 40.614
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 40.614,
+     "e": 40.994
+    },
+    {
+     "shown": "cake",
+     "spoken": "cake",
+     "s": 40.994,
+     "e": 41.212
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 41.212,
+     "e": 41.43
+    },
+    {
+     "shown": "share.",
+     "spoken": "share.",
+     "s": 41.43,
+     "e": 41.649
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "bobo",
+   "s": 41.979,
+   "e": 45.249,
+   "shown": "Dream big, but take care of what you have today!",
+   "spoken": "Dream big, but take care of what you have today!",
+   "words": [
+    {
+     "shown": "Dream",
+     "spoken": "Dream",
+     "s": 42.009,
+     "e": 42.308
+    },
+    {
+     "shown": "big,",
+     "spoken": "big,",
+     "s": 42.308,
+     "e": 42.606
+    },
+    {
+     "shown": "but",
+     "spoken": "but",
+     "s": 42.606,
+     "e": 42.905
+    },
+    {
+     "shown": "take",
+     "spoken": "take",
+     "s": 42.905,
+     "e": 43.204
+    },
+    {
+     "shown": "care",
+     "spoken": "care",
+     "s": 43.204,
+     "e": 43.503
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 43.503,
+     "e": 43.802
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 43.802,
+     "e": 44.101
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 44.101,
+     "e": 44.4
+    },
+    {
+     "shown": "have",
+     "spoken": "have",
+     "s": 44.4,
+     "e": 44.698
+    },
+    {
+     "shown": "today!",
+     "spoken": "today!",
+     "s": 44.698,
+     "e": 45.219
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "bobo",
+   "s": 45.549,
+   "e": 49.169,
+   "shown": "Little explorers, what would YOU do with a pot of honey?",
+   "spoken": "Little explorers, what would you do with a pot of honey?",
+   "words": [
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 45.579,
+     "e": 45.972
+    },
+    {
+     "shown": "explorers,",
+     "spoken": "explorers,",
+     "s": 45.972,
+     "e": 46.949
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 47.319,
+     "e": 47.506
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 47.506,
+     "e": 47.692
+    },
+    {
+     "shown": "YOU",
+     "spoken": "you",
+     "s": 47.692,
+     "e": 47.879
+    },
+    {
+     "shown": "do",
+     "spoken": "do",
+     "s": 47.879,
+     "e": 48.066
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 48.066,
+     "e": 48.253
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 48.253,
+     "e": 48.44
+    },
+    {
+     "shown": "pot",
+     "spoken": "pot",
+     "s": 48.44,
+     "e": 48.627
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 48.627,
+     "e": 48.813
+    },
+    {
+     "shown": "honey?",
+     "spoken": "honey?",
+     "s": 48.813,
+     "e": 49.139
+    }
+   ]
+  }
+ ]
+}

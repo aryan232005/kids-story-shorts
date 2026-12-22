@@ -407,5 +407,30 @@
   "music": "upbeat",
   "format": "9:16, 1080x1920",
   "long": "x06"
+ },
+ {
+  "episode": "e23",
+  "date": "2026-12-22",
+  "series": "Panchatantra",
+  "tale": "The Brahmin's Dream (castles in the air / the pot of flour)",
+  "title": "Fizz and the Honey Pot Dream",
+  "lesson": "dream big, but take care of what you have today",
+  "cast": [
+   "fizz",
+   "bobo",
+   "pip",
+   "mimi",
+   "rocky"
+  ],
+  "hook": "Wish",
+  "places": [
+   "Fizz's round den at golden sunset (Bobo hands him a blue honey pot) and by lamplight at night (the shelf above his bed, nightcap)",
+   "the pastel dream world on clouds (seed sack, berry bushes, pie stacks, the bakery 'Fizz's Famous Pies' with a golden bell)",
+   "the garden outside the den on a bright morning (a little honey cake on the garden table)"
+  ],
+  "style": "storybook chapters",
+  "music": "playful",
+  "format": "9:16, 1080x1920",
+  "long": "x07"
  }
 ]
