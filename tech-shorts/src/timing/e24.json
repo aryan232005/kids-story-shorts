@@ -1,0 +1,1050 @@
+{
+ "episode": "e24",
+ "fps": 60,
+ "total": 51.827,
+ "voice": "voice/e24.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "jaggu",
+   "s": 0,
+   "e": 3.12,
+   "shown": "Who's that blue face in the puddle? Wait... is that me?",
+   "spoken": "Who's that blue face in the puddle? Wait... is that me?",
+   "words": [
+    {
+     "shown": "Who's",
+     "spoken": "Who's",
+     "s": 0.03,
+     "e": 0.308
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 0.308,
+     "e": 0.586
+    },
+    {
+     "shown": "blue",
+     "spoken": "blue",
+     "s": 0.586,
+     "e": 0.865
+    },
+    {
+     "shown": "face",
+     "spoken": "face",
+     "s": 0.865,
+     "e": 1.143
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 1.143,
+     "e": 1.421
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 1.421,
+     "e": 1.699
+    },
+    {
+     "shown": "puddle?",
+     "spoken": "puddle?",
+     "s": 1.699,
+     "e": 1.977
+    },
+    {
+     "shown": "Wait...",
+     "spoken": "Wait...",
+     "s": 1.977,
+     "e": 2.255
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 2.255,
+     "e": 2.534
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 2.534,
+     "e": 2.812
+    },
+    {
+     "shown": "me?",
+     "spoken": "me?",
+     "s": 2.812,
+     "e": 3.09
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "bobo",
+   "s": 3.42,
+   "e": 7.08,
+   "shown": "That's Jaggu the jackal, in a Panchatantra tale!",
+   "spoken": "That's Jaggu the jackal, in a Panchatantra tale!",
+   "words": [
+    {
+     "shown": "That's",
+     "spoken": "That's",
+     "s": 3.45,
+     "e": 3.747
+    },
+    {
+     "shown": "Jaggu",
+     "spoken": "Jaggu",
+     "s": 3.747,
+     "e": 4.265
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 4.265,
+     "e": 4.562
+    },
+    {
+     "shown": "jackal,",
+     "spoken": "jackal,",
+     "s": 4.562,
+     "e": 5.08
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 5.43,
+     "e": 5.69
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 5.69,
+     "e": 5.951
+    },
+    {
+     "shown": "Panchatantra",
+     "spoken": "Panchatantra",
+     "s": 5.951,
+     "e": 6.79
+    },
+    {
+     "shown": "tale!",
+     "spoken": "tale!",
+     "s": 6.79,
+     "e": 7.05
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 7.38,
+   "e": 10.5,
+   "shown": "Jaggu bumped Granny's tub of blue dye. Splash!",
+   "spoken": "Jaggu bumped Granny's tub of blue dye. Splash!",
+   "words": [
+    {
+     "shown": "Jaggu",
+     "spoken": "Jaggu",
+     "s": 7.41,
+     "e": 7.799
+    },
+    {
+     "shown": "bumped",
+     "spoken": "bumped",
+     "s": 7.799,
+     "e": 8.188
+    },
+    {
+     "shown": "Granny's",
+     "spoken": "Granny's",
+     "s": 8.188,
+     "e": 8.577
+    },
+    {
+     "shown": "tub",
+     "spoken": "tub",
+     "s": 8.577,
+     "e": 8.8
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 8.8,
+     "e": 9.023
+    },
+    {
+     "shown": "blue",
+     "spoken": "blue",
+     "s": 9.023,
+     "e": 9.247
+    },
+    {
+     "shown": "dye.",
+     "spoken": "dye.",
+     "s": 9.247,
+     "e": 9.47
+    },
+    {
+     "shown": "Splash!",
+     "spoken": "Splash!",
+     "s": 9.83,
+     "e": 10.47
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 10.8,
+   "e": 13.07,
+   "shown": "Now he was blue from his ears to his tail.",
+   "spoken": "Now he was blue from his ears to his tail.",
+   "words": [
+    {
+     "shown": "Now",
+     "spoken": "Now",
+     "s": 10.83,
+     "e": 11.051
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 11.051,
+     "e": 11.272
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 11.272,
+     "e": 11.493
+    },
+    {
+     "shown": "blue",
+     "spoken": "blue",
+     "s": 11.493,
+     "e": 11.714
+    },
+    {
+     "shown": "from",
+     "spoken": "from",
+     "s": 11.714,
+     "e": 11.935
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 11.935,
+     "e": 12.156
+    },
+    {
+     "shown": "ears",
+     "spoken": "ears",
+     "s": 12.156,
+     "e": 12.377
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 12.377,
+     "e": 12.598
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 12.598,
+     "e": 12.819
+    },
+    {
+     "shown": "tail.",
+     "spoken": "tail.",
+     "s": 12.819,
+     "e": 13.04
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "pip",
+   "s": 13.37,
+   "e": 16.31,
+   "shown": "Wow! A bright blue animal! Are you from the sky?",
+   "spoken": "Wow! A bright blue animal! Are you from the sky?",
+   "words": [
+    {
+     "shown": "Wow!",
+     "spoken": "Wow!",
+     "s": 13.4,
+     "e": 13.651
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 13.651,
+     "e": 13.902
+    },
+    {
+     "shown": "bright",
+     "spoken": "bright",
+     "s": 13.902,
+     "e": 14.153
+    },
+    {
+     "shown": "blue",
+     "spoken": "blue",
+     "s": 14.153,
+     "e": 14.403
+    },
+    {
+     "shown": "animal!",
+     "spoken": "animal!",
+     "s": 14.403,
+     "e": 15.026
+    },
+    {
+     "shown": "Are",
+     "spoken": "Are",
+     "s": 15.026,
+     "e": 15.277
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 15.277,
+     "e": 15.527
+    },
+    {
+     "shown": "from",
+     "spoken": "from",
+     "s": 15.527,
+     "e": 15.778
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 15.778,
+     "e": 16.029
+    },
+    {
+     "shown": "sky?",
+     "spoken": "sky?",
+     "s": 16.029,
+     "e": 16.28
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "jaggu",
+   "s": 16.61,
+   "e": 18.41,
+   "shown": "Yes! I am... the Sky King!",
+   "spoken": "Yes! I am... the Sky King!",
+   "words": [
+    {
+     "shown": "Yes!",
+     "spoken": "Yes!",
+     "s": 16.64,
+     "e": 16.93
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 16.93,
+     "e": 17.22
+    },
+    {
+     "shown": "am...",
+     "spoken": "am...",
+     "s": 17.22,
+     "e": 17.51
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 17.51,
+     "e": 17.8
+    },
+    {
+     "shown": "Sky",
+     "spoken": "Sky",
+     "s": 17.8,
+     "e": 18.09
+    },
+    {
+     "shown": "King!",
+     "spoken": "King!",
+     "s": 18.09,
+     "e": 18.38
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 18.71,
+   "e": 22.53,
+   "shown": "The friends gave him a leafy crown, berries, and a rock throne.",
+   "spoken": "The friends gave him a leafy crown, berries, and a rock throne.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 18.74,
+     "e": 18.979
+    },
+    {
+     "shown": "friends",
+     "spoken": "friends",
+     "s": 18.979,
+     "e": 19.218
+    },
+    {
+     "shown": "gave",
+     "spoken": "gave",
+     "s": 19.218,
+     "e": 19.457
+    },
+    {
+     "shown": "him",
+     "spoken": "him",
+     "s": 19.457,
+     "e": 19.696
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 19.696,
+     "e": 19.935
+    },
+    {
+     "shown": "leafy",
+     "spoken": "leafy",
+     "s": 19.935,
+     "e": 20.351
+    },
+    {
+     "shown": "crown,",
+     "spoken": "crown,",
+     "s": 20.351,
+     "e": 20.59
+    },
+    {
+     "shown": "berries,",
+     "spoken": "berries,",
+     "s": 20.88,
+     "e": 21.41
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 21.61,
+     "e": 21.832
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 21.832,
+     "e": 22.055
+    },
+    {
+     "shown": "rock",
+     "spoken": "rock",
+     "s": 22.055,
+     "e": 22.277
+    },
+    {
+     "shown": "throne.",
+     "spoken": "throne.",
+     "s": 22.277,
+     "e": 22.5
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 22.83,
+   "e": 25.88,
+   "shown": "But kings can't play chase, or scratch an itchy ear!",
+   "spoken": "But kings can't play chase, or scratch an itchy ear!",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 22.86,
+     "e": 23.148
+    },
+    {
+     "shown": "kings",
+     "spoken": "kings",
+     "s": 23.148,
+     "e": 23.436
+    },
+    {
+     "shown": "can't",
+     "spoken": "can't",
+     "s": 23.436,
+     "e": 23.724
+    },
+    {
+     "shown": "play",
+     "spoken": "play",
+     "s": 23.724,
+     "e": 24.012
+    },
+    {
+     "shown": "chase,",
+     "spoken": "chase,",
+     "s": 24.012,
+     "e": 24.3
+    },
+    {
+     "shown": "or",
+     "spoken": "or",
+     "s": 24.57,
+     "e": 24.793
+    },
+    {
+     "shown": "scratch",
+     "spoken": "scratch",
+     "s": 24.793,
+     "e": 25.016
+    },
+    {
+     "shown": "an",
+     "spoken": "an",
+     "s": 25.016,
+     "e": 25.239
+    },
+    {
+     "shown": "itchy",
+     "spoken": "itchy",
+     "s": 25.239,
+     "e": 25.627
+    },
+    {
+     "shown": "ear!",
+     "spoken": "ear!",
+     "s": 25.627,
+     "e": 25.85
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 26.18,
+   "e": 29.6,
+   "shown": "He even told his jackal friends he was too busy to play.",
+   "spoken": "He even told his jackal friends he was too busy to play.",
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 26.21,
+     "e": 26.446
+    },
+    {
+     "shown": "even",
+     "spoken": "even",
+     "s": 26.446,
+     "e": 26.857
+    },
+    {
+     "shown": "told",
+     "spoken": "told",
+     "s": 26.857,
+     "e": 27.094
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 27.094,
+     "e": 27.33
+    },
+    {
+     "shown": "jackal",
+     "spoken": "jackal",
+     "s": 27.33,
+     "e": 27.741
+    },
+    {
+     "shown": "friends",
+     "spoken": "friends",
+     "s": 27.741,
+     "e": 27.977
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 27.977,
+     "e": 28.214
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 28.214,
+     "e": 28.45
+    },
+    {
+     "shown": "too",
+     "spoken": "too",
+     "s": 28.45,
+     "e": 28.686
+    },
+    {
+     "shown": "busy",
+     "spoken": "busy",
+     "s": 28.686,
+     "e": 29.098
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 29.098,
+     "e": 29.334
+    },
+    {
+     "shown": "play.",
+     "spoken": "play.",
+     "s": 29.334,
+     "e": 29.57
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 29.9,
+   "e": 33.26,
+   "shown": "Then the full moon rose, and his friends sang. Ah-woo!",
+   "spoken": "Then the full moon rose, and his friends sang. Ah-woo!",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 29.93,
+     "e": 30.237
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 30.237,
+     "e": 30.544
+    },
+    {
+     "shown": "full",
+     "spoken": "full",
+     "s": 30.544,
+     "e": 30.852
+    },
+    {
+     "shown": "moon",
+     "spoken": "moon",
+     "s": 30.852,
+     "e": 31.159
+    },
+    {
+     "shown": "rose,",
+     "spoken": "rose,",
+     "s": 31.159,
+     "e": 31.466
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 31.466,
+     "e": 31.773
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 31.773,
+     "e": 32.081
+    },
+    {
+     "shown": "friends",
+     "spoken": "friends",
+     "s": 32.081,
+     "e": 32.388
+    },
+    {
+     "shown": "sang.",
+     "spoken": "sang.",
+     "s": 32.388,
+     "e": 32.695
+    },
+    {
+     "shown": "Ah-woo!",
+     "spoken": "Ah-woo!",
+     "s": 32.695,
+     "e": 33.23
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "jaggu",
+   "s": 33.56,
+   "e": 35.52,
+   "shown": "Must stay quiet... but I miss them!",
+   "spoken": "Must stay quiet... but I miss them!",
+   "words": [
+    {
+     "shown": "Must",
+     "spoken": "Must",
+     "s": 33.59,
+     "e": 33.907
+    },
+    {
+     "shown": "stay",
+     "spoken": "stay",
+     "s": 33.907,
+     "e": 34.223
+    },
+    {
+     "shown": "quiet...",
+     "spoken": "quiet...",
+     "s": 34.223,
+     "e": 34.54
+    },
+    {
+     "shown": "but",
+     "spoken": "but",
+     "s": 34.7,
+     "e": 34.897
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 34.897,
+     "e": 35.095
+    },
+    {
+     "shown": "miss",
+     "spoken": "miss",
+     "s": 35.095,
+     "e": 35.292
+    },
+    {
+     "shown": "them!",
+     "spoken": "them!",
+     "s": 35.292,
+     "e": 35.49
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "narrator",
+   "s": 35.82,
+   "e": 37.74,
+   "shown": "AH-WOOO! Jaggu sang to the moon!",
+   "spoken": "Ah-woo-woo! Jaggu sang to the moon!",
+   "words": [
+    {
+     "shown": "AH-WOOO!",
+     "spoken": "Ah-woo-woo!",
+     "s": 35.85,
+     "e": 36.37
+    },
+    {
+     "shown": "Jaggu",
+     "spoken": "Jaggu",
+     "s": 36.55,
+     "e": 36.902
+    },
+    {
+     "shown": "sang",
+     "spoken": "sang",
+     "s": 36.902,
+     "e": 37.104
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 37.104,
+     "e": 37.306
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 37.306,
+     "e": 37.508
+    },
+    {
+     "shown": "moon!",
+     "spoken": "moon!",
+     "s": 37.508,
+     "e": 37.71
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "jaggu",
+   "s": 38.04,
+   "e": 41.387,
+   "shown": "I'm not a king. I'm Jaggu. I'm sorry I pretended.",
+   "spoken": "I'm not a king. I'm Jaggu. I'm sorry I pretended.",
+   "words": [
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 38.07,
+     "e": 38.326
+    },
+    {
+     "shown": "not",
+     "spoken": "not",
+     "s": 38.326,
+     "e": 38.582
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 38.582,
+     "e": 38.838
+    },
+    {
+     "shown": "king.",
+     "spoken": "king.",
+     "s": 38.838,
+     "e": 39.094
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 39.094,
+     "e": 39.349
+    },
+    {
+     "shown": "Jaggu.",
+     "spoken": "Jaggu.",
+     "s": 39.349,
+     "e": 39.795
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 39.795,
+     "e": 40.051
+    },
+    {
+     "shown": "sorry",
+     "spoken": "sorry",
+     "s": 40.051,
+     "e": 40.496
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 40.496,
+     "e": 40.752
+    },
+    {
+     "shown": "pretended.",
+     "spoken": "pretended.",
+     "s": 40.752,
+     "e": 41.387
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "pip",
+   "s": 41.687,
+   "e": 44.447,
+   "shown": "That's okay, Jaggu. We like the real you!",
+   "spoken": "That's okay, Jaggu. We like the real you!",
+   "words": [
+    {
+     "shown": "That's",
+     "spoken": "That's",
+     "s": 41.717,
+     "e": 42.002
+    },
+    {
+     "shown": "okay,",
+     "spoken": "okay,",
+     "s": 42.002,
+     "e": 42.498
+    },
+    {
+     "shown": "Jaggu.",
+     "spoken": "Jaggu.",
+     "s": 42.498,
+     "e": 42.993
+    },
+    {
+     "shown": "We",
+     "spoken": "We",
+     "s": 42.993,
+     "e": 43.278
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 43.278,
+     "e": 43.563
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 43.563,
+     "e": 43.848
+    },
+    {
+     "shown": "real",
+     "spoken": "real",
+     "s": 43.848,
+     "e": 44.132
+    },
+    {
+     "shown": "you!",
+     "spoken": "you!",
+     "s": 44.132,
+     "e": 44.417
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "bobo",
+   "s": 44.747,
+   "e": 47.507,
+   "shown": "Being yourself is better than any crown!",
+   "spoken": "Being yourself is better than any crown!",
+   "words": [
+    {
+     "shown": "Being",
+     "spoken": "Being",
+     "s": 44.777,
+     "e": 45.07
+    },
+    {
+     "shown": "yourself",
+     "spoken": "yourself",
+     "s": 45.07,
+     "e": 45.58
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 45.58,
+     "e": 45.872
+    },
+    {
+     "shown": "better",
+     "spoken": "better",
+     "s": 45.872,
+     "e": 46.382
+    },
+    {
+     "shown": "than",
+     "spoken": "than",
+     "s": 46.382,
+     "e": 46.675
+    },
+    {
+     "shown": "any",
+     "spoken": "any",
+     "s": 46.675,
+     "e": 47.184
+    },
+    {
+     "shown": "crown!",
+     "spoken": "crown!",
+     "s": 47.184,
+     "e": 47.477
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "bobo",
+   "s": 47.807,
+   "e": 51.827,
+   "shown": "Little explorers, what if YOU saw a blue face in a puddle?",
+   "spoken": "Little explorers, what if you saw a blue face in a puddle?",
+   "words": [
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 47.837,
+     "e": 48.193
+    },
+    {
+     "shown": "explorers,",
+     "spoken": "explorers,",
+     "s": 48.193,
+     "e": 49.077
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 49.467,
+     "e": 49.7
+    },
+    {
+     "shown": "if",
+     "spoken": "if",
+     "s": 49.7,
+     "e": 49.933
+    },
+    {
+     "shown": "YOU",
+     "spoken": "you",
+     "s": 49.933,
+     "e": 50.166
+    },
+    {
+     "shown": "saw",
+     "spoken": "saw",
+     "s": 50.166,
+     "e": 50.399
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 50.399,
+     "e": 50.632
+    },
+    {
+     "shown": "blue",
+     "spoken": "blue",
+     "s": 50.632,
+     "e": 50.865
+    },
+    {
+     "shown": "face",
+     "spoken": "face",
+     "s": 50.865,
+     "e": 51.098
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 51.098,
+     "e": 51.331
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 51.331,
+     "e": 51.564
+    },
+    {
+     "shown": "puddle?",
+     "spoken": "puddle?",
+     "s": 51.564,
+     "e": 51.797
+    }
+   ]
+  }
+ ]
+}

@@ -31,10 +31,12 @@ export const Character: React.FC<{
   scarf?: string;
   /** optional rain boots (color), a floppy sun hat (color) and a fluffy towel over the shoulders (color). */
   boots?: string; hat?: string; towel?: string;
-}> = ({ id, x, y, size = 1, mood = "happy", pose = "idle", face = "right", holding, look = [0, 0], walk, talk, at, out, jump, specs, specsColor = "#dc2626", arms, noArms, earTilt = 0, scarf, boots, hat, towel }) => {
+  /** optional: a different fur colour (e.g. the blue jackal) and a leafy crown with flowers on the head. */
+  tint?: string; crown?: boolean;
+}> = ({ id, x, y, size = 1, mood = "happy", pose = "idle", face = "right", holding, look = [0, 0], walk, talk, at, out, jump, specs, specsColor = "#dc2626", arms, noArms, earTilt = 0, scarf, boots, hat, towel, tint, crown }) => {
   const f = useCurrentFrame(); const { fps } = useVideoConfig(); const ctx = useContext(LineContext);
   const c = CAST[id]; if (!c) return <div style={{ position: "absolute", left: x - 150, top: y - 200, color: "red", fontSize: 50 }}>no cast "{id}"</div>;
-  const species = c.species ?? "bunny", col = c.color, dark = shade(col, -0.35), light = shade(col, 0.55);
+  const species = c.species ?? "bunny", col = tint ?? c.color, dark = shade(col, -0.35), light = shade(col, 0.55);
   // Outfits: "explorer" = Bobo's blue hoodie + yellow backpack + paw badge; "shawl" = Granny's pink shawl.
   const explorer = c.outfit === "explorer", shawl = c.outfit === "shawl";
   const HOOD = "#2563eb", HOOD_D = "#1e3a8a", PACK = "#facc15", PACK_D = "#a16207";
@@ -122,6 +124,7 @@ export const Character: React.FC<{
       case "squirrel": return <g>{[60, 140].map((ex, i) => <g key={ex}><ellipse cx={ex} cy={52} rx={15} ry={22} fill={col} stroke={dark} strokeWidth={3} transform={`rotate(${i ? 18 : -18} ${ex} 52)`} /><ellipse cx={ex} cy={56} rx={7} ry={12} fill="#fecdd3" transform={`rotate(${i ? 18 : -18} ${ex} 56)`} /><path d={`M${ex - 4} 32 L${ex + (i ? 10 : -10)} 18 L${ex + 4} 32 Z`} fill={dark} /></g>)}</g>;
       case "deer": return <g>{[0, 1].map((i) => <g key={i}><ellipse cx={i ? 172 : 28} cy={84} rx={30} ry={13} fill={col} stroke={dark} strokeWidth={3} transform={`rotate(${i ? -24 : 24} ${i ? 172 : 28} 84)`} /><ellipse cx={i ? 172 : 28} cy={84} rx={18} ry={6} fill="#fecdd3" transform={`rotate(${i ? -24 : 24} ${i ? 172 : 28} 84)`} /><ellipse cx={i ? 118 : 82} cy={44} rx={7} ry={9} fill={dark} /></g>)}</g>;
       case "cat": return <g>{[0, 1].map((i) => <g key={i}><path d={i ? "M126 58 L152 26 L160 76 Z" : "M74 58 L48 26 L40 76 Z"} fill={col} stroke={dark} strokeWidth={3} strokeLinejoin="round" /><path d={i ? "M132 60 L148 40 L152 70 Z" : "M68 60 L52 40 L48 70 Z"} fill="#fecdd3" /></g>)}</g>;
+      case "jackal": return <g>{[0, 1].map((i) => <g key={i} transform={`rotate(${(i ? 1 : -1) * earTilt} ${i ? 132 : 68} 60)`}><path d={i ? "M118 58 L150 -14 L168 70 Z" : "M82 58 L50 -14 L32 70 Z"} fill={col} stroke={dark} strokeWidth={3} strokeLinejoin="round" /><path d={i ? "M128 58 L148 8 L158 64 Z" : "M72 58 L52 8 L42 64 Z"} fill="#fecdd3" opacity={0.9} /></g>)}</g>;
       case "goose": return <path d="M92 44 Q90 22 102 30 Q106 14 112 34 Q118 26 114 46 Z" fill={col} stroke={dark} strokeWidth={3} strokeLinejoin="round" />;
       default: return null;
     }
@@ -129,6 +132,7 @@ export const Character: React.FC<{
   const tail = () => {
     const sw = Math.sin(f / 14) * 6;
     if (species === "fox") return <g transform={`rotate(${sw} 140 220)`}><path d="M140 222 C190 220 205 160 182 140 C176 176 160 196 136 200 Z" fill={col} stroke={dark} strokeWidth={3} /><path d="M182 140 C192 150 192 164 186 172 C180 160 178 150 182 140 Z" fill="white" /></g>;
+    if (species === "jackal") return <g transform={`rotate(${sw} 138 222)`}><path d="M136 226 C176 232 206 206 212 166 C214 146 204 128 196 120 C196 150 180 176 150 196 C140 202 134 210 136 226 Z" fill={col} stroke={dark} strokeWidth={3} strokeLinejoin="round" /><path d="M196 120 C206 128 214 146 212 166 C204 160 198 146 196 120 Z" fill={shade(col, -0.55)} stroke={dark} strokeWidth={2} /></g>;
     if (species === "cat") return <path d={`M142 226 C178 226 176 ${176 + sw} 188 ${150 + sw}`} fill="none" stroke={dark} strokeWidth={13} strokeLinecap="round" />;
     if (species === "squirrel") return <g transform={`rotate(${sw * 0.7} 140 230)`}><path d="M132 236 C196 240 214 170 188 120 C176 92 140 84 128 108 C150 104 168 118 164 140 C158 170 130 186 126 210 Z" fill={col} stroke={dark} strokeWidth={3} /><path d="M176 124 C190 150 186 190 160 212" stroke={light} strokeWidth={9} fill="none" strokeLinecap="round" opacity={0.7} /></g>;
     if (species === "deer") return <ellipse cx={150} cy={196} rx={11} ry={14} fill="white" stroke={dark} strokeWidth={2} />;
@@ -192,6 +196,7 @@ export const Character: React.FC<{
             <circle cx={100} cy={102} r={62} fill={species === "turtle" ? col : col} stroke={dark} strokeWidth={3} />
             {species === "fox" && <path d="M64 118 Q100 168 136 118 Q118 104 100 116 Q82 104 64 118 Z" fill="white" />}
             {species === "deer" && <ellipse cx={100} cy={130} rx={26} ry={18} fill={light} />}
+            {species === "jackal" && <><path d="M62 120 Q100 172 138 120 Q120 110 100 118 Q80 110 62 120 Z" fill={light} /><path d="M70 76 Q78 66 90 72 M130 76 Q122 66 110 72" stroke={shade(col, -0.2)} strokeWidth={4} fill="none" strokeLinecap="round" /></>}
             {species === "squirrel" && <><ellipse cx={100} cy={130} rx={24} ry={16} fill={light} /><path d="M96 138 V146 M104 138 V146" stroke="white" strokeWidth={5} /></>}
             {c.accessory === "flower" && <g>{[0, 72, 144, 216, 288].map((a) => <circle key={a} cx={126 + Math.cos((a * Math.PI) / 180) * 9} cy={46 + Math.sin((a * Math.PI) / 180) * 9} r={8} fill="#f472b6" stroke="#db2777" strokeWidth={1.5} />)}<circle cx={126} cy={46} r={6} fill="#fde047" /></g>}
             {species === "bear" && <ellipse cx={100} cy={explorer ? 134 : 128} rx={explorer ? 25 : 28} ry={explorer ? 17 : 20} fill={explorer ? "#f3dcc0" : light} />}
@@ -212,6 +217,7 @@ export const Character: React.FC<{
             {explorer && <><path d="M91 121 Q100 116 109 121 Q109 130 100 133 Q91 130 91 121 Z" fill="#3b2314" /><ellipse cx={96.5} cy={121.5} rx={3.2} ry={1.8} fill="white" opacity={0.85} /></>}
             {specs && <Specs on={specs} color={specsColor} />}
             {hat && <SunHat color={hat} />}
+            {crown && <LeafCrown />}
             {mood === "sleepy" && <text x={150} y={40} fontSize={30} fontWeight={900} fill="#64748b" fontFamily="Rubik">z</text>}
           </g></g>
           {scarf && <Scarf color={scarf} sway={Math.sin(f / 12 + seed) * 5} />}
@@ -238,6 +244,15 @@ const Scarf: React.FC<{ color: string; sway: number }> = ({ color, sway }) => {
     </g>
   );
 };
+
+/** A crown of green leaves and little flowers on top of the head (200x270 space). */
+const LeafCrown: React.FC = () => (
+  <g>
+    {[-60, -40, -20, 0, 20, 40, 60].map((a, i) => <ellipse key={a} cx={100 + Math.sin((a * Math.PI) / 180) * 56} cy={50 - Math.cos((a * Math.PI) / 180) * 14} rx={11} ry={24} fill={i % 2 ? "#22c55e" : "#4ade80"} stroke="#15803d" strokeWidth={3} transform={`rotate(${a * 0.9} ${100 + Math.sin((a * Math.PI) / 180) * 56} ${50 - Math.cos((a * Math.PI) / 180) * 14})`} />)}
+    <path d="M44 58 Q100 40 156 58" stroke="#a16207" strokeWidth={7} fill="none" strokeLinecap="round" />
+    {[[62, 50, "#f472b6"], [100, 40, "#fde047"], [138, 50, "#f472b6"]].map(([fx, fy, fc]) => <g key={fx as number}>{[0, 72, 144, 216, 288].map((r) => <circle key={r} cx={(fx as number) + Math.cos((r * Math.PI) / 180) * 7} cy={(fy as number) + Math.sin((r * Math.PI) / 180) * 7} r={6.5} fill={fc as string} stroke="#be185d" strokeWidth={1.2} />)}<circle cx={fx as number} cy={fy as number} r={5} fill="#fb923c" /></g>)}
+  </g>
+);
 
 /** A floppy sun hat on top of the head (200x270 space). */
 const SunHat: React.FC<{ color: string }> = ({ color }) => {

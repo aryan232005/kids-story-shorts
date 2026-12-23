@@ -432,5 +432,38 @@
   "music": "playful",
   "format": "9:16, 1080x1920",
   "long": "x07"
+ },
+ {
+  "episode": "e24",
+  "date": "2026-12-23",
+  "series": "Panchatantra",
+  "tale": "The Blue Jackal (the jackal who fell into the indigo vat)",
+  "title": "Jaggu the Blue Jackal",
+  "lesson": "be yourself (being yourself is better than any crown)",
+  "cast": [
+   "jaggu",
+   "bobo",
+   "pip",
+   "rocky",
+   "mimi",
+   "deer",
+   "tiku",
+   "moti"
+  ],
+  "new_characters": [
+   "jaggu (young jackal, turns blue)",
+   "tiku (jackal friend)",
+   "moti (jackal friend, pink scarf)"
+  ],
+  "hook": "Question",
+  "places": [
+   "the puddle close-up (a bright blue face looks back)",
+   "Granny Bear's yard at hot noon (cottage, fence, blue wool on the washing line, the wooden dye tub tips over)",
+   "the forest clearing with the big flat rock: day (Sky King on his rock throne) and moonlit night (the howl)"
+  ],
+  "style": "storybook pastel",
+  "music": "curious",
+  "format": "9:16, 1080x1920",
+  "long": "x08"
  }
 ]

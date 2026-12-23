@@ -129,5 +129,32 @@
   "pitch": 1.08,
   "speed": 1.0,
   "personality": "cheerful grey goose with a blue scarf-band of feathers, loves Kachu's stories; Kachu's friend (Panchatantra, x06/e22)"
+ },
+ "jaggu": {
+  "name": "Jaggu",
+  "species": "jackal",
+  "color": "#d6a76a",
+  "voice": "am_fenrir",
+  "pitch": 1.16,
+  "speed": 1.02,
+  "personality": "young jackal with a bushy tail, pointy ears and a big singing voice; playful, a bit of a show-off; turns blue in the Panchatantra tale of the blue jackal (x08/e24) and learns that being himself is best"
+ },
+ "tiku": {
+  "name": "Tiku",
+  "species": "jackal",
+  "color": "#b7875a",
+  "voice": "bm_lewis",
+  "pitch": 1.2,
+  "speed": 1.0,
+  "personality": "Jaggu's loyal jackal best friend, cheerful and forgiving (x08/e24)"
+ },
+ "moti": {
+  "name": "Moti",
+  "species": "jackal",
+  "color": "#e8c597",
+  "voice": "af_kore",
+  "pitch": 1.15,
+  "speed": 1.0,
+  "personality": "Jaggu's gentle jackal friend, loves singing to the moon; wears a pink scarf in the videos (x08/e24)"
  }
 }
