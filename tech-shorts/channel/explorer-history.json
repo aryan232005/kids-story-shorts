@@ -179,5 +179,41 @@
   "music": "playful",
   "short": "e23",
   "script": "daily run"
+ },
+ {
+  "episode": "x08",
+  "date": "2026-12-23",
+  "series": "Bobo the Story Explorer",
+  "tale_series": "Panchatantra",
+  "tale": "The Blue Jackal (the jackal who fell into the indigo vat)",
+  "format": "16:9, 4:50",
+  "title": "Jaggu the Blue Jackal | Panchatantra Full Story",
+  "lesson": "pretending to be someone else is tiring; being yourself is the best",
+  "cast": [
+   "bobo",
+   "jaggu",
+   "tiku",
+   "moti",
+   "pip",
+   "rocky",
+   "mimi",
+   "deer",
+   "granny"
+  ],
+  "new_characters": [
+   "jaggu",
+   "tiku",
+   "moti"
+  ],
+  "places": [
+   "the moon hill at night (Jaggu, Tiku and Moti sing to the full moon)",
+   "the edge of the Whispering Woods at hot noon (sun high, heat shimmer, path to Granny's cottage)",
+   "Granny Bear's yard at hot NOON (pink-roofed cottage, fence, blue wool on the washing line, the wooden dye tub tips over: splash)",
+   "the puddle close-up and the stream (scrub, scrub, still blue)",
+   "the forest clearing with the big flat rock: day (Sky King: leafy crown, berries, leaf fans) and moonlit night (the howl, the truth)"
+  ],
+  "music": "curious",
+  "short": "e24",
+  "script": "daily run"
  }
 ]
