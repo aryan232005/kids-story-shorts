@@ -21,6 +21,23 @@ This repo is the whole studio. Work in `tech-shorts/` (paths below are relative 
 the animator and the editor. Quality bar: something a parent would happily show their kid, and that doesn't look like
 yesterday's videos. The whole run takes about 3-4 hours (the long render alone is ~50 min on this 2-core machine), so keep moving.
 
+## THE MORAL-QUESTION HOOK (Aryan's standing rule, from 2026-12-23: applies to EVERY story)
+Every story opens with a hook that is a **question about the story's moral value**, asked straight to the viewer, so they
+stop scrolling and think "hmm, have I?". The thumbnail and the captions use the same idea. Examples:
+honesty -> "Have you ever told a fib to look cool?"; be yourself -> "Would you pretend to be someone else to feel special?";
+patience -> "Can you wait when you really, really want something?"; sharing -> "Would you share your very last cookie?"
+- Short `eNN`, line 0: the moral question (one short line, under 4 s; a character or Bobo may ask it), and the picture shows
+  the story's key moment at once (A6). The last line asks the viewer a matching question that loops back to it.
+- Long `xNN`: line 0 stays Bobo's greeting; line 1 = Bobo asks the little explorers the moral question
+  ("Little explorers, have you ever...?"), then line 2 introduces the tale. The ending question (before goodbye) returns to it.
+- Thumbnails: `title` = the moral question in 2-6 big words, ending with "?" (e.g. "Is pretending worth it?"); `sub` = a
+  short teaser of the story (e.g. "A jackal turns BLUE!"). Short cover and long thumbnail ask it in different words.
+- Captions: the YouTube TITLE asks the moral question (with the main character's name, e.g. "Would YOU Pretend to Be a King? |
+  Jaggu the Blue Jackal"); the DESCRIPTION's first line and the INSTAGRAM CAPTION's hook line are moral questions too
+  (different wording in each file). The question is for kids and parents to think about, never "comment below" for children.
+- Questions are gentle and kind: never shaming ("Are you a liar?"), always something a 6-year-old can answer in their head.
+- History: record the line-0 question as `"hook": "Question (moral): <the question>"`.
+
 ## 0. Setup (about 3 min)
 ```bash
 cd tech-shorts
@@ -49,7 +66,7 @@ Hill setting.
   hunting, traps that hurt, or scary chases longer than one line.
 - Track the series: each history entry gets `"series": "Panchatantra"` and `"tale": "<traditional tale name>"`;
   never repeat a tale already in history. Titles can name the tale, e.g. "The Monkey and the Crocodile | Panchatantra".
-- The variety rules below (lesson, main character, place/time, hook) still apply.
+- The variety rules below (lesson, main character, place/time, hook wording) still apply.
 
 - Read `channel/history.json`, `channel/explorer-history.json` and `channel/ideas.json`.
 - Numbers: Short = highest `eNN` in `src/scripts.json` + 1; long = highest `xNN` + 1.
@@ -57,7 +74,7 @@ Hill setting.
   curious, funny, kind and adventurous, calls viewers "little explorers". Rocky (grey rabbit) and Little Deer are in the cast too.
 - Choose: an unused idea, or a fresh premise you invent. Rules (vs. the last 2 days): a different lesson; a different
   main character than yesterday; at least one place or time of day (sunset/night/room) not used in the last 2 days;
-  a different opening hook type than yesterday (Discovery / Problem / Wish / Surprise / Question / Challenge).
+  the hook is ALWAYS a moral question (see "THE MORAL-QUESTION HOOK" above), worded differently from the last 2 days.
 - The premise must be rich enough for 5 minutes: a want, 2-3 tries or obstacles, a feeling, a turn, a warm ending.
 - Optional, max 3 web searches for inspiration. Never copy a story, characters or names, never use known/licensed characters.
 
@@ -66,6 +83,7 @@ Hill setting.
   12-16 lines, "Name: ..." for dialogue). Title with the main character's name, kebab-case slug.
 - LONG `xNN`: same story, same rules for words, kindness and safety as script.md, plus:
   - Line 0 is always Bobo's greeting: "Bobo: Hello, my little explorers! Bobo is back with another magical story. Are you ready? Let's begin!"
+  - Line 1 is Bobo's moral question to the little explorers (the hook, see above); line 2 introduces the tale.
   - 65-95 lines, 620-760 words (~5 min at the kids' pace). Short lines (max ~14 words), about half narration, half dialogue.
   - Shape: greeting -> scene-setting (place, time, who) -> the want/problem -> 2-3 tries, each a little different, with
     feelings -> the turn -> the happy ending -> Bobo says the lesson in one warm sentence -> Bobo asks the little explorers
@@ -118,7 +136,7 @@ When `out/render-xNN.log` shows `render:` (check with `tail -c 300 out/render-xN
 Add `thumb: { ... }` to both episodes (see `src/kit/thumb.tsx`):
 - Best: `art` = a small component drawn just for the thumbnail: the main character BIG (size 1.1-1.5) with a strong,
   clear emotion, the story's hero prop, the scenery behind, NO stickers or text in the art. Or `frame` = a clean video frame.
-- `title` 2-5 big words that make a parent/kid curious (not the full video title), optional `sub` sticker (2-4 words),
+- `title` = the moral question, 2-6 big words ending in "?" (see the hook rule; not the full video title), `sub` sticker (2-4 words) teasing the story,
   `side` (wide only) = the side the title sits on, so characters are on the other side.
 - The long thumbnail and the Short cover must use different pictures and different words.
 ```bash
@@ -132,10 +150,10 @@ Write `channel/metadata/eNN.txt` (Short) and `channel/metadata/xNN.txt` (long) i
 `../BitsLogicReelAutomation/prompts/caption.md` for the YouTube part:
 ```
 TITLE
-<under 55 characters (long: under 70), main character's name, one emoji max>
+<under 55 characters (long: under 70): the moral question + the main character's name, one emoji max>
 
 DESCRIPTION
-<1-2 lines teasing the story>
+<line 1: the moral question to parents and kids; line 2: a tease of the story>
 Lesson: <for parents>
 <hashtags: Short -> 3-5 incl. #shorts #kidsstories ; long -> 3-5 incl. #kidsstories #bedtimestory, NO #shorts>
 
@@ -146,7 +164,7 @@ AUDIENCE
 Yes, it's made for kids
 
 INSTAGRAM CAPTION
-<written for parents: a hook line, 2-3 short lines about the story, "Lesson: ...", a soft call to action for parents
+<written for parents: a hook line that asks the moral question, 2-3 short lines about the story, "Lesson: ...", a soft call to action for parents
  (e.g. "Save this for story time 💛"), then 6-10 hashtags (e.g. #kidsstories #storytime #bedtimestories #moralstories
  #animatedstory #parentingtips + 2-3 story-specific). Under 2,200 characters. Never ask children to comment, follow or DM.>
 ```
