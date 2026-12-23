@@ -277,6 +277,6 @@ export default episode({
   world: "story",
   accent: "#60a5fa",
   flags: { pastel: true },
-  thumb: { art: CoverArt, title: "Oops! A BLUE jackal?", sub: "Can he hide it?", color: "#60a5fa" },
+  thumb: { art: CoverArt, title: "Why is Jaggu BLUE?", sub: "Can he keep his secret?", color: "#60a5fa" },
   scenes: [S0, S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15],
 });

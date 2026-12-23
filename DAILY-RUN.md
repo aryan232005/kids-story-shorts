@@ -8,7 +8,7 @@ Every day you make ONE new animated kids' story (ages 6-10) for Aryan's channel 
 |---|---|---|
 | Frame | 9:16 vertical, 1080x1920 (YouTube Shorts + Instagram Reels) | 16:9 landscape, 1920x1080 (normal YouTube video) |
 | Length | 45-60 s, never 60 s or more (target 45-57 s) | about 5 min (4:30-5:30) |
-| Script | 12-16 lines, 110-150 words | 65-95 lines, 620-760 words; line 0 = Bobo's greeting |
+| Script | 12-16 lines, 110-150 words; line 0 = hook question | 66-96 lines, 620-780 words; line 0 = Bobo's hook question, line 1 = greeting |
 | Thumbnail | 1080x1920 cover (`out/thumbs/eNN-thumb.jpg`) | 1280x720 (`out/thumbs/xNN-thumb.jpg`) |
 | Captions | `channel/metadata/eNN.txt` (YouTube + Instagram) | `channel/metadata/xNN.txt` (YouTube + Instagram) |
 | History | `channel/history.json` | `channel/explorer-history.json` |
@@ -21,22 +21,25 @@ This repo is the whole studio. Work in `tech-shorts/` (paths below are relative 
 the animator and the editor. Quality bar: something a parent would happily show their kid, and that doesn't look like
 yesterday's videos. The whole run takes about 3-4 hours (the long render alone is ~50 min on this 2-core machine), so keep moving.
 
-## THE MORAL-QUESTION HOOK (Aryan's standing rule, from 2026-12-23: applies to EVERY story)
-Every story opens with a hook that is a **question about the story's moral value**, asked straight to the viewer, so they
-stop scrolling and think "hmm, have I?". The thumbnail and the captions use the same idea. Examples:
+## THE QUESTION HOOK (Aryan's standing rule, from 2026-12-23: applies to EVERY video)
+EVERY video (Short AND long) starts with a hook: its very first line is a **question** asked straight to the viewer, so they
+stop scrolling and want to see what happens. Best: a question about the story's moral value or a "what would YOU do...?"
+about the story's big moment ("What would YOU do if you suddenly turned bright blue?"). Titles, thumbnails and captions must
+spark curiosity the same way (a question or a teaser that makes people want to watch), never just a plain label. Examples:
 honesty -> "Have you ever told a fib to look cool?"; be yourself -> "Would you pretend to be someone else to feel special?";
 patience -> "Can you wait when you really, really want something?"; sharing -> "Would you share your very last cookie?"
 - Short `eNN`, line 0: the moral question (one short line, under 4 s; a character or Bobo may ask it), and the picture shows
   the story's key moment at once (A6). The last line asks the viewer a matching question that loops back to it.
-- Long `xNN`: line 0 stays Bobo's greeting; line 1 = Bobo asks the little explorers the moral question
-  ("Little explorers, have you ever...?"), then line 2 introduces the tale. The ending question (before goodbye) returns to it.
-- Thumbnails: `title` = the moral question in 2-6 big words, ending with "?" (e.g. "Is pretending worth it?"); `sub` = a
-  short teaser of the story (e.g. "A jackal turns BLUE!"). Short cover and long thumbnail ask it in different words.
-- Captions: the YouTube TITLE asks the moral question (with the main character's name, e.g. "Would YOU Pretend to Be a King? |
-  Jaggu the Blue Jackal"); the DESCRIPTION's first line and the INSTAGRAM CAPTION's hook line are moral questions too
-  (different wording in each file). The question is for kids and parents to think about, never "comment below" for children.
+- Long `xNN`: line 0 = Bobo's hook question to the little explorers ("Little explorers, have you ever...?" /
+  "...what would YOU do if...?"), right after the channel intro; line 1 = Bobo's greeting; line 2 introduces the tale.
+  The ending question (before goodbye) returns to it. Line 0's scene shows the story's key moment at once.
+- Thumbnails: `title` = a curiosity question in 2-6 big words, ending with "?" (e.g. "Would YOU fib to be king?",
+  "Why is Jaggu BLUE?"); `sub` = a short teaser (e.g. "What happens next?"). Short cover and long thumbnail ask different questions.
+- Captions: the YouTube TITLE is a curiosity question with the main character's name (e.g. "Would YOU Pretend to Be a King? |
+  Jaggu the Blue Jackal"); the DESCRIPTION's first line and the INSTAGRAM CAPTION's hook line are curiosity questions too,
+  followed by a teaser that doesn't give away the ending (different wording in each file). The question is for kids and parents to think about, never "comment below" for children.
 - Questions are gentle and kind: never shaming ("Are you a liar?"), always something a 6-year-old can answer in their head.
-- History: record the line-0 question as `"hook": "Question (moral): <the question>"`.
+- History: record the line-0 question as `"hook": "Question: <the question>"`.
 
 ## 0. Setup (about 3 min)
 ```bash
@@ -74,16 +77,17 @@ Hill setting.
   curious, funny, kind and adventurous, calls viewers "little explorers". Rocky (grey rabbit) and Little Deer are in the cast too.
 - Choose: an unused idea, or a fresh premise you invent. Rules (vs. the last 2 days): a different lesson; a different
   main character than yesterday; at least one place or time of day (sunset/night/room) not used in the last 2 days;
-  the hook is ALWAYS a moral question (see "THE MORAL-QUESTION HOOK" above), worded differently from the last 2 days.
+  the hook is ALWAYS a curiosity question (see "THE QUESTION HOOK" above), worded differently from the last 2 days.
 - The premise must be rich enough for 5 minutes: a want, 2-3 tries or obstacles, a feeling, a turn, a warm ending.
 - Optional, max 3 web searches for inspiration. Never copy a story, characters or names, never use known/licensed characters.
 
 ## 2. Write both scripts
 - SHORT `eNN`: follow `../BitsLogicReelAutomation/prompts/script.md` exactly (cast from `src/cast.json`; 110-150 words,
   12-16 lines, "Name: ..." for dialogue). Title with the main character's name, kebab-case slug.
-- LONG `xNN`: same story, same rules for words, kindness and safety as script.md, plus:
-  - Line 0 is always Bobo's greeting: "Bobo: Hello, my little explorers! Bobo is back with another magical story. Are you ready? Let's begin!"
-  - Line 1 is Bobo's moral question to the little explorers (the hook, see above); line 2 introduces the tale.
+- LONG `xNN`: same story, same rules for words, kindness and safety as script.md, plus (66-96 lines with the hook):
+  - Line 0 is always Bobo's hook QUESTION to the little explorers (see THE QUESTION HOOK above).
+  - Line 1 is Bobo's greeting: "Bobo: Hello, my little explorers! Bobo is back with another magical story. Are you ready? Let's begin!"
+  - Line 2 introduces the tale.
   - 65-95 lines, 620-760 words (~5 min at the kids' pace). Short lines (max ~14 words), about half narration, half dialogue.
   - Shape: greeting -> scene-setting (place, time, who) -> the want/problem -> 2-3 tries, each a little different, with
     feelings -> the turn -> the happy ending -> Bobo says the lesson in one warm sentence -> Bobo asks the little explorers

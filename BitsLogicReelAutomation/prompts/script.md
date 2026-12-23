@@ -12,8 +12,8 @@ Format:
 - 12-16 lines, {{minWords}}-{{maxWords}} words total (~{{targetSeconds}} s when read slowly). One line = one animated scene.
 - A character's line starts with their name and a colon: "Pip: Look at this!" Every other line is the narrator.
   Only cast names may be used as speakers. Mix narration and dialogue (about half and half).
-- Line 0 = HOOK, under 4 seconds: a gentle QUESTION to the viewer about the story's moral value (e.g. "Have you ever pretended to be someone else?"),
-  never shaming. No "Once upon a time", no "Hi kids". (Aryan's standing rule; see DAILY-RUN.md "THE MORAL-QUESTION HOOK".)
+- Line 0 = HOOK, under 4 seconds: a QUESTION to the viewer that makes them curious: about the story's moral value or its big
+  moment (e.g. "Have you ever pretended to be someone else?", "What would YOU do if you turned bright blue?"), never shaming. No "Once upon a time", no "Hi kids". (Aryan's standing rule; see DAILY-RUN.md "THE QUESTION HOOK".)
 - Lines 1-3: who wants what, and the problem.
 - Middle: the character tries, makes a mistake or a choice, feels something (show feelings with simple words: sad, scared, proud).
 - Around line 10: the turn (an act of kindness, honesty, bravery... and what it leads to).

@@ -9,7 +9,7 @@
 // truth, says sorry; his friends thank him for the truth and like the real him. He runs to Tiku and Moti, everyone sings
 // together, the blue fades day by day, and Jaggu is happy being Jaggu.
 // Original ending softened: nobody chases or hurts him and nobody laughs at him; he tells the truth himself and is forgiven.
-// Places (new): Granny's yard at hot NOON (tub, blue wool on a line), the stream, the forest clearing with the big flat rock
+// Opens with Bobo's hook question (Aryan's rule from 2026-12-23), then the greeting. Places (new): Granny's yard at hot NOON (tub, blue wool on a line), the stream, the forest clearing with the big flat rock
 // (day and moonlit night), the moon hill. Frame 1920x1080, feet on GY = 800, captions y 846-1046. Props for the Short (e24) exported.
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
@@ -360,6 +360,17 @@ const Throne: React.FC<Who & { blue?: number; crown?: boolean }> = ({ blue = 1, 
 const hopY = (f: number, starts: number[], h = 50, d = 20) => starts.reduce((acc, s) => acc + (f >= s && f < s + d ? -Math.sin(((f - s) / d) * Math.PI) * h : 0), 0);
 
 /* ============================== scenes ============================== */
+
+// H  Bobo: "Little explorers, what would YOU do if you suddenly turned bright blue?"  (the hook question, before the greeting)
+const SH = () => { const { at, sec, frame } = useLine(); const b = ease(frame, at("blue"), 24); return <>
+  <AbsoluteFill style={{ background: "linear-gradient(180deg, #a3d98f 0%, #6dbb62 100%)" }} />
+  <Grass y={140} n={20} seed={5} /><Grass y={1000} n={20} seed={9} />
+  <Puddle x={1260} y={430} w={980} h={600} blue={b} ripple={0.4} sky={SKY.noon} />
+  <Bobo x={380} size={0.84} mood="excited" pose="point" look={[1, -0.2]} at={sec(0.05)} />
+  <T x={1260} y={100} size={80} bg="#7c3aed" rotate={-2} at={sec(0.05)}>What would YOU do...</T>
+  <Pop at={at("blue")}><T x={1260} y={790} size={100} color="#60a5fa" stroke rotate={2}>...if you turned BLUE?</T></Pop>
+  <Sparkles x={1260} y={430} at={at("blue")} spread={360} color="#bfdbfe" count={9} />
+</>; };
 
 // 0  Bobo's greeting
 const S0 = () => { const { at, sec, frame } = useLine(); return <>
@@ -1196,6 +1207,6 @@ export default episode({
   wide: true,
   accent: "#60a5fa",
   flags: {},
-  thumb: { art: ThumbArt, title: "The Sky King is... BLUE?", sub: "Panchatantra tale", side: "left", color: "#fde047" },
-  scenes: [S0, S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S30, S31, S32, S33, S34, S35, S36, S37, S38, S39, S40, S41, S42, S43, S44, S45, S46, S47, S48, S49, S50, S51, S52, S53, S54, S55, S56, S57, S58, S59, S60, S61, S62, S63, S64, S65, S66, S67, S68, S69, S70, S71, S72, S73, S74, S75, S76, S77, S78, S79, S80],
+  thumb: { art: ThumbArt, title: "Would YOU fib to be king?", sub: "A jackal turns BLUE!", side: "left", color: "#fde047" },
+  scenes: [SH, S0, S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S30, S31, S32, S33, S34, S35, S36, S37, S38, S39, S40, S41, S42, S43, S44, S45, S46, S47, S48, S49, S50, S51, S52, S53, S54, S55, S56, S57, S58, S59, S60, S61, S62, S63, S64, S65, S66, S67, S68, S69, S70, S71, S72, S73, S74, S75, S76, S77, S78, S79, S80],
 });
