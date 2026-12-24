@@ -216,5 +216,43 @@
   "short": "e24",
   "script": "daily run",
   "hook": "Question: Little explorers, what would YOU do if you suddenly turned bright blue?"
+ },
+ {
+  "episode": "x09",
+  "date": "2026-12-24",
+  "series": "Bobo the Story Explorer",
+  "tale_series": "Panchatantra",
+  "tale": "The Mice and the Elephants (the elephant herd and the mice who set them free)",
+  "format": "16:9, 5:03",
+  "title": "Chutki and the Giant Elephants | Panchatantra Full Story",
+  "lesson": "nobody is too small to help, and kindness always comes back",
+  "cast": [
+   "bobo",
+   "chutki",
+   "tinku",
+   "gajra",
+   "gullu",
+   "auntie",
+   "pip",
+   "rocky"
+  ],
+  "new_characters": [
+   "chutki",
+   "tinku",
+   "gajra",
+   "gullu",
+   "auntie"
+  ],
+  "places": [
+   "the mouse village under the old fig tree at pink DAWN (leaf-roof twig houses, pebble path; giant elephant feet stomp)",
+   "the lake in the morning (elephants splash and spray; the big round rock; Grandma Gajra bends low to listen)",
+   "the bamboo grove on a golden afternoon (twisty vines like a tangled net; a hundred mice nibble the herd free)",
+   "the meadow picnic (Bobo, Pip and Rocky) on a golden afternoon",
+   "the village at dusk with fireflies (the elephants help build the strongest little village; Gullu gives Chutki a ride)"
+  ],
+  "music": "gentle",
+  "short": "e25",
+  "script": "daily run",
+  "hook": "Question: Little explorers, have you ever felt too small to help?"
  }
 ]

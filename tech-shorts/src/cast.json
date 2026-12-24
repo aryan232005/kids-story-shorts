@@ -156,5 +156,51 @@
   "pitch": 1.15,
   "speed": 1.0,
   "personality": "Jaggu's gentle jackal friend, loves singing to the moon; wears a pink scarf in the videos (x08/e24)"
+ },
+ "chutki": {
+  "name": "Chutki",
+  "species": "mouse",
+  "color": "#cbb8a9",
+  "voice": "af_jessica",
+  "pitch": 1.22,
+  "speed": 1.0,
+  "personality": "the smallest mouse in the mouse village under the old fig tree; pink nose, round ears, loves building leafy houses; small but brave and polite; from the Panchatantra tale of the mice and the elephants (x09/e25)"
+ },
+ "tinku": {
+  "name": "Tinku",
+  "species": "mouse",
+  "color": "#a8a29e",
+  "voice": "bm_daniel",
+  "pitch": 1.28,
+  "speed": 1.02,
+  "personality": "Chutki's worried little mouse neighbour, a bit doubtful, cheers in the end (x09/e25)"
+ },
+ "gajra": {
+  "name": "Grandma Gajra",
+  "species": "elephant",
+  "color": "#a3aab8",
+  "voice": "bf_alice",
+  "pitch": 0.9,
+  "speed": 0.9,
+  "accent": "#f9fafb",
+  "personality": "the oldest, wisest elephant who leads the herd; slow, gentle and kind, wears a white jasmine flower garland; listens to small voices (x09/e25)"
+ },
+ "gullu": {
+  "name": "Gullu",
+  "species": "elephant",
+  "color": "#b8c0cc",
+  "voice": "am_adam",
+  "pitch": 1.25,
+  "speed": 1.0,
+  "personality": "playful baby elephant with floppy ears, Grandma Gajra's grandson; wonders how tiny mice could help, learns that tiny friends can be a big help (x09/e25)"
+ },
+ "auntie": {
+  "name": "Auntie Elephant",
+  "species": "elephant",
+  "color": "#959dab",
+  "voice": "af_sarah",
+  "pitch": 0.92,
+  "speed": 0.92,
+  "personality": "a kind grown-up elephant in Grandma Gajra's herd (no lines; x09/e25)"
  }
 }

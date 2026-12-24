@@ -465,5 +465,34 @@
   "music": "curious",
   "format": "9:16, 1080x1920",
   "long": "x08"
+ },
+ {
+  "episode": "e25",
+  "date": "2026-12-24",
+  "series": "Panchatantra",
+  "tale": "The Mice and the Elephants (the elephant herd and the mice who set them free)",
+  "title": "Chutki and the Giant Elephants",
+  "lesson": "nobody is too small to help",
+  "cast": [
+   "chutki",
+   "bobo",
+   "gajra",
+   "gullu"
+  ],
+  "new_characters": [
+   "chutki (tiny brave mouse)",
+   "gajra (Grandma Gajra, wise elephant who leads the herd, jasmine garland)",
+   "gullu (baby elephant)"
+  ],
+  "hook": "Question: Can a tiny mouse like me help a GIANT elephant?",
+  "places": [
+   "the bamboo grove on a golden afternoon (Grandma Gajra tangled in twisty vines, the mice nibble her free)",
+   "the mouse village under the old fig tree at pink DAWN (giant elephant feet: stomp, squish)",
+   "the lake with the big round rock (Chutki asks politely, Grandma Gajra bends low and says sorry)"
+  ],
+  "style": "storybook bright",
+  "music": "upbeat",
+  "format": "9:16, 1080x1920",
+  "long": "x09"
  }
 ]

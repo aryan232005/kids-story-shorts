@@ -1,0 +1,1008 @@
+{
+ "episode": "e25",
+ "fps": 60,
+ "total": 52.496,
+ "voice": "voice/e25.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "chutki",
+   "s": 0,
+   "e": 3.16,
+   "shown": "Can a tiny mouse like me help a GIANT elephant?",
+   "spoken": "Can a tiny mouse like me help a GIANT elephant?",
+   "words": [
+    {
+     "shown": "Can",
+     "spoken": "Can",
+     "s": 0.03,
+     "e": 0.284
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 0.284,
+     "e": 0.537
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 0.537,
+     "e": 0.979
+    },
+    {
+     "shown": "mouse",
+     "spoken": "mouse",
+     "s": 0.979,
+     "e": 1.232
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 1.232,
+     "e": 1.486
+    },
+    {
+     "shown": "me",
+     "spoken": "me",
+     "s": 1.486,
+     "e": 1.74
+    },
+    {
+     "shown": "help",
+     "spoken": "help",
+     "s": 1.74,
+     "e": 1.993
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 1.993,
+     "e": 2.247
+    },
+    {
+     "shown": "GIANT",
+     "spoken": "GIANT",
+     "s": 2.247,
+     "e": 2.501
+    },
+    {
+     "shown": "elephant?",
+     "spoken": "elephant?",
+     "s": 2.501,
+     "e": 3.13
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "bobo",
+   "s": 3.46,
+   "e": 6.38,
+   "shown": "Meet Chutki, from a Panchatantra tale!",
+   "spoken": "Meet Chutki, from a Panchatantra tale!",
+   "words": [
+    {
+     "shown": "Meet",
+     "spoken": "Meet",
+     "s": 3.49,
+     "e": 3.809
+    },
+    {
+     "shown": "Chutki,",
+     "spoken": "Chutki,",
+     "s": 3.809,
+     "e": 4.365
+    },
+    {
+     "shown": "from",
+     "spoken": "from",
+     "s": 4.365,
+     "e": 4.684
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 4.684,
+     "e": 5.003
+    },
+    {
+     "shown": "Panchatantra",
+     "spoken": "Panchatantra",
+     "s": 5.003,
+     "e": 6.031
+    },
+    {
+     "shown": "tale!",
+     "spoken": "tale!",
+     "s": 6.031,
+     "e": 6.35
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 6.68,
+   "e": 10.1,
+   "shown": "Every morning, the elephants stomped through her village. Squish!",
+   "spoken": "Every morning, the elephants stomped through her village. Squish!",
+   "words": [
+    {
+     "shown": "Every",
+     "spoken": "Every",
+     "s": 6.71,
+     "e": 7.298
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 7.298,
+     "e": 7.71
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 7.71,
+     "e": 7.947
+    },
+    {
+     "shown": "elephants",
+     "spoken": "elephants",
+     "s": 7.947,
+     "e": 8.535
+    },
+    {
+     "shown": "stomped",
+     "spoken": "stomped",
+     "s": 8.535,
+     "e": 8.947
+    },
+    {
+     "shown": "through",
+     "spoken": "through",
+     "s": 8.947,
+     "e": 9.184
+    },
+    {
+     "shown": "her",
+     "spoken": "her",
+     "s": 9.184,
+     "e": 9.421
+    },
+    {
+     "shown": "village.",
+     "spoken": "village.",
+     "s": 9.421,
+     "e": 9.833
+    },
+    {
+     "shown": "Squish!",
+     "spoken": "Squish!",
+     "s": 9.833,
+     "e": 10.07
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "chutki",
+   "s": 10.4,
+   "e": 13.22,
+   "shown": "Our houses! I'll ask them to walk another way.",
+   "spoken": "Our houses! I'll ask them to walk another way.",
+   "words": [
+    {
+     "shown": "Our",
+     "spoken": "Our",
+     "s": 10.43,
+     "e": 10.676
+    },
+    {
+     "shown": "houses!",
+     "spoken": "houses!",
+     "s": 10.676,
+     "e": 11.104
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 11.104,
+     "e": 11.35
+    },
+    {
+     "shown": "ask",
+     "spoken": "ask",
+     "s": 11.35,
+     "e": 11.596
+    },
+    {
+     "shown": "them",
+     "spoken": "them",
+     "s": 11.596,
+     "e": 11.842
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 11.842,
+     "e": 12.088
+    },
+    {
+     "shown": "walk",
+     "spoken": "walk",
+     "s": 12.088,
+     "e": 12.334
+    },
+    {
+     "shown": "another",
+     "spoken": "another",
+     "s": 12.334,
+     "e": 12.944
+    },
+    {
+     "shown": "way.",
+     "spoken": "way.",
+     "s": 12.944,
+     "e": 13.19
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "narrator",
+   "s": 13.52,
+   "e": 16.24,
+   "shown": "She hopped onto a big rock and squeaked her loudest.",
+   "spoken": "She hopped onto a big rock and squeaked her loudest.",
+   "words": [
+    {
+     "shown": "She",
+     "spoken": "She",
+     "s": 13.55,
+     "e": 13.755
+    },
+    {
+     "shown": "hopped",
+     "spoken": "hopped",
+     "s": 13.755,
+     "e": 14.112
+    },
+    {
+     "shown": "onto",
+     "spoken": "onto",
+     "s": 14.112,
+     "e": 14.47
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 14.47,
+     "e": 14.675
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 14.675,
+     "e": 14.88
+    },
+    {
+     "shown": "rock",
+     "spoken": "rock",
+     "s": 14.88,
+     "e": 15.085
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 15.085,
+     "e": 15.29
+    },
+    {
+     "shown": "squeaked",
+     "spoken": "squeaked",
+     "s": 15.29,
+     "e": 15.648
+    },
+    {
+     "shown": "her",
+     "spoken": "her",
+     "s": 15.648,
+     "e": 15.853
+    },
+    {
+     "shown": "loudest.",
+     "spoken": "loudest.",
+     "s": 15.853,
+     "e": 16.21
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "chutki",
+   "s": 16.54,
+   "e": 18.72,
+   "shown": "Please, could you take another path?",
+   "spoken": "Please, could you take another path?",
+   "words": [
+    {
+     "shown": "Please,",
+     "spoken": "Please,",
+     "s": 16.56,
+     "e": 16.845
+    },
+    {
+     "shown": "could",
+     "spoken": "could",
+     "s": 16.845,
+     "e": 17.129
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 17.129,
+     "e": 17.414
+    },
+    {
+     "shown": "take",
+     "spoken": "take",
+     "s": 17.414,
+     "e": 17.699
+    },
+    {
+     "shown": "another",
+     "spoken": "another",
+     "s": 17.699,
+     "e": 18.405
+    },
+    {
+     "shown": "path?",
+     "spoken": "path?",
+     "s": 18.405,
+     "e": 18.69
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "gajra",
+   "s": 19.02,
+   "e": 22.5,
+   "shown": "Oh dear, we never saw your houses! We're so sorry.",
+   "spoken": "Oh dear, we never saw your houses! We're so sorry.",
+   "words": [
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 19.05,
+     "e": 19.33
+    },
+    {
+     "shown": "dear,",
+     "spoken": "dear,",
+     "s": 19.33,
+     "e": 19.61
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 19.61,
+     "e": 19.889
+    },
+    {
+     "shown": "never",
+     "spoken": "never",
+     "s": 19.889,
+     "e": 20.377
+    },
+    {
+     "shown": "saw",
+     "spoken": "saw",
+     "s": 20.377,
+     "e": 20.656
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "s": 20.656,
+     "e": 20.936
+    },
+    {
+     "shown": "houses!",
+     "spoken": "houses!",
+     "s": 20.936,
+     "e": 21.423
+    },
+    {
+     "shown": "We're",
+     "spoken": "We're",
+     "s": 21.423,
+     "e": 21.703
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 21.703,
+     "e": 21.983
+    },
+    {
+     "shown": "sorry.",
+     "spoken": "sorry.",
+     "s": 21.983,
+     "e": 22.47
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "chutki",
+   "s": 22.8,
+   "e": 25.75,
+   "shown": "Thank you! If you ever need help, we'll help you too.",
+   "spoken": "Thank you! If you ever need help, we'll help you too.",
+   "words": [
+    {
+     "shown": "Thank",
+     "spoken": "Thank",
+     "s": 22.82,
+     "e": 23.067
+    },
+    {
+     "shown": "you!",
+     "spoken": "you!",
+     "s": 23.067,
+     "e": 23.314
+    },
+    {
+     "shown": "If",
+     "spoken": "If",
+     "s": 23.314,
+     "e": 23.561
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 23.561,
+     "e": 23.808
+    },
+    {
+     "shown": "ever",
+     "spoken": "ever",
+     "s": 23.808,
+     "e": 24.238
+    },
+    {
+     "shown": "need",
+     "spoken": "need",
+     "s": 24.238,
+     "e": 24.485
+    },
+    {
+     "shown": "help,",
+     "spoken": "help,",
+     "s": 24.485,
+     "e": 24.732
+    },
+    {
+     "shown": "we'll",
+     "spoken": "we'll",
+     "s": 24.732,
+     "e": 24.979
+    },
+    {
+     "shown": "help",
+     "spoken": "help",
+     "s": 24.979,
+     "e": 25.226
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 25.226,
+     "e": 25.473
+    },
+    {
+     "shown": "too.",
+     "spoken": "too.",
+     "s": 25.473,
+     "e": 25.72
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 26.05,
+   "e": 29.805,
+   "shown": "One day, the elephants walked into a tangle of twisty vines.",
+   "spoken": "One day, the elephants walked into a tangle of twisty vines.",
+   "words": [
+    {
+     "shown": "One",
+     "spoken": "One",
+     "s": 26.08,
+     "e": 26.34
+    },
+    {
+     "shown": "day,",
+     "spoken": "day,",
+     "s": 26.34,
+     "e": 26.6
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 26.83,
+     "e": 27.051
+    },
+    {
+     "shown": "elephants",
+     "spoken": "elephants",
+     "s": 27.051,
+     "e": 27.6
+    },
+    {
+     "shown": "walked",
+     "spoken": "walked",
+     "s": 27.6,
+     "e": 27.985
+    },
+    {
+     "shown": "into",
+     "spoken": "into",
+     "s": 27.985,
+     "e": 28.371
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 28.371,
+     "e": 28.592
+    },
+    {
+     "shown": "tangle",
+     "spoken": "tangle",
+     "s": 28.592,
+     "e": 28.813
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 28.813,
+     "e": 29.034
+    },
+    {
+     "shown": "twisty",
+     "spoken": "twisty",
+     "s": 29.034,
+     "e": 29.42
+    },
+    {
+     "shown": "vines.",
+     "spoken": "vines.",
+     "s": 29.42,
+     "e": 29.805
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "gajra",
+   "s": 30.105,
+   "e": 33.405,
+   "shown": "Pull! Oh no, the more we pull, the tighter they get!",
+   "spoken": "Pull! Oh no, the more we pull, the tighter they get!",
+   "words": [
+    {
+     "shown": "Pull!",
+     "spoken": "Pull!",
+     "s": 30.135,
+     "e": 30.411
+    },
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 30.411,
+     "e": 30.687
+    },
+    {
+     "shown": "no,",
+     "spoken": "no,",
+     "s": 30.687,
+     "e": 30.963
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 30.963,
+     "e": 31.239
+    },
+    {
+     "shown": "more",
+     "spoken": "more",
+     "s": 31.239,
+     "e": 31.514
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 31.514,
+     "e": 31.79
+    },
+    {
+     "shown": "pull,",
+     "spoken": "pull,",
+     "s": 31.79,
+     "e": 32.066
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 32.066,
+     "e": 32.342
+    },
+    {
+     "shown": "tighter",
+     "spoken": "tighter",
+     "s": 32.342,
+     "e": 32.823
+    },
+    {
+     "shown": "they",
+     "spoken": "they",
+     "s": 32.823,
+     "e": 33.099
+    },
+    {
+     "shown": "get!",
+     "spoken": "get!",
+     "s": 33.099,
+     "e": 33.375
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 33.705,
+   "e": 37.215,
+   "shown": "Baby Gullu ran to get Chutki. Thump, thump, thump!",
+   "spoken": "Baby Gullu ran to get Chutki. Thump, thump, thump!",
+   "words": [
+    {
+     "shown": "Baby",
+     "spoken": "Baby",
+     "s": 33.735,
+     "e": 34.27
+    },
+    {
+     "shown": "Gullu",
+     "spoken": "Gullu",
+     "s": 34.27,
+     "e": 34.805
+    },
+    {
+     "shown": "ran",
+     "spoken": "ran",
+     "s": 34.805,
+     "e": 35.112
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 35.112,
+     "e": 35.42
+    },
+    {
+     "shown": "get",
+     "spoken": "get",
+     "s": 35.42,
+     "e": 35.727
+    },
+    {
+     "shown": "Chutki.",
+     "spoken": "Chutki.",
+     "s": 35.727,
+     "e": 36.262
+    },
+    {
+     "shown": "Thump,",
+     "spoken": "Thump,",
+     "s": 36.262,
+     "e": 36.57
+    },
+    {
+     "shown": "thump,",
+     "spoken": "thump,",
+     "s": 36.57,
+     "e": 36.877
+    },
+    {
+     "shown": "thump!",
+     "spoken": "thump!",
+     "s": 36.877,
+     "e": 37.185
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "chutki",
+   "s": 37.515,
+   "e": 40.185,
+   "shown": "Everyone, come quick! Nibble, nibble, nibble!",
+   "spoken": "Everyone, come quick! Nibble, nibble, nibble!",
+   "words": [
+    {
+     "shown": "Everyone,",
+     "spoken": "Everyone,",
+     "s": 37.535,
+     "e": 38.404
+    },
+    {
+     "shown": "come",
+     "spoken": "come",
+     "s": 38.404,
+     "e": 38.754
+    },
+    {
+     "shown": "quick!",
+     "spoken": "quick!",
+     "s": 38.754,
+     "e": 39.104
+    },
+    {
+     "shown": "Nibble,",
+     "spoken": "Nibble,",
+     "s": 39.104,
+     "e": 39.454
+    },
+    {
+     "shown": "nibble,",
+     "spoken": "nibble,",
+     "s": 39.454,
+     "e": 39.804
+    },
+    {
+     "shown": "nibble!",
+     "spoken": "nibble!",
+     "s": 39.804,
+     "e": 40.155
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "narrator",
+   "s": 40.485,
+   "e": 43.595,
+   "shown": "Snip! Snap! One by one, the elephants stepped free!",
+   "spoken": "Snip! Snap! One by one, the elephants stepped free!",
+   "words": [
+    {
+     "shown": "Snip!",
+     "spoken": "Snip!",
+     "s": 40.515,
+     "e": 40.786
+    },
+    {
+     "shown": "Snap!",
+     "spoken": "Snap!",
+     "s": 40.786,
+     "e": 41.058
+    },
+    {
+     "shown": "One",
+     "spoken": "One",
+     "s": 41.058,
+     "e": 41.33
+    },
+    {
+     "shown": "by",
+     "spoken": "by",
+     "s": 41.33,
+     "e": 41.602
+    },
+    {
+     "shown": "one,",
+     "spoken": "one,",
+     "s": 41.602,
+     "e": 41.874
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 41.874,
+     "e": 42.145
+    },
+    {
+     "shown": "elephants",
+     "spoken": "elephants",
+     "s": 42.145,
+     "e": 42.82
+    },
+    {
+     "shown": "stepped",
+     "spoken": "stepped",
+     "s": 42.82,
+     "e": 43.293
+    },
+    {
+     "shown": "free!",
+     "spoken": "free!",
+     "s": 43.293,
+     "e": 43.565
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "gullu",
+   "s": 43.895,
+   "e": 46.206,
+   "shown": "Wow! Tiny friends can be a big help!",
+   "spoken": "Wow! Tiny friends can be a big help!",
+   "words": [
+    {
+     "shown": "Wow!",
+     "spoken": "Wow!",
+     "s": 43.925,
+     "e": 44.186
+    },
+    {
+     "shown": "Tiny",
+     "spoken": "Tiny",
+     "s": 44.186,
+     "e": 44.64
+    },
+    {
+     "shown": "friends",
+     "spoken": "friends",
+     "s": 44.64,
+     "e": 44.901
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 44.901,
+     "e": 45.162
+    },
+    {
+     "shown": "be",
+     "spoken": "be",
+     "s": 45.162,
+     "e": 45.423
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 45.423,
+     "e": 45.684
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 45.684,
+     "e": 45.945
+    },
+    {
+     "shown": "help!",
+     "spoken": "help!",
+     "s": 45.945,
+     "e": 46.206
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "bobo",
+   "s": 46.506,
+   "e": 48.626,
+   "shown": "Nobody is too small to help!",
+   "spoken": "Nobody is too small to help!",
+   "words": [
+    {
+     "shown": "Nobody",
+     "spoken": "Nobody",
+     "s": 46.536,
+     "e": 47.219
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 47.219,
+     "e": 47.494
+    },
+    {
+     "shown": "too",
+     "spoken": "too",
+     "s": 47.494,
+     "e": 47.77
+    },
+    {
+     "shown": "small",
+     "spoken": "small",
+     "s": 47.77,
+     "e": 48.045
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 48.045,
+     "e": 48.32
+    },
+    {
+     "shown": "help!",
+     "spoken": "help!",
+     "s": 48.32,
+     "e": 48.596
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "bobo",
+   "s": 48.926,
+   "e": 52.496,
+   "shown": "Little explorers, could YOU be a tiny helper today?",
+   "spoken": "Little explorers, could you be a tiny helper today?",
+   "words": [
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 48.956,
+     "e": 49.312
+    },
+    {
+     "shown": "explorers,",
+     "spoken": "explorers,",
+     "s": 49.312,
+     "e": 50.196
+    },
+    {
+     "shown": "could",
+     "spoken": "could",
+     "s": 50.486,
+     "e": 50.7
+    },
+    {
+     "shown": "YOU",
+     "spoken": "you",
+     "s": 50.7,
+     "e": 50.915
+    },
+    {
+     "shown": "be",
+     "spoken": "be",
+     "s": 50.915,
+     "e": 51.13
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 51.13,
+     "e": 51.345
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 51.345,
+     "e": 51.718
+    },
+    {
+     "shown": "helper",
+     "spoken": "helper",
+     "s": 51.718,
+     "e": 52.092
+    },
+    {
+     "shown": "today?",
+     "spoken": "today?",
+     "s": 52.092,
+     "e": 52.466
+    }
+   ]
+  }
+ ]
+}
