@@ -494,5 +494,31 @@
   "music": "upbeat",
   "format": "9:16, 1080x1920",
   "long": "x09"
+ },
+ {
+  "episode": "e26",
+  "date": "2026-12-25",
+  "series": "Panchatantra",
+  "tale": "The Monkey and the Crocodile (the jamun tree by the river)",
+  "title": "Bandu and the Crocodile",
+  "lesson": "when you feel scared, take a breath and think (real friends don't trick each other)",
+  "cast": [
+   "bandu",
+   "magru",
+   "bobo"
+  ],
+  "new_characters": [
+   "bandu (little monkey with a long curly tail, lives in the jamun tree)",
+   "magru (big green crocodile with the biggest smile on the river)"
+  ],
+  "hook": "Question: What would YOU do, stuck on a crocodile's back?",
+  "places": [
+   "the middle of the river in the sunny morning (Bandu on Magru's back, the jamun tree far behind, Magru's island far ahead)",
+   "the jamun tree on the grassy riverbank by the sparkly river (Bandu on his branch, Magru in the water, a basket of berries lowered on a rope)"
+  ],
+  "style": "storybook chapters",
+  "music": "playful",
+  "format": "9:16, 1080x1920",
+  "long": "x10"
  }
 ]

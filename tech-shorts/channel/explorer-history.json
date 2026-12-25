@@ -254,5 +254,36 @@
   "short": "e25",
   "script": "daily run",
   "hook": "Question: Little explorers, have you ever felt too small to help?"
+ },
+ {
+  "episode": "x10",
+  "date": "2026-12-25",
+  "series": "Bobo the Story Explorer",
+  "tale_series": "Panchatantra",
+  "tale": "The Monkey and the Crocodile (the jamun tree by the river)",
+  "format": "16:9, 5:00",
+  "title": "Bandu and the Crocodile | Panchatantra Full Story",
+  "lesson": "when you feel scared, take a big breath and think; real friends never trick each other",
+  "cast": [
+   "bobo",
+   "bandu",
+   "magru",
+   "pip"
+  ],
+  "new_characters": [
+   "bandu",
+   "magru"
+  ],
+  "hook": "Question: Little explorers, when something goes wrong, can YOU stay calm and think?",
+  "places": [
+   "the jamun tree by the sparkly river in the sunny MORNING (Bandu swings, throws berries, Magru's funny river stories)",
+   "the middle of the river (the tree shrinking behind, the island far ahead, the trick, the big breath)",
+   "Bobo's memory: 'When you feel scared, take a big breath, and think!'",
+   "Magru's reflection in the water",
+   "the riverbank at orange-pink SUNSET with Bobo and Pip (a basket of berries for everyone)"
+  ],
+  "music": "adventure",
+  "short": "e26",
+  "script": "daily run"
  }
 ]

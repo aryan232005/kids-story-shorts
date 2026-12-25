@@ -41,6 +41,8 @@ export const MOODS = {
   e24: { mood: "curious", seed: 4127 }, // blue jackal Short: puddle surprise, Sky King, moon howl, the real you
   x09: { mood: "gentle", seed: 4253 }, // Panchatantra #4, the mice and the elephants (16:9, ~5 min): pink dawn village, stomps, a brave squeak, a golden-afternoon rescue, fireflies
   e25: { mood: "upbeat", seed: 4391 }, // mice and elephants Short: stomp, squeak, nibble-nibble rescue, big-hearted finish
+  x10: { mood: "adventure", seed: 4517 }, // Panchatantra #5, the monkey and the crocodile (16:9, ~5 min): jamun tree morning, a river ride, a trick, a big calm breath, a sunset sorry
+  e26: { mood: "playful", seed: 4663 }, // monkey and crocodile Short: river ride, greedy grin, big breath, golden-berry escape
 };
 
 import { existsSync, statSync } from "node:fs";

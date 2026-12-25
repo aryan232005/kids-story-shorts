@@ -202,5 +202,23 @@
   "pitch": 0.92,
   "speed": 0.92,
   "personality": "a kind grown-up elephant in Grandma Gajra's herd (no lines; x09/e25)"
+ },
+ "bandu": {
+  "name": "Bandu",
+  "species": "monkey",
+  "color": "#b9773f",
+  "voice": "am_liam",
+  "pitch": 1.2,
+  "speed": 1.02,
+  "personality": "little monkey with a long curly tail and a cream face who lives in the jamun tree by the sparkly river; playful, generous (shares his berries), a quick thinker who learns to take a big breath when scared; from the Panchatantra tale of the monkey and the crocodile (x10/e26)"
+ },
+ "magru": {
+  "name": "Magru",
+  "species": "croc",
+  "color": "#4d9a4a",
+  "voice": "bm_george",
+  "pitch": 0.95,
+  "speed": 0.95,
+  "personality": "big green crocodile with the biggest smile on the river (no teeth showing); funny storyteller who loves sweet berries, gets a greedy idea and tricks his friend, then says sorry and learns to just ask (x10/e26)"
  }
 }

@@ -1,0 +1,5458 @@
+{
+ "episode": "x10",
+ "fps": 60,
+ "total": 293.501,
+ "voice": "voice/x10.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "bobo",
+   "s": 0,
+   "e": 4.88,
+   "shown": "Little explorers, when something goes wrong, can YOU stay calm and think?",
+   "spoken": "Little explorers, when something goes wrong, can you stay calm and think?",
+   "words": [
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 0.03,
+     "e": 0.791
+    },
+    {
+     "shown": "explorers,",
+     "spoken": "explorers,",
+     "s": 0.791,
+     "e": 2.68
+    },
+    {
+     "shown": "when",
+     "spoken": "when",
+     "s": 3.12,
+     "e": 3.41
+    },
+    {
+     "shown": "something",
+     "spoken": "something",
+     "s": 3.41,
+     "e": 4.13
+    },
+    {
+     "shown": "goes",
+     "spoken": "goes",
+     "s": 4.13,
+     "e": 4.42
+    },
+    {
+     "shown": "wrong,",
+     "spoken": "wrong,",
+     "s": 4.42,
+     "e": 4.71
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 4.83,
+     "e": 4.833
+    },
+    {
+     "shown": "YOU",
+     "spoken": "you",
+     "s": 4.833,
+     "e": 4.837
+    },
+    {
+     "shown": "stay",
+     "spoken": "stay",
+     "s": 4.837,
+     "e": 4.84
+    },
+    {
+     "shown": "calm",
+     "spoken": "calm",
+     "s": 4.84,
+     "e": 4.843
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 4.843,
+     "e": 4.847
+    },
+    {
+     "shown": "think?",
+     "spoken": "think?",
+     "s": 4.847,
+     "e": 4.85
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "bobo",
+   "s": 5.18,
+   "e": 13.1,
+   "shown": "Hello, my little explorers! Bobo is back with another magical story. Are you ready? Let's begin!",
+   "spoken": "Hello, my little explorers! Bobo is back with another magical story. Are you ready? Let's begin!",
+   "words": [
+    {
+     "shown": "Hello,",
+     "spoken": "Hello,",
+     "s": 5.21,
+     "e": 5.777
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 5.777,
+     "e": 6.102
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 6.102,
+     "e": 6.428
+    },
+    {
+     "shown": "explorers!",
+     "spoken": "explorers!",
+     "s": 6.428,
+     "e": 7.235
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 7.235,
+     "e": 7.802
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 7.802,
+     "e": 8.127
+    },
+    {
+     "shown": "back",
+     "spoken": "back",
+     "s": 8.127,
+     "e": 8.453
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 8.453,
+     "e": 8.778
+    },
+    {
+     "shown": "another",
+     "spoken": "another",
+     "s": 8.778,
+     "e": 9.586
+    },
+    {
+     "shown": "magical",
+     "spoken": "magical",
+     "s": 9.586,
+     "e": 10.394
+    },
+    {
+     "shown": "story.",
+     "spoken": "story.",
+     "s": 10.394,
+     "e": 10.96
+    },
+    {
+     "shown": "Are",
+     "spoken": "Are",
+     "s": 10.96,
+     "e": 11.286
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 11.286,
+     "e": 11.611
+    },
+    {
+     "shown": "ready?",
+     "spoken": "ready?",
+     "s": 11.611,
+     "e": 12.178
+    },
+    {
+     "shown": "Let's",
+     "spoken": "Let's",
+     "s": 12.178,
+     "e": 12.503
+    },
+    {
+     "shown": "begin!",
+     "spoken": "begin!",
+     "s": 12.503,
+     "e": 13.07
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "bobo",
+   "s": 13.4,
+   "e": 19.07,
+   "shown": "Today's story is a Panchatantra tale, a very old story from India.",
+   "spoken": "Today's story is a Panchatantra tale, a very old story from India.",
+   "words": [
+    {
+     "shown": "Today's",
+     "spoken": "Today's",
+     "s": 13.43,
+     "e": 13.975
+    },
+    {
+     "shown": "story",
+     "spoken": "story",
+     "s": 13.975,
+     "e": 14.52
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 14.52,
+     "e": 14.832
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 14.832,
+     "e": 15.145
+    },
+    {
+     "shown": "Panchatantra",
+     "spoken": "Panchatantra",
+     "s": 15.145,
+     "e": 16.154
+    },
+    {
+     "shown": "tale,",
+     "spoken": "tale,",
+     "s": 16.154,
+     "e": 16.467
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 16.467,
+     "e": 16.78
+    },
+    {
+     "shown": "very",
+     "spoken": "very",
+     "s": 16.78,
+     "e": 17.325
+    },
+    {
+     "shown": "old",
+     "spoken": "old",
+     "s": 17.325,
+     "e": 17.637
+    },
+    {
+     "shown": "story",
+     "spoken": "story",
+     "s": 17.637,
+     "e": 18.182
+    },
+    {
+     "shown": "from",
+     "spoken": "from",
+     "s": 18.182,
+     "e": 18.495
+    },
+    {
+     "shown": "India.",
+     "spoken": "India.",
+     "s": 18.495,
+     "e": 19.04
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "bobo",
+   "s": 19.37,
+   "e": 24.1,
+   "shown": "It's about a clever monkey and a crocodile with a very big smile!",
+   "spoken": "It's about a clever monkey and a crocodile with a very big smile!",
+   "words": [
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "s": 19.4,
+     "e": 19.668
+    },
+    {
+     "shown": "about",
+     "spoken": "about",
+     "s": 19.668,
+     "e": 20.134
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 20.134,
+     "e": 20.401
+    },
+    {
+     "shown": "clever",
+     "spoken": "clever",
+     "s": 20.401,
+     "e": 20.867
+    },
+    {
+     "shown": "monkey",
+     "spoken": "monkey",
+     "s": 20.867,
+     "e": 21.333
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 21.333,
+     "e": 21.601
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 21.601,
+     "e": 21.869
+    },
+    {
+     "shown": "crocodile",
+     "spoken": "crocodile",
+     "s": 21.869,
+     "e": 22.533
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 22.533,
+     "e": 22.801
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 22.801,
+     "e": 23.069
+    },
+    {
+     "shown": "very",
+     "spoken": "very",
+     "s": 23.069,
+     "e": 23.535
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 23.535,
+     "e": 23.802
+    },
+    {
+     "shown": "smile!",
+     "spoken": "smile!",
+     "s": 23.802,
+     "e": 24.07
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "narrator",
+   "s": 24.4,
+   "e": 27.37,
+   "shown": "By a sparkly river, there stood a tall jamun tree.",
+   "spoken": "By a sparkly river, there stood a tall jamun tree.",
+   "words": [
+    {
+     "shown": "By",
+     "spoken": "By",
+     "s": 24.43,
+     "e": 24.607
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 24.607,
+     "e": 24.784
+    },
+    {
+     "shown": "sparkly",
+     "spoken": "sparkly",
+     "s": 24.784,
+     "e": 25.092
+    },
+    {
+     "shown": "river,",
+     "spoken": "river,",
+     "s": 25.092,
+     "e": 25.4
+    },
+    {
+     "shown": "there",
+     "spoken": "there",
+     "s": 25.7,
+     "e": 25.943
+    },
+    {
+     "shown": "stood",
+     "spoken": "stood",
+     "s": 25.943,
+     "e": 26.187
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 26.187,
+     "e": 26.43
+    },
+    {
+     "shown": "tall",
+     "spoken": "tall",
+     "s": 26.43,
+     "e": 26.673
+    },
+    {
+     "shown": "jamun",
+     "spoken": "jamun",
+     "s": 26.673,
+     "e": 27.097
+    },
+    {
+     "shown": "tree.",
+     "spoken": "tree.",
+     "s": 27.097,
+     "e": 27.34
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "narrator",
+   "s": 27.67,
+   "e": 31.095,
+   "shown": "Its branches were full of sweet, purple jamun berries.",
+   "spoken": "Its branches were full of sweet, purple jamun berries.",
+   "words": [
+    {
+     "shown": "Its",
+     "spoken": "Its",
+     "s": 27.7,
+     "e": 27.955
+    },
+    {
+     "shown": "branches",
+     "spoken": "branches",
+     "s": 27.955,
+     "e": 28.399
+    },
+    {
+     "shown": "were",
+     "spoken": "were",
+     "s": 28.399,
+     "e": 28.655
+    },
+    {
+     "shown": "full",
+     "spoken": "full",
+     "s": 28.655,
+     "e": 28.91
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 28.91,
+     "e": 29.165
+    },
+    {
+     "shown": "sweet,",
+     "spoken": "sweet,",
+     "s": 29.165,
+     "e": 29.42
+    },
+    {
+     "shown": "purple",
+     "spoken": "purple",
+     "s": 29.72,
+     "e": 30.027
+    },
+    {
+     "shown": "jamun",
+     "spoken": "jamun",
+     "s": 30.027,
+     "e": 30.561
+    },
+    {
+     "shown": "berries.",
+     "spoken": "berries.",
+     "s": 30.561,
+     "e": 31.095
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 31.395,
+   "e": 35.495,
+   "shown": "High in the tree lived Bandu, a little monkey with a long, curly tail.",
+   "spoken": "High in the tree lived Bandu, a little monkey with a long, curly tail.",
+   "words": [
+    {
+     "shown": "High",
+     "spoken": "High",
+     "s": 31.425,
+     "e": 31.663
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 31.663,
+     "e": 31.901
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 31.901,
+     "e": 32.139
+    },
+    {
+     "shown": "tree",
+     "spoken": "tree",
+     "s": 32.139,
+     "e": 32.377
+    },
+    {
+     "shown": "lived",
+     "spoken": "lived",
+     "s": 32.377,
+     "e": 32.792
+    },
+    {
+     "shown": "Bandu,",
+     "spoken": "Bandu,",
+     "s": 32.792,
+     "e": 33.207
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 33.207,
+     "e": 33.445
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 33.445,
+     "e": 33.683
+    },
+    {
+     "shown": "monkey",
+     "spoken": "monkey",
+     "s": 33.683,
+     "e": 34.097
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 34.097,
+     "e": 34.336
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 34.336,
+     "e": 34.574
+    },
+    {
+     "shown": "long,",
+     "spoken": "long,",
+     "s": 34.574,
+     "e": 34.812
+    },
+    {
+     "shown": "curly",
+     "spoken": "curly",
+     "s": 34.812,
+     "e": 35.227
+    },
+    {
+     "shown": "tail.",
+     "spoken": "tail.",
+     "s": 35.227,
+     "e": 35.465
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "bandu",
+   "s": 35.795,
+   "e": 38.225,
+   "shown": "Good morning, river! Good morning, berries!",
+   "spoken": "Good morning, river! Good morning, berries!",
+   "words": [
+    {
+     "shown": "Good",
+     "spoken": "Good",
+     "s": 35.825,
+     "e": 36.089
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 36.089,
+     "e": 36.549
+    },
+    {
+     "shown": "river!",
+     "spoken": "river!",
+     "s": 36.549,
+     "e": 37.01
+    },
+    {
+     "shown": "Good",
+     "spoken": "Good",
+     "s": 37.01,
+     "e": 37.274
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 37.274,
+     "e": 37.734
+    },
+    {
+     "shown": "berries!",
+     "spoken": "berries!",
+     "s": 37.734,
+     "e": 38.195
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 38.525,
+   "e": 41.635,
+   "shown": "Bandu loved to swing from branch to branch. Wheee!",
+   "spoken": "Bandu loved to swing from branch to branch. Wheee!",
+   "words": [
+    {
+     "shown": "Bandu",
+     "spoken": "Bandu",
+     "s": 38.555,
+     "e": 38.971
+    },
+    {
+     "shown": "loved",
+     "spoken": "loved",
+     "s": 38.971,
+     "e": 39.388
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 39.388,
+     "e": 39.628
+    },
+    {
+     "shown": "swing",
+     "spoken": "swing",
+     "s": 39.628,
+     "e": 39.867
+    },
+    {
+     "shown": "from",
+     "spoken": "from",
+     "s": 39.867,
+     "e": 40.106
+    },
+    {
+     "shown": "branch",
+     "spoken": "branch",
+     "s": 40.106,
+     "e": 40.346
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 40.346,
+     "e": 40.585
+    },
+    {
+     "shown": "branch.",
+     "spoken": "branch.",
+     "s": 40.585,
+     "e": 40.825
+    },
+    {
+     "shown": "Wheee!",
+     "spoken": "Wheee!",
+     "s": 41.225,
+     "e": 41.605
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 41.935,
+   "e": 45.815,
+   "shown": "One sunny morning, a big green crocodile swam up to the tree.",
+   "spoken": "One sunny morning, a big green crocodile swam up to the tree.",
+   "words": [
+    {
+     "shown": "One",
+     "spoken": "One",
+     "s": 41.965,
+     "e": 42.188
+    },
+    {
+     "shown": "sunny",
+     "spoken": "sunny",
+     "s": 42.188,
+     "e": 42.576
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 42.576,
+     "e": 42.965
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 43.375,
+     "e": 43.605
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 43.605,
+     "e": 43.835
+    },
+    {
+     "shown": "green",
+     "spoken": "green",
+     "s": 43.835,
+     "e": 44.064
+    },
+    {
+     "shown": "crocodile",
+     "spoken": "crocodile",
+     "s": 44.064,
+     "e": 44.635
+    },
+    {
+     "shown": "swam",
+     "spoken": "swam",
+     "s": 44.635,
+     "e": 44.865
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 44.865,
+     "e": 45.095
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 45.095,
+     "e": 45.325
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 45.325,
+     "e": 45.555
+    },
+    {
+     "shown": "tree.",
+     "spoken": "tree.",
+     "s": 45.555,
+     "e": 45.785
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 46.115,
+   "e": 49.615,
+   "shown": "His name was Magru, and he had the biggest smile on the river.",
+   "spoken": "His name was Magru, and he had the biggest smile on the river.",
+   "words": [
+    {
+     "shown": "His",
+     "spoken": "His",
+     "s": 46.145,
+     "e": 46.381
+    },
+    {
+     "shown": "name",
+     "spoken": "name",
+     "s": 46.381,
+     "e": 46.617
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 46.617,
+     "e": 46.853
+    },
+    {
+     "shown": "Magru,",
+     "spoken": "Magru,",
+     "s": 46.853,
+     "e": 47.265
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 47.625,
+     "e": 47.812
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 47.812,
+     "e": 47.999
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 47.999,
+     "e": 48.186
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 48.186,
+     "e": 48.373
+    },
+    {
+     "shown": "biggest",
+     "spoken": "biggest",
+     "s": 48.373,
+     "e": 48.698
+    },
+    {
+     "shown": "smile",
+     "spoken": "smile",
+     "s": 48.698,
+     "e": 48.885
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 48.885,
+     "e": 49.072
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 49.072,
+     "e": 49.259
+    },
+    {
+     "shown": "river.",
+     "spoken": "river.",
+     "s": 49.259,
+     "e": 49.585
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "magru",
+   "s": 49.915,
+   "e": 53.195,
+   "shown": "Hello up there! Those berries smell delicious!",
+   "spoken": "Hello up there! Those berries smell delicious!",
+   "words": [
+    {
+     "shown": "Hello",
+     "spoken": "Hello",
+     "s": 49.945,
+     "e": 50.507
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 50.507,
+     "e": 50.83
+    },
+    {
+     "shown": "there!",
+     "spoken": "there!",
+     "s": 50.83,
+     "e": 51.154
+    },
+    {
+     "shown": "Those",
+     "spoken": "Those",
+     "s": 51.154,
+     "e": 51.477
+    },
+    {
+     "shown": "berries",
+     "spoken": "berries",
+     "s": 51.477,
+     "e": 52.039
+    },
+    {
+     "shown": "smell",
+     "spoken": "smell",
+     "s": 52.039,
+     "e": 52.363
+    },
+    {
+     "shown": "delicious!",
+     "spoken": "delicious!",
+     "s": 52.363,
+     "e": 53.165
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "bandu",
+   "s": 53.495,
+   "e": 55.105,
+   "shown": "Would you like some? Catch!",
+   "spoken": "Would you like some? Catch!",
+   "words": [
+    {
+     "shown": "Would",
+     "spoken": "Would",
+     "s": 53.525,
+     "e": 53.835
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 53.835,
+     "e": 54.145
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 54.145,
+     "e": 54.455
+    },
+    {
+     "shown": "some?",
+     "spoken": "some?",
+     "s": 54.455,
+     "e": 54.765
+    },
+    {
+     "shown": "Catch!",
+     "spoken": "Catch!",
+     "s": 54.765,
+     "e": 55.075
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 55.405,
+   "e": 58.242,
+   "shown": "Plop! A berry landed right in Magru's mouth.",
+   "spoken": "Plop! A berry landed right in Magru's mouth.",
+   "words": [
+    {
+     "shown": "Plop!",
+     "spoken": "Plop!",
+     "s": 55.435,
+     "e": 55.709
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 55.709,
+     "e": 55.984
+    },
+    {
+     "shown": "berry",
+     "spoken": "berry",
+     "s": 55.984,
+     "e": 56.462
+    },
+    {
+     "shown": "landed",
+     "spoken": "landed",
+     "s": 56.462,
+     "e": 56.94
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 56.94,
+     "e": 57.215
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 57.215,
+     "e": 57.489
+    },
+    {
+     "shown": "Magru's",
+     "spoken": "Magru's",
+     "s": 57.489,
+     "e": 57.967
+    },
+    {
+     "shown": "mouth.",
+     "spoken": "mouth.",
+     "s": 57.967,
+     "e": 58.242
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "magru",
+   "s": 58.542,
+   "e": 62.312,
+   "shown": "Mmm! That's the sweetest berry I've ever tasted!",
+   "spoken": "Mmm! That's the sweetest berry I've ever tasted!",
+   "words": [
+    {
+     "shown": "Mmm!",
+     "spoken": "Mmm!",
+     "s": 58.572,
+     "e": 58.91
+    },
+    {
+     "shown": "That's",
+     "spoken": "That's",
+     "s": 58.91,
+     "e": 59.249
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 59.249,
+     "e": 59.587
+    },
+    {
+     "shown": "sweetest",
+     "spoken": "sweetest",
+     "s": 59.587,
+     "e": 60.176
+    },
+    {
+     "shown": "berry",
+     "spoken": "berry",
+     "s": 60.176,
+     "e": 60.765
+    },
+    {
+     "shown": "I've",
+     "spoken": "I've",
+     "s": 60.765,
+     "e": 61.104
+    },
+    {
+     "shown": "ever",
+     "spoken": "ever",
+     "s": 61.104,
+     "e": 61.693
+    },
+    {
+     "shown": "tasted!",
+     "spoken": "tasted!",
+     "s": 61.693,
+     "e": 62.282
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "narrator",
+   "s": 62.612,
+   "e": 65.712,
+   "shown": "Bandu threw down more berries. One, two, three, ten!",
+   "spoken": "Bandu threw down more berries. One, two, three, ten!",
+   "words": [
+    {
+     "shown": "Bandu",
+     "spoken": "Bandu",
+     "s": 62.642,
+     "e": 63.147
+    },
+    {
+     "shown": "threw",
+     "spoken": "threw",
+     "s": 63.147,
+     "e": 63.437
+    },
+    {
+     "shown": "down",
+     "spoken": "down",
+     "s": 63.437,
+     "e": 63.727
+    },
+    {
+     "shown": "more",
+     "spoken": "more",
+     "s": 63.727,
+     "e": 64.017
+    },
+    {
+     "shown": "berries.",
+     "spoken": "berries.",
+     "s": 64.017,
+     "e": 64.522
+    },
+    {
+     "shown": "One,",
+     "spoken": "One,",
+     "s": 64.522,
+     "e": 64.812
+    },
+    {
+     "shown": "two,",
+     "spoken": "two,",
+     "s": 64.812,
+     "e": 65.102
+    },
+    {
+     "shown": "three,",
+     "spoken": "three,",
+     "s": 65.102,
+     "e": 65.392
+    },
+    {
+     "shown": "ten!",
+     "spoken": "ten!",
+     "s": 65.392,
+     "e": 65.682
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "speaker": "narrator",
+   "s": 66.012,
+   "e": 69.412,
+   "shown": "From that day on, Magru came to the tree every morning.",
+   "spoken": "From that day on, Magru came to the tree every morning.",
+   "words": [
+    {
+     "shown": "From",
+     "spoken": "From",
+     "s": 66.042,
+     "e": 66.284
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 66.284,
+     "e": 66.527
+    },
+    {
+     "shown": "day",
+     "spoken": "day",
+     "s": 66.527,
+     "e": 66.769
+    },
+    {
+     "shown": "on,",
+     "spoken": "on,",
+     "s": 66.769,
+     "e": 67.012
+    },
+    {
+     "shown": "Magru",
+     "spoken": "Magru",
+     "s": 67.382,
+     "e": 67.731
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 67.731,
+     "e": 67.932
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 67.932,
+     "e": 68.133
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 68.133,
+     "e": 68.334
+    },
+    {
+     "shown": "tree",
+     "spoken": "tree",
+     "s": 68.334,
+     "e": 68.534
+    },
+    {
+     "shown": "every",
+     "spoken": "every",
+     "s": 68.534,
+     "e": 69.033
+    },
+    {
+     "shown": "morning.",
+     "spoken": "morning.",
+     "s": 69.033,
+     "e": 69.382
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "speaker": "narrator",
+   "s": 69.712,
+   "e": 73.488,
+   "shown": "Bandu shared his berries, and Magru told funny river stories.",
+   "spoken": "Bandu shared his berries, and Magru told funny river stories.",
+   "words": [
+    {
+     "shown": "Bandu",
+     "spoken": "Bandu",
+     "s": 69.742,
+     "e": 70.139
+    },
+    {
+     "shown": "shared",
+     "spoken": "shared",
+     "s": 70.139,
+     "e": 70.537
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 70.537,
+     "e": 70.765
+    },
+    {
+     "shown": "berries,",
+     "spoken": "berries,",
+     "s": 70.765,
+     "e": 71.162
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 71.482,
+     "e": 71.706
+    },
+    {
+     "shown": "Magru",
+     "spoken": "Magru",
+     "s": 71.706,
+     "e": 72.095
+    },
+    {
+     "shown": "told",
+     "spoken": "told",
+     "s": 72.095,
+     "e": 72.319
+    },
+    {
+     "shown": "funny",
+     "spoken": "funny",
+     "s": 72.319,
+     "e": 72.709
+    },
+    {
+     "shown": "river",
+     "spoken": "river",
+     "s": 72.709,
+     "e": 73.098
+    },
+    {
+     "shown": "stories.",
+     "spoken": "stories.",
+     "s": 73.098,
+     "e": 73.488
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "speaker": "magru",
+   "s": 73.788,
+   "e": 78.468,
+   "shown": "Once, a little fish tickled my nose. Ah... ah... ah-choo!",
+   "spoken": "Once, a little fish tickled my nose. Ah... ah... ah-choo!",
+   "words": [
+    {
+     "shown": "Once,",
+     "spoken": "Once,",
+     "s": 73.818,
+     "e": 74.22
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 74.22,
+     "e": 74.623
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 74.623,
+     "e": 75.025
+    },
+    {
+     "shown": "fish",
+     "spoken": "fish",
+     "s": 75.025,
+     "e": 75.428
+    },
+    {
+     "shown": "tickled",
+     "spoken": "tickled",
+     "s": 75.428,
+     "e": 76.128
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 76.128,
+     "e": 76.53
+    },
+    {
+     "shown": "nose.",
+     "spoken": "nose.",
+     "s": 76.53,
+     "e": 76.933
+    },
+    {
+     "shown": "Ah...",
+     "spoken": "Ah...",
+     "s": 76.933,
+     "e": 77.335
+    },
+    {
+     "shown": "ah...",
+     "spoken": "ah...",
+     "s": 77.335,
+     "e": 77.738
+    },
+    {
+     "shown": "ah-choo!",
+     "spoken": "ah-choo!",
+     "s": 77.738,
+     "e": 78.438
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "speaker": "bandu",
+   "s": 78.768,
+   "e": 80.638,
+   "shown": "Ha ha! Tell me another one!",
+   "spoken": "Ha ha! Tell me another one!",
+   "words": [
+    {
+     "shown": "Ha",
+     "spoken": "Ha",
+     "s": 78.798,
+     "e": 79.04
+    },
+    {
+     "shown": "ha!",
+     "spoken": "ha!",
+     "s": 79.04,
+     "e": 79.282
+    },
+    {
+     "shown": "Tell",
+     "spoken": "Tell",
+     "s": 79.282,
+     "e": 79.524
+    },
+    {
+     "shown": "me",
+     "spoken": "me",
+     "s": 79.524,
+     "e": 79.766
+    },
+    {
+     "shown": "another",
+     "spoken": "another",
+     "s": 79.766,
+     "e": 80.366
+    },
+    {
+     "shown": "one!",
+     "spoken": "one!",
+     "s": 80.366,
+     "e": 80.608
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "speaker": "narrator",
+   "s": 80.938,
+   "e": 84.138,
+   "shown": "They laughed and laughed, and soon they were the best of friends.",
+   "spoken": "They laughed and laughed, and soon they were the best of friends.",
+   "words": [
+    {
+     "shown": "They",
+     "spoken": "They",
+     "s": 80.968,
+     "e": 81.194
+    },
+    {
+     "shown": "laughed",
+     "spoken": "laughed",
+     "s": 81.194,
+     "e": 81.588
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 81.588,
+     "e": 81.814
+    },
+    {
+     "shown": "laughed,",
+     "spoken": "laughed,",
+     "s": 81.814,
+     "e": 82.208
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 82.488,
+     "e": 82.694
+    },
+    {
+     "shown": "soon",
+     "spoken": "soon",
+     "s": 82.694,
+     "e": 82.9
+    },
+    {
+     "shown": "they",
+     "spoken": "they",
+     "s": 82.9,
+     "e": 83.107
+    },
+    {
+     "shown": "were",
+     "spoken": "were",
+     "s": 83.107,
+     "e": 83.313
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 83.313,
+     "e": 83.519
+    },
+    {
+     "shown": "best",
+     "spoken": "best",
+     "s": 83.519,
+     "e": 83.725
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 83.725,
+     "e": 83.932
+    },
+    {
+     "shown": "friends.",
+     "spoken": "friends.",
+     "s": 83.932,
+     "e": 84.138
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "speaker": "narrator",
+   "s": 84.438,
+   "e": 86.328,
+   "shown": "But Magru had a greedy little wish.",
+   "spoken": "But Magru had a greedy little wish.",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 84.468,
+     "e": 84.684
+    },
+    {
+     "shown": "Magru",
+     "spoken": "Magru",
+     "s": 84.684,
+     "e": 85.059
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 85.059,
+     "e": 85.275
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 85.275,
+     "e": 85.491
+    },
+    {
+     "shown": "greedy",
+     "spoken": "greedy",
+     "s": 85.491,
+     "e": 85.866
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 85.866,
+     "e": 86.082
+    },
+    {
+     "shown": "wish.",
+     "spoken": "wish.",
+     "s": 86.082,
+     "e": 86.298
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "speaker": "magru",
+   "s": 86.628,
+   "e": 90.498,
+   "shown": "I can't climb trees. I always have to wait for Bandu.",
+   "spoken": "I can't climb trees. I always have to wait for Bandu.",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 86.648,
+     "e": 87.038
+    },
+    {
+     "shown": "can't",
+     "spoken": "can't",
+     "s": 87.038,
+     "e": 87.428
+    },
+    {
+     "shown": "climb",
+     "spoken": "climb",
+     "s": 87.428,
+     "e": 87.818
+    },
+    {
+     "shown": "trees.",
+     "spoken": "trees.",
+     "s": 87.818,
+     "e": 88.208
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 88.568,
+     "e": 88.792
+    },
+    {
+     "shown": "always",
+     "spoken": "always",
+     "s": 88.792,
+     "e": 89.182
+    },
+    {
+     "shown": "have",
+     "spoken": "have",
+     "s": 89.182,
+     "e": 89.406
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 89.406,
+     "e": 89.63
+    },
+    {
+     "shown": "wait",
+     "spoken": "wait",
+     "s": 89.63,
+     "e": 89.854
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 89.854,
+     "e": 90.078
+    },
+    {
+     "shown": "Bandu.",
+     "spoken": "Bandu.",
+     "s": 90.078,
+     "e": 90.468
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "speaker": "magru",
+   "s": 90.798,
+   "e": 95.428,
+   "shown": "If Bandu lived on my island, he could pick berries just for me!",
+   "spoken": "If Bandu lived on my island, he could pick berries just for me!",
+   "words": [
+    {
+     "shown": "If",
+     "spoken": "If",
+     "s": 90.818,
+     "e": 91.105
+    },
+    {
+     "shown": "Bandu",
+     "spoken": "Bandu",
+     "s": 91.105,
+     "e": 91.604
+    },
+    {
+     "shown": "lived",
+     "spoken": "lived",
+     "s": 91.604,
+     "e": 92.104
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 92.104,
+     "e": 92.391
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 92.391,
+     "e": 92.678
+    },
+    {
+     "shown": "island,",
+     "spoken": "island,",
+     "s": 92.678,
+     "e": 93.177
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 93.177,
+     "e": 93.464
+    },
+    {
+     "shown": "could",
+     "spoken": "could",
+     "s": 93.464,
+     "e": 93.751
+    },
+    {
+     "shown": "pick",
+     "spoken": "pick",
+     "s": 93.751,
+     "e": 94.038
+    },
+    {
+     "shown": "berries",
+     "spoken": "berries",
+     "s": 94.038,
+     "e": 94.537
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 94.537,
+     "e": 94.824
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 94.824,
+     "e": 95.111
+    },
+    {
+     "shown": "me!",
+     "spoken": "me!",
+     "s": 95.111,
+     "e": 95.398
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "speaker": "narrator",
+   "s": 95.728,
+   "e": 97.468,
+   "shown": "So Magru made a sneaky plan.",
+   "spoken": "So Magru made a sneaky plan.",
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "s": 95.758,
+     "e": 95.983
+    },
+    {
+     "shown": "Magru",
+     "spoken": "Magru",
+     "s": 95.983,
+     "e": 96.373
+    },
+    {
+     "shown": "made",
+     "spoken": "made",
+     "s": 96.373,
+     "e": 96.598
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 96.598,
+     "e": 96.823
+    },
+    {
+     "shown": "sneaky",
+     "spoken": "sneaky",
+     "s": 96.823,
+     "e": 97.213
+    },
+    {
+     "shown": "plan.",
+     "spoken": "plan.",
+     "s": 97.213,
+     "e": 97.438
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "speaker": "magru",
+   "s": 97.768,
+   "e": 101.518,
+   "shown": "Bandu, my friend! Come and visit my island today!",
+   "spoken": "Bandu, my friend! Come and visit my island today!",
+   "words": [
+    {
+     "shown": "Bandu,",
+     "spoken": "Bandu,",
+     "s": 97.798,
+     "e": 98.335
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 98.335,
+     "e": 98.643
+    },
+    {
+     "shown": "friend!",
+     "spoken": "friend!",
+     "s": 98.643,
+     "e": 98.952
+    },
+    {
+     "shown": "Come",
+     "spoken": "Come",
+     "s": 98.952,
+     "e": 99.26
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 99.26,
+     "e": 99.569
+    },
+    {
+     "shown": "visit",
+     "spoken": "visit",
+     "s": 99.569,
+     "e": 100.106
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 100.106,
+     "e": 100.414
+    },
+    {
+     "shown": "island",
+     "spoken": "island",
+     "s": 100.414,
+     "e": 100.951
+    },
+    {
+     "shown": "today!",
+     "spoken": "today!",
+     "s": 100.951,
+     "e": 101.488
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "speaker": "magru",
+   "s": 101.818,
+   "e": 105.048,
+   "shown": "There's a big party, with music and games!",
+   "spoken": "There's a big party, with music and games!",
+   "words": [
+    {
+     "shown": "There's",
+     "spoken": "There's",
+     "s": 101.848,
+     "e": 102.28
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 102.28,
+     "e": 102.528
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 102.528,
+     "e": 102.776
+    },
+    {
+     "shown": "party,",
+     "spoken": "party,",
+     "s": 102.776,
+     "e": 103.208
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 103.498,
+     "e": 103.775
+    },
+    {
+     "shown": "music",
+     "spoken": "music",
+     "s": 103.775,
+     "e": 104.258
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 104.258,
+     "e": 104.535
+    },
+    {
+     "shown": "games!",
+     "spoken": "games!",
+     "s": 104.535,
+     "e": 105.018
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "speaker": "bandu",
+   "s": 105.348,
+   "e": 107.278,
+   "shown": "A party? But I can't swim!",
+   "spoken": "A party? But I can't swim!",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 105.378,
+     "e": 105.655
+    },
+    {
+     "shown": "party?",
+     "spoken": "party?",
+     "s": 105.655,
+     "e": 106.138
+    },
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 106.138,
+     "e": 106.416
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 106.416,
+     "e": 106.693
+    },
+    {
+     "shown": "can't",
+     "spoken": "can't",
+     "s": 106.693,
+     "e": 106.971
+    },
+    {
+     "shown": "swim!",
+     "spoken": "swim!",
+     "s": 106.971,
+     "e": 107.248
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "speaker": "magru",
+   "s": 107.578,
+   "e": 111.378,
+   "shown": "No problem. Just sit on my back and hold on tight!",
+   "spoken": "No problem. Just sit on my back and hold on tight!",
+   "words": [
+    {
+     "shown": "No",
+     "spoken": "No",
+     "s": 107.608,
+     "e": 107.927
+    },
+    {
+     "shown": "problem.",
+     "spoken": "problem.",
+     "s": 107.927,
+     "e": 108.481
+    },
+    {
+     "shown": "Just",
+     "spoken": "Just",
+     "s": 108.481,
+     "e": 108.8
+    },
+    {
+     "shown": "sit",
+     "spoken": "sit",
+     "s": 108.8,
+     "e": 109.118
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 109.118,
+     "e": 109.437
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 109.437,
+     "e": 109.755
+    },
+    {
+     "shown": "back",
+     "spoken": "back",
+     "s": 109.755,
+     "e": 110.074
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 110.074,
+     "e": 110.392
+    },
+    {
+     "shown": "hold",
+     "spoken": "hold",
+     "s": 110.392,
+     "e": 110.711
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 110.711,
+     "e": 111.029
+    },
+    {
+     "shown": "tight!",
+     "spoken": "tight!",
+     "s": 111.029,
+     "e": 111.348
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "speaker": "narrator",
+   "s": 111.678,
+   "e": 114.764,
+   "shown": "Bandu climbed down and sat on Magru's bumpy back.",
+   "spoken": "Bandu climbed down and sat on Magru's bumpy back.",
+   "words": [
+    {
+     "shown": "Bandu",
+     "spoken": "Bandu",
+     "s": 111.708,
+     "e": 112.153
+    },
+    {
+     "shown": "climbed",
+     "spoken": "climbed",
+     "s": 112.153,
+     "e": 112.597
+    },
+    {
+     "shown": "down",
+     "spoken": "down",
+     "s": 112.597,
+     "e": 112.853
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 112.853,
+     "e": 113.108
+    },
+    {
+     "shown": "sat",
+     "spoken": "sat",
+     "s": 113.108,
+     "e": 113.364
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 113.364,
+     "e": 113.619
+    },
+    {
+     "shown": "Magru's",
+     "spoken": "Magru's",
+     "s": 113.619,
+     "e": 114.064
+    },
+    {
+     "shown": "bumpy",
+     "spoken": "bumpy",
+     "s": 114.064,
+     "e": 114.509
+    },
+    {
+     "shown": "back.",
+     "spoken": "back.",
+     "s": 114.509,
+     "e": 114.764
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "speaker": "narrator",
+   "s": 115.064,
+   "e": 117.774,
+   "shown": "Swish, swish! Off they went, across the river.",
+   "spoken": "Swish, swish! Off they went, across the river.",
+   "words": [
+    {
+     "shown": "Swish,",
+     "spoken": "Swish,",
+     "s": 115.094,
+     "e": 115.373
+    },
+    {
+     "shown": "swish!",
+     "spoken": "swish!",
+     "s": 115.373,
+     "e": 115.653
+    },
+    {
+     "shown": "Off",
+     "spoken": "Off",
+     "s": 115.653,
+     "e": 115.932
+    },
+    {
+     "shown": "they",
+     "spoken": "they",
+     "s": 115.932,
+     "e": 116.212
+    },
+    {
+     "shown": "went,",
+     "spoken": "went,",
+     "s": 116.212,
+     "e": 116.491
+    },
+    {
+     "shown": "across",
+     "spoken": "across",
+     "s": 116.491,
+     "e": 116.978
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 116.978,
+     "e": 117.257
+    },
+    {
+     "shown": "river.",
+     "spoken": "river.",
+     "s": 117.257,
+     "e": 117.744
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "speaker": "bandu",
+   "s": 118.074,
+   "e": 121.234,
+   "shown": "Wow! The water is so sparkly! I can see little fish!",
+   "spoken": "Wow! The water is so sparkly! I can see little fish!",
+   "words": [
+    {
+     "shown": "Wow!",
+     "spoken": "Wow!",
+     "s": 118.104,
+     "e": 118.352
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 118.352,
+     "e": 118.601
+    },
+    {
+     "shown": "water",
+     "spoken": "water",
+     "s": 118.601,
+     "e": 119.033
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 119.033,
+     "e": 119.281
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 119.281,
+     "e": 119.53
+    },
+    {
+     "shown": "sparkly!",
+     "spoken": "sparkly!",
+     "s": 119.53,
+     "e": 119.962
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 119.962,
+     "e": 120.211
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 120.211,
+     "e": 120.459
+    },
+    {
+     "shown": "see",
+     "spoken": "see",
+     "s": 120.459,
+     "e": 120.707
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 120.707,
+     "e": 120.956
+    },
+    {
+     "shown": "fish!",
+     "spoken": "fish!",
+     "s": 120.956,
+     "e": 121.204
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "speaker": "narrator",
+   "s": 121.534,
+   "e": 124.624,
+   "shown": "The jamun tree got smaller and smaller behind them.",
+   "spoken": "The jamun tree got smaller and smaller behind them.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 121.564,
+     "e": 121.817
+    },
+    {
+     "shown": "jamun",
+     "spoken": "jamun",
+     "s": 121.817,
+     "e": 122.258
+    },
+    {
+     "shown": "tree",
+     "spoken": "tree",
+     "s": 122.258,
+     "e": 122.511
+    },
+    {
+     "shown": "got",
+     "spoken": "got",
+     "s": 122.511,
+     "e": 122.765
+    },
+    {
+     "shown": "smaller",
+     "spoken": "smaller",
+     "s": 122.765,
+     "e": 123.206
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 123.206,
+     "e": 123.459
+    },
+    {
+     "shown": "smaller",
+     "spoken": "smaller",
+     "s": 123.459,
+     "e": 123.9
+    },
+    {
+     "shown": "behind",
+     "spoken": "behind",
+     "s": 123.9,
+     "e": 124.341
+    },
+    {
+     "shown": "them.",
+     "spoken": "them.",
+     "s": 124.341,
+     "e": 124.594
+    }
+   ]
+  },
+  {
+   "i": 33,
+   "speaker": "narrator",
+   "s": 124.924,
+   "e": 127.214,
+   "shown": "Soon, they were right in the middle of the river.",
+   "spoken": "Soon, they were right in the middle of the river.",
+   "words": [
+    {
+     "shown": "Soon,",
+     "spoken": "Soon,",
+     "s": 124.944,
+     "e": 125.454
+    },
+    {
+     "shown": "they",
+     "spoken": "they",
+     "s": 125.584,
+     "e": 125.748
+    },
+    {
+     "shown": "were",
+     "spoken": "were",
+     "s": 125.748,
+     "e": 125.913
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 125.913,
+     "e": 126.077
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 126.077,
+     "e": 126.241
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 126.241,
+     "e": 126.405
+    },
+    {
+     "shown": "middle",
+     "spoken": "middle",
+     "s": 126.405,
+     "e": 126.57
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 126.57,
+     "e": 126.734
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 126.734,
+     "e": 126.898
+    },
+    {
+     "shown": "river.",
+     "spoken": "river.",
+     "s": 126.898,
+     "e": 127.184
+    }
+   ]
+  },
+  {
+   "i": 34,
+   "speaker": "bandu",
+   "s": 127.514,
+   "e": 130.554,
+   "shown": "Magru, where's the party? I can't hear any music.",
+   "spoken": "Magru, where's the party? I can't hear any music.",
+   "words": [
+    {
+     "shown": "Magru,",
+     "spoken": "Magru,",
+     "s": 127.544,
+     "e": 127.952
+    },
+    {
+     "shown": "where's",
+     "spoken": "where's",
+     "s": 127.952,
+     "e": 128.361
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 128.361,
+     "e": 128.595
+    },
+    {
+     "shown": "party?",
+     "spoken": "party?",
+     "s": 128.595,
+     "e": 129.004
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 129.004,
+     "e": 129.238
+    },
+    {
+     "shown": "can't",
+     "spoken": "can't",
+     "s": 129.238,
+     "e": 129.473
+    },
+    {
+     "shown": "hear",
+     "spoken": "hear",
+     "s": 129.473,
+     "e": 129.707
+    },
+    {
+     "shown": "any",
+     "spoken": "any",
+     "s": 129.707,
+     "e": 130.116
+    },
+    {
+     "shown": "music.",
+     "spoken": "music.",
+     "s": 130.116,
+     "e": 130.524
+    }
+   ]
+  },
+  {
+   "i": 35,
+   "speaker": "narrator",
+   "s": 130.854,
+   "e": 133.514,
+   "shown": "Magru grinned his biggest, greediest grin.",
+   "spoken": "Magru grinned his biggest, greediest grin.",
+   "words": [
+    {
+     "shown": "Magru",
+     "spoken": "Magru",
+     "s": 130.884,
+     "e": 131.287
+    },
+    {
+     "shown": "grinned",
+     "spoken": "grinned",
+     "s": 131.287,
+     "e": 131.69
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 131.69,
+     "e": 131.921
+    },
+    {
+     "shown": "biggest,",
+     "spoken": "biggest,",
+     "s": 131.921,
+     "e": 132.324
+    },
+    {
+     "shown": "greediest",
+     "spoken": "greediest",
+     "s": 132.564,
+     "e": 133.148
+    },
+    {
+     "shown": "grin.",
+     "spoken": "grin.",
+     "s": 133.148,
+     "e": 133.484
+    }
+   ]
+  },
+  {
+   "i": 36,
+   "speaker": "magru",
+   "s": 133.814,
+   "e": 137.094,
+   "shown": "There's no party, Bandu. That was a trick!",
+   "spoken": "There's no party, Bandu. That was a trick!",
+   "words": [
+    {
+     "shown": "There's",
+     "spoken": "There's",
+     "s": 133.844,
+     "e": 134.349
+    },
+    {
+     "shown": "no",
+     "spoken": "no",
+     "s": 134.349,
+     "e": 134.639
+    },
+    {
+     "shown": "party,",
+     "spoken": "party,",
+     "s": 134.639,
+     "e": 135.144
+    },
+    {
+     "shown": "Bandu.",
+     "spoken": "Bandu.",
+     "s": 135.244,
+     "e": 135.764
+    },
+    {
+     "shown": "That",
+     "spoken": "That",
+     "s": 136.064,
+     "e": 136.314
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 136.314,
+     "e": 136.564
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 136.564,
+     "e": 136.814
+    },
+    {
+     "shown": "trick!",
+     "spoken": "trick!",
+     "s": 136.814,
+     "e": 137.064
+    }
+   ]
+  },
+  {
+   "i": 37,
+   "speaker": "magru",
+   "s": 137.394,
+   "e": 142.334,
+   "shown": "You'll live on my island and pick berries for me. Every single day!",
+   "spoken": "You'll live on my island and pick berries for me. Every single day!",
+   "words": [
+    {
+     "shown": "You'll",
+     "spoken": "You'll",
+     "s": 137.424,
+     "e": 137.73
+    },
+    {
+     "shown": "live",
+     "spoken": "live",
+     "s": 137.73,
+     "e": 138.035
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 138.035,
+     "e": 138.341
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 138.341,
+     "e": 138.647
+    },
+    {
+     "shown": "island",
+     "spoken": "island",
+     "s": 138.647,
+     "e": 139.179
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 139.179,
+     "e": 139.485
+    },
+    {
+     "shown": "pick",
+     "spoken": "pick",
+     "s": 139.485,
+     "e": 139.79
+    },
+    {
+     "shown": "berries",
+     "spoken": "berries",
+     "s": 139.79,
+     "e": 140.323
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 140.323,
+     "e": 140.628
+    },
+    {
+     "shown": "me.",
+     "spoken": "me.",
+     "s": 140.628,
+     "e": 140.934
+    },
+    {
+     "shown": "Every",
+     "spoken": "Every",
+     "s": 140.934,
+     "e": 141.693
+    },
+    {
+     "shown": "single",
+     "spoken": "single",
+     "s": 141.693,
+     "e": 141.998
+    },
+    {
+     "shown": "day!",
+     "spoken": "day!",
+     "s": 141.998,
+     "e": 142.304
+    }
+   ]
+  },
+  {
+   "i": 38,
+   "speaker": "narrator",
+   "s": 142.634,
+   "e": 145.224,
+   "shown": "Bandu's tummy did a flip. He felt scared.",
+   "spoken": "Bandu's tummy did a flip. He felt scared.",
+   "words": [
+    {
+     "shown": "Bandu's",
+     "spoken": "Bandu's",
+     "s": 142.664,
+     "e": 143.095
+    },
+    {
+     "shown": "tummy",
+     "spoken": "tummy",
+     "s": 143.095,
+     "e": 143.526
+    },
+    {
+     "shown": "did",
+     "spoken": "did",
+     "s": 143.526,
+     "e": 143.773
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 143.773,
+     "e": 144.021
+    },
+    {
+     "shown": "flip.",
+     "spoken": "flip.",
+     "s": 144.021,
+     "e": 144.268
+    },
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 144.268,
+     "e": 144.516
+    },
+    {
+     "shown": "felt",
+     "spoken": "felt",
+     "s": 144.516,
+     "e": 144.763
+    },
+    {
+     "shown": "scared.",
+     "spoken": "scared.",
+     "s": 144.763,
+     "e": 145.194
+    }
+   ]
+  },
+  {
+   "i": 39,
+   "speaker": "bandu",
+   "s": 145.524,
+   "e": 147.884,
+   "shown": "But my home is in the jamun tree!",
+   "spoken": "But my home is in the jamun tree!",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 145.554,
+     "e": 145.817
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 145.817,
+     "e": 146.08
+    },
+    {
+     "shown": "home",
+     "spoken": "home",
+     "s": 146.08,
+     "e": 146.343
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 146.343,
+     "e": 146.607
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 146.607,
+     "e": 146.87
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 146.87,
+     "e": 147.133
+    },
+    {
+     "shown": "jamun",
+     "spoken": "jamun",
+     "s": 147.133,
+     "e": 147.591
+    },
+    {
+     "shown": "tree!",
+     "spoken": "tree!",
+     "s": 147.591,
+     "e": 147.854
+    }
+   ]
+  },
+  {
+   "i": 40,
+   "speaker": "narrator",
+   "s": 148.184,
+   "e": 151.224,
+   "shown": "There was water all around. Bandu wanted to cry.",
+   "spoken": "There was water all around. Bandu wanted to cry.",
+   "words": [
+    {
+     "shown": "There",
+     "spoken": "There",
+     "s": 148.214,
+     "e": 148.444
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 148.444,
+     "e": 148.674
+    },
+    {
+     "shown": "water",
+     "spoken": "water",
+     "s": 148.674,
+     "e": 149.074
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 149.074,
+     "e": 149.304
+    },
+    {
+     "shown": "around.",
+     "spoken": "around.",
+     "s": 149.304,
+     "e": 149.704
+    },
+    {
+     "shown": "Bandu",
+     "spoken": "Bandu",
+     "s": 150.114,
+     "e": 150.457
+    },
+    {
+     "shown": "wanted",
+     "spoken": "wanted",
+     "s": 150.457,
+     "e": 150.8
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 150.8,
+     "e": 150.997
+    },
+    {
+     "shown": "cry.",
+     "spoken": "cry.",
+     "s": 150.997,
+     "e": 151.194
+    }
+   ]
+  },
+  {
+   "i": 41,
+   "speaker": "narrator",
+   "s": 151.524,
+   "e": 154.874,
+   "shown": "But then, he remembered what his friend Bobo always said.",
+   "spoken": "But then, he remembered what his friend Bobo always said.",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 151.554,
+     "e": 151.789
+    },
+    {
+     "shown": "then,",
+     "spoken": "then,",
+     "s": 151.789,
+     "e": 152.024
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 152.284,
+     "e": 152.503
+    },
+    {
+     "shown": "remembered",
+     "spoken": "remembered",
+     "s": 152.503,
+     "e": 153.208
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 153.208,
+     "e": 153.426
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 153.426,
+     "e": 153.645
+    },
+    {
+     "shown": "friend",
+     "spoken": "friend",
+     "s": 153.645,
+     "e": 153.864
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 153.864,
+     "e": 154.245
+    },
+    {
+     "shown": "always",
+     "spoken": "always",
+     "s": 154.245,
+     "e": 154.625
+    },
+    {
+     "shown": "said.",
+     "spoken": "said.",
+     "s": 154.625,
+     "e": 154.844
+    }
+   ]
+  },
+  {
+   "i": 42,
+   "speaker": "bobo",
+   "s": 155.174,
+   "e": 158.404,
+   "shown": "When you feel scared, take a big breath, and think!",
+   "spoken": "When you feel scared, take a big breath, and think!",
+   "words": [
+    {
+     "shown": "When",
+     "spoken": "When",
+     "s": 155.204,
+     "e": 155.461
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 155.461,
+     "e": 155.719
+    },
+    {
+     "shown": "feel",
+     "spoken": "feel",
+     "s": 155.719,
+     "e": 155.976
+    },
+    {
+     "shown": "scared,",
+     "spoken": "scared,",
+     "s": 155.976,
+     "e": 156.424
+    },
+    {
+     "shown": "take",
+     "spoken": "take",
+     "s": 156.734,
+     "e": 157.109
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 157.109,
+     "e": 157.484
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 157.484,
+     "e": 157.859
+    },
+    {
+     "shown": "breath,",
+     "spoken": "breath,",
+     "s": 157.859,
+     "e": 158.234
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 158.334,
+     "e": 158.354
+    },
+    {
+     "shown": "think!",
+     "spoken": "think!",
+     "s": 158.354,
+     "e": 158.374
+    }
+   ]
+  },
+  {
+   "i": 43,
+   "speaker": "narrator",
+   "s": 158.704,
+   "e": 162.014,
+   "shown": "So Bandu took a big, slow breath. In... and out.",
+   "spoken": "So Bandu took a big, slow breath. In... and out.",
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "s": 158.734,
+     "e": 159.037
+    },
+    {
+     "shown": "Bandu",
+     "spoken": "Bandu",
+     "s": 159.037,
+     "e": 159.563
+    },
+    {
+     "shown": "took",
+     "spoken": "took",
+     "s": 159.563,
+     "e": 159.866
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 159.866,
+     "e": 160.168
+    },
+    {
+     "shown": "big,",
+     "spoken": "big,",
+     "s": 160.168,
+     "e": 160.471
+    },
+    {
+     "shown": "slow",
+     "spoken": "slow",
+     "s": 160.471,
+     "e": 160.774
+    },
+    {
+     "shown": "breath.",
+     "spoken": "breath.",
+     "s": 160.774,
+     "e": 161.076
+    },
+    {
+     "shown": "In...",
+     "spoken": "In...",
+     "s": 161.076,
+     "e": 161.379
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 161.379,
+     "e": 161.681
+    },
+    {
+     "shown": "out.",
+     "spoken": "out.",
+     "s": 161.681,
+     "e": 161.984
+    }
+   ]
+  },
+  {
+   "i": 44,
+   "speaker": "narrator",
+   "s": 162.314,
+   "e": 165.894,
+   "shown": "His heart slowed down, and his clever mind started working.",
+   "spoken": "His heart slowed down, and his clever mind started working.",
+   "words": [
+    {
+     "shown": "His",
+     "spoken": "His",
+     "s": 162.344,
+     "e": 162.627
+    },
+    {
+     "shown": "heart",
+     "spoken": "heart",
+     "s": 162.627,
+     "e": 162.909
+    },
+    {
+     "shown": "slowed",
+     "spoken": "slowed",
+     "s": 162.909,
+     "e": 163.401
+    },
+    {
+     "shown": "down,",
+     "spoken": "down,",
+     "s": 163.401,
+     "e": 163.684
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 164.024,
+     "e": 164.248
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 164.248,
+     "e": 164.472
+    },
+    {
+     "shown": "clever",
+     "spoken": "clever",
+     "s": 164.472,
+     "e": 164.861
+    },
+    {
+     "shown": "mind",
+     "spoken": "mind",
+     "s": 164.861,
+     "e": 165.085
+    },
+    {
+     "shown": "started",
+     "spoken": "started",
+     "s": 165.085,
+     "e": 165.474
+    },
+    {
+     "shown": "working.",
+     "spoken": "working.",
+     "s": 165.474,
+     "e": 165.864
+    }
+   ]
+  },
+  {
+   "i": 45,
+   "speaker": "bandu",
+   "s": 166.194,
+   "e": 168.604,
+   "shown": "Oh, Magru! Why didn't you say so before?",
+   "spoken": "Oh, Magru! Why didn't you say so before?",
+   "words": [
+    {
+     "shown": "Oh,",
+     "spoken": "Oh,",
+     "s": 166.224,
+     "e": 166.472
+    },
+    {
+     "shown": "Magru!",
+     "spoken": "Magru!",
+     "s": 166.472,
+     "e": 166.903
+    },
+    {
+     "shown": "Why",
+     "spoken": "Why",
+     "s": 166.903,
+     "e": 167.151
+    },
+    {
+     "shown": "didn't",
+     "spoken": "didn't",
+     "s": 167.151,
+     "e": 167.399
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 167.399,
+     "e": 167.647
+    },
+    {
+     "shown": "say",
+     "spoken": "say",
+     "s": 167.647,
+     "e": 167.895
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 167.895,
+     "e": 168.143
+    },
+    {
+     "shown": "before?",
+     "spoken": "before?",
+     "s": 168.143,
+     "e": 168.574
+    }
+   ]
+  },
+  {
+   "i": 46,
+   "speaker": "bandu",
+   "s": 168.904,
+   "e": 171.824,
+   "shown": "My very best berries are still back in my tree!",
+   "spoken": "My very best berries are still back in my tree!",
+   "words": [
+    {
+     "shown": "My",
+     "spoken": "My",
+     "s": 168.934,
+     "e": 169.183
+    },
+    {
+     "shown": "very",
+     "spoken": "very",
+     "s": 169.183,
+     "e": 169.617
+    },
+    {
+     "shown": "best",
+     "spoken": "best",
+     "s": 169.617,
+     "e": 169.866
+    },
+    {
+     "shown": "berries",
+     "spoken": "berries",
+     "s": 169.866,
+     "e": 170.299
+    },
+    {
+     "shown": "are",
+     "spoken": "are",
+     "s": 170.299,
+     "e": 170.549
+    },
+    {
+     "shown": "still",
+     "spoken": "still",
+     "s": 170.549,
+     "e": 170.798
+    },
+    {
+     "shown": "back",
+     "spoken": "back",
+     "s": 170.798,
+     "e": 171.047
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 171.047,
+     "e": 171.296
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 171.296,
+     "e": 171.545
+    },
+    {
+     "shown": "tree!",
+     "spoken": "tree!",
+     "s": 171.545,
+     "e": 171.794
+    }
+   ]
+  },
+  {
+   "i": 47,
+   "speaker": "magru",
+   "s": 172.124,
+   "e": 173.634,
+   "shown": "Your best berries?",
+   "spoken": "Your best berries?",
+   "words": [
+    {
+     "shown": "Your",
+     "spoken": "Your",
+     "s": 172.154,
+     "e": 172.542
+    },
+    {
+     "shown": "best",
+     "spoken": "best",
+     "s": 172.542,
+     "e": 172.929
+    },
+    {
+     "shown": "berries?",
+     "spoken": "berries?",
+     "s": 172.929,
+     "e": 173.604
+    }
+   ]
+  },
+  {
+   "i": 48,
+   "speaker": "bandu",
+   "s": 173.934,
+   "e": 177.614,
+   "shown": "The golden ones! The sweetest berries in the whole wide world!",
+   "spoken": "The golden ones! The sweetest berries in the whole wide world!",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 173.964,
+     "e": 174.214
+    },
+    {
+     "shown": "golden",
+     "spoken": "golden",
+     "s": 174.214,
+     "e": 174.649
+    },
+    {
+     "shown": "ones!",
+     "spoken": "ones!",
+     "s": 174.649,
+     "e": 175.084
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 175.204,
+     "e": 175.455
+    },
+    {
+     "shown": "sweetest",
+     "spoken": "sweetest",
+     "s": 175.455,
+     "e": 175.892
+    },
+    {
+     "shown": "berries",
+     "spoken": "berries",
+     "s": 175.892,
+     "e": 176.329
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 176.329,
+     "e": 176.58
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 176.58,
+     "e": 176.831
+    },
+    {
+     "shown": "whole",
+     "spoken": "whole",
+     "s": 176.831,
+     "e": 177.082
+    },
+    {
+     "shown": "wide",
+     "spoken": "wide",
+     "s": 177.082,
+     "e": 177.333
+    },
+    {
+     "shown": "world!",
+     "spoken": "world!",
+     "s": 177.333,
+     "e": 177.584
+    }
+   ]
+  },
+  {
+   "i": 49,
+   "speaker": "bandu",
+   "s": 177.914,
+   "e": 179.934,
+   "shown": "Let's go back and get them first!",
+   "spoken": "Let's go back and get them first!",
+   "words": [
+    {
+     "shown": "Let's",
+     "spoken": "Let's",
+     "s": 177.944,
+     "e": 178.224
+    },
+    {
+     "shown": "go",
+     "spoken": "go",
+     "s": 178.224,
+     "e": 178.504
+    },
+    {
+     "shown": "back",
+     "spoken": "back",
+     "s": 178.504,
+     "e": 178.784
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 178.784,
+     "e": 179.064
+    },
+    {
+     "shown": "get",
+     "spoken": "get",
+     "s": 179.064,
+     "e": 179.344
+    },
+    {
+     "shown": "them",
+     "spoken": "them",
+     "s": 179.344,
+     "e": 179.624
+    },
+    {
+     "shown": "first!",
+     "spoken": "first!",
+     "s": 179.624,
+     "e": 179.904
+    }
+   ]
+  },
+  {
+   "i": 50,
+   "speaker": "narrator",
+   "s": 180.234,
+   "e": 183.67,
+   "shown": "Magru licked his lips. Golden berries? Yes, please!",
+   "spoken": "Magru licked his lips. Golden berries? Yes, please!",
+   "words": [
+    {
+     "shown": "Magru",
+     "spoken": "Magru",
+     "s": 180.264,
+     "e": 180.805
+    },
+    {
+     "shown": "licked",
+     "spoken": "licked",
+     "s": 180.805,
+     "e": 181.346
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 181.346,
+     "e": 181.656
+    },
+    {
+     "shown": "lips.",
+     "spoken": "lips.",
+     "s": 181.656,
+     "e": 181.967
+    },
+    {
+     "shown": "Golden",
+     "spoken": "Golden",
+     "s": 181.967,
+     "e": 182.508
+    },
+    {
+     "shown": "berries?",
+     "spoken": "berries?",
+     "s": 182.508,
+     "e": 183.049
+    },
+    {
+     "shown": "Yes,",
+     "spoken": "Yes,",
+     "s": 183.049,
+     "e": 183.359
+    },
+    {
+     "shown": "please!",
+     "spoken": "please!",
+     "s": 183.359,
+     "e": 183.67
+    }
+   ]
+  },
+  {
+   "i": 51,
+   "speaker": "narrator",
+   "s": 183.97,
+   "e": 188.04,
+   "shown": "He turned around and swam back, fast. Splash, splash, splash!",
+   "spoken": "He turned around and swam back, fast. Splash, splash, splash!",
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 184,
+     "e": 184.349
+    },
+    {
+     "shown": "turned",
+     "spoken": "turned",
+     "s": 184.349,
+     "e": 184.957
+    },
+    {
+     "shown": "around",
+     "spoken": "around",
+     "s": 184.957,
+     "e": 185.565
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 185.565,
+     "e": 185.914
+    },
+    {
+     "shown": "swam",
+     "spoken": "swam",
+     "s": 185.914,
+     "e": 186.264
+    },
+    {
+     "shown": "back,",
+     "spoken": "back,",
+     "s": 186.264,
+     "e": 186.613
+    },
+    {
+     "shown": "fast.",
+     "spoken": "fast.",
+     "s": 186.613,
+     "e": 186.962
+    },
+    {
+     "shown": "Splash,",
+     "spoken": "Splash,",
+     "s": 186.962,
+     "e": 187.311
+    },
+    {
+     "shown": "splash,",
+     "spoken": "splash,",
+     "s": 187.311,
+     "e": 187.661
+    },
+    {
+     "shown": "splash!",
+     "spoken": "splash!",
+     "s": 187.661,
+     "e": 188.01
+    }
+   ]
+  },
+  {
+   "i": 52,
+   "speaker": "narrator",
+   "s": 188.34,
+   "e": 190.37,
+   "shown": "The jamun tree got bigger and bigger.",
+   "spoken": "The jamun tree got bigger and bigger.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 188.37,
+     "e": 188.584
+    },
+    {
+     "shown": "jamun",
+     "spoken": "jamun",
+     "s": 188.584,
+     "e": 188.955
+    },
+    {
+     "shown": "tree",
+     "spoken": "tree",
+     "s": 188.955,
+     "e": 189.169
+    },
+    {
+     "shown": "got",
+     "spoken": "got",
+     "s": 189.169,
+     "e": 189.383
+    },
+    {
+     "shown": "bigger",
+     "spoken": "bigger",
+     "s": 189.383,
+     "e": 189.755
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 189.755,
+     "e": 189.968
+    },
+    {
+     "shown": "bigger.",
+     "spoken": "bigger.",
+     "s": 189.968,
+     "e": 190.34
+    }
+   ]
+  },
+  {
+   "i": 53,
+   "speaker": "narrator",
+   "s": 190.67,
+   "e": 193.8,
+   "shown": "As soon as they reached the bank, Bandu jumped. Hop!",
+   "spoken": "As soon as they reached the bank, Bandu jumped. Hop!",
+   "words": [
+    {
+     "shown": "As",
+     "spoken": "As",
+     "s": 190.7,
+     "e": 190.982
+    },
+    {
+     "shown": "soon",
+     "spoken": "soon",
+     "s": 190.982,
+     "e": 191.263
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "s": 191.263,
+     "e": 191.545
+    },
+    {
+     "shown": "they",
+     "spoken": "they",
+     "s": 191.545,
+     "e": 191.827
+    },
+    {
+     "shown": "reached",
+     "spoken": "reached",
+     "s": 191.827,
+     "e": 192.317
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 192.317,
+     "e": 192.598
+    },
+    {
+     "shown": "bank,",
+     "spoken": "bank,",
+     "s": 192.598,
+     "e": 192.88
+    },
+    {
+     "shown": "Bandu",
+     "spoken": "Bandu",
+     "s": 193.31,
+     "e": 193.47
+    },
+    {
+     "shown": "jumped.",
+     "spoken": "jumped.",
+     "s": 193.47,
+     "e": 193.63
+    },
+    {
+     "shown": "Hop!",
+     "spoken": "Hop!",
+     "s": 193.72,
+     "e": 193.77
+    }
+   ]
+  },
+  {
+   "i": 54,
+   "speaker": "narrator",
+   "s": 194.1,
+   "e": 196.887,
+   "shown": "Up, up, up he climbed, to his favorite branch.",
+   "spoken": "Up, up, up he climbed, to his favorite branch.",
+   "words": [
+    {
+     "shown": "Up,",
+     "spoken": "Up,",
+     "s": 194.13,
+     "e": 194.376
+    },
+    {
+     "shown": "up,",
+     "spoken": "up,",
+     "s": 194.376,
+     "e": 194.621
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 194.621,
+     "e": 194.867
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 194.867,
+     "e": 195.113
+    },
+    {
+     "shown": "climbed,",
+     "spoken": "climbed,",
+     "s": 195.113,
+     "e": 195.541
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 195.541,
+     "e": 195.786
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 195.786,
+     "e": 196.032
+    },
+    {
+     "shown": "favorite",
+     "spoken": "favorite",
+     "s": 196.032,
+     "e": 196.642
+    },
+    {
+     "shown": "branch.",
+     "spoken": "branch.",
+     "s": 196.642,
+     "e": 196.887
+    }
+   ]
+  },
+  {
+   "i": 55,
+   "speaker": "bandu",
+   "s": 197.187,
+   "e": 199.267,
+   "shown": "Phew! I'm home, safe and sound!",
+   "spoken": "Phew! I'm home, safe and sound!",
+   "words": [
+    {
+     "shown": "Phew!",
+     "spoken": "Phew!",
+     "s": 197.217,
+     "e": 197.554
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 197.554,
+     "e": 197.891
+    },
+    {
+     "shown": "home,",
+     "spoken": "home,",
+     "s": 197.891,
+     "e": 198.227
+    },
+    {
+     "shown": "safe",
+     "spoken": "safe",
+     "s": 198.227,
+     "e": 198.564
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 198.564,
+     "e": 198.901
+    },
+    {
+     "shown": "sound!",
+     "spoken": "sound!",
+     "s": 198.901,
+     "e": 199.237
+    }
+   ]
+  },
+  {
+   "i": 56,
+   "speaker": "magru",
+   "s": 199.567,
+   "e": 202.037,
+   "shown": "Bandu, where are the golden berries?",
+   "spoken": "Bandu, where are the golden berries?",
+   "words": [
+    {
+     "shown": "Bandu,",
+     "spoken": "Bandu,",
+     "s": 199.597,
+     "e": 200.197
+    },
+    {
+     "shown": "where",
+     "spoken": "where",
+     "s": 200.347,
+     "e": 200.603
+    },
+    {
+     "shown": "are",
+     "spoken": "are",
+     "s": 200.603,
+     "e": 200.86
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 200.86,
+     "e": 201.116
+    },
+    {
+     "shown": "golden",
+     "spoken": "golden",
+     "s": 201.116,
+     "e": 201.562
+    },
+    {
+     "shown": "berries?",
+     "spoken": "berries?",
+     "s": 201.562,
+     "e": 202.007
+    }
+   ]
+  },
+  {
+   "i": 57,
+   "speaker": "bandu",
+   "s": 202.337,
+   "e": 206.077,
+   "shown": "There are no golden berries, Magru. I just needed to get home.",
+   "spoken": "There are no golden berries, Magru. I just needed to get home.",
+   "words": [
+    {
+     "shown": "There",
+     "spoken": "There",
+     "s": 202.367,
+     "e": 202.613
+    },
+    {
+     "shown": "are",
+     "spoken": "are",
+     "s": 202.613,
+     "e": 202.859
+    },
+    {
+     "shown": "no",
+     "spoken": "no",
+     "s": 202.859,
+     "e": 203.105
+    },
+    {
+     "shown": "golden",
+     "spoken": "golden",
+     "s": 203.105,
+     "e": 203.533
+    },
+    {
+     "shown": "berries,",
+     "spoken": "berries,",
+     "s": 203.533,
+     "e": 203.961
+    },
+    {
+     "shown": "Magru.",
+     "spoken": "Magru.",
+     "s": 203.961,
+     "e": 204.39
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 204.39,
+     "e": 204.635
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 204.635,
+     "e": 204.881
+    },
+    {
+     "shown": "needed",
+     "spoken": "needed",
+     "s": 204.881,
+     "e": 205.31
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 205.31,
+     "e": 205.555
+    },
+    {
+     "shown": "get",
+     "spoken": "get",
+     "s": 205.555,
+     "e": 205.801
+    },
+    {
+     "shown": "home.",
+     "spoken": "home.",
+     "s": 205.801,
+     "e": 206.047
+    }
+   ]
+  },
+  {
+   "i": 58,
+   "speaker": "bandu",
+   "s": 206.377,
+   "e": 209.397,
+   "shown": "You tricked me. And real friends never trick each other.",
+   "spoken": "You tricked me. And real friends never trick each other.",
+   "words": [
+    {
+     "shown": "You",
+     "spoken": "You",
+     "s": 206.407,
+     "e": 206.65
+    },
+    {
+     "shown": "tricked",
+     "spoken": "tricked",
+     "s": 206.65,
+     "e": 207.071
+    },
+    {
+     "shown": "me.",
+     "spoken": "me.",
+     "s": 207.071,
+     "e": 207.313
+    },
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 207.313,
+     "e": 207.555
+    },
+    {
+     "shown": "real",
+     "spoken": "real",
+     "s": 207.555,
+     "e": 207.798
+    },
+    {
+     "shown": "friends",
+     "spoken": "friends",
+     "s": 207.798,
+     "e": 208.04
+    },
+    {
+     "shown": "never",
+     "spoken": "never",
+     "s": 208.04,
+     "e": 208.461
+    },
+    {
+     "shown": "trick",
+     "spoken": "trick",
+     "s": 208.461,
+     "e": 208.704
+    },
+    {
+     "shown": "each",
+     "spoken": "each",
+     "s": 208.704,
+     "e": 208.946
+    },
+    {
+     "shown": "other.",
+     "spoken": "other.",
+     "s": 208.946,
+     "e": 209.367
+    }
+   ]
+  },
+  {
+   "i": 59,
+   "speaker": "narrator",
+   "s": 209.697,
+   "e": 211.907,
+   "shown": "Magru's big smile slowly went away.",
+   "spoken": "Magru's big smile slowly went away.",
+   "words": [
+    {
+     "shown": "Magru's",
+     "spoken": "Magru's",
+     "s": 209.727,
+     "e": 210.183
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 210.183,
+     "e": 210.444
+    },
+    {
+     "shown": "smile",
+     "spoken": "smile",
+     "s": 210.444,
+     "e": 210.705
+    },
+    {
+     "shown": "slowly",
+     "spoken": "slowly",
+     "s": 210.705,
+     "e": 211.161
+    },
+    {
+     "shown": "went",
+     "spoken": "went",
+     "s": 211.161,
+     "e": 211.422
+    },
+    {
+     "shown": "away.",
+     "spoken": "away.",
+     "s": 211.422,
+     "e": 211.877
+    }
+   ]
+  },
+  {
+   "i": 60,
+   "speaker": "narrator",
+   "s": 212.207,
+   "e": 215.357,
+   "shown": "He looked down and saw his own greedy face in the water.",
+   "spoken": "He looked down and saw his own greedy face in the water.",
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 212.237,
+     "e": 212.455
+    },
+    {
+     "shown": "looked",
+     "spoken": "looked",
+     "s": 212.455,
+     "e": 212.833
+    },
+    {
+     "shown": "down",
+     "spoken": "down",
+     "s": 212.833,
+     "e": 213.05
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 213.05,
+     "e": 213.267
+    },
+    {
+     "shown": "saw",
+     "spoken": "saw",
+     "s": 213.267,
+     "e": 213.485
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 213.485,
+     "e": 213.702
+    },
+    {
+     "shown": "own",
+     "spoken": "own",
+     "s": 213.702,
+     "e": 213.919
+    },
+    {
+     "shown": "greedy",
+     "spoken": "greedy",
+     "s": 213.919,
+     "e": 214.297
+    },
+    {
+     "shown": "face",
+     "spoken": "face",
+     "s": 214.297,
+     "e": 214.515
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 214.515,
+     "e": 214.732
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 214.732,
+     "e": 214.949
+    },
+    {
+     "shown": "water.",
+     "spoken": "water.",
+     "s": 214.949,
+     "e": 215.327
+    }
+   ]
+  },
+  {
+   "i": 61,
+   "speaker": "magru",
+   "s": 215.657,
+   "e": 217.627,
+   "shown": "Oh no. What have I done?",
+   "spoken": "Oh no. What have I done?",
+   "words": [
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 215.687,
+     "e": 216.057
+    },
+    {
+     "shown": "no.",
+     "spoken": "no.",
+     "s": 216.057,
+     "e": 216.427
+    },
+    {
+     "shown": "What",
+     "spoken": "What",
+     "s": 216.577,
+     "e": 216.832
+    },
+    {
+     "shown": "have",
+     "spoken": "have",
+     "s": 216.832,
+     "e": 217.087
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 217.087,
+     "e": 217.342
+    },
+    {
+     "shown": "done?",
+     "spoken": "done?",
+     "s": 217.342,
+     "e": 217.597
+    }
+   ]
+  },
+  {
+   "i": 62,
+   "speaker": "magru",
+   "s": 217.927,
+   "e": 222.557,
+   "shown": "Bandu, I'm so sorry. I was greedy. I only thought about me.",
+   "spoken": "Bandu, I'm so sorry. I was greedy. I only thought about me.",
+   "words": [
+    {
+     "shown": "Bandu,",
+     "spoken": "Bandu,",
+     "s": 217.957,
+     "e": 218.464
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 218.464,
+     "e": 218.755
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 218.755,
+     "e": 219.046
+    },
+    {
+     "shown": "sorry.",
+     "spoken": "sorry.",
+     "s": 219.046,
+     "e": 219.553
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 219.553,
+     "e": 219.844
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 219.844,
+     "e": 220.135
+    },
+    {
+     "shown": "greedy.",
+     "spoken": "greedy.",
+     "s": 220.135,
+     "e": 220.641
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 220.641,
+     "e": 220.932
+    },
+    {
+     "shown": "only",
+     "spoken": "only",
+     "s": 220.932,
+     "e": 221.439
+    },
+    {
+     "shown": "thought",
+     "spoken": "thought",
+     "s": 221.439,
+     "e": 221.73
+    },
+    {
+     "shown": "about",
+     "spoken": "about",
+     "s": 221.73,
+     "e": 222.236
+    },
+    {
+     "shown": "me.",
+     "spoken": "me.",
+     "s": 222.236,
+     "e": 222.527
+    }
+   ]
+  },
+  {
+   "i": 63,
+   "speaker": "bandu",
+   "s": 222.857,
+   "e": 225.307,
+   "shown": "You scared me, Magru. You could have just asked.",
+   "spoken": "You scared me, Magru. You could have just asked.",
+   "words": [
+    {
+     "shown": "You",
+     "spoken": "You",
+     "s": 222.887,
+     "e": 223.1
+    },
+    {
+     "shown": "scared",
+     "spoken": "scared",
+     "s": 223.1,
+     "e": 223.471
+    },
+    {
+     "shown": "me,",
+     "spoken": "me,",
+     "s": 223.471,
+     "e": 223.684
+    },
+    {
+     "shown": "Magru.",
+     "spoken": "Magru.",
+     "s": 223.684,
+     "e": 224.055
+    },
+    {
+     "shown": "You",
+     "spoken": "You",
+     "s": 224.055,
+     "e": 224.268
+    },
+    {
+     "shown": "could",
+     "spoken": "could",
+     "s": 224.268,
+     "e": 224.481
+    },
+    {
+     "shown": "have",
+     "spoken": "have",
+     "s": 224.481,
+     "e": 224.694
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 224.694,
+     "e": 224.907
+    },
+    {
+     "shown": "asked.",
+     "spoken": "asked.",
+     "s": 224.907,
+     "e": 225.277
+    }
+   ]
+  },
+  {
+   "i": 64,
+   "speaker": "magru",
+   "s": 225.607,
+   "e": 228.567,
+   "shown": "You're right. Friends ask. They don't trick.",
+   "spoken": "You're right. Friends ask. They don't trick.",
+   "words": [
+    {
+     "shown": "You're",
+     "spoken": "You're",
+     "s": 225.637,
+     "e": 225.982
+    },
+    {
+     "shown": "right.",
+     "spoken": "right.",
+     "s": 225.982,
+     "e": 226.327
+    },
+    {
+     "shown": "Friends",
+     "spoken": "Friends",
+     "s": 226.467,
+     "e": 226.947
+    },
+    {
+     "shown": "ask.",
+     "spoken": "ask.",
+     "s": 226.947,
+     "e": 227.427
+    },
+    {
+     "shown": "They",
+     "spoken": "They",
+     "s": 227.697,
+     "e": 227.977
+    },
+    {
+     "shown": "don't",
+     "spoken": "don't",
+     "s": 227.977,
+     "e": 228.257
+    },
+    {
+     "shown": "trick.",
+     "spoken": "trick.",
+     "s": 228.257,
+     "e": 228.537
+    }
+   ]
+  },
+  {
+   "i": 65,
+   "speaker": "magru",
+   "s": 228.867,
+   "e": 231.697,
+   "shown": "I promise, I'll never trick you again.",
+   "spoken": "I promise, I'll never trick you again.",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 228.897,
+     "e": 229.186
+    },
+    {
+     "shown": "promise,",
+     "spoken": "promise,",
+     "s": 229.186,
+     "e": 229.687
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 229.977,
+     "e": 230.238
+    },
+    {
+     "shown": "never",
+     "spoken": "never",
+     "s": 230.238,
+     "e": 230.692
+    },
+    {
+     "shown": "trick",
+     "spoken": "trick",
+     "s": 230.692,
+     "e": 230.953
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 230.953,
+     "e": 231.213
+    },
+    {
+     "shown": "again.",
+     "spoken": "again.",
+     "s": 231.213,
+     "e": 231.667
+    }
+   ]
+  },
+  {
+   "i": 66,
+   "speaker": "narrator",
+   "s": 231.997,
+   "e": 235.497,
+   "shown": "Bandu thought for a moment. Then he smiled a little smile.",
+   "spoken": "Bandu thought for a moment. Then he smiled a little smile.",
+   "words": [
+    {
+     "shown": "Bandu",
+     "spoken": "Bandu",
+     "s": 232.027,
+     "e": 232.401
+    },
+    {
+     "shown": "thought",
+     "spoken": "thought",
+     "s": 232.401,
+     "e": 232.615
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 232.615,
+     "e": 232.83
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 232.83,
+     "e": 233.044
+    },
+    {
+     "shown": "moment.",
+     "spoken": "moment.",
+     "s": 233.044,
+     "e": 233.417
+    },
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 233.827,
+     "e": 234.071
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 234.071,
+     "e": 234.314
+    },
+    {
+     "shown": "smiled",
+     "spoken": "smiled",
+     "s": 234.314,
+     "e": 234.737
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 234.737,
+     "e": 234.981
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 234.981,
+     "e": 235.224
+    },
+    {
+     "shown": "smile.",
+     "spoken": "smile.",
+     "s": 235.224,
+     "e": 235.467
+    }
+   ]
+  },
+  {
+   "i": 67,
+   "speaker": "bandu",
+   "s": 235.797,
+   "e": 238.897,
+   "shown": "Okay. A friend who says sorry gets another chance.",
+   "spoken": "Okay. A friend who says sorry gets another chance.",
+   "words": [
+    {
+     "shown": "Okay.",
+     "spoken": "Okay.",
+     "s": 235.827,
+     "e": 236.27
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 236.27,
+     "e": 236.524
+    },
+    {
+     "shown": "friend",
+     "spoken": "friend",
+     "s": 236.524,
+     "e": 236.778
+    },
+    {
+     "shown": "who",
+     "spoken": "who",
+     "s": 236.778,
+     "e": 237.032
+    },
+    {
+     "shown": "says",
+     "spoken": "says",
+     "s": 237.032,
+     "e": 237.286
+    },
+    {
+     "shown": "sorry",
+     "spoken": "sorry",
+     "s": 237.286,
+     "e": 237.729
+    },
+    {
+     "shown": "gets",
+     "spoken": "gets",
+     "s": 237.729,
+     "e": 237.983
+    },
+    {
+     "shown": "another",
+     "spoken": "another",
+     "s": 237.983,
+     "e": 238.613
+    },
+    {
+     "shown": "chance.",
+     "spoken": "chance.",
+     "s": 238.613,
+     "e": 238.867
+    }
+   ]
+  },
+  {
+   "i": 68,
+   "speaker": "bandu",
+   "s": 239.197,
+   "e": 241.817,
+   "shown": "But I'll stay up here, and you stay down there!",
+   "spoken": "But I'll stay up here, and you stay down there!",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 239.227,
+     "e": 239.483
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 239.483,
+     "e": 239.739
+    },
+    {
+     "shown": "stay",
+     "spoken": "stay",
+     "s": 239.739,
+     "e": 239.995
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 239.995,
+     "e": 240.251
+    },
+    {
+     "shown": "here,",
+     "spoken": "here,",
+     "s": 240.251,
+     "e": 240.507
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 240.507,
+     "e": 240.763
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 240.763,
+     "e": 241.019
+    },
+    {
+     "shown": "stay",
+     "spoken": "stay",
+     "s": 241.019,
+     "e": 241.275
+    },
+    {
+     "shown": "down",
+     "spoken": "down",
+     "s": 241.275,
+     "e": 241.531
+    },
+    {
+     "shown": "there!",
+     "spoken": "there!",
+     "s": 241.531,
+     "e": 241.787
+    }
+   ]
+  },
+  {
+   "i": 69,
+   "speaker": "magru",
+   "s": 242.117,
+   "e": 243.837,
+   "shown": "That's fair! Ha ha!",
+   "spoken": "That's fair! Ha ha!",
+   "words": [
+    {
+     "shown": "That's",
+     "spoken": "That's",
+     "s": 242.137,
+     "e": 242.555
+    },
+    {
+     "shown": "fair!",
+     "spoken": "fair!",
+     "s": 242.555,
+     "e": 242.972
+    },
+    {
+     "shown": "Ha",
+     "spoken": "Ha",
+     "s": 242.972,
+     "e": 243.39
+    },
+    {
+     "shown": "ha!",
+     "spoken": "ha!",
+     "s": 243.39,
+     "e": 243.807
+    }
+   ]
+  },
+  {
+   "i": 70,
+   "speaker": "narrator",
+   "s": 244.137,
+   "e": 247.467,
+   "shown": "Just then, Bobo and Pip came walking along the riverbank.",
+   "spoken": "Just then, Bobo and Pip came walking along the riverbank.",
+   "words": [
+    {
+     "shown": "Just",
+     "spoken": "Just",
+     "s": 244.167,
+     "e": 244.406
+    },
+    {
+     "shown": "then,",
+     "spoken": "then,",
+     "s": 244.406,
+     "e": 244.645
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 244.645,
+     "e": 245.06
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 245.06,
+     "e": 245.299
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 245.299,
+     "e": 245.537
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 245.537,
+     "e": 245.776
+    },
+    {
+     "shown": "walking",
+     "spoken": "walking",
+     "s": 245.776,
+     "e": 246.191
+    },
+    {
+     "shown": "along",
+     "spoken": "along",
+     "s": 246.191,
+     "e": 246.607
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 246.607,
+     "e": 246.845
+    },
+    {
+     "shown": "riverbank.",
+     "spoken": "riverbank.",
+     "s": 246.845,
+     "e": 247.437
+    }
+   ]
+  },
+  {
+   "i": 71,
+   "speaker": "bobo",
+   "s": 247.767,
+   "e": 250.217,
+   "shown": "Hello! What's all the splashing about?",
+   "spoken": "Hello! What's all the splashing about?",
+   "words": [
+    {
+     "shown": "Hello!",
+     "spoken": "Hello!",
+     "s": 247.797,
+     "e": 248.303
+    },
+    {
+     "shown": "What's",
+     "spoken": "What's",
+     "s": 248.303,
+     "e": 248.594
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 248.594,
+     "e": 248.885
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 248.885,
+     "e": 249.175
+    },
+    {
+     "shown": "splashing",
+     "spoken": "splashing",
+     "s": 249.175,
+     "e": 249.681
+    },
+    {
+     "shown": "about?",
+     "spoken": "about?",
+     "s": 249.681,
+     "e": 250.187
+    }
+   ]
+  },
+  {
+   "i": 72,
+   "speaker": "narrator",
+   "s": 250.517,
+   "e": 254.147,
+   "shown": "Bandu told them the whole story, from the trick to the big breath.",
+   "spoken": "Bandu told them the whole story, from the trick to the big breath.",
+   "words": [
+    {
+     "shown": "Bandu",
+     "spoken": "Bandu",
+     "s": 250.547,
+     "e": 250.948
+    },
+    {
+     "shown": "told",
+     "spoken": "told",
+     "s": 250.948,
+     "e": 251.177
+    },
+    {
+     "shown": "them",
+     "spoken": "them",
+     "s": 251.177,
+     "e": 251.407
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 251.407,
+     "e": 251.637
+    },
+    {
+     "shown": "whole",
+     "spoken": "whole",
+     "s": 251.637,
+     "e": 251.867
+    },
+    {
+     "shown": "story,",
+     "spoken": "story,",
+     "s": 251.867,
+     "e": 252.267
+    },
+    {
+     "shown": "from",
+     "spoken": "from",
+     "s": 252.607,
+     "e": 252.823
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 252.823,
+     "e": 253.039
+    },
+    {
+     "shown": "trick",
+     "spoken": "trick",
+     "s": 253.039,
+     "e": 253.254
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 253.254,
+     "e": 253.47
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 253.47,
+     "e": 253.686
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 253.686,
+     "e": 253.902
+    },
+    {
+     "shown": "breath.",
+     "spoken": "breath.",
+     "s": 253.902,
+     "e": 254.117
+    }
+   ]
+  },
+  {
+   "i": 73,
+   "speaker": "pip",
+   "s": 254.447,
+   "e": 257.557,
+   "shown": "Wow, Bandu! You stayed calm and thought of a plan!",
+   "spoken": "Wow, Bandu! You stayed calm and thought of a plan!",
+   "words": [
+    {
+     "shown": "Wow,",
+     "spoken": "Wow,",
+     "s": 254.477,
+     "e": 254.761
+    },
+    {
+     "shown": "Bandu!",
+     "spoken": "Bandu!",
+     "s": 254.761,
+     "e": 255.256
+    },
+    {
+     "shown": "You",
+     "spoken": "You",
+     "s": 255.256,
+     "e": 255.54
+    },
+    {
+     "shown": "stayed",
+     "spoken": "stayed",
+     "s": 255.54,
+     "e": 255.824
+    },
+    {
+     "shown": "calm",
+     "spoken": "calm",
+     "s": 255.824,
+     "e": 256.108
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 256.108,
+     "e": 256.391
+    },
+    {
+     "shown": "thought",
+     "spoken": "thought",
+     "s": 256.391,
+     "e": 256.675
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 256.675,
+     "e": 256.959
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 256.959,
+     "e": 257.243
+    },
+    {
+     "shown": "plan!",
+     "spoken": "plan!",
+     "s": 257.243,
+     "e": 257.527
+    }
+   ]
+  },
+  {
+   "i": 74,
+   "speaker": "bandu",
+   "s": 257.857,
+   "e": 260.487,
+   "shown": "It was hard. But the big breath really helped!",
+   "spoken": "It was hard. But the big breath really helped!",
+   "words": [
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 257.887,
+     "e": 258.133
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 258.133,
+     "e": 258.378
+    },
+    {
+     "shown": "hard.",
+     "spoken": "hard.",
+     "s": 258.378,
+     "e": 258.623
+    },
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 258.623,
+     "e": 258.868
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 258.868,
+     "e": 259.113
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 259.113,
+     "e": 259.358
+    },
+    {
+     "shown": "breath",
+     "spoken": "breath",
+     "s": 259.358,
+     "e": 259.604
+    },
+    {
+     "shown": "really",
+     "spoken": "really",
+     "s": 259.604,
+     "e": 260.031
+    },
+    {
+     "shown": "helped!",
+     "spoken": "helped!",
+     "s": 260.031,
+     "e": 260.457
+    }
+   ]
+  },
+  {
+   "i": 75,
+   "speaker": "narrator",
+   "s": 260.787,
+   "e": 264.161,
+   "shown": "As the sun went down, Bandu lowered a basket of berries.",
+   "spoken": "As the sun went down, Bandu lowered a basket of berries.",
+   "words": [
+    {
+     "shown": "As",
+     "spoken": "As",
+     "s": 260.817,
+     "e": 261.053
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 261.053,
+     "e": 261.289
+    },
+    {
+     "shown": "sun",
+     "spoken": "sun",
+     "s": 261.289,
+     "e": 261.525
+    },
+    {
+     "shown": "went",
+     "spoken": "went",
+     "s": 261.525,
+     "e": 261.761
+    },
+    {
+     "shown": "down,",
+     "spoken": "down,",
+     "s": 261.761,
+     "e": 261.997
+    },
+    {
+     "shown": "Bandu",
+     "spoken": "Bandu",
+     "s": 262.347,
+     "e": 262.673
+    },
+    {
+     "shown": "lowered",
+     "spoken": "lowered",
+     "s": 262.673,
+     "e": 263.136
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 263.136,
+     "e": 263.323
+    },
+    {
+     "shown": "basket",
+     "spoken": "basket",
+     "s": 263.323,
+     "e": 263.649
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 263.649,
+     "e": 263.835
+    },
+    {
+     "shown": "berries.",
+     "spoken": "berries.",
+     "s": 263.835,
+     "e": 264.161
+    }
+   ]
+  },
+  {
+   "i": 76,
+   "speaker": "bandu",
+   "s": 264.461,
+   "e": 266.881,
+   "shown": "Berries for everyone! Magru, catch!",
+   "spoken": "Berries for everyone! Magru, catch!",
+   "words": [
+    {
+     "shown": "Berries",
+     "spoken": "Berries",
+     "s": 264.491,
+     "e": 265.007
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 265.007,
+     "e": 265.303
+    },
+    {
+     "shown": "everyone!",
+     "spoken": "everyone!",
+     "s": 265.303,
+     "e": 266.038
+    },
+    {
+     "shown": "Magru,",
+     "spoken": "Magru,",
+     "s": 266.038,
+     "e": 266.554
+    },
+    {
+     "shown": "catch!",
+     "spoken": "catch!",
+     "s": 266.554,
+     "e": 266.851
+    }
+   ]
+  },
+  {
+   "i": 77,
+   "speaker": "magru",
+   "s": 267.181,
+   "e": 270.521,
+   "shown": "Thank you, Bandu. Next time, I'll just ask!",
+   "spoken": "Thank you, Bandu. Next time, I'll just ask!",
+   "words": [
+    {
+     "shown": "Thank",
+     "spoken": "Thank",
+     "s": 267.211,
+     "e": 267.586
+    },
+    {
+     "shown": "you,",
+     "spoken": "you,",
+     "s": 267.586,
+     "e": 267.961
+    },
+    {
+     "shown": "Bandu.",
+     "spoken": "Bandu.",
+     "s": 267.961,
+     "e": 268.614
+    },
+    {
+     "shown": "Next",
+     "spoken": "Next",
+     "s": 268.614,
+     "e": 268.99
+    },
+    {
+     "shown": "time,",
+     "spoken": "time,",
+     "s": 268.99,
+     "e": 269.365
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 269.365,
+     "e": 269.74
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 269.74,
+     "e": 270.115
+    },
+    {
+     "shown": "ask!",
+     "spoken": "ask!",
+     "s": 270.115,
+     "e": 270.491
+    }
+   ]
+  },
+  {
+   "i": 78,
+   "speaker": "narrator",
+   "s": 270.821,
+   "e": 274.241,
+   "shown": "They all shared berries, and the river glowed orange and pink.",
+   "spoken": "They all shared berries, and the river glowed orange and pink.",
+   "words": [
+    {
+     "shown": "They",
+     "spoken": "They",
+     "s": 270.851,
+     "e": 271.086
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 271.086,
+     "e": 271.321
+    },
+    {
+     "shown": "shared",
+     "spoken": "shared",
+     "s": 271.321,
+     "e": 271.731
+    },
+    {
+     "shown": "berries,",
+     "spoken": "berries,",
+     "s": 271.731,
+     "e": 272.141
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 272.441,
+     "e": 272.633
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 272.633,
+     "e": 272.825
+    },
+    {
+     "shown": "river",
+     "spoken": "river",
+     "s": 272.825,
+     "e": 273.159
+    },
+    {
+     "shown": "glowed",
+     "spoken": "glowed",
+     "s": 273.159,
+     "e": 273.493
+    },
+    {
+     "shown": "orange",
+     "spoken": "orange",
+     "s": 273.493,
+     "e": 273.827
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 273.827,
+     "e": 274.019
+    },
+    {
+     "shown": "pink.",
+     "spoken": "pink.",
+     "s": 274.019,
+     "e": 274.211
+    }
+   ]
+  },
+  {
+   "i": 79,
+   "speaker": "bobo",
+   "s": 274.541,
+   "e": 280.171,
+   "shown": "When you feel scared, take a big breath and think. Your clever mind will help you!",
+   "spoken": "When you feel scared, take a big breath and think. Your clever mind will help you!",
+   "words": [
+    {
+     "shown": "When",
+     "spoken": "When",
+     "s": 274.571,
+     "e": 274.889
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 274.889,
+     "e": 275.208
+    },
+    {
+     "shown": "feel",
+     "spoken": "feel",
+     "s": 275.208,
+     "e": 275.527
+    },
+    {
+     "shown": "scared,",
+     "spoken": "scared,",
+     "s": 275.527,
+     "e": 276.081
+    },
+    {
+     "shown": "take",
+     "spoken": "take",
+     "s": 276.081,
+     "e": 276.4
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 276.4,
+     "e": 276.718
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 276.718,
+     "e": 277.037
+    },
+    {
+     "shown": "breath",
+     "spoken": "breath",
+     "s": 277.037,
+     "e": 277.356
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 277.356,
+     "e": 277.674
+    },
+    {
+     "shown": "think.",
+     "spoken": "think.",
+     "s": 277.674,
+     "e": 277.993
+    },
+    {
+     "shown": "Your",
+     "spoken": "Your",
+     "s": 277.993,
+     "e": 278.312
+    },
+    {
+     "shown": "clever",
+     "spoken": "clever",
+     "s": 278.312,
+     "e": 278.866
+    },
+    {
+     "shown": "mind",
+     "spoken": "mind",
+     "s": 278.866,
+     "e": 279.185
+    },
+    {
+     "shown": "will",
+     "spoken": "will",
+     "s": 279.185,
+     "e": 279.503
+    },
+    {
+     "shown": "help",
+     "spoken": "help",
+     "s": 279.503,
+     "e": 279.822
+    },
+    {
+     "shown": "you!",
+     "spoken": "you!",
+     "s": 279.822,
+     "e": 280.141
+    }
+   ]
+  },
+  {
+   "i": 80,
+   "speaker": "bobo",
+   "s": 280.471,
+   "e": 283.801,
+   "shown": "And remember, real friends never trick each other.",
+   "spoken": "And remember, real friends never trick each other.",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 280.501,
+     "e": 280.745
+    },
+    {
+     "shown": "remember,",
+     "spoken": "remember,",
+     "s": 280.745,
+     "e": 281.351
+    },
+    {
+     "shown": "real",
+     "spoken": "real",
+     "s": 281.671,
+     "e": 281.951
+    },
+    {
+     "shown": "friends",
+     "spoken": "friends",
+     "s": 281.951,
+     "e": 282.232
+    },
+    {
+     "shown": "never",
+     "spoken": "never",
+     "s": 282.232,
+     "e": 282.721
+    },
+    {
+     "shown": "trick",
+     "spoken": "trick",
+     "s": 282.721,
+     "e": 283.001
+    },
+    {
+     "shown": "each",
+     "spoken": "each",
+     "s": 283.001,
+     "e": 283.282
+    },
+    {
+     "shown": "other.",
+     "spoken": "other.",
+     "s": 283.282,
+     "e": 283.771
+    }
+   ]
+  },
+  {
+   "i": 81,
+   "speaker": "bobo",
+   "s": 284.101,
+   "e": 289.331,
+   "shown": "Little explorers, next time something goes wrong, will YOU take a big breath?",
+   "spoken": "Little explorers, next time something goes wrong, will you take a big breath?",
+   "words": [
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 284.131,
+     "e": 284.484
+    },
+    {
+     "shown": "explorers,",
+     "spoken": "explorers,",
+     "s": 284.484,
+     "e": 285.361
+    },
+    {
+     "shown": "next",
+     "spoken": "next",
+     "s": 285.641,
+     "e": 285.929
+    },
+    {
+     "shown": "time",
+     "spoken": "time",
+     "s": 285.929,
+     "e": 286.218
+    },
+    {
+     "shown": "something",
+     "spoken": "something",
+     "s": 286.218,
+     "e": 286.934
+    },
+    {
+     "shown": "goes",
+     "spoken": "goes",
+     "s": 286.934,
+     "e": 287.222
+    },
+    {
+     "shown": "wrong,",
+     "spoken": "wrong,",
+     "s": 287.222,
+     "e": 287.511
+    },
+    {
+     "shown": "will",
+     "spoken": "will",
+     "s": 287.831,
+     "e": 288.076
+    },
+    {
+     "shown": "YOU",
+     "spoken": "you",
+     "s": 288.076,
+     "e": 288.321
+    },
+    {
+     "shown": "take",
+     "spoken": "take",
+     "s": 288.321,
+     "e": 288.566
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 288.566,
+     "e": 288.811
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 288.811,
+     "e": 289.056
+    },
+    {
+     "shown": "breath?",
+     "spoken": "breath?",
+     "s": 289.056,
+     "e": 289.301
+    }
+   ]
+  },
+  {
+   "i": 82,
+   "speaker": "bobo",
+   "s": 289.631,
+   "e": 293.501,
+   "shown": "Bye-bye, little explorers! See you in the next story!",
+   "spoken": "Bye-bye, little explorers! See you in the next story!",
+   "words": [
+    {
+     "shown": "Bye-bye,",
+     "spoken": "Bye-bye,",
+     "s": 289.661,
+     "e": 290.215
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 290.215,
+     "e": 290.534
+    },
+    {
+     "shown": "explorers!",
+     "spoken": "explorers!",
+     "s": 290.534,
+     "e": 291.324
+    },
+    {
+     "shown": "See",
+     "spoken": "See",
+     "s": 291.324,
+     "e": 291.642
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 291.642,
+     "e": 291.961
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 291.961,
+     "e": 292.279
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 292.279,
+     "e": 292.598
+    },
+    {
+     "shown": "next",
+     "spoken": "next",
+     "s": 292.598,
+     "e": 292.916
+    },
+    {
+     "shown": "story!",
+     "spoken": "story!",
+     "s": 292.916,
+     "e": 293.471
+    }
+   ]
+  }
+ ]
+}
