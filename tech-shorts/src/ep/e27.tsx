@@ -10,7 +10,7 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import timing from "../timing/e27.json";
 import { episode, useLine, Character, Txt, Sparkles, Hearts, Shake, Pop, Waves, Icon, ease } from "../kit";
-import { Village, HillTop, Crowd, Sing, Sorry, Granny, OpenMouth, Boom, Notes, mouthOf, SKY, BigMoon } from "./x11";
+import { Village, HillTop, Crowd, Sing, Sorry, Granny, OpenMouth, Boom, Notes, mouthOf, SKY } from "./x11";
 import type { ChickMode, Who } from "./x11";
 import { StarField } from "./x05";
 import { Zzz } from "./x07";
@@ -80,7 +80,6 @@ const S2 = () => { const { at, frame } = useLine(); const [mx, my] = scr(...mout
 // 3  "One moonlit night, the whole village was fast asleep."
 const S3 = () => { const { at, dur, frame } = useLine(); const s = 0.68 + 0.06 * ease(frame, 0, dur); return <>
   <Wide cx={1000} s={s} feet={1220}><Village t="night" zzz patch={false} /></Wide>
-  <BigMoon x={760} y={330} r={90} />
   <Pop at={at("moonlit")}><T x={420} y={250} size={88} bg="#4338ca" rotate={-2}>One moonlit night...</T></Pop>
   <Pop at={at("asleep")}><T x={540} y={480} size={104} color="#c7d2fe" stroke rotate={2}>Fast asleep!</T></Pop>
   <Zzz x={600} y={760} />
@@ -103,7 +102,6 @@ const S4 = () => { const { at } = useLine(); return <Pair j={{ mood: "worried", 
 
 // 5  Dholu: "But the moon is shining now! Everyone will love it!"
 const S5 = () => { const { at, frame } = useLine(); return <Pair j={{ mood: "worried" }} d={{ mood: "excited", pose: frame >= at("love") ? "cheer" : "point", face: frame >= at("love") ? "left" : "right", look: frame >= at("love") ? [-1, 0] : [0.3, -1] }}>
-  <BigMoon x={820} y={300} r={80} />
   <Pop at={at("now")}><T x={420} y={280} size={120} color="#fde047" stroke rotate={-3}>NOW!</T></Pop>
   <Pop at={at("love")}><T x={520} y={460} size={84} bg="#db2777" rotate={2}>Everyone will love it!</T></Pop>
   {frame >= at("love") && <Hearts x={700} y={650} at={at("love")} count={5} />}
@@ -198,9 +196,10 @@ const CoverArt: React.FC = () => <>
     <Village t="night" zzz patch={false} fire={false}>
       <Character id="dholu" x={1060} y={GYW} size={0.72} face="left" mood="excited" pose="cheer" look={[-0.3, -0.8]} />
       <OpenMouth x={1060} o={1} />
-      <Character id="jaggu" x={730} y={GYW} size={0.5} mood="worried" pose="cover" look={[1, -0.4]} />
+      <Character id="jaggu" x={770} y={GYW} size={0.5} mood="worried" pose="cover" look={[1, -0.4]} />
     </Village>
   </Wide>
+  <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 560, background: "linear-gradient(180deg, #eef2ff 0%, rgba(224,231,255,0.75) 40%, rgba(199,210,254,0) 100%)" }} />
   <Boom x={scr(...mouthOf(1060, GYW, 0.72), 1060, 1.55, 1330)[0]} y={scr(...mouthOf(1060, GYW, 0.72), 1060, 1.55, 1330)[1]} at={-100} s={1.1} />
 </>;
 
