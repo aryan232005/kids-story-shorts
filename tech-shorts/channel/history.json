@@ -520,5 +520,33 @@
   "music": "playful",
   "format": "9:16, 1080x1920",
   "long": "x10"
+ },
+ {
+  "episode": "e27",
+  "date": "2026-12-26",
+  "series": "Panchatantra",
+  "tale": "The Musical Donkey (the donkey who sang at night and his wise jackal friend)",
+  "title": "Dholu the Singing Donkey",
+  "lesson": "there's a right time and place for everything (even a big song)",
+  "cast": [
+   "dholu",
+   "jaggu",
+   "bobo",
+   "granny",
+   "pip",
+   "mimi"
+  ],
+  "new_characters": [
+   "dholu (fluffy grey donkey with long floppy ears and a VERY big voice)"
+  ],
+  "hook": "Question: Should I sing my loudest song... right now?",
+  "places": [
+   "the moonlit sleeping village at NIGHT (Granny's cottage, Mimi's house, Pip's burrow, the nest tree, Zs over the houses; lights pop on: pop, pop, pop!)",
+   "the hilltop at golden SUNRISE (the sing-along: everyone cheers)"
+  ],
+  "style": "storybook pastel",
+  "music": "playful",
+  "format": "9:16, 1080x1920",
+  "long": "x11"
  }
 ]

@@ -220,5 +220,14 @@
   "pitch": 0.95,
   "speed": 0.95,
   "personality": "big green crocodile with the biggest smile on the river (no teeth showing); funny storyteller who loves sweet berries, gets a greedy idea and tricks his friend, then says sorry and learns to just ask (x10/e26)"
+ },
+ "dholu": {
+  "name": "Dholu",
+  "species": "donkey",
+  "color": "#a8a29e",
+  "voice": "am_onyx",
+  "pitch": 1.12,
+  "speed": 1.0,
+  "personality": "fluffy grey donkey with long floppy ears, a dark mane tuft and a VERY big singing voice ('Hee-haw!'); cheerful and proud of his song, learns there's a right time and place for everything and to listen to a friend's kind advice; from the Panchatantra tale of the musical donkey (x11/e27)"
  }
 }

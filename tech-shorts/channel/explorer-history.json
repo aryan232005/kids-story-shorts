@@ -285,5 +285,37 @@
   "music": "adventure",
   "short": "e26",
   "script": "daily run"
+ },
+ {
+  "episode": "x11",
+  "date": "2026-12-26",
+  "series": "Bobo the Story Explorer",
+  "tale_series": "Panchatantra",
+  "tale": "The Musical Donkey (the donkey who sang at night and his wise jackal friend)",
+  "format": "16:9, 4:50",
+  "title": "Dholu the Singing Donkey | Panchatantra Full Story",
+  "lesson": "there's a right time and a right place for everything; when a good friend gives kind advice, listen",
+  "cast": [
+   "bobo",
+   "dholu",
+   "jaggu",
+   "granny",
+   "pip",
+   "mimi"
+  ],
+  "new_characters": [
+   "dholu"
+  ],
+  "hook": "Question: Little explorers, would YOU sing your loudest song in the middle of the night?",
+  "places": [
+   "the village at the edge of Hoppleberry Hill by DAY (Dholu's 'Hee-haw! Good morning!', the leaves shake)",
+   "the far moon hill at NIGHT (Jaggu sings softly to the moon; later waits there with his ears covered)",
+   "the moonlit sleeping village at NIGHT (Granny Bear's garden with cucumbers, Mimi's house, Pip's burrow, the nest tree; lights pop on, everyone comes out in pajamas, Granny's lantern; the lullaby; lights out)",
+   "the bedrooms at night (Pip's burrow, Mimi's basket, Granny's cottage where Bobo is on a sleepover)",
+   "the hilltop at golden SUNRISE (the sing-along: Jaggu sings high, the birds tweet, Pip's drum, Dholu's big finale)"
+  ],
+  "music": "lullaby",
+  "short": "e27",
+  "script": "daily run"
  }
 ]
