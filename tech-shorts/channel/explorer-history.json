@@ -317,5 +317,36 @@
   "music": "lullaby",
   "short": "e27",
   "script": "daily run"
+ },
+ {
+  "episode": "x12",
+  "date": "2026-12-27",
+  "series": "Bobo the Story Explorer",
+  "tale_series": "Panchatantra",
+  "tale": "The Two Cats and the Monkey (the monkey judge and the scale; classic Indian tale told alongside the Panchatantra, cousin of its 'The Cat as Judge')",
+  "format": "16:9, 4:47",
+  "title": "Mimi, Billu and the Monkey Judge | Classic Tale from India, Full Story",
+  "lesson": "when friends fight over who gets more, everyone can end up with less; when we share kindly, there's enough for everyone",
+  "cast": [
+   "bobo",
+   "mimi",
+   "billu",
+   "kapi",
+   "granny"
+  ],
+  "new_characters": [
+   "billu",
+   "kapi"
+  ],
+  "hook": "Question: Little explorers, how do YOU share a cake when one piece looks bigger?",
+  "places": [
+   "Granny Bear's windy garden in the AFTERNOON (raking leaves, the heavy watering can, leaves blowing)",
+   "Granny Bear's kitchen in the afternoon (the big round honey cake on the table)",
+   "the big banyan tree on the hill on a golden afternoon (picnic cloth, the squabble, Kapi swings down, the shiny scale, nom nom, two crumbs, sorry and giggles)",
+   "Granny Bear's kitchen by evening LAMPLIGHT (mash, mix, stir; banana honey cake; one cuts, the other picks first; slices for everyone)"
+  ],
+  "music": "curious",
+  "short": "e28",
+  "script": "daily run"
  }
 ]

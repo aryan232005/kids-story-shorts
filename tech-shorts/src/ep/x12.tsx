@@ -1134,10 +1134,9 @@ const S80 = () => { const { at, sec } = useLine(); return <>
 const ThumbArt: React.FC = () => <>
   <Hill blanket wind={0} />
   <div style={{ position: "absolute", left: 1300 - 560, top: -100, width: 1120, height: 1120, borderRadius: "50%", background: "radial-gradient(circle, rgba(254,249,195,0.6) 0%, rgba(254,249,195,0) 70%)" }} />
-  <Character id="billu" x={1790} y={1090} size={0.9} face="left" mood="surprised" look={[-1, -0.4]} />
-  <Kapi x={1390} y={1160} size={1.25} face="left" mood="excited" pose="hold" look={[-0.6, 0.2]} />
-  <Scale x={1080} y={1060} s={1.35} tilt={-14} L={0.25} R={0.55} bL={2} bR={1} />
-  <NomBurst x={1390} y={500} at={-12} />
+  <Character id="billu" x={1820} y={1090} size={0.9} face="left" mood="surprised" look={[-1, -0.4]} />
+  <Kapi x={1470} y={1160} size={1.25} face="left" mood="excited" pose="hold" look={[-0.6, 0.2]} />
+  <Scale x={960} y={1060} s={1.35} tilt={-14} L={0.25} R={0.55} bL={2} bR={1} />
 </>;
 
 export default episode({

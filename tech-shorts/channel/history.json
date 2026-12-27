@@ -548,5 +548,33 @@
   "music": "playful",
   "format": "9:16, 1080x1920",
   "long": "x11"
+ },
+ {
+  "episode": "e28",
+  "date": "2026-12-27",
+  "series": "Panchatantra",
+  "tale": "The Two Cats and the Monkey (the monkey judge and the scale; classic Indian tale told alongside the Panchatantra, cousin of its 'The Cat as Judge')",
+  "title": "Mimi and the Monkey Judge",
+  "lesson": "share kindly: a friend matters more than the bigger piece (when we share kindly, everyone gets some)",
+  "cast": [
+   "mimi",
+   "billu",
+   "kapi",
+   "bobo",
+   "granny"
+  ],
+  "new_characters": [
+   "billu (stripy blue-grey tabby cat, Mimi's best friend, bouncy tail)",
+   "kapi (cheeky golden monkey with round black glasses and a shiny little scale, lives in the banyan tree)"
+  ],
+  "hook": "Question: Which matters more... the bigger piece, or your best friend?",
+  "places": [
+   "the big banyan tree on the hill on a golden AFTERNOON (picnic cloth, crack, the scale, nom nom, two crumbs)",
+   "Granny Bear's kitchen (afternoon: one honey cake; evening LAMPLIGHT: banana honey cake, Mimi cuts, Billu picks first)"
+  ],
+  "style": "storybook bright",
+  "music": "playful",
+  "format": "9:16, 1080x1920",
+  "long": "x12"
  }
 ]
