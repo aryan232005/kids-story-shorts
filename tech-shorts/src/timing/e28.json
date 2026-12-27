@@ -1,0 +1,1068 @@
+{
+ "episode": "e28",
+ "fps": 60,
+ "total": 55.3,
+ "voice": "voice/e28.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "mimi",
+   "s": 0,
+   "e": 3.13,
+   "shown": "Which matters more... the bigger piece, or your best friend?",
+   "spoken": "Which matters more... the bigger piece, or your best friend?",
+   "words": [
+    {
+     "shown": "Which",
+     "spoken": "Which",
+     "s": 0.03,
+     "e": 0.34
+    },
+    {
+     "shown": "matters",
+     "spoken": "matters",
+     "s": 0.34,
+     "e": 0.88
+    },
+    {
+     "shown": "more...",
+     "spoken": "more...",
+     "s": 0.88,
+     "e": 1.19
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 1.34,
+     "e": 1.704
+    },
+    {
+     "shown": "bigger",
+     "spoken": "bigger",
+     "s": 1.704,
+     "e": 2.336
+    },
+    {
+     "shown": "piece,",
+     "spoken": "piece,",
+     "s": 2.336,
+     "e": 2.7
+    },
+    {
+     "shown": "or",
+     "spoken": "or",
+     "s": 2.79,
+     "e": 2.868
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "s": 2.868,
+     "e": 2.945
+    },
+    {
+     "shown": "best",
+     "spoken": "best",
+     "s": 2.945,
+     "e": 3.022
+    },
+    {
+     "shown": "friend?",
+     "spoken": "friend?",
+     "s": 3.022,
+     "e": 3.1
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "bobo",
+   "s": 3.43,
+   "e": 7.73,
+   "shown": "Here's an old tale from India, about two cats and a monkey!",
+   "spoken": "Here's an old tale from India, about two cats and a monkey!",
+   "words": [
+    {
+     "shown": "Here's",
+     "spoken": "Here's",
+     "s": 3.46,
+     "e": 3.953
+    },
+    {
+     "shown": "an",
+     "spoken": "an",
+     "s": 3.953,
+     "e": 4.237
+    },
+    {
+     "shown": "old",
+     "spoken": "old",
+     "s": 4.237,
+     "e": 4.52
+    },
+    {
+     "shown": "tale",
+     "spoken": "tale",
+     "s": 4.52,
+     "e": 4.803
+    },
+    {
+     "shown": "from",
+     "spoken": "from",
+     "s": 4.803,
+     "e": 5.087
+    },
+    {
+     "shown": "India,",
+     "spoken": "India,",
+     "s": 5.087,
+     "e": 5.58
+    },
+    {
+     "shown": "about",
+     "spoken": "about",
+     "s": 5.58,
+     "e": 6.073
+    },
+    {
+     "shown": "two",
+     "spoken": "two",
+     "s": 6.073,
+     "e": 6.357
+    },
+    {
+     "shown": "cats",
+     "spoken": "cats",
+     "s": 6.357,
+     "e": 6.64
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 6.64,
+     "e": 6.923
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 6.923,
+     "e": 7.207
+    },
+    {
+     "shown": "monkey!",
+     "spoken": "monkey!",
+     "s": 7.207,
+     "e": 7.7
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 8.03,
+   "e": 11.72,
+   "shown": "Granny Bear gave Mimi and Billu one big honey cake to share.",
+   "spoken": "Granny Bear gave Mimi and Billu one big honey cake to share.",
+   "words": [
+    {
+     "shown": "Granny",
+     "spoken": "Granny",
+     "s": 8.06,
+     "e": 8.482
+    },
+    {
+     "shown": "Bear",
+     "spoken": "Bear",
+     "s": 8.482,
+     "e": 8.725
+    },
+    {
+     "shown": "gave",
+     "spoken": "gave",
+     "s": 8.725,
+     "e": 8.967
+    },
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 8.967,
+     "e": 9.39
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 9.39,
+     "e": 9.632
+    },
+    {
+     "shown": "Billu",
+     "spoken": "Billu",
+     "s": 9.632,
+     "e": 10.055
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 10.055,
+     "e": 10.297
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 10.297,
+     "e": 10.54
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 10.54,
+     "e": 10.962
+    },
+    {
+     "shown": "cake",
+     "spoken": "cake",
+     "s": 10.962,
+     "e": 11.205
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 11.205,
+     "e": 11.447
+    },
+    {
+     "shown": "share.",
+     "spoken": "share.",
+     "s": 11.447,
+     "e": 11.69
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 12.02,
+   "e": 15.28,
+   "shown": "Billu broke it in two. Crack! One piece was bigger.",
+   "spoken": "Billu broke it in two. Crack! One piece was bigger.",
+   "words": [
+    {
+     "shown": "Billu",
+     "spoken": "Billu",
+     "s": 12.05,
+     "e": 12.405
+    },
+    {
+     "shown": "broke",
+     "spoken": "broke",
+     "s": 12.405,
+     "e": 12.609
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 12.609,
+     "e": 12.812
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 12.812,
+     "e": 13.016
+    },
+    {
+     "shown": "two.",
+     "spoken": "two.",
+     "s": 13.016,
+     "e": 13.22
+    },
+    {
+     "shown": "Crack!",
+     "spoken": "Crack!",
+     "s": 13.56,
+     "e": 14.01
+    },
+    {
+     "shown": "One",
+     "spoken": "One",
+     "s": 14.11,
+     "e": 14.35
+    },
+    {
+     "shown": "piece",
+     "spoken": "piece",
+     "s": 14.35,
+     "e": 14.591
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 14.591,
+     "e": 14.831
+    },
+    {
+     "shown": "bigger.",
+     "spoken": "bigger.",
+     "s": 14.831,
+     "e": 15.25
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "mimi",
+   "s": 15.58,
+   "e": 17.9,
+   "shown": "That's not fair! I want the big one!",
+   "spoken": "That's not fair! I want the big one!",
+   "words": [
+    {
+     "shown": "That's",
+     "spoken": "That's",
+     "s": 15.61,
+     "e": 15.892
+    },
+    {
+     "shown": "not",
+     "spoken": "not",
+     "s": 15.892,
+     "e": 16.175
+    },
+    {
+     "shown": "fair!",
+     "spoken": "fair!",
+     "s": 16.175,
+     "e": 16.457
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 16.457,
+     "e": 16.74
+    },
+    {
+     "shown": "want",
+     "spoken": "want",
+     "s": 16.74,
+     "e": 17.022
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 17.022,
+     "e": 17.305
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 17.305,
+     "e": 17.587
+    },
+    {
+     "shown": "one!",
+     "spoken": "one!",
+     "s": 17.587,
+     "e": 17.87
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "billu",
+   "s": 18.2,
+   "e": 19.77,
+   "shown": "No way, it's mine!",
+   "spoken": "No way, it's mine!",
+   "words": [
+    {
+     "shown": "No",
+     "spoken": "No",
+     "s": 18.23,
+     "e": 18.607
+    },
+    {
+     "shown": "way,",
+     "spoken": "way,",
+     "s": 18.607,
+     "e": 18.985
+    },
+    {
+     "shown": "it's",
+     "spoken": "it's",
+     "s": 18.985,
+     "e": 19.363
+    },
+    {
+     "shown": "mine!",
+     "spoken": "mine!",
+     "s": 19.363,
+     "e": 19.74
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 20.07,
+   "e": 22.7,
+   "shown": "Kapi the monkey swung down with a shiny scale.",
+   "spoken": "Kahpee the monkey swung down with a shiny scale.",
+   "words": [
+    {
+     "shown": "Kapi",
+     "spoken": "Kahpee",
+     "s": 20.1,
+     "e": 20.499
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 20.499,
+     "e": 20.728
+    },
+    {
+     "shown": "monkey",
+     "spoken": "monkey",
+     "s": 20.728,
+     "e": 21.126
+    },
+    {
+     "shown": "swung",
+     "spoken": "swung",
+     "s": 21.126,
+     "e": 21.355
+    },
+    {
+     "shown": "down",
+     "spoken": "down",
+     "s": 21.355,
+     "e": 21.584
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 21.584,
+     "e": 21.813
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 21.813,
+     "e": 22.042
+    },
+    {
+     "shown": "shiny",
+     "spoken": "shiny",
+     "s": 22.042,
+     "e": 22.441
+    },
+    {
+     "shown": "scale.",
+     "spoken": "scale.",
+     "s": 22.441,
+     "e": 22.67
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "kapi",
+   "s": 23,
+   "e": 26.54,
+   "shown": "I'll make it fair! I'm the best judge in the forest!",
+   "spoken": "I'll make it fair! I'm the best judge in the forest!",
+   "words": [
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 23.03,
+     "e": 23.326
+    },
+    {
+     "shown": "make",
+     "spoken": "make",
+     "s": 23.326,
+     "e": 23.623
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 23.623,
+     "e": 23.919
+    },
+    {
+     "shown": "fair!",
+     "spoken": "fair!",
+     "s": 23.919,
+     "e": 24.216
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 24.216,
+     "e": 24.512
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 24.512,
+     "e": 24.808
+    },
+    {
+     "shown": "best",
+     "spoken": "best",
+     "s": 24.808,
+     "e": 25.105
+    },
+    {
+     "shown": "judge",
+     "spoken": "judge",
+     "s": 25.105,
+     "e": 25.401
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 25.401,
+     "e": 25.698
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 25.698,
+     "e": 25.994
+    },
+    {
+     "shown": "forest!",
+     "spoken": "forest!",
+     "s": 25.994,
+     "e": 26.51
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 26.84,
+   "e": 30.09,
+   "shown": "This side was heavier, so Kapi took a bite. Nom!",
+   "spoken": "This side was heavier, so Kahpee took a bite. Nom!",
+   "words": [
+    {
+     "shown": "This",
+     "spoken": "This",
+     "s": 26.87,
+     "e": 27.148
+    },
+    {
+     "shown": "side",
+     "spoken": "side",
+     "s": 27.148,
+     "e": 27.426
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 27.426,
+     "e": 27.704
+    },
+    {
+     "shown": "heavier,",
+     "spoken": "heavier,",
+     "s": 27.704,
+     "e": 28.187
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 28.187,
+     "e": 28.465
+    },
+    {
+     "shown": "Kapi",
+     "spoken": "Kahpee",
+     "s": 28.465,
+     "e": 28.949
+    },
+    {
+     "shown": "took",
+     "spoken": "took",
+     "s": 28.949,
+     "e": 29.226
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 29.226,
+     "e": 29.504
+    },
+    {
+     "shown": "bite.",
+     "spoken": "bite.",
+     "s": 29.504,
+     "e": 29.782
+    },
+    {
+     "shown": "Nom!",
+     "spoken": "Nom!",
+     "s": 29.782,
+     "e": 30.06
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 30.39,
+   "e": 33.55,
+   "shown": "Now that side was heavier. Nom! Nom! Nom!",
+   "spoken": "Now that side was heavier. Nom! Nom! Nom!",
+   "words": [
+    {
+     "shown": "Now",
+     "spoken": "Now",
+     "s": 30.42,
+     "e": 30.775
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 30.775,
+     "e": 31.129
+    },
+    {
+     "shown": "side",
+     "spoken": "side",
+     "s": 31.129,
+     "e": 31.484
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 31.484,
+     "e": 31.839
+    },
+    {
+     "shown": "heavier.",
+     "spoken": "heavier.",
+     "s": 31.839,
+     "e": 32.456
+    },
+    {
+     "shown": "Nom!",
+     "spoken": "Nom!",
+     "s": 32.456,
+     "e": 32.811
+    },
+    {
+     "shown": "Nom!",
+     "spoken": "Nom!",
+     "s": 32.811,
+     "e": 33.165
+    },
+    {
+     "shown": "Nom!",
+     "spoken": "Nom!",
+     "s": 33.165,
+     "e": 33.52
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 33.85,
+   "e": 36.19,
+   "shown": "Soon, only two tiny crumbs were left.",
+   "spoken": "Soon, only two tiny crumbs were left.",
+   "words": [
+    {
+     "shown": "Soon,",
+     "spoken": "Soon,",
+     "s": 33.88,
+     "e": 34.34
+    },
+    {
+     "shown": "only",
+     "spoken": "only",
+     "s": 34.47,
+     "e": 34.863
+    },
+    {
+     "shown": "two",
+     "spoken": "two",
+     "s": 34.863,
+     "e": 35.089
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 35.089,
+     "e": 35.482
+    },
+    {
+     "shown": "crumbs",
+     "spoken": "crumbs",
+     "s": 35.482,
+     "e": 35.708
+    },
+    {
+     "shown": "were",
+     "spoken": "were",
+     "s": 35.708,
+     "e": 35.934
+    },
+    {
+     "shown": "left.",
+     "spoken": "left.",
+     "s": 35.934,
+     "e": 36.16
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "mimi",
+   "s": 36.49,
+   "e": 39.83,
+   "shown": "Oh, Billu! We were so busy fighting, we lost our cake!",
+   "spoken": "Oh, Billu! We were so busy fighting, we lost our cake!",
+   "words": [
+    {
+     "shown": "Oh,",
+     "spoken": "Oh,",
+     "s": 36.52,
+     "e": 37.3
+    },
+    {
+     "shown": "Billu!",
+     "spoken": "Billu!",
+     "s": 37.39,
+     "e": 38.18
+    },
+    {
+     "shown": "We",
+     "spoken": "We",
+     "s": 38.29,
+     "e": 38.503
+    },
+    {
+     "shown": "were",
+     "spoken": "were",
+     "s": 38.503,
+     "e": 38.716
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 38.716,
+     "e": 38.929
+    },
+    {
+     "shown": "busy",
+     "spoken": "busy",
+     "s": 38.929,
+     "e": 39.299
+    },
+    {
+     "shown": "fighting,",
+     "spoken": "fighting,",
+     "s": 39.299,
+     "e": 39.67
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 39.78,
+     "e": 39.785
+    },
+    {
+     "shown": "lost",
+     "spoken": "lost",
+     "s": 39.785,
+     "e": 39.79
+    },
+    {
+     "shown": "our",
+     "spoken": "our",
+     "s": 39.79,
+     "e": 39.795
+    },
+    {
+     "shown": "cake!",
+     "spoken": "cake!",
+     "s": 39.795,
+     "e": 39.8
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "kapi",
+   "s": 40.13,
+   "e": 43.62,
+   "shown": "Oops! Sorry, friends. I'll bring bananas for a new one!",
+   "spoken": "Oops! Sorry, friends. I'll bring bananas for a new one!",
+   "words": [
+    {
+     "shown": "Oops!",
+     "spoken": "Oops!",
+     "s": 40.16,
+     "e": 40.34
+    },
+    {
+     "shown": "Sorry,",
+     "spoken": "Sorry,",
+     "s": 40.43,
+     "e": 41.56
+    },
+    {
+     "shown": "friends.",
+     "spoken": "friends.",
+     "s": 41.76,
+     "e": 43.36
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 43.5,
+     "e": 43.511
+    },
+    {
+     "shown": "bring",
+     "spoken": "bring",
+     "s": 43.511,
+     "e": 43.521
+    },
+    {
+     "shown": "bananas",
+     "spoken": "bananas",
+     "s": 43.521,
+     "e": 43.548
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 43.548,
+     "e": 43.558
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 43.558,
+     "e": 43.569
+    },
+    {
+     "shown": "new",
+     "spoken": "new",
+     "s": 43.569,
+     "e": 43.579
+    },
+    {
+     "shown": "one!",
+     "spoken": "one!",
+     "s": 43.579,
+     "e": 43.59
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 43.92,
+   "e": 47.58,
+   "shown": "So they baked with Granny. Mimi cut, and Billu picked first!",
+   "spoken": "So they baked with Granny. Mimi cut, and Billu picked first!",
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "s": 43.95,
+     "e": 44.195
+    },
+    {
+     "shown": "they",
+     "spoken": "they",
+     "s": 44.195,
+     "e": 44.44
+    },
+    {
+     "shown": "baked",
+     "spoken": "baked",
+     "s": 44.44,
+     "e": 44.866
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 44.866,
+     "e": 45.111
+    },
+    {
+     "shown": "Granny.",
+     "spoken": "Granny.",
+     "s": 45.111,
+     "e": 45.537
+    },
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 45.537,
+     "e": 45.963
+    },
+    {
+     "shown": "cut,",
+     "spoken": "cut,",
+     "s": 45.963,
+     "e": 46.208
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 46.208,
+     "e": 46.453
+    },
+    {
+     "shown": "Billu",
+     "spoken": "Billu",
+     "s": 46.453,
+     "e": 46.879
+    },
+    {
+     "shown": "picked",
+     "spoken": "picked",
+     "s": 46.879,
+     "e": 47.305
+    },
+    {
+     "shown": "first!",
+     "spoken": "first!",
+     "s": 47.305,
+     "e": 47.55
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "bobo",
+   "s": 47.88,
+   "e": 50.72,
+   "shown": "When we share kindly, everyone gets some!",
+   "spoken": "When we share kindly, everyone gets some!",
+   "words": [
+    {
+     "shown": "When",
+     "spoken": "When",
+     "s": 47.91,
+     "e": 48.18
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 48.18,
+     "e": 48.45
+    },
+    {
+     "shown": "share",
+     "spoken": "share",
+     "s": 48.45,
+     "e": 48.72
+    },
+    {
+     "shown": "kindly,",
+     "spoken": "kindly,",
+     "s": 48.72,
+     "e": 49.19
+    },
+    {
+     "shown": "everyone",
+     "spoken": "everyone",
+     "s": 49.5,
+     "e": 50.159
+    },
+    {
+     "shown": "gets",
+     "spoken": "gets",
+     "s": 50.159,
+     "e": 50.424
+    },
+    {
+     "shown": "some!",
+     "spoken": "some!",
+     "s": 50.424,
+     "e": 50.69
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "bobo",
+   "s": 51.02,
+   "e": 55.3,
+   "shown": "So, little explorers... the bigger piece, or your best friend?",
+   "spoken": "So, little explorers... the bigger piece, or your best friend?",
+   "words": [
+    {
+     "shown": "So,",
+     "spoken": "So,",
+     "s": 51.05,
+     "e": 51.395
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 51.395,
+     "e": 51.741
+    },
+    {
+     "shown": "explorers...",
+     "spoken": "explorers...",
+     "s": 51.741,
+     "e": 52.597
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 52.597,
+     "e": 52.943
+    },
+    {
+     "shown": "bigger",
+     "spoken": "bigger",
+     "s": 52.943,
+     "e": 53.544
+    },
+    {
+     "shown": "piece,",
+     "spoken": "piece,",
+     "s": 53.544,
+     "e": 53.889
+    },
+    {
+     "shown": "or",
+     "spoken": "or",
+     "s": 53.889,
+     "e": 54.234
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "s": 54.234,
+     "e": 54.579
+    },
+    {
+     "shown": "best",
+     "spoken": "best",
+     "s": 54.579,
+     "e": 54.925
+    },
+    {
+     "shown": "friend?",
+     "spoken": "friend?",
+     "s": 54.925,
+     "e": 55.27
+    }
+   ]
+  }
+ ]
+}

@@ -45,6 +45,8 @@ export const MOODS = {
   e26: { mood: "playful", seed: 4663 }, // monkey and crocodile Short: river ride, greedy grin, big breath, golden-berry escape
   x11: { mood: "lullaby", seed: 4789 }, // Panchatantra #6, the musical donkey (16:9, ~5 min): moonlit sleeping village, a booming hee-haw, a soft lullaby, a sunrise sing-along
   e27: { mood: "playful", seed: 4931 }, // musical donkey Short: moonlit village, hee-haw, lights pop on, sorry, sunrise sing-along
+  x12: { mood: "curious", seed: 5077 }, // classic Indian tale, the two cats and the monkey judge (16:9, ~5 min): Granny's afternoon kitchen, the banyan tree on the windy hill, nom nom scale, lamplit banana cake
+  e28: { mood: "playful", seed: 5209 }, // two cats and the monkey judge Short: crack, the scale, nom nom, two crumbs, share fairly
 };
 
 import { existsSync, statSync } from "node:fs";

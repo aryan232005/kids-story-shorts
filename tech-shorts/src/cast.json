@@ -229,5 +229,24 @@
   "pitch": 1.12,
   "speed": 1.0,
   "personality": "fluffy grey donkey with long floppy ears, a dark mane tuft and a VERY big singing voice ('Hee-haw!'); cheerful and proud of his song, learns there's a right time and place for everything and to listen to a friend's kind advice; from the Panchatantra tale of the musical donkey (x11/e27)"
+ },
+ "billu": {
+  "name": "Billu",
+  "species": "cat",
+  "color": "#a5b4c8",
+  "stripes": "#64748b",
+  "voice": "am_liam",
+  "pitch": 1.2,
+  "speed": 1.0,
+  "personality": "Mimi's best friend, a stripy blue-grey tabby cat with a very bouncy tail; cheerful and helpful, a little grumpy when things feel unfair, quick to say sorry; from the classic Indian tale of the two cats and the monkey judge (x12/e28)"
+ },
+ "kapi": {
+  "name": "Kapi",
+  "species": "monkey",
+  "color": "#d4a056",
+  "voice": "bm_fable",
+  "pitch": 1.1,
+  "speed": 1.0,
+  "personality": "cheeky golden monkey with round black glasses who lives in the big banyan tree on the hill; loves his little shiny scale and calls himself the fairest judge in the forest, but nibbles a teeny bit too much; says sorry and brings bananas for a new cake (x12/e28)"
  }
 }
