@@ -1,0 +1,1062 @@
+{
+ "episode": "e29",
+ "fps": 60,
+ "total": 53.908,
+ "voice": "voice/e29.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "bobo",
+   "s": 0,
+   "e": 2.849,
+   "shown": "Does the loudest roar really make you the boss?",
+   "spoken": "Does the loudest roar really make you the boss?",
+   "words": [
+    {
+     "shown": "Does",
+     "spoken": "Does",
+     "s": 0.03,
+     "e": 0.299
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 0.299,
+     "e": 0.568
+    },
+    {
+     "shown": "loudest",
+     "spoken": "loudest",
+     "s": 0.568,
+     "e": 1.036
+    },
+    {
+     "shown": "roar",
+     "spoken": "roar",
+     "s": 1.036,
+     "e": 1.305
+    },
+    {
+     "shown": "really",
+     "spoken": "really",
+     "s": 1.305,
+     "e": 1.773
+    },
+    {
+     "shown": "make",
+     "spoken": "make",
+     "s": 1.773,
+     "e": 2.042
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 2.042,
+     "e": 2.311
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 2.311,
+     "e": 2.58
+    },
+    {
+     "shown": "boss?",
+     "spoken": "boss?",
+     "s": 2.58,
+     "e": 2.849
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "bobo",
+   "s": 3.149,
+   "e": 6.819,
+   "shown": "A Panchatantra tale: a little rabbit and a big lion!",
+   "spoken": "A Panchatantra tale: a little rabbit and a big lion!",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 3.179,
+     "e": 3.447
+    },
+    {
+     "shown": "Panchatantra",
+     "spoken": "Panchatantra",
+     "s": 3.447,
+     "e": 4.311
+    },
+    {
+     "shown": "tale:",
+     "spoken": "tale:",
+     "s": 4.311,
+     "e": 4.579
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 5.039,
+     "e": 5.265
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 5.265,
+     "e": 5.491
+    },
+    {
+     "shown": "rabbit",
+     "spoken": "rabbit",
+     "s": 5.491,
+     "e": 5.885
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 5.885,
+     "e": 6.111
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 6.111,
+     "e": 6.337
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 6.337,
+     "e": 6.563
+    },
+    {
+     "shown": "lion!",
+     "spoken": "lion!",
+     "s": 6.563,
+     "e": 6.789
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 7.119,
+   "e": 9.849,
+   "shown": "Garju roared, \"I'm the king! Bring me your food!\"",
+   "spoken": "Garju roared, \"I'm the king! Bring me your food!\"",
+   "words": [
+    {
+     "shown": "Garju",
+     "spoken": "Garju",
+     "s": 7.149,
+     "e": 7.514
+    },
+    {
+     "shown": "roared,",
+     "spoken": "roared,",
+     "s": 7.514,
+     "e": 7.879
+    },
+    {
+     "shown": "\"I'm",
+     "spoken": "\"I'm",
+     "s": 7.989,
+     "e": 8.212
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 8.212,
+     "e": 8.436
+    },
+    {
+     "shown": "king!",
+     "spoken": "king!",
+     "s": 8.436,
+     "e": 8.659
+    },
+    {
+     "shown": "Bring",
+     "spoken": "Bring",
+     "s": 8.959,
+     "e": 9.174
+    },
+    {
+     "shown": "me",
+     "spoken": "me",
+     "s": 9.174,
+     "e": 9.389
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "s": 9.389,
+     "e": 9.604
+    },
+    {
+     "shown": "food!\"",
+     "spoken": "food!\"",
+     "s": 9.604,
+     "e": 9.819
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 10.149,
+   "e": 13.948,
+   "shown": "The animals carried him heavy baskets. Grumble went their tummies.",
+   "spoken": "The animals carried him heavy baskets. Grumble went their tummies.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 10.179,
+     "e": 10.397
+    },
+    {
+     "shown": "animals",
+     "spoken": "animals",
+     "s": 10.397,
+     "e": 10.936
+    },
+    {
+     "shown": "carried",
+     "spoken": "carried",
+     "s": 10.936,
+     "e": 11.315
+    },
+    {
+     "shown": "him",
+     "spoken": "him",
+     "s": 11.315,
+     "e": 11.532
+    },
+    {
+     "shown": "heavy",
+     "spoken": "heavy",
+     "s": 11.532,
+     "e": 11.911
+    },
+    {
+     "shown": "baskets.",
+     "spoken": "baskets.",
+     "s": 11.911,
+     "e": 12.289
+    },
+    {
+     "shown": "Grumble",
+     "spoken": "Grumble",
+     "s": 12.689,
+     "e": 12.955
+    },
+    {
+     "shown": "went",
+     "spoken": "went",
+     "s": 12.955,
+     "e": 13.22
+    },
+    {
+     "shown": "their",
+     "spoken": "their",
+     "s": 13.22,
+     "e": 13.486
+    },
+    {
+     "shown": "tummies.",
+     "spoken": "tummies.",
+     "s": 13.486,
+     "e": 13.948
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "narrator",
+   "s": 14.248,
+   "e": 17.298,
+   "shown": "Then it was Rocky's turn. Rocky had a clever idea.",
+   "spoken": "Then it was Rocky's turn. Rocky had a clever idea.",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 14.278,
+     "e": 14.48
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 14.48,
+     "e": 14.682
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 14.682,
+     "e": 14.884
+    },
+    {
+     "shown": "Rocky's",
+     "spoken": "Rocky's",
+     "s": 14.884,
+     "e": 15.236
+    },
+    {
+     "shown": "turn.",
+     "spoken": "turn.",
+     "s": 15.236,
+     "e": 15.438
+    },
+    {
+     "shown": "Rocky",
+     "spoken": "Rocky",
+     "s": 15.838,
+     "e": 16.182
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 16.182,
+     "e": 16.38
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 16.38,
+     "e": 16.578
+    },
+    {
+     "shown": "clever",
+     "spoken": "clever",
+     "s": 16.578,
+     "e": 16.923
+    },
+    {
+     "shown": "idea.",
+     "spoken": "idea.",
+     "s": 16.923,
+     "e": 17.268
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "rocky",
+   "s": 17.598,
+   "e": 21.088,
+   "shown": "King Garju, Echo Pond has a lion as loud as you!",
+   "spoken": "King Garju, Echo Pond has a lion as loud as you!",
+   "words": [
+    {
+     "shown": "King",
+     "spoken": "King",
+     "s": 17.618,
+     "e": 17.893
+    },
+    {
+     "shown": "Garju,",
+     "spoken": "Garju,",
+     "s": 17.893,
+     "e": 18.373
+    },
+    {
+     "shown": "Echo",
+     "spoken": "Echo",
+     "s": 18.373,
+     "e": 18.853
+    },
+    {
+     "shown": "Pond",
+     "spoken": "Pond",
+     "s": 18.853,
+     "e": 19.128
+    },
+    {
+     "shown": "has",
+     "spoken": "has",
+     "s": 19.128,
+     "e": 19.404
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 19.404,
+     "e": 19.68
+    },
+    {
+     "shown": "lion",
+     "spoken": "lion",
+     "s": 19.68,
+     "e": 19.955
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "s": 19.955,
+     "e": 20.231
+    },
+    {
+     "shown": "loud",
+     "spoken": "loud",
+     "s": 20.231,
+     "e": 20.507
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "s": 20.507,
+     "e": 20.782
+    },
+    {
+     "shown": "you!",
+     "spoken": "you!",
+     "s": 20.782,
+     "e": 21.058
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "garju",
+   "s": 21.388,
+   "e": 23.948,
+   "shown": "Nobody's as loud as me! Show me!",
+   "spoken": "Nobody's as loud as me! Show me!",
+   "words": [
+    {
+     "shown": "Nobody's",
+     "spoken": "Nobody's",
+     "s": 21.418,
+     "e": 22.053
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "s": 22.053,
+     "e": 22.309
+    },
+    {
+     "shown": "loud",
+     "spoken": "loud",
+     "s": 22.309,
+     "e": 22.566
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "s": 22.566,
+     "e": 22.822
+    },
+    {
+     "shown": "me!",
+     "spoken": "me!",
+     "s": 22.822,
+     "e": 23.078
+    },
+    {
+     "shown": "Show",
+     "spoken": "Show",
+     "s": 23.278,
+     "e": 23.598
+    },
+    {
+     "shown": "me!",
+     "spoken": "me!",
+     "s": 23.598,
+     "e": 23.918
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 24.248,
+   "e": 27.998,
+   "shown": "Garju peeked into the still pond. A grumpy lion peeked back!",
+   "spoken": "Garju peeked into the still pond. A grumpy lion peeked back!",
+   "words": [
+    {
+     "shown": "Garju",
+     "spoken": "Garju",
+     "s": 24.278,
+     "e": 24.646
+    },
+    {
+     "shown": "peeked",
+     "spoken": "peeked",
+     "s": 24.646,
+     "e": 25.015
+    },
+    {
+     "shown": "into",
+     "spoken": "into",
+     "s": 25.015,
+     "e": 25.383
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 25.383,
+     "e": 25.595
+    },
+    {
+     "shown": "still",
+     "spoken": "still",
+     "s": 25.595,
+     "e": 25.806
+    },
+    {
+     "shown": "pond.",
+     "spoken": "pond.",
+     "s": 25.806,
+     "e": 26.018
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 26.468,
+     "e": 26.699
+    },
+    {
+     "shown": "grumpy",
+     "spoken": "grumpy",
+     "s": 26.699,
+     "e": 27.102
+    },
+    {
+     "shown": "lion",
+     "spoken": "lion",
+     "s": 27.102,
+     "e": 27.333
+    },
+    {
+     "shown": "peeked",
+     "spoken": "peeked",
+     "s": 27.333,
+     "e": 27.736
+    },
+    {
+     "shown": "back!",
+     "spoken": "back!",
+     "s": 27.736,
+     "e": 27.968
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 28.298,
+   "e": 31.328,
+   "shown": "Garju roared. ROAR! The cliff roared right back!",
+   "spoken": "Garju roared. ROAR! The cliff roared right back!",
+   "words": [
+    {
+     "shown": "Garju",
+     "spoken": "Garju",
+     "s": 28.328,
+     "e": 28.713
+    },
+    {
+     "shown": "roared.",
+     "spoken": "roared.",
+     "s": 28.713,
+     "e": 29.098
+    },
+    {
+     "shown": "ROAR!",
+     "spoken": "ROAR!",
+     "s": 29.398,
+     "e": 29.828
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 30.028,
+     "e": 30.249
+    },
+    {
+     "shown": "cliff",
+     "spoken": "cliff",
+     "s": 30.249,
+     "e": 30.47
+    },
+    {
+     "shown": "roared",
+     "spoken": "roared",
+     "s": 30.47,
+     "e": 30.855
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 30.855,
+     "e": 31.077
+    },
+    {
+     "shown": "back!",
+     "spoken": "back!",
+     "s": 31.077,
+     "e": 31.298
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 31.628,
+   "e": 34.668,
+   "shown": "He leaned too far. Splash! Into the shallow water!",
+   "spoken": "He leaned too far. Splash! Into the shallow water!",
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 31.658,
+     "e": 31.854
+    },
+    {
+     "shown": "leaned",
+     "spoken": "leaned",
+     "s": 31.854,
+     "e": 32.195
+    },
+    {
+     "shown": "too",
+     "spoken": "too",
+     "s": 32.195,
+     "e": 32.392
+    },
+    {
+     "shown": "far.",
+     "spoken": "far.",
+     "s": 32.392,
+     "e": 32.588
+    },
+    {
+     "shown": "Splash!",
+     "spoken": "Splash!",
+     "s": 32.878,
+     "e": 33.518
+    },
+    {
+     "shown": "Into",
+     "spoken": "Into",
+     "s": 33.638,
+     "e": 33.918
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 33.918,
+     "e": 34.078
+    },
+    {
+     "shown": "shallow",
+     "spoken": "shallow",
+     "s": 34.078,
+     "e": 34.358
+    },
+    {
+     "shown": "water!",
+     "spoken": "water!",
+     "s": 34.358,
+     "e": 34.638
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 34.968,
+   "e": 38.068,
+   "shown": "The water went still. He saw a droopy, dripping lion.",
+   "spoken": "The water went still. He saw a droopy, dripping lion.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 34.998,
+     "e": 35.246
+    },
+    {
+     "shown": "water",
+     "spoken": "water",
+     "s": 35.246,
+     "e": 35.679
+    },
+    {
+     "shown": "went",
+     "spoken": "went",
+     "s": 35.679,
+     "e": 35.928
+    },
+    {
+     "shown": "still.",
+     "spoken": "still.",
+     "s": 35.928,
+     "e": 36.177
+    },
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 36.177,
+     "e": 36.426
+    },
+    {
+     "shown": "saw",
+     "spoken": "saw",
+     "s": 36.426,
+     "e": 36.674
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 36.674,
+     "e": 36.923
+    },
+    {
+     "shown": "droopy,",
+     "spoken": "droopy,",
+     "s": 36.923,
+     "e": 37.356
+    },
+    {
+     "shown": "dripping",
+     "spoken": "dripping",
+     "s": 37.356,
+     "e": 37.789
+    },
+    {
+     "shown": "lion.",
+     "spoken": "lion.",
+     "s": 37.789,
+     "e": 38.038
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "rocky",
+   "s": 38.368,
+   "e": 40.798,
+   "shown": "That's you, Garju. That's how you look to us.",
+   "spoken": "That's you, Garju. That's how you look to us.",
+   "words": [
+    {
+     "shown": "That's",
+     "spoken": "That's",
+     "s": 38.388,
+     "e": 38.968
+    },
+    {
+     "shown": "you,",
+     "spoken": "you,",
+     "s": 38.968,
+     "e": 39.548
+    },
+    {
+     "shown": "Garju.",
+     "spoken": "Garju.",
+     "s": 39.678,
+     "e": 40.278
+    },
+    {
+     "shown": "That's",
+     "spoken": "That's",
+     "s": 40.368,
+     "e": 40.434
+    },
+    {
+     "shown": "how",
+     "spoken": "how",
+     "s": 40.434,
+     "e": 40.501
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 40.501,
+     "e": 40.568
+    },
+    {
+     "shown": "look",
+     "spoken": "look",
+     "s": 40.568,
+     "e": 40.634
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 40.634,
+     "e": 40.701
+    },
+    {
+     "shown": "us.",
+     "spoken": "us.",
+     "s": 40.701,
+     "e": 40.768
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "garju",
+   "s": 41.098,
+   "e": 44.698,
+   "shown": "Oh no. I've been so bossy. I'm sorry, everyone!",
+   "spoken": "Oh no. I've been so bossy. I'm sorry, everyone!",
+   "words": [
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 41.128,
+     "e": 41.424
+    },
+    {
+     "shown": "no.",
+     "spoken": "no.",
+     "s": 41.424,
+     "e": 41.72
+    },
+    {
+     "shown": "I've",
+     "spoken": "I've",
+     "s": 41.72,
+     "e": 42.015
+    },
+    {
+     "shown": "been",
+     "spoken": "been",
+     "s": 42.015,
+     "e": 42.311
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 42.311,
+     "e": 42.607
+    },
+    {
+     "shown": "bossy.",
+     "spoken": "bossy.",
+     "s": 42.607,
+     "e": 43.122
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 43.122,
+     "e": 43.418
+    },
+    {
+     "shown": "sorry,",
+     "spoken": "sorry,",
+     "s": 43.418,
+     "e": 43.933
+    },
+    {
+     "shown": "everyone!",
+     "spoken": "everyone!",
+     "s": 43.933,
+     "e": 44.668
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 44.998,
+   "e": 47.838,
+   "shown": "Now Garju helps carry baskets, and says thank you!",
+   "spoken": "Now Garju helps carry baskets, and says thank you!",
+   "words": [
+    {
+     "shown": "Now",
+     "spoken": "Now",
+     "s": 45.028,
+     "e": 45.283
+    },
+    {
+     "shown": "Garju",
+     "spoken": "Garju",
+     "s": 45.283,
+     "e": 45.726
+    },
+    {
+     "shown": "helps",
+     "spoken": "helps",
+     "s": 45.726,
+     "e": 45.981
+    },
+    {
+     "shown": "carry",
+     "spoken": "carry",
+     "s": 45.981,
+     "e": 46.424
+    },
+    {
+     "shown": "baskets,",
+     "spoken": "baskets,",
+     "s": 46.424,
+     "e": 46.868
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 46.998,
+     "e": 47.2
+    },
+    {
+     "shown": "says",
+     "spoken": "says",
+     "s": 47.2,
+     "e": 47.403
+    },
+    {
+     "shown": "thank",
+     "spoken": "thank",
+     "s": 47.403,
+     "e": 47.605
+    },
+    {
+     "shown": "you!",
+     "spoken": "you!",
+     "s": 47.605,
+     "e": 47.808
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "bobo",
+   "s": 48.138,
+   "e": 50.948,
+   "shown": "A kind heart is stronger than the loudest roar!",
+   "spoken": "A kind heart is stronger than the loudest roar!",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 48.168,
+     "e": 48.43
+    },
+    {
+     "shown": "kind",
+     "spoken": "kind",
+     "s": 48.43,
+     "e": 48.692
+    },
+    {
+     "shown": "heart",
+     "spoken": "heart",
+     "s": 48.692,
+     "e": 48.955
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 48.955,
+     "e": 49.217
+    },
+    {
+     "shown": "stronger",
+     "spoken": "stronger",
+     "s": 49.217,
+     "e": 49.674
+    },
+    {
+     "shown": "than",
+     "spoken": "than",
+     "s": 49.674,
+     "e": 49.936
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 49.936,
+     "e": 50.199
+    },
+    {
+     "shown": "loudest",
+     "spoken": "loudest",
+     "s": 50.199,
+     "e": 50.655
+    },
+    {
+     "shown": "roar!",
+     "spoken": "roar!",
+     "s": 50.655,
+     "e": 50.918
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "bobo",
+   "s": 51.248,
+   "e": 53.908,
+   "shown": "So... does the loudest roar make you the boss?",
+   "spoken": "So... does the loudest roar make you the boss?",
+   "words": [
+    {
+     "shown": "So...",
+     "spoken": "So...",
+     "s": 51.278,
+     "e": 51.678
+    },
+    {
+     "shown": "does",
+     "spoken": "does",
+     "s": 51.838,
+     "e": 52.071
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 52.071,
+     "e": 52.305
+    },
+    {
+     "shown": "loudest",
+     "spoken": "loudest",
+     "s": 52.305,
+     "e": 52.711
+    },
+    {
+     "shown": "roar",
+     "spoken": "roar",
+     "s": 52.711,
+     "e": 52.944
+    },
+    {
+     "shown": "make",
+     "spoken": "make",
+     "s": 52.944,
+     "e": 53.178
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 53.178,
+     "e": 53.411
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 53.411,
+     "e": 53.644
+    },
+    {
+     "shown": "boss?",
+     "spoken": "boss?",
+     "s": 53.644,
+     "e": 53.878
+    }
+   ]
+  }
+ ]
+}

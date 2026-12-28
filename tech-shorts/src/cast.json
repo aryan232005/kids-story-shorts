@@ -248,5 +248,15 @@
   "pitch": 1.1,
   "speed": 1.0,
   "personality": "cheeky golden monkey with round black glasses who lives in the big banyan tree on the hill; loves his little shiny scale and calls himself the fairest judge in the forest, but nibbles a teeny bit too much; says sorry and brings bananas for a new cake (x12/e28)"
+ },
+ "garju": {
+  "name": "Garju",
+  "species": "lion",
+  "color": "#f6b73c",
+  "accent": "#c2560c",
+  "voice": "bm_george",
+  "pitch": 0.9,
+  "speed": 0.95,
+  "personality": "big golden lion with a fluffy orange mane and the loudest roar on Hoppleberry Hill; bossy at first ('I'll be the king here!'), learns from Echo Pond that a real king is kind and helps (x13/e29, The Lion and the Hare)"
  }
 }

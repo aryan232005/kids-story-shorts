@@ -1,0 +1,5316 @@
+{
+ "episode": "x13",
+ "fps": 60,
+ "total": 289.349,
+ "voice": "voice/x13.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "bobo",
+   "s": 0,
+   "e": 4.98,
+   "shown": "Little explorers, does the biggest, loudest roar really make you a king?",
+   "spoken": "Little explorers, does the biggest, loudest roar really make you a king?",
+   "words": [
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 0.03,
+     "e": 0.343
+    },
+    {
+     "shown": "explorers,",
+     "spoken": "explorers,",
+     "s": 0.343,
+     "e": 1.121
+    },
+    {
+     "shown": "does",
+     "spoken": "does",
+     "s": 1.121,
+     "e": 1.434
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 1.434,
+     "e": 1.747
+    },
+    {
+     "shown": "biggest,",
+     "spoken": "biggest,",
+     "s": 1.747,
+     "e": 2.293
+    },
+    {
+     "shown": "loudest",
+     "spoken": "loudest",
+     "s": 2.293,
+     "e": 2.838
+    },
+    {
+     "shown": "roar",
+     "spoken": "roar",
+     "s": 2.838,
+     "e": 3.151
+    },
+    {
+     "shown": "really",
+     "spoken": "really",
+     "s": 3.151,
+     "e": 3.697
+    },
+    {
+     "shown": "make",
+     "spoken": "make",
+     "s": 3.697,
+     "e": 4.01
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 4.01,
+     "e": 4.323
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 4.323,
+     "e": 4.637
+    },
+    {
+     "shown": "king?",
+     "spoken": "king?",
+     "s": 4.637,
+     "e": 4.95
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "bobo",
+   "s": 5.28,
+   "e": 13.2,
+   "shown": "Hello, my little explorers! Bobo is back with another magical story. Are you ready? Let's begin!",
+   "spoken": "Hello, my little explorers! Bobo is back with another magical story. Are you ready? Let's begin!",
+   "words": [
+    {
+     "shown": "Hello,",
+     "spoken": "Hello,",
+     "s": 5.31,
+     "e": 5.877
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 5.877,
+     "e": 6.202
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 6.202,
+     "e": 6.528
+    },
+    {
+     "shown": "explorers!",
+     "spoken": "explorers!",
+     "s": 6.528,
+     "e": 7.335
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 7.335,
+     "e": 7.902
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 7.902,
+     "e": 8.227
+    },
+    {
+     "shown": "back",
+     "spoken": "back",
+     "s": 8.227,
+     "e": 8.553
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 8.553,
+     "e": 8.878
+    },
+    {
+     "shown": "another",
+     "spoken": "another",
+     "s": 8.878,
+     "e": 9.686
+    },
+    {
+     "shown": "magical",
+     "spoken": "magical",
+     "s": 9.686,
+     "e": 10.494
+    },
+    {
+     "shown": "story.",
+     "spoken": "story.",
+     "s": 10.494,
+     "e": 11.06
+    },
+    {
+     "shown": "Are",
+     "spoken": "Are",
+     "s": 11.06,
+     "e": 11.386
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 11.386,
+     "e": 11.711
+    },
+    {
+     "shown": "ready?",
+     "spoken": "ready?",
+     "s": 11.711,
+     "e": 12.278
+    },
+    {
+     "shown": "Let's",
+     "spoken": "Let's",
+     "s": 12.278,
+     "e": 12.603
+    },
+    {
+     "shown": "begin!",
+     "spoken": "begin!",
+     "s": 12.603,
+     "e": 13.17
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "bobo",
+   "s": 13.5,
+   "e": 19.6,
+   "shown": "Today's story is a Panchatantra tale, about a clever rabbit and a roaring lion!",
+   "spoken": "Today's story is a Panchatantra tale, about a clever rabbit and a roaring lion!",
+   "words": [
+    {
+     "shown": "Today's",
+     "spoken": "Today's",
+     "s": 13.53,
+     "e": 14.039
+    },
+    {
+     "shown": "story",
+     "spoken": "story",
+     "s": 14.039,
+     "e": 14.547
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 14.547,
+     "e": 14.84
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 14.84,
+     "e": 15.132
+    },
+    {
+     "shown": "Panchatantra",
+     "spoken": "Panchatantra",
+     "s": 15.132,
+     "e": 16.074
+    },
+    {
+     "shown": "tale,",
+     "spoken": "tale,",
+     "s": 16.074,
+     "e": 16.366
+    },
+    {
+     "shown": "about",
+     "spoken": "about",
+     "s": 16.366,
+     "e": 16.875
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 16.875,
+     "e": 17.167
+    },
+    {
+     "shown": "clever",
+     "spoken": "clever",
+     "s": 17.167,
+     "e": 17.676
+    },
+    {
+     "shown": "rabbit",
+     "spoken": "rabbit",
+     "s": 17.676,
+     "e": 18.184
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 18.184,
+     "e": 18.477
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 18.477,
+     "e": 18.769
+    },
+    {
+     "shown": "roaring",
+     "spoken": "roaring",
+     "s": 18.769,
+     "e": 19.278
+    },
+    {
+     "shown": "lion!",
+     "spoken": "lion!",
+     "s": 19.278,
+     "e": 19.57
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 19.9,
+   "e": 23.443,
+   "shown": "One bright morning, a big lion came to Hoppleberry Hill.",
+   "spoken": "One bright morning, a big lion came to Hoppleberry Hill.",
+   "words": [
+    {
+     "shown": "One",
+     "spoken": "One",
+     "s": 19.93,
+     "e": 20.184
+    },
+    {
+     "shown": "bright",
+     "spoken": "bright",
+     "s": 20.184,
+     "e": 20.438
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 20.438,
+     "e": 20.88
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 21.27,
+     "e": 21.506
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 21.506,
+     "e": 21.741
+    },
+    {
+     "shown": "lion",
+     "spoken": "lion",
+     "s": 21.741,
+     "e": 21.977
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 21.977,
+     "e": 22.212
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 22.212,
+     "e": 22.448
+    },
+    {
+     "shown": "Hoppleberry",
+     "spoken": "Hoppleberry",
+     "s": 22.448,
+     "e": 23.207
+    },
+    {
+     "shown": "Hill.",
+     "spoken": "Hill.",
+     "s": 23.207,
+     "e": 23.443
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "narrator",
+   "s": 23.743,
+   "e": 28.023,
+   "shown": "His name was Garju. He had a golden mane and a loud, loud roar.",
+   "spoken": "His name was Garju. He had a golden mane and a loud, loud roar.",
+   "words": [
+    {
+     "shown": "His",
+     "spoken": "His",
+     "s": 23.773,
+     "e": 24.024
+    },
+    {
+     "shown": "name",
+     "spoken": "name",
+     "s": 24.024,
+     "e": 24.275
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 24.275,
+     "e": 24.526
+    },
+    {
+     "shown": "Garju.",
+     "spoken": "Garju.",
+     "s": 24.526,
+     "e": 24.963
+    },
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 25.403,
+     "e": 25.602
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 25.602,
+     "e": 25.801
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 25.801,
+     "e": 26
+    },
+    {
+     "shown": "golden",
+     "spoken": "golden",
+     "s": 26,
+     "e": 26.346
+    },
+    {
+     "shown": "mane",
+     "spoken": "mane",
+     "s": 26.346,
+     "e": 26.545
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 26.545,
+     "e": 26.745
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 26.745,
+     "e": 26.944
+    },
+    {
+     "shown": "loud,",
+     "spoken": "loud,",
+     "s": 26.944,
+     "e": 27.143
+    },
+    {
+     "shown": "loud",
+     "spoken": "loud",
+     "s": 27.293,
+     "e": 27.643
+    },
+    {
+     "shown": "roar.",
+     "spoken": "roar.",
+     "s": 27.643,
+     "e": 27.993
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "narrator",
+   "s": 28.323,
+   "e": 31.993,
+   "shown": "Garju climbed to the top of Pebble Hill and looked all around.",
+   "spoken": "Garju climbed to the top of Pebble Hill and looked all around.",
+   "words": [
+    {
+     "shown": "Garju",
+     "spoken": "Garju",
+     "s": 28.353,
+     "e": 28.773
+    },
+    {
+     "shown": "climbed",
+     "spoken": "climbed",
+     "s": 28.773,
+     "e": 29.193
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 29.193,
+     "e": 29.434
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 29.434,
+     "e": 29.675
+    },
+    {
+     "shown": "top",
+     "spoken": "top",
+     "s": 29.675,
+     "e": 29.916
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 29.916,
+     "e": 30.158
+    },
+    {
+     "shown": "Pebble",
+     "spoken": "Pebble",
+     "s": 30.158,
+     "e": 30.399
+    },
+    {
+     "shown": "Hill",
+     "spoken": "Hill",
+     "s": 30.399,
+     "e": 30.64
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 30.64,
+     "e": 30.881
+    },
+    {
+     "shown": "looked",
+     "spoken": "looked",
+     "s": 30.881,
+     "e": 31.301
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 31.301,
+     "e": 31.543
+    },
+    {
+     "shown": "around.",
+     "spoken": "around.",
+     "s": 31.543,
+     "e": 31.963
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "garju",
+   "s": 32.293,
+   "e": 35.723,
+   "shown": "What a lovely place! I think I'll be the king here.",
+   "spoken": "What a lovely place! I think I'll be the king here.",
+   "words": [
+    {
+     "shown": "What",
+     "spoken": "What",
+     "s": 32.323,
+     "e": 32.58
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 32.58,
+     "e": 32.837
+    },
+    {
+     "shown": "lovely",
+     "spoken": "lovely",
+     "s": 32.837,
+     "e": 33.475
+    },
+    {
+     "shown": "place!",
+     "spoken": "place!",
+     "s": 33.475,
+     "e": 33.733
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 34.013,
+     "e": 34.253
+    },
+    {
+     "shown": "think",
+     "spoken": "think",
+     "s": 34.253,
+     "e": 34.493
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 34.493,
+     "e": 34.733
+    },
+    {
+     "shown": "be",
+     "spoken": "be",
+     "s": 34.733,
+     "e": 34.973
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 34.973,
+     "e": 35.213
+    },
+    {
+     "shown": "king",
+     "spoken": "king",
+     "s": 35.213,
+     "e": 35.453
+    },
+    {
+     "shown": "here.",
+     "spoken": "here.",
+     "s": 35.453,
+     "e": 35.693
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 36.023,
+   "e": 38.583,
+   "shown": "Then he took a big breath and roared. ROAR!",
+   "spoken": "Then he took a big breath and roared. ROAR!",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 36.053,
+     "e": 36.243
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 36.243,
+     "e": 36.432
+    },
+    {
+     "shown": "took",
+     "spoken": "took",
+     "s": 36.432,
+     "e": 36.622
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 36.622,
+     "e": 36.812
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 36.812,
+     "e": 37.002
+    },
+    {
+     "shown": "breath",
+     "spoken": "breath",
+     "s": 37.002,
+     "e": 37.192
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 37.192,
+     "e": 37.382
+    },
+    {
+     "shown": "roared.",
+     "spoken": "roared.",
+     "s": 37.382,
+     "e": 37.713
+    },
+    {
+     "shown": "ROAR!",
+     "spoken": "ROAR!",
+     "s": 38.093,
+     "e": 38.553
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 38.883,
+   "e": 42.593,
+   "shown": "The leaves shook. The birds flew up. Pip's ears went flat.",
+   "spoken": "The leaves shook. The birds flew up. Pip's ears went flat.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 38.913,
+     "e": 39.151
+    },
+    {
+     "shown": "leaves",
+     "spoken": "leaves",
+     "s": 39.151,
+     "e": 39.565
+    },
+    {
+     "shown": "shook.",
+     "spoken": "shook.",
+     "s": 39.565,
+     "e": 39.803
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 40.083,
+     "e": 40.313
+    },
+    {
+     "shown": "birds",
+     "spoken": "birds",
+     "s": 40.313,
+     "e": 40.543
+    },
+    {
+     "shown": "flew",
+     "spoken": "flew",
+     "s": 40.543,
+     "e": 40.773
+    },
+    {
+     "shown": "up.",
+     "spoken": "up.",
+     "s": 40.773,
+     "e": 41.003
+    },
+    {
+     "shown": "Pip's",
+     "spoken": "Pip's",
+     "s": 41.333,
+     "e": 41.64
+    },
+    {
+     "shown": "ears",
+     "spoken": "ears",
+     "s": 41.64,
+     "e": 41.948
+    },
+    {
+     "shown": "went",
+     "spoken": "went",
+     "s": 41.948,
+     "e": 42.255
+    },
+    {
+     "shown": "flat.",
+     "spoken": "flat.",
+     "s": 42.255,
+     "e": 42.563
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "garju",
+   "s": 42.893,
+   "e": 46.763,
+   "shown": "Listen, everyone! I am the King of Hoppleberry Hill!",
+   "spoken": "Listen, everyone! I am the King of Hoppleberry Hill!",
+   "words": [
+    {
+     "shown": "Listen,",
+     "spoken": "Listen,",
+     "s": 42.913,
+     "e": 43.453
+    },
+    {
+     "shown": "everyone!",
+     "spoken": "everyone!",
+     "s": 43.553,
+     "e": 44.203
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 44.563,
+     "e": 44.798
+    },
+    {
+     "shown": "am",
+     "spoken": "am",
+     "s": 44.798,
+     "e": 45.033
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 45.033,
+     "e": 45.269
+    },
+    {
+     "shown": "King",
+     "spoken": "King",
+     "s": 45.269,
+     "e": 45.504
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 45.504,
+     "e": 45.739
+    },
+    {
+     "shown": "Hoppleberry",
+     "spoken": "Hoppleberry",
+     "s": 45.739,
+     "e": 46.497
+    },
+    {
+     "shown": "Hill!",
+     "spoken": "Hill!",
+     "s": 46.497,
+     "e": 46.733
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "garju",
+   "s": 47.063,
+   "e": 50.803,
+   "shown": "Every morning, bring me a basket of your yummiest food!",
+   "spoken": "Every morning, bring me a basket of your yummiest food!",
+   "words": [
+    {
+     "shown": "Every",
+     "spoken": "Every",
+     "s": 47.093,
+     "e": 47.586
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 47.586,
+     "e": 47.933
+    },
+    {
+     "shown": "bring",
+     "spoken": "bring",
+     "s": 48.273,
+     "e": 48.536
+    },
+    {
+     "shown": "me",
+     "spoken": "me",
+     "s": 48.536,
+     "e": 48.8
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 48.8,
+     "e": 49.064
+    },
+    {
+     "shown": "basket",
+     "spoken": "basket",
+     "s": 49.064,
+     "e": 49.523
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 49.523,
+     "e": 49.786
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "s": 49.786,
+     "e": 50.05
+    },
+    {
+     "shown": "yummiest",
+     "spoken": "yummiest",
+     "s": 50.05,
+     "e": 50.509
+    },
+    {
+     "shown": "food!",
+     "spoken": "food!",
+     "s": 50.509,
+     "e": 50.773
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "garju",
+   "s": 51.103,
+   "e": 53.513,
+   "shown": "Or I'll roar even louder!",
+   "spoken": "Or I'll roar even louder!",
+   "words": [
+    {
+     "shown": "Or",
+     "spoken": "Or",
+     "s": 51.133,
+     "e": 51.495
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 51.495,
+     "e": 51.858
+    },
+    {
+     "shown": "roar",
+     "spoken": "roar",
+     "s": 51.858,
+     "e": 52.22
+    },
+    {
+     "shown": "even",
+     "spoken": "even",
+     "s": 52.22,
+     "e": 52.852
+    },
+    {
+     "shown": "louder!",
+     "spoken": "louder!",
+     "s": 52.852,
+     "e": 53.483
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "narrator",
+   "s": 53.813,
+   "e": 57.493,
+   "shown": "Little Deer hid behind a bush. Mimi hid behind Bobo.",
+   "spoken": "Little Deer hid behind a bush. Mimi hid behind Bobo.",
+   "words": [
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 53.843,
+     "e": 54.092
+    },
+    {
+     "shown": "Deer",
+     "spoken": "Deer",
+     "s": 54.092,
+     "e": 54.341
+    },
+    {
+     "shown": "hid",
+     "spoken": "hid",
+     "s": 54.341,
+     "e": 54.59
+    },
+    {
+     "shown": "behind",
+     "spoken": "behind",
+     "s": 54.59,
+     "e": 55.024
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 55.024,
+     "e": 55.273
+    },
+    {
+     "shown": "bush.",
+     "spoken": "bush.",
+     "s": 55.273,
+     "e": 55.523
+    },
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 55.933,
+     "e": 56.361
+    },
+    {
+     "shown": "hid",
+     "spoken": "hid",
+     "s": 56.361,
+     "e": 56.607
+    },
+    {
+     "shown": "behind",
+     "spoken": "behind",
+     "s": 56.607,
+     "e": 57.035
+    },
+    {
+     "shown": "Bobo.",
+     "spoken": "Bobo.",
+     "s": 57.035,
+     "e": 57.463
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "narrator",
+   "s": 57.793,
+   "e": 61.559,
+   "shown": "So the next morning, Pip carried up a basket of crunchy carrots.",
+   "spoken": "So the next morning, Pip carried up a basket of crunchy carrots.",
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "s": 57.823,
+     "e": 58.027
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 58.027,
+     "e": 58.232
+    },
+    {
+     "shown": "next",
+     "spoken": "next",
+     "s": 58.232,
+     "e": 58.436
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 58.436,
+     "e": 58.793
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 59.163,
+     "e": 59.381
+    },
+    {
+     "shown": "carried",
+     "spoken": "carried",
+     "s": 59.381,
+     "e": 59.762
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 59.762,
+     "e": 59.98
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 59.98,
+     "e": 60.199
+    },
+    {
+     "shown": "basket",
+     "spoken": "basket",
+     "s": 60.199,
+     "e": 60.579
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 60.579,
+     "e": 60.798
+    },
+    {
+     "shown": "crunchy",
+     "spoken": "crunchy",
+     "s": 60.798,
+     "e": 61.178
+    },
+    {
+     "shown": "carrots.",
+     "spoken": "carrots.",
+     "s": 61.178,
+     "e": 61.559
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "narrator",
+   "s": 61.859,
+   "e": 66.409,
+   "shown": "Garju gobbled them all up. Crunch, crunch! He didn't even say thank you.",
+   "spoken": "Garju gobbled them all up. Crunch, crunch! He didn't even say thank you.",
+   "words": [
+    {
+     "shown": "Garju",
+     "spoken": "Garju",
+     "s": 61.889,
+     "e": 62.402
+    },
+    {
+     "shown": "gobbled",
+     "spoken": "gobbled",
+     "s": 62.402,
+     "e": 62.916
+    },
+    {
+     "shown": "them",
+     "spoken": "them",
+     "s": 62.916,
+     "e": 63.211
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 63.211,
+     "e": 63.506
+    },
+    {
+     "shown": "up.",
+     "spoken": "up.",
+     "s": 63.506,
+     "e": 63.8
+    },
+    {
+     "shown": "Crunch,",
+     "spoken": "Crunch,",
+     "s": 63.8,
+     "e": 64.095
+    },
+    {
+     "shown": "crunch!",
+     "spoken": "crunch!",
+     "s": 64.095,
+     "e": 64.39
+    },
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 64.39,
+     "e": 64.685
+    },
+    {
+     "shown": "didn't",
+     "spoken": "didn't",
+     "s": 64.685,
+     "e": 64.98
+    },
+    {
+     "shown": "even",
+     "spoken": "even",
+     "s": 64.98,
+     "e": 65.494
+    },
+    {
+     "shown": "say",
+     "spoken": "say",
+     "s": 65.494,
+     "e": 65.789
+    },
+    {
+     "shown": "thank",
+     "spoken": "thank",
+     "s": 65.789,
+     "e": 66.084
+    },
+    {
+     "shown": "you.",
+     "spoken": "you.",
+     "s": 66.084,
+     "e": 66.379
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "narrator",
+   "s": 66.709,
+   "e": 71.289,
+   "shown": "The next day, Bobo brought his honey. Slurp! Garju licked every jar.",
+   "spoken": "The next day, Bobo brought his honey. Slurp! Garju licked every jar.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 66.739,
+     "e": 67.014
+    },
+    {
+     "shown": "next",
+     "spoken": "next",
+     "s": 67.014,
+     "e": 67.288
+    },
+    {
+     "shown": "day,",
+     "spoken": "day,",
+     "s": 67.288,
+     "e": 67.563
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 67.563,
+     "e": 68.042
+    },
+    {
+     "shown": "brought",
+     "spoken": "brought",
+     "s": 68.042,
+     "e": 68.317
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 68.317,
+     "e": 68.591
+    },
+    {
+     "shown": "honey.",
+     "spoken": "honey.",
+     "s": 68.591,
+     "e": 69.07
+    },
+    {
+     "shown": "Slurp!",
+     "spoken": "Slurp!",
+     "s": 69.07,
+     "e": 69.345
+    },
+    {
+     "shown": "Garju",
+     "spoken": "Garju",
+     "s": 69.345,
+     "e": 69.823
+    },
+    {
+     "shown": "licked",
+     "spoken": "licked",
+     "s": 69.823,
+     "e": 70.302
+    },
+    {
+     "shown": "every",
+     "spoken": "every",
+     "s": 70.302,
+     "e": 70.984
+    },
+    {
+     "shown": "jar.",
+     "spoken": "jar.",
+     "s": 70.984,
+     "e": 71.259
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "speaker": "narrator",
+   "s": 71.589,
+   "e": 74.938,
+   "shown": "Then Tula brought her lettuce, and Mimi brought her berries.",
+   "spoken": "Then Tula brought her lettuce, and Mimi brought her berries.",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 71.619,
+     "e": 71.856
+    },
+    {
+     "shown": "Tula",
+     "spoken": "Tula",
+     "s": 71.856,
+     "e": 72.27
+    },
+    {
+     "shown": "brought",
+     "spoken": "brought",
+     "s": 72.27,
+     "e": 72.507
+    },
+    {
+     "shown": "her",
+     "spoken": "her",
+     "s": 72.507,
+     "e": 72.745
+    },
+    {
+     "shown": "lettuce,",
+     "spoken": "lettuce,",
+     "s": 72.745,
+     "e": 73.159
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 73.459,
+     "e": 73.687
+    },
+    {
+     "shown": "Mimi",
+     "spoken": "Mimi",
+     "s": 73.687,
+     "e": 74.084
+    },
+    {
+     "shown": "brought",
+     "spoken": "brought",
+     "s": 74.084,
+     "e": 74.312
+    },
+    {
+     "shown": "her",
+     "spoken": "her",
+     "s": 74.312,
+     "e": 74.541
+    },
+    {
+     "shown": "berries.",
+     "spoken": "berries.",
+     "s": 74.541,
+     "e": 74.938
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "speaker": "narrator",
+   "s": 75.238,
+   "e": 79.438,
+   "shown": "Soon, Pip's carrot patch was empty. Bobo's honey shelf was bare.",
+   "spoken": "Soon, Pip's carrot patch was empty. Bobo's honey shelf was bare.",
+   "words": [
+    {
+     "shown": "Soon,",
+     "spoken": "Soon,",
+     "s": 75.268,
+     "e": 75.564
+    },
+    {
+     "shown": "Pip's",
+     "spoken": "Pip's",
+     "s": 75.564,
+     "e": 75.861
+    },
+    {
+     "shown": "carrot",
+     "spoken": "carrot",
+     "s": 75.861,
+     "e": 76.377
+    },
+    {
+     "shown": "patch",
+     "spoken": "patch",
+     "s": 76.377,
+     "e": 76.674
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 76.674,
+     "e": 76.97
+    },
+    {
+     "shown": "empty.",
+     "spoken": "empty.",
+     "s": 76.97,
+     "e": 77.486
+    },
+    {
+     "shown": "Bobo's",
+     "spoken": "Bobo's",
+     "s": 77.486,
+     "e": 78.002
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 78.002,
+     "e": 78.519
+    },
+    {
+     "shown": "shelf",
+     "spoken": "shelf",
+     "s": 78.519,
+     "e": 78.815
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 78.815,
+     "e": 79.112
+    },
+    {
+     "shown": "bare.",
+     "spoken": "bare.",
+     "s": 79.112,
+     "e": 79.408
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "speaker": "narrator",
+   "s": 79.738,
+   "e": 82.728,
+   "shown": "Everyone's tummies were rumbling. Grumble, grumble!",
+   "spoken": "Everyone's tummies were rumbling. Grumble, grumble!",
+   "words": [
+    {
+     "shown": "Everyone's",
+     "spoken": "Everyone's",
+     "s": 79.768,
+     "e": 80.741
+    },
+    {
+     "shown": "tummies",
+     "spoken": "tummies",
+     "s": 80.741,
+     "e": 81.267
+    },
+    {
+     "shown": "were",
+     "spoken": "were",
+     "s": 81.267,
+     "e": 81.568
+    },
+    {
+     "shown": "rumbling.",
+     "spoken": "rumbling.",
+     "s": 81.568,
+     "e": 82.094
+    },
+    {
+     "shown": "Grumble,",
+     "spoken": "Grumble,",
+     "s": 82.094,
+     "e": 82.396
+    },
+    {
+     "shown": "grumble!",
+     "spoken": "grumble!",
+     "s": 82.396,
+     "e": 82.698
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "speaker": "narrator",
+   "s": 83.028,
+   "e": 86.228,
+   "shown": "That afternoon, the friends met under the old oak tree.",
+   "spoken": "That afternoon, the friends met under the old oak tree.",
+   "words": [
+    {
+     "shown": "That",
+     "spoken": "That",
+     "s": 83.058,
+     "e": 83.311
+    },
+    {
+     "shown": "afternoon,",
+     "spoken": "afternoon,",
+     "s": 83.311,
+     "e": 83.938
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 84.248,
+     "e": 84.471
+    },
+    {
+     "shown": "friends",
+     "spoken": "friends",
+     "s": 84.471,
+     "e": 84.694
+    },
+    {
+     "shown": "met",
+     "spoken": "met",
+     "s": 84.694,
+     "e": 84.917
+    },
+    {
+     "shown": "under",
+     "spoken": "under",
+     "s": 84.917,
+     "e": 85.306
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 85.306,
+     "e": 85.529
+    },
+    {
+     "shown": "old",
+     "spoken": "old",
+     "s": 85.529,
+     "e": 85.752
+    },
+    {
+     "shown": "oak",
+     "spoken": "oak",
+     "s": 85.752,
+     "e": 85.975
+    },
+    {
+     "shown": "tree.",
+     "spoken": "tree.",
+     "s": 85.975,
+     "e": 86.198
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "speaker": "pip",
+   "s": 86.528,
+   "e": 88.348,
+   "shown": "My carrots are all gone!",
+   "spoken": "My carrots are all gone!",
+   "words": [
+    {
+     "shown": "My",
+     "spoken": "My",
+     "s": 86.558,
+     "e": 86.865
+    },
+    {
+     "shown": "carrots",
+     "spoken": "carrots",
+     "s": 86.865,
+     "e": 87.398
+    },
+    {
+     "shown": "are",
+     "spoken": "are",
+     "s": 87.398,
+     "e": 87.705
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 87.705,
+     "e": 88.011
+    },
+    {
+     "shown": "gone!",
+     "spoken": "gone!",
+     "s": 88.011,
+     "e": 88.318
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "speaker": "bobo",
+   "s": 88.648,
+   "e": 92.458,
+   "shown": "My honey too. And he never says please or thank you.",
+   "spoken": "My honey too. And he never says please or thank you.",
+   "words": [
+    {
+     "shown": "My",
+     "spoken": "My",
+     "s": 88.678,
+     "e": 88.978
+    },
+    {
+     "shown": "honey",
+     "spoken": "honey",
+     "s": 88.978,
+     "e": 89.501
+    },
+    {
+     "shown": "too.",
+     "spoken": "too.",
+     "s": 89.501,
+     "e": 89.802
+    },
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 89.802,
+     "e": 90.102
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 90.102,
+     "e": 90.403
+    },
+    {
+     "shown": "never",
+     "spoken": "never",
+     "s": 90.403,
+     "e": 90.926
+    },
+    {
+     "shown": "says",
+     "spoken": "says",
+     "s": 90.926,
+     "e": 91.226
+    },
+    {
+     "shown": "please",
+     "spoken": "please",
+     "s": 91.226,
+     "e": 91.527
+    },
+    {
+     "shown": "or",
+     "spoken": "or",
+     "s": 91.527,
+     "e": 91.827
+    },
+    {
+     "shown": "thank",
+     "spoken": "thank",
+     "s": 91.827,
+     "e": 92.128
+    },
+    {
+     "shown": "you.",
+     "spoken": "you.",
+     "s": 92.128,
+     "e": 92.428
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "speaker": "deer",
+   "s": 92.758,
+   "e": 94.768,
+   "shown": "But what can we do? He's so big!",
+   "spoken": "But what can we do? He's so big!",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 92.778,
+     "e": 92.954
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 92.954,
+     "e": 93.13
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 93.13,
+     "e": 93.306
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 93.306,
+     "e": 93.482
+    },
+    {
+     "shown": "do?",
+     "spoken": "do?",
+     "s": 93.482,
+     "e": 93.658
+    },
+    {
+     "shown": "He's",
+     "spoken": "He's",
+     "s": 93.968,
+     "e": 94.225
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 94.225,
+     "e": 94.481
+    },
+    {
+     "shown": "big!",
+     "spoken": "big!",
+     "s": 94.481,
+     "e": 94.738
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "speaker": "mimi",
+   "s": 95.068,
+   "e": 96.398,
+   "shown": "And so loud!",
+   "spoken": "And so loud!",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 95.098,
+     "e": 95.521
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 95.521,
+     "e": 95.945
+    },
+    {
+     "shown": "loud!",
+     "spoken": "loud!",
+     "s": 95.945,
+     "e": 96.368
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "speaker": "tula",
+   "s": 96.698,
+   "e": 101.808,
+   "shown": "Being big isn't everything. A calm, clever idea can be even better.",
+   "spoken": "Being big isn't everything. A calm, clever idea can be even better.",
+   "words": [
+    {
+     "shown": "Being",
+     "spoken": "Being",
+     "s": 96.728,
+     "e": 97.022
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 97.022,
+     "e": 97.316
+    },
+    {
+     "shown": "isn't",
+     "spoken": "isn't",
+     "s": 97.316,
+     "e": 97.61
+    },
+    {
+     "shown": "everything.",
+     "spoken": "everything.",
+     "s": 97.61,
+     "e": 98.556
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 98.556,
+     "e": 98.85
+    },
+    {
+     "shown": "calm,",
+     "spoken": "calm,",
+     "s": 98.85,
+     "e": 99.144
+    },
+    {
+     "shown": "clever",
+     "spoken": "clever",
+     "s": 99.144,
+     "e": 99.656
+    },
+    {
+     "shown": "idea",
+     "spoken": "idea",
+     "s": 99.656,
+     "e": 100.167
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 100.167,
+     "e": 100.461
+    },
+    {
+     "shown": "be",
+     "spoken": "be",
+     "s": 100.461,
+     "e": 100.755
+    },
+    {
+     "shown": "even",
+     "spoken": "even",
+     "s": 100.755,
+     "e": 101.266
+    },
+    {
+     "shown": "better.",
+     "spoken": "better.",
+     "s": 101.266,
+     "e": 101.778
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "speaker": "narrator",
+   "s": 102.108,
+   "e": 105.998,
+   "shown": "Rocky the grey rabbit wiggled his nose. Tomorrow was his turn.",
+   "spoken": "Rocky the grey rabbit wiggled his nose. Tomorrow was his turn.",
+   "words": [
+    {
+     "shown": "Rocky",
+     "spoken": "Rocky",
+     "s": 102.138,
+     "e": 102.549
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 102.549,
+     "e": 102.786
+    },
+    {
+     "shown": "grey",
+     "spoken": "grey",
+     "s": 102.786,
+     "e": 103.022
+    },
+    {
+     "shown": "rabbit",
+     "spoken": "rabbit",
+     "s": 103.022,
+     "e": 103.434
+    },
+    {
+     "shown": "wiggled",
+     "spoken": "wiggled",
+     "s": 103.434,
+     "e": 103.845
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 103.845,
+     "e": 104.082
+    },
+    {
+     "shown": "nose.",
+     "spoken": "nose.",
+     "s": 104.082,
+     "e": 104.318
+    },
+    {
+     "shown": "Tomorrow",
+     "spoken": "Tomorrow",
+     "s": 104.738,
+     "e": 105.295
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 105.295,
+     "e": 105.519
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 105.519,
+     "e": 105.744
+    },
+    {
+     "shown": "turn.",
+     "spoken": "turn.",
+     "s": 105.744,
+     "e": 105.968
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "speaker": "rocky",
+   "s": 106.298,
+   "e": 107.688,
+   "shown": "Hmm. Let me think...",
+   "spoken": "Hmm. Let me think...",
+   "words": [
+    {
+     "shown": "Hmm.",
+     "spoken": "Hmm.",
+     "s": 106.318,
+     "e": 106.653
+    },
+    {
+     "shown": "Let",
+     "spoken": "Let",
+     "s": 106.653,
+     "e": 106.988
+    },
+    {
+     "shown": "me",
+     "spoken": "me",
+     "s": 106.988,
+     "e": 107.323
+    },
+    {
+     "shown": "think...",
+     "spoken": "think...",
+     "s": 107.323,
+     "e": 107.658
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "speaker": "narrator",
+   "s": 107.988,
+   "e": 111.221,
+   "shown": "He thought about Echo Pond, below the tall grey cliff.",
+   "spoken": "He thought about Echo Pond, below the tall grey cliff.",
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 108.018,
+     "e": 108.226
+    },
+    {
+     "shown": "thought",
+     "spoken": "thought",
+     "s": 108.226,
+     "e": 108.435
+    },
+    {
+     "shown": "about",
+     "spoken": "about",
+     "s": 108.435,
+     "e": 108.797
+    },
+    {
+     "shown": "Echo",
+     "spoken": "Echo",
+     "s": 108.797,
+     "e": 109.16
+    },
+    {
+     "shown": "Pond,",
+     "spoken": "Pond,",
+     "s": 109.16,
+     "e": 109.368
+    },
+    {
+     "shown": "below",
+     "spoken": "below",
+     "s": 109.728,
+     "e": 110.181
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 110.181,
+     "e": 110.441
+    },
+    {
+     "shown": "tall",
+     "spoken": "tall",
+     "s": 110.441,
+     "e": 110.701
+    },
+    {
+     "shown": "grey",
+     "spoken": "grey",
+     "s": 110.701,
+     "e": 110.961
+    },
+    {
+     "shown": "cliff.",
+     "spoken": "cliff.",
+     "s": 110.961,
+     "e": 111.221
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "speaker": "narrator",
+   "s": 111.521,
+   "e": 114.331,
+   "shown": "The water there was so still, it was like a mirror.",
+   "spoken": "The water there was so still, it was like a mirror.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 111.551,
+     "e": 111.763
+    },
+    {
+     "shown": "water",
+     "spoken": "water",
+     "s": 111.763,
+     "e": 112.132
+    },
+    {
+     "shown": "there",
+     "spoken": "there",
+     "s": 112.132,
+     "e": 112.344
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 112.344,
+     "e": 112.556
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 112.556,
+     "e": 112.769
+    },
+    {
+     "shown": "still,",
+     "spoken": "still,",
+     "s": 112.769,
+     "e": 112.981
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 113.321,
+     "e": 113.491
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 113.491,
+     "e": 113.662
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "s": 113.662,
+     "e": 113.833
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 113.833,
+     "e": 114.004
+    },
+    {
+     "shown": "mirror.",
+     "spoken": "mirror.",
+     "s": 114.004,
+     "e": 114.301
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "speaker": "narrator",
+   "s": 114.631,
+   "e": 117.241,
+   "shown": "And if you shouted, the cliff shouted right back!",
+   "spoken": "And if you shouted, the cliff shouted right back!",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 114.661,
+     "e": 114.832
+    },
+    {
+     "shown": "if",
+     "spoken": "if",
+     "s": 114.832,
+     "e": 115.002
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 115.002,
+     "e": 115.173
+    },
+    {
+     "shown": "shouted,",
+     "spoken": "shouted,",
+     "s": 115.173,
+     "e": 115.471
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 115.731,
+     "e": 115.988
+    },
+    {
+     "shown": "cliff",
+     "spoken": "cliff",
+     "s": 115.988,
+     "e": 116.246
+    },
+    {
+     "shown": "shouted",
+     "spoken": "shouted",
+     "s": 116.246,
+     "e": 116.695
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 116.695,
+     "e": 116.953
+    },
+    {
+     "shown": "back!",
+     "spoken": "back!",
+     "s": 116.953,
+     "e": 117.211
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "speaker": "rocky",
+   "s": 117.541,
+   "e": 119.561,
+   "shown": "Aha! I have an idea!",
+   "spoken": "Aha! I have an idea!",
+   "words": [
+    {
+     "shown": "Aha!",
+     "spoken": "Aha!",
+     "s": 117.571,
+     "e": 118.191
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 118.291,
+     "e": 118.552
+    },
+    {
+     "shown": "have",
+     "spoken": "have",
+     "s": 118.552,
+     "e": 118.814
+    },
+    {
+     "shown": "an",
+     "spoken": "an",
+     "s": 118.814,
+     "e": 119.075
+    },
+    {
+     "shown": "idea!",
+     "spoken": "idea!",
+     "s": 119.075,
+     "e": 119.531
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "speaker": "narrator",
+   "s": 119.861,
+   "e": 122.181,
+   "shown": "The next morning, Rocky did not hurry.",
+   "spoken": "The next morning, Rocky did not hurry.",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 119.891,
+     "e": 120.105
+    },
+    {
+     "shown": "next",
+     "spoken": "next",
+     "s": 120.105,
+     "e": 120.318
+    },
+    {
+     "shown": "morning,",
+     "spoken": "morning,",
+     "s": 120.318,
+     "e": 120.691
+    },
+    {
+     "shown": "Rocky",
+     "spoken": "Rocky",
+     "s": 120.961,
+     "e": 121.339
+    },
+    {
+     "shown": "did",
+     "spoken": "did",
+     "s": 121.339,
+     "e": 121.556
+    },
+    {
+     "shown": "not",
+     "spoken": "not",
+     "s": 121.556,
+     "e": 121.773
+    },
+    {
+     "shown": "hurry.",
+     "spoken": "hurry.",
+     "s": 121.773,
+     "e": 122.151
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "speaker": "narrator",
+   "s": 122.481,
+   "e": 126.571,
+   "shown": "He hopped slowly. He smelled the daisies. He waved to a butterfly.",
+   "spoken": "He hopped slowly. He smelled the daisies. He waved to a butterfly.",
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 122.511,
+     "e": 122.732
+    },
+    {
+     "shown": "hopped",
+     "spoken": "hopped",
+     "s": 122.732,
+     "e": 123.116
+    },
+    {
+     "shown": "slowly.",
+     "spoken": "slowly.",
+     "s": 123.116,
+     "e": 123.501
+    },
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 123.841,
+     "e": 124.041
+    },
+    {
+     "shown": "smelled",
+     "spoken": "smelled",
+     "s": 124.041,
+     "e": 124.391
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 124.391,
+     "e": 124.591
+    },
+    {
+     "shown": "daisies.",
+     "spoken": "daisies.",
+     "s": 124.591,
+     "e": 124.941
+    },
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 125.291,
+     "e": 125.464
+    },
+    {
+     "shown": "waved",
+     "spoken": "waved",
+     "s": 125.464,
+     "e": 125.765
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 125.765,
+     "e": 125.938
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 125.938,
+     "e": 126.111
+    },
+    {
+     "shown": "butterfly.",
+     "spoken": "butterfly.",
+     "s": 126.111,
+     "e": 126.541
+    }
+   ]
+  },
+  {
+   "i": 33,
+   "speaker": "narrator",
+   "s": 126.871,
+   "e": 130.941,
+   "shown": "Up on Pebble Hill, Garju waited. His tummy rumbled. Grumble!",
+   "spoken": "Up on Pebble Hill, Garju waited. His tummy rumbled. Grumble!",
+   "words": [
+    {
+     "shown": "Up",
+     "spoken": "Up",
+     "s": 126.901,
+     "e": 127.21
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 127.21,
+     "e": 127.519
+    },
+    {
+     "shown": "Pebble",
+     "spoken": "Pebble",
+     "s": 127.519,
+     "e": 127.829
+    },
+    {
+     "shown": "Hill,",
+     "spoken": "Hill,",
+     "s": 127.829,
+     "e": 128.138
+    },
+    {
+     "shown": "Garju",
+     "spoken": "Garju",
+     "s": 128.138,
+     "e": 128.677
+    },
+    {
+     "shown": "waited.",
+     "spoken": "waited.",
+     "s": 128.677,
+     "e": 129.215
+    },
+    {
+     "shown": "His",
+     "spoken": "His",
+     "s": 129.215,
+     "e": 129.524
+    },
+    {
+     "shown": "tummy",
+     "spoken": "tummy",
+     "s": 129.524,
+     "e": 130.063
+    },
+    {
+     "shown": "rumbled.",
+     "spoken": "rumbled.",
+     "s": 130.063,
+     "e": 130.601
+    },
+    {
+     "shown": "Grumble!",
+     "spoken": "Grumble!",
+     "s": 130.601,
+     "e": 130.911
+    }
+   ]
+  },
+  {
+   "i": 34,
+   "speaker": "narrator",
+   "s": 131.241,
+   "e": 134.251,
+   "shown": "At last, Rocky hopped up with just one tiny carrot.",
+   "spoken": "At last, Rocky hopped up with just one tiny carrot.",
+   "words": [
+    {
+     "shown": "At",
+     "spoken": "At",
+     "s": 131.271,
+     "e": 131.571
+    },
+    {
+     "shown": "last,",
+     "spoken": "last,",
+     "s": 131.571,
+     "e": 131.871
+    },
+    {
+     "shown": "Rocky",
+     "spoken": "Rocky",
+     "s": 132.021,
+     "e": 132.37
+    },
+    {
+     "shown": "hopped",
+     "spoken": "hopped",
+     "s": 132.37,
+     "e": 132.719
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 132.719,
+     "e": 132.92
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 132.92,
+     "e": 133.121
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 133.121,
+     "e": 133.321
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 133.321,
+     "e": 133.522
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 133.522,
+     "e": 133.871
+    },
+    {
+     "shown": "carrot.",
+     "spoken": "carrot.",
+     "s": 133.871,
+     "e": 134.221
+    }
+   ]
+  },
+  {
+   "i": 35,
+   "speaker": "garju",
+   "s": 134.551,
+   "e": 137.281,
+   "shown": "You're late! And where is my big basket?",
+   "spoken": "You're late! And where is my big basket?",
+   "words": [
+    {
+     "shown": "You're",
+     "spoken": "You're",
+     "s": 134.581,
+     "e": 134.911
+    },
+    {
+     "shown": "late!",
+     "spoken": "late!",
+     "s": 134.911,
+     "e": 135.241
+    },
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 135.451,
+     "e": 135.718
+    },
+    {
+     "shown": "where",
+     "spoken": "where",
+     "s": 135.718,
+     "e": 135.985
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 135.985,
+     "e": 136.252
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 136.252,
+     "e": 136.519
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 136.519,
+     "e": 136.786
+    },
+    {
+     "shown": "basket?",
+     "spoken": "basket?",
+     "s": 136.786,
+     "e": 137.251
+    }
+   ]
+  },
+  {
+   "i": 36,
+   "speaker": "rocky",
+   "s": 137.581,
+   "e": 141.681,
+   "shown": "Sorry I'm late, King Garju. I was down at Echo Pond.",
+   "spoken": "Sorry I'm late, King Garju. I was down at Echo Pond.",
+   "words": [
+    {
+     "shown": "Sorry",
+     "spoken": "Sorry",
+     "s": 137.611,
+     "e": 138.551
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 138.551,
+     "e": 139.091
+    },
+    {
+     "shown": "late,",
+     "spoken": "late,",
+     "s": 139.091,
+     "e": 139.631
+    },
+    {
+     "shown": "King",
+     "spoken": "King",
+     "s": 139.881,
+     "e": 140.187
+    },
+    {
+     "shown": "Garju.",
+     "spoken": "Garju.",
+     "s": 140.187,
+     "e": 140.721
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 140.821,
+     "e": 140.944
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 140.944,
+     "e": 141.067
+    },
+    {
+     "shown": "down",
+     "spoken": "down",
+     "s": 141.067,
+     "e": 141.19
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 141.19,
+     "e": 141.313
+    },
+    {
+     "shown": "Echo",
+     "spoken": "Echo",
+     "s": 141.313,
+     "e": 141.528
+    },
+    {
+     "shown": "Pond.",
+     "spoken": "Pond.",
+     "s": 141.528,
+     "e": 141.651
+    }
+   ]
+  },
+  {
+   "i": 37,
+   "speaker": "rocky",
+   "s": 141.981,
+   "e": 146.181,
+   "shown": "And guess what? There's a lion there who roars just as loud as you!",
+   "spoken": "And guess what? There's a lion there who roars just as loud as you!",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 142.001,
+     "e": 142.282
+    },
+    {
+     "shown": "guess",
+     "spoken": "guess",
+     "s": 142.282,
+     "e": 142.564
+    },
+    {
+     "shown": "what?",
+     "spoken": "what?",
+     "s": 142.564,
+     "e": 142.845
+    },
+    {
+     "shown": "There's",
+     "spoken": "There's",
+     "s": 142.845,
+     "e": 143.335
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 143.335,
+     "e": 143.617
+    },
+    {
+     "shown": "lion",
+     "spoken": "lion",
+     "s": 143.617,
+     "e": 143.898
+    },
+    {
+     "shown": "there",
+     "spoken": "there",
+     "s": 143.898,
+     "e": 144.18
+    },
+    {
+     "shown": "who",
+     "spoken": "who",
+     "s": 144.18,
+     "e": 144.461
+    },
+    {
+     "shown": "roars",
+     "spoken": "roars",
+     "s": 144.461,
+     "e": 144.743
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 144.743,
+     "e": 145.025
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "s": 145.025,
+     "e": 145.306
+    },
+    {
+     "shown": "loud",
+     "spoken": "loud",
+     "s": 145.306,
+     "e": 145.588
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "s": 145.588,
+     "e": 145.869
+    },
+    {
+     "shown": "you!",
+     "spoken": "you!",
+     "s": 145.869,
+     "e": 146.151
+    }
+   ]
+  },
+  {
+   "i": 38,
+   "speaker": "garju",
+   "s": 146.481,
+   "e": 149.981,
+   "shown": "Another lion? Nobody roars as loud as me!",
+   "spoken": "Another lion? Nobody roars as loud as me!",
+   "words": [
+    {
+     "shown": "Another",
+     "spoken": "Another",
+     "s": 146.501,
+     "e": 147.221
+    },
+    {
+     "shown": "lion?",
+     "spoken": "lion?",
+     "s": 147.221,
+     "e": 147.511
+    },
+    {
+     "shown": "Nobody",
+     "spoken": "Nobody",
+     "s": 147.871,
+     "e": 148.561
+    },
+    {
+     "shown": "roars",
+     "spoken": "roars",
+     "s": 148.561,
+     "e": 148.839
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "s": 148.839,
+     "e": 149.117
+    },
+    {
+     "shown": "loud",
+     "spoken": "loud",
+     "s": 149.117,
+     "e": 149.395
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "s": 149.395,
+     "e": 149.673
+    },
+    {
+     "shown": "me!",
+     "spoken": "me!",
+     "s": 149.673,
+     "e": 149.951
+    }
+   ]
+  },
+  {
+   "i": 39,
+   "speaker": "garju",
+   "s": 150.281,
+   "e": 152.741,
+   "shown": "Show me this lion, right now!",
+   "spoken": "Show me this lion, right now!",
+   "words": [
+    {
+     "shown": "Show",
+     "spoken": "Show",
+     "s": 150.311,
+     "e": 150.631
+    },
+    {
+     "shown": "me",
+     "spoken": "me",
+     "s": 150.631,
+     "e": 150.951
+    },
+    {
+     "shown": "this",
+     "spoken": "this",
+     "s": 150.951,
+     "e": 151.271
+    },
+    {
+     "shown": "lion,",
+     "spoken": "lion,",
+     "s": 151.271,
+     "e": 151.591
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 151.831,
+     "e": 152.271
+    },
+    {
+     "shown": "now!",
+     "spoken": "now!",
+     "s": 152.271,
+     "e": 152.711
+    }
+   ]
+  },
+  {
+   "i": 40,
+   "speaker": "narrator",
+   "s": 153.041,
+   "e": 156.913,
+   "shown": "Rocky led him down to Echo Pond, under the tall grey cliff.",
+   "spoken": "Rocky led him down to Echo Pond, under the tall grey cliff.",
+   "words": [
+    {
+     "shown": "Rocky",
+     "spoken": "Rocky",
+     "s": 153.071,
+     "e": 153.461
+    },
+    {
+     "shown": "led",
+     "spoken": "led",
+     "s": 153.461,
+     "e": 153.685
+    },
+    {
+     "shown": "him",
+     "spoken": "him",
+     "s": 153.685,
+     "e": 153.909
+    },
+    {
+     "shown": "down",
+     "spoken": "down",
+     "s": 153.909,
+     "e": 154.133
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 154.133,
+     "e": 154.357
+    },
+    {
+     "shown": "Echo",
+     "spoken": "Echo",
+     "s": 154.357,
+     "e": 154.747
+    },
+    {
+     "shown": "Pond,",
+     "spoken": "Pond,",
+     "s": 154.747,
+     "e": 154.971
+    },
+    {
+     "shown": "under",
+     "spoken": "under",
+     "s": 155.371,
+     "e": 155.838
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 155.838,
+     "e": 156.107
+    },
+    {
+     "shown": "tall",
+     "spoken": "tall",
+     "s": 156.107,
+     "e": 156.376
+    },
+    {
+     "shown": "grey",
+     "spoken": "grey",
+     "s": 156.376,
+     "e": 156.645
+    },
+    {
+     "shown": "cliff.",
+     "spoken": "cliff.",
+     "s": 156.645,
+     "e": 156.913
+    }
+   ]
+  },
+  {
+   "i": 41,
+   "speaker": "rocky",
+   "s": 157.213,
+   "e": 159.263,
+   "shown": "Have a look, King Garju.",
+   "spoken": "Have a look, King Garju.",
+   "words": [
+    {
+     "shown": "Have",
+     "spoken": "Have",
+     "s": 157.243,
+     "e": 157.477
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 157.477,
+     "e": 157.71
+    },
+    {
+     "shown": "look,",
+     "spoken": "look,",
+     "s": 157.71,
+     "e": 157.943
+    },
+    {
+     "shown": "King",
+     "spoken": "King",
+     "s": 158.083,
+     "e": 158.503
+    },
+    {
+     "shown": "Garju.",
+     "spoken": "Garju.",
+     "s": 158.503,
+     "e": 159.233
+    }
+   ]
+  },
+  {
+   "i": 42,
+   "speaker": "narrator",
+   "s": 159.563,
+   "e": 162.013,
+   "shown": "Garju peeked into the still, shiny water.",
+   "spoken": "Garju peeked into the still, shiny water.",
+   "words": [
+    {
+     "shown": "Garju",
+     "spoken": "Garju",
+     "s": 159.593,
+     "e": 159.943
+    },
+    {
+     "shown": "peeked",
+     "spoken": "peeked",
+     "s": 159.943,
+     "e": 160.292
+    },
+    {
+     "shown": "into",
+     "spoken": "into",
+     "s": 160.292,
+     "e": 160.642
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 160.642,
+     "e": 160.843
+    },
+    {
+     "shown": "still,",
+     "spoken": "still,",
+     "s": 160.843,
+     "e": 161.043
+    },
+    {
+     "shown": "shiny",
+     "spoken": "shiny",
+     "s": 161.183,
+     "e": 161.583
+    },
+    {
+     "shown": "water.",
+     "spoken": "water.",
+     "s": 161.583,
+     "e": 161.983
+    }
+   ]
+  },
+  {
+   "i": 43,
+   "speaker": "narrator",
+   "s": 162.313,
+   "e": 165.103,
+   "shown": "A big lion with a golden mane peeked back at him!",
+   "spoken": "A big lion with a golden mane peeked back at him!",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 162.343,
+     "e": 162.562
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 162.562,
+     "e": 162.781
+    },
+    {
+     "shown": "lion",
+     "spoken": "lion",
+     "s": 162.781,
+     "e": 163
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 163,
+     "e": 163.218
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 163.218,
+     "e": 163.437
+    },
+    {
+     "shown": "golden",
+     "spoken": "golden",
+     "s": 163.437,
+     "e": 163.818
+    },
+    {
+     "shown": "mane",
+     "spoken": "mane",
+     "s": 163.818,
+     "e": 164.036
+    },
+    {
+     "shown": "peeked",
+     "spoken": "peeked",
+     "s": 164.036,
+     "e": 164.417
+    },
+    {
+     "shown": "back",
+     "spoken": "back",
+     "s": 164.417,
+     "e": 164.636
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 164.636,
+     "e": 164.855
+    },
+    {
+     "shown": "him!",
+     "spoken": "him!",
+     "s": 164.855,
+     "e": 165.073
+    }
+   ]
+  },
+  {
+   "i": 44,
+   "speaker": "narrator",
+   "s": 165.403,
+   "e": 168.653,
+   "shown": "Garju frowned. The lion in the water frowned too.",
+   "spoken": "Garju frowned. The lion in the water frowned too.",
+   "words": [
+    {
+     "shown": "Garju",
+     "spoken": "Garju",
+     "s": 165.433,
+     "e": 165.928
+    },
+    {
+     "shown": "frowned.",
+     "spoken": "frowned.",
+     "s": 165.928,
+     "e": 166.423
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 166.773,
+     "e": 166.991
+    },
+    {
+     "shown": "lion",
+     "spoken": "lion",
+     "s": 166.991,
+     "e": 167.21
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 167.21,
+     "e": 167.428
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 167.428,
+     "e": 167.646
+    },
+    {
+     "shown": "water",
+     "spoken": "water",
+     "s": 167.646,
+     "e": 168.026
+    },
+    {
+     "shown": "frowned",
+     "spoken": "frowned",
+     "s": 168.026,
+     "e": 168.405
+    },
+    {
+     "shown": "too.",
+     "spoken": "too.",
+     "s": 168.405,
+     "e": 168.623
+    }
+   ]
+  },
+  {
+   "i": 45,
+   "speaker": "garju",
+   "s": 168.953,
+   "e": 171.223,
+   "shown": "Hey, you! I am the king here!",
+   "spoken": "Hey, you! I am the king here!",
+   "words": [
+    {
+     "shown": "Hey,",
+     "spoken": "Hey,",
+     "s": 168.983,
+     "e": 169.299
+    },
+    {
+     "shown": "you!",
+     "spoken": "you!",
+     "s": 169.299,
+     "e": 169.615
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 169.615,
+     "e": 169.93
+    },
+    {
+     "shown": "am",
+     "spoken": "am",
+     "s": 169.93,
+     "e": 170.246
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 170.246,
+     "e": 170.562
+    },
+    {
+     "shown": "king",
+     "spoken": "king",
+     "s": 170.562,
+     "e": 170.878
+    },
+    {
+     "shown": "here!",
+     "spoken": "here!",
+     "s": 170.878,
+     "e": 171.193
+    }
+   ]
+  },
+  {
+   "i": 46,
+   "speaker": "narrator",
+   "s": 171.523,
+   "e": 174.143,
+   "shown": "And the cliff called back, \"King here! King here!\"",
+   "spoken": "And the cliff called back, \"King here! King here!\"",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 171.553,
+     "e": 171.816
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 171.816,
+     "e": 172.079
+    },
+    {
+     "shown": "cliff",
+     "spoken": "cliff",
+     "s": 172.079,
+     "e": 172.342
+    },
+    {
+     "shown": "called",
+     "spoken": "called",
+     "s": 172.342,
+     "e": 172.799
+    },
+    {
+     "shown": "back,",
+     "spoken": "back,",
+     "s": 172.799,
+     "e": 173.062
+    },
+    {
+     "shown": "\"King",
+     "spoken": "\"King",
+     "s": 173.062,
+     "e": 173.325
+    },
+    {
+     "shown": "here!",
+     "spoken": "here!",
+     "s": 173.325,
+     "e": 173.588
+    },
+    {
+     "shown": "King",
+     "spoken": "King",
+     "s": 173.588,
+     "e": 173.851
+    },
+    {
+     "shown": "here!\"",
+     "spoken": "here!\"",
+     "s": 173.851,
+     "e": 174.113
+    }
+   ]
+  },
+  {
+   "i": 47,
+   "speaker": "narrator",
+   "s": 174.443,
+   "e": 177.633,
+   "shown": "Garju made a grumpy face. So did the water lion!",
+   "spoken": "Garju made a grumpy face. So did the water lion!",
+   "words": [
+    {
+     "shown": "Garju",
+     "spoken": "Garju",
+     "s": 174.473,
+     "e": 174.914
+    },
+    {
+     "shown": "made",
+     "spoken": "made",
+     "s": 174.914,
+     "e": 175.167
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 175.167,
+     "e": 175.42
+    },
+    {
+     "shown": "grumpy",
+     "spoken": "grumpy",
+     "s": 175.42,
+     "e": 175.86
+    },
+    {
+     "shown": "face.",
+     "spoken": "face.",
+     "s": 175.86,
+     "e": 176.113
+    },
+    {
+     "shown": "So",
+     "spoken": "So",
+     "s": 176.453,
+     "e": 176.654
+    },
+    {
+     "shown": "did",
+     "spoken": "did",
+     "s": 176.654,
+     "e": 176.854
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 176.854,
+     "e": 177.054
+    },
+    {
+     "shown": "water",
+     "spoken": "water",
+     "s": 177.054,
+     "e": 177.403
+    },
+    {
+     "shown": "lion!",
+     "spoken": "lion!",
+     "s": 177.403,
+     "e": 177.603
+    }
+   ]
+  },
+  {
+   "i": 48,
+   "speaker": "garju",
+   "s": 177.933,
+   "e": 180.353,
+   "shown": "Oh yeah? Well, listen to THIS!",
+   "spoken": "Oh yeah? Well, listen to THIS!",
+   "words": [
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 177.953,
+     "e": 178.333
+    },
+    {
+     "shown": "yeah?",
+     "spoken": "yeah?",
+     "s": 178.333,
+     "e": 178.713
+    },
+    {
+     "shown": "Well,",
+     "spoken": "Well,",
+     "s": 178.883,
+     "e": 179.283
+    },
+    {
+     "shown": "listen",
+     "spoken": "listen",
+     "s": 179.373,
+     "e": 179.815
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 179.815,
+     "e": 180.069
+    },
+    {
+     "shown": "THIS!",
+     "spoken": "THIS!",
+     "s": 180.069,
+     "e": 180.323
+    }
+   ]
+  },
+  {
+   "i": 49,
+   "speaker": "narrator",
+   "s": 180.653,
+   "e": 184.403,
+   "shown": "He took his biggest breath, and roared his loudest roar. ROAR!",
+   "spoken": "He took his biggest breath, and roared his loudest roar. ROAR!",
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 180.683,
+     "e": 180.962
+    },
+    {
+     "shown": "took",
+     "spoken": "took",
+     "s": 180.962,
+     "e": 181.241
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 181.241,
+     "e": 181.521
+    },
+    {
+     "shown": "biggest",
+     "spoken": "biggest",
+     "s": 181.521,
+     "e": 182.006
+    },
+    {
+     "shown": "breath,",
+     "spoken": "breath,",
+     "s": 182.006,
+     "e": 182.285
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 182.285,
+     "e": 182.565
+    },
+    {
+     "shown": "roared",
+     "spoken": "roared",
+     "s": 182.565,
+     "e": 183.05
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 183.05,
+     "e": 183.329
+    },
+    {
+     "shown": "loudest",
+     "spoken": "loudest",
+     "s": 183.329,
+     "e": 183.815
+    },
+    {
+     "shown": "roar.",
+     "spoken": "roar.",
+     "s": 183.815,
+     "e": 184.094
+    },
+    {
+     "shown": "ROAR!",
+     "spoken": "ROAR!",
+     "s": 184.094,
+     "e": 184.373
+    }
+   ]
+  },
+  {
+   "i": 50,
+   "speaker": "narrator",
+   "s": 184.703,
+   "e": 188.513,
+   "shown": "The cliff roared back, even louder! ROAR... roar... roar...",
+   "spoken": "The cliff roared back, even louder! ROAR... roar... roar...",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 184.733,
+     "e": 185.067
+    },
+    {
+     "shown": "cliff",
+     "spoken": "cliff",
+     "s": 185.067,
+     "e": 185.402
+    },
+    {
+     "shown": "roared",
+     "spoken": "roared",
+     "s": 185.402,
+     "e": 185.983
+    },
+    {
+     "shown": "back,",
+     "spoken": "back,",
+     "s": 185.983,
+     "e": 186.317
+    },
+    {
+     "shown": "even",
+     "spoken": "even",
+     "s": 186.317,
+     "e": 186.899
+    },
+    {
+     "shown": "louder!",
+     "spoken": "louder!",
+     "s": 186.899,
+     "e": 187.481
+    },
+    {
+     "shown": "ROAR...",
+     "spoken": "ROAR...",
+     "s": 187.481,
+     "e": 187.815
+    },
+    {
+     "shown": "roar...",
+     "spoken": "roar...",
+     "s": 187.815,
+     "e": 188.149
+    },
+    {
+     "shown": "roar...",
+     "spoken": "roar...",
+     "s": 188.149,
+     "e": 188.483
+    }
+   ]
+  },
+  {
+   "i": 51,
+   "speaker": "narrator",
+   "s": 188.813,
+   "e": 192.11,
+   "shown": "Garju leaned closer, and closer, and... splash!",
+   "spoken": "Garju leaned closer, and closer, and... splash!",
+   "words": [
+    {
+     "shown": "Garju",
+     "spoken": "Garju",
+     "s": 188.843,
+     "e": 189.414
+    },
+    {
+     "shown": "leaned",
+     "spoken": "leaned",
+     "s": 189.414,
+     "e": 189.985
+    },
+    {
+     "shown": "closer,",
+     "spoken": "closer,",
+     "s": 189.985,
+     "e": 190.556
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 190.556,
+     "e": 190.883
+    },
+    {
+     "shown": "closer,",
+     "spoken": "closer,",
+     "s": 190.883,
+     "e": 191.454
+    },
+    {
+     "shown": "and...",
+     "spoken": "and...",
+     "s": 191.454,
+     "e": 191.782
+    },
+    {
+     "shown": "splash!",
+     "spoken": "splash!",
+     "s": 191.782,
+     "e": 192.11
+    }
+   ]
+  },
+  {
+   "i": 52,
+   "speaker": "narrator",
+   "s": 192.41,
+   "e": 196.14,
+   "shown": "He slipped into the shallow water. It only came up to his knees.",
+   "spoken": "He slipped into the shallow water. It only came up to his knees.",
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 192.44,
+     "e": 192.623
+    },
+    {
+     "shown": "slipped",
+     "spoken": "slipped",
+     "s": 192.623,
+     "e": 192.941
+    },
+    {
+     "shown": "into",
+     "spoken": "into",
+     "s": 192.941,
+     "e": 193.26
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 193.26,
+     "e": 193.443
+    },
+    {
+     "shown": "shallow",
+     "spoken": "shallow",
+     "s": 193.443,
+     "e": 193.761
+    },
+    {
+     "shown": "water.",
+     "spoken": "water.",
+     "s": 193.761,
+     "e": 194.08
+    },
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 194.52,
+     "e": 194.725
+    },
+    {
+     "shown": "only",
+     "spoken": "only",
+     "s": 194.725,
+     "e": 195.083
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 195.083,
+     "e": 195.288
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 195.288,
+     "e": 195.494
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 195.494,
+     "e": 195.699
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 195.699,
+     "e": 195.905
+    },
+    {
+     "shown": "knees.",
+     "spoken": "knees.",
+     "s": 195.905,
+     "e": 196.11
+    }
+   ]
+  },
+  {
+   "i": 53,
+   "speaker": "narrator",
+   "s": 196.44,
+   "e": 200.75,
+   "shown": "Garju sat in the pond, dripping wet. His mane was flat and droopy.",
+   "spoken": "Garju sat in the pond, dripping wet. His mane was flat and droopy.",
+   "words": [
+    {
+     "shown": "Garju",
+     "spoken": "Garju",
+     "s": 196.47,
+     "e": 196.858
+    },
+    {
+     "shown": "sat",
+     "spoken": "sat",
+     "s": 196.858,
+     "e": 197.081
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 197.081,
+     "e": 197.304
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 197.304,
+     "e": 197.527
+    },
+    {
+     "shown": "pond,",
+     "spoken": "pond,",
+     "s": 197.527,
+     "e": 197.75
+    },
+    {
+     "shown": "dripping",
+     "spoken": "dripping",
+     "s": 197.84,
+     "e": 198.285
+    },
+    {
+     "shown": "wet.",
+     "spoken": "wet.",
+     "s": 198.285,
+     "e": 198.54
+    },
+    {
+     "shown": "His",
+     "spoken": "His",
+     "s": 199.03,
+     "e": 199.281
+    },
+    {
+     "shown": "mane",
+     "spoken": "mane",
+     "s": 199.281,
+     "e": 199.531
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 199.531,
+     "e": 199.782
+    },
+    {
+     "shown": "flat",
+     "spoken": "flat",
+     "s": 199.782,
+     "e": 200.033
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 200.033,
+     "e": 200.284
+    },
+    {
+     "shown": "droopy.",
+     "spoken": "droopy.",
+     "s": 200.284,
+     "e": 200.72
+    }
+   ]
+  },
+  {
+   "i": 54,
+   "speaker": "garju",
+   "s": 201.05,
+   "e": 203.54,
+   "shown": "Where did that other lion go?",
+   "spoken": "Where did that other lion go?",
+   "words": [
+    {
+     "shown": "Where",
+     "spoken": "Where",
+     "s": 201.08,
+     "e": 201.44
+    },
+    {
+     "shown": "did",
+     "spoken": "did",
+     "s": 201.44,
+     "e": 201.801
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 201.801,
+     "e": 202.161
+    },
+    {
+     "shown": "other",
+     "spoken": "other",
+     "s": 202.161,
+     "e": 202.789
+    },
+    {
+     "shown": "lion",
+     "spoken": "lion",
+     "s": 202.789,
+     "e": 203.15
+    },
+    {
+     "shown": "go?",
+     "spoken": "go?",
+     "s": 203.15,
+     "e": 203.51
+    }
+   ]
+  },
+  {
+   "i": 55,
+   "speaker": "narrator",
+   "s": 203.84,
+   "e": 205.9,
+   "shown": "Slowly, the water went still again.",
+   "spoken": "Slowly, the water went still again.",
+   "words": [
+    {
+     "shown": "Slowly,",
+     "spoken": "Slowly,",
+     "s": 203.86,
+     "e": 204.46
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 204.63,
+     "e": 204.821
+    },
+    {
+     "shown": "water",
+     "spoken": "water",
+     "s": 204.821,
+     "e": 205.154
+    },
+    {
+     "shown": "went",
+     "spoken": "went",
+     "s": 205.154,
+     "e": 205.346
+    },
+    {
+     "shown": "still",
+     "spoken": "still",
+     "s": 205.346,
+     "e": 205.537
+    },
+    {
+     "shown": "again.",
+     "spoken": "again.",
+     "s": 205.537,
+     "e": 205.87
+    }
+   ]
+  },
+  {
+   "i": 56,
+   "speaker": "narrator",
+   "s": 206.2,
+   "e": 210.701,
+   "shown": "Garju saw a wet, droopy lion, looking just as surprised as he was.",
+   "spoken": "Garju saw a wet, droopy lion, looking just as surprised as he was.",
+   "words": [
+    {
+     "shown": "Garju",
+     "spoken": "Garju",
+     "s": 206.23,
+     "e": 206.594
+    },
+    {
+     "shown": "saw",
+     "spoken": "saw",
+     "s": 206.594,
+     "e": 206.802
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 206.802,
+     "e": 207.011
+    },
+    {
+     "shown": "wet,",
+     "spoken": "wet,",
+     "s": 207.011,
+     "e": 207.22
+    },
+    {
+     "shown": "droopy",
+     "spoken": "droopy",
+     "s": 207.5,
+     "e": 208.002
+    },
+    {
+     "shown": "lion,",
+     "spoken": "lion,",
+     "s": 208.002,
+     "e": 208.29
+    },
+    {
+     "shown": "looking",
+     "spoken": "looking",
+     "s": 208.65,
+     "e": 209.037
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "s": 209.037,
+     "e": 209.26
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "s": 209.26,
+     "e": 209.482
+    },
+    {
+     "shown": "surprised",
+     "spoken": "surprised",
+     "s": 209.482,
+     "e": 210.034
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "s": 210.034,
+     "e": 210.256
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 210.256,
+     "e": 210.479
+    },
+    {
+     "shown": "was.",
+     "spoken": "was.",
+     "s": 210.479,
+     "e": 210.701
+    }
+   ]
+  },
+  {
+   "i": 57,
+   "speaker": "rocky",
+   "s": 211.001,
+   "e": 214.741,
+   "shown": "That's you, King Garju. That's how you look and sound to us.",
+   "spoken": "That's you, King Garju. That's how you look and sound to us.",
+   "words": [
+    {
+     "shown": "That's",
+     "spoken": "That's",
+     "s": 211.031,
+     "e": 211.32
+    },
+    {
+     "shown": "you,",
+     "spoken": "you,",
+     "s": 211.32,
+     "e": 211.609
+    },
+    {
+     "shown": "King",
+     "spoken": "King",
+     "s": 211.609,
+     "e": 211.898
+    },
+    {
+     "shown": "Garju.",
+     "spoken": "Garju.",
+     "s": 211.898,
+     "e": 212.401
+    },
+    {
+     "shown": "That's",
+     "spoken": "That's",
+     "s": 212.401,
+     "e": 212.689
+    },
+    {
+     "shown": "how",
+     "spoken": "how",
+     "s": 212.689,
+     "e": 212.978
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 212.978,
+     "e": 213.267
+    },
+    {
+     "shown": "look",
+     "spoken": "look",
+     "s": 213.267,
+     "e": 213.556
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 213.556,
+     "e": 213.845
+    },
+    {
+     "shown": "sound",
+     "spoken": "sound",
+     "s": 213.845,
+     "e": 214.134
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 214.134,
+     "e": 214.422
+    },
+    {
+     "shown": "us.",
+     "spoken": "us.",
+     "s": 214.422,
+     "e": 214.711
+    }
+   ]
+  },
+  {
+   "i": 58,
+   "speaker": "narrator",
+   "s": 215.041,
+   "e": 218.781,
+   "shown": "Garju lifted his paw. The water lion lifted its paw too.",
+   "spoken": "Garju lifted his paw. The water lion lifted its paw too.",
+   "words": [
+    {
+     "shown": "Garju",
+     "spoken": "Garju",
+     "s": 215.071,
+     "e": 215.494
+    },
+    {
+     "shown": "lifted",
+     "spoken": "lifted",
+     "s": 215.494,
+     "e": 215.916
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 215.916,
+     "e": 216.159
+    },
+    {
+     "shown": "paw.",
+     "spoken": "paw.",
+     "s": 216.159,
+     "e": 216.401
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 216.871,
+     "e": 217.093
+    },
+    {
+     "shown": "water",
+     "spoken": "water",
+     "s": 217.093,
+     "e": 217.479
+    },
+    {
+     "shown": "lion",
+     "spoken": "lion",
+     "s": 217.479,
+     "e": 217.701
+    },
+    {
+     "shown": "lifted",
+     "spoken": "lifted",
+     "s": 217.701,
+     "e": 218.086
+    },
+    {
+     "shown": "its",
+     "spoken": "its",
+     "s": 218.086,
+     "e": 218.308
+    },
+    {
+     "shown": "paw",
+     "spoken": "paw",
+     "s": 218.308,
+     "e": 218.53
+    },
+    {
+     "shown": "too.",
+     "spoken": "too.",
+     "s": 218.53,
+     "e": 218.751
+    }
+   ]
+  },
+  {
+   "i": 59,
+   "speaker": "garju",
+   "s": 219.081,
+   "e": 222.071,
+   "shown": "That grumpy, shouting lion... is me?",
+   "spoken": "That grumpy, shouting lion... is me?",
+   "words": [
+    {
+     "shown": "That",
+     "spoken": "That",
+     "s": 219.111,
+     "e": 219.503
+    },
+    {
+     "shown": "grumpy,",
+     "spoken": "grumpy,",
+     "s": 219.503,
+     "e": 220.185
+    },
+    {
+     "shown": "shouting",
+     "spoken": "shouting",
+     "s": 220.185,
+     "e": 220.866
+    },
+    {
+     "shown": "lion...",
+     "spoken": "lion...",
+     "s": 220.866,
+     "e": 221.258
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 221.258,
+     "e": 221.65
+    },
+    {
+     "shown": "me?",
+     "spoken": "me?",
+     "s": 221.65,
+     "e": 222.041
+    }
+   ]
+  },
+  {
+   "i": 60,
+   "speaker": "garju",
+   "s": 222.371,
+   "e": 225.771,
+   "shown": "Oh dear. No wonder everyone hides when I come.",
+   "spoken": "Oh dear. No wonder everyone hides when I come.",
+   "words": [
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 222.401,
+     "e": 222.731
+    },
+    {
+     "shown": "dear.",
+     "spoken": "dear.",
+     "s": 222.731,
+     "e": 223.061
+    },
+    {
+     "shown": "No",
+     "spoken": "No",
+     "s": 223.321,
+     "e": 223.564
+    },
+    {
+     "shown": "wonder",
+     "spoken": "wonder",
+     "s": 223.564,
+     "e": 223.987
+    },
+    {
+     "shown": "everyone",
+     "spoken": "everyone",
+     "s": 223.987,
+     "e": 224.59
+    },
+    {
+     "shown": "hides",
+     "spoken": "hides",
+     "s": 224.59,
+     "e": 225.013
+    },
+    {
+     "shown": "when",
+     "spoken": "when",
+     "s": 225.013,
+     "e": 225.256
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 225.256,
+     "e": 225.498
+    },
+    {
+     "shown": "come.",
+     "spoken": "come.",
+     "s": 225.498,
+     "e": 225.741
+    }
+   ]
+  },
+  {
+   "i": 61,
+   "speaker": "garju",
+   "s": 226.071,
+   "e": 229.731,
+   "shown": "I thought a king had to be the biggest and the loudest.",
+   "spoken": "I thought a king had to be the biggest and the loudest.",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 226.101,
+     "e": 226.368
+    },
+    {
+     "shown": "thought",
+     "spoken": "thought",
+     "s": 226.368,
+     "e": 226.635
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 226.635,
+     "e": 226.902
+    },
+    {
+     "shown": "king",
+     "spoken": "king",
+     "s": 226.902,
+     "e": 227.169
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 227.169,
+     "e": 227.436
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 227.436,
+     "e": 227.704
+    },
+    {
+     "shown": "be",
+     "spoken": "be",
+     "s": 227.704,
+     "e": 227.971
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 227.971,
+     "e": 228.238
+    },
+    {
+     "shown": "biggest",
+     "spoken": "biggest",
+     "s": 228.238,
+     "e": 228.702
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 228.702,
+     "e": 228.969
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 228.969,
+     "e": 229.236
+    },
+    {
+     "shown": "loudest.",
+     "spoken": "loudest.",
+     "s": 229.236,
+     "e": 229.701
+    }
+   ]
+  },
+  {
+   "i": 62,
+   "speaker": "rocky",
+   "s": 230.031,
+   "e": 234.531,
+   "shown": "A real king doesn't take everything. A real king helps everyone.",
+   "spoken": "A real king doesn't take everything. A real king helps everyone.",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 230.061,
+     "e": 230.363
+    },
+    {
+     "shown": "real",
+     "spoken": "real",
+     "s": 230.363,
+     "e": 230.665
+    },
+    {
+     "shown": "king",
+     "spoken": "king",
+     "s": 230.665,
+     "e": 230.967
+    },
+    {
+     "shown": "doesn't",
+     "spoken": "doesn't",
+     "s": 230.967,
+     "e": 231.269
+    },
+    {
+     "shown": "take",
+     "spoken": "take",
+     "s": 231.269,
+     "e": 231.571
+    },
+    {
+     "shown": "everything.",
+     "spoken": "everything.",
+     "s": 231.571,
+     "e": 232.544
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 232.544,
+     "e": 232.846
+    },
+    {
+     "shown": "real",
+     "spoken": "real",
+     "s": 232.846,
+     "e": 233.148
+    },
+    {
+     "shown": "king",
+     "spoken": "king",
+     "s": 233.148,
+     "e": 233.45
+    },
+    {
+     "shown": "helps",
+     "spoken": "helps",
+     "s": 233.45,
+     "e": 233.752
+    },
+    {
+     "shown": "everyone.",
+     "spoken": "everyone.",
+     "s": 233.752,
+     "e": 234.501
+    }
+   ]
+  },
+  {
+   "i": 63,
+   "speaker": "narrator",
+   "s": 234.831,
+   "e": 237.851,
+   "shown": "Rocky held out his paw and helped the big lion out.",
+   "spoken": "Rocky held out his paw and helped the big lion out.",
+   "words": [
+    {
+     "shown": "Rocky",
+     "spoken": "Rocky",
+     "s": 234.861,
+     "e": 235.278
+    },
+    {
+     "shown": "held",
+     "spoken": "held",
+     "s": 235.278,
+     "e": 235.518
+    },
+    {
+     "shown": "out",
+     "spoken": "out",
+     "s": 235.518,
+     "e": 235.757
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 235.757,
+     "e": 235.997
+    },
+    {
+     "shown": "paw",
+     "spoken": "paw",
+     "s": 235.997,
+     "e": 236.236
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 236.236,
+     "e": 236.476
+    },
+    {
+     "shown": "helped",
+     "spoken": "helped",
+     "s": 236.476,
+     "e": 236.893
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 236.893,
+     "e": 237.132
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 237.132,
+     "e": 237.372
+    },
+    {
+     "shown": "lion",
+     "spoken": "lion",
+     "s": 237.372,
+     "e": 237.611
+    },
+    {
+     "shown": "out.",
+     "spoken": "out.",
+     "s": 237.611,
+     "e": 237.851
+    }
+   ]
+  },
+  {
+   "i": 64,
+   "speaker": "narrator",
+   "s": 238.151,
+   "e": 241.351,
+   "shown": "Bobo and the friends came running with a fluffy towel.",
+   "spoken": "Bobo and the friends came running with a fluffy towel.",
+   "words": [
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 238.181,
+     "e": 238.602
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 238.602,
+     "e": 238.845
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 238.845,
+     "e": 239.087
+    },
+    {
+     "shown": "friends",
+     "spoken": "friends",
+     "s": 239.087,
+     "e": 239.329
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 239.329,
+     "e": 239.571
+    },
+    {
+     "shown": "running",
+     "spoken": "running",
+     "s": 239.571,
+     "e": 239.993
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 239.993,
+     "e": 240.235
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 240.235,
+     "e": 240.477
+    },
+    {
+     "shown": "fluffy",
+     "spoken": "fluffy",
+     "s": 240.477,
+     "e": 240.899
+    },
+    {
+     "shown": "towel.",
+     "spoken": "towel.",
+     "s": 240.899,
+     "e": 241.321
+    }
+   ]
+  },
+  {
+   "i": 65,
+   "speaker": "garju",
+   "s": 241.651,
+   "e": 246.261,
+   "shown": "Friends, I'm sorry I was so bossy. Thank you for all that food.",
+   "spoken": "Friends, I'm sorry I was so bossy. Thank you for all that food.",
+   "words": [
+    {
+     "shown": "Friends,",
+     "spoken": "Friends,",
+     "s": 241.681,
+     "e": 242.211
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 242.321,
+     "e": 242.567
+    },
+    {
+     "shown": "sorry",
+     "spoken": "sorry",
+     "s": 242.567,
+     "e": 242.995
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 242.995,
+     "e": 243.241
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 243.241,
+     "e": 243.487
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 243.487,
+     "e": 243.733
+    },
+    {
+     "shown": "bossy.",
+     "spoken": "bossy.",
+     "s": 243.733,
+     "e": 244.161
+    },
+    {
+     "shown": "Thank",
+     "spoken": "Thank",
+     "s": 244.571,
+     "e": 244.847
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 244.847,
+     "e": 245.124
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 245.124,
+     "e": 245.401
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 245.401,
+     "e": 245.677
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 245.677,
+     "e": 245.954
+    },
+    {
+     "shown": "food.",
+     "spoken": "food.",
+     "s": 245.954,
+     "e": 246.231
+    }
+   ]
+  },
+  {
+   "i": 66,
+   "speaker": "garju",
+   "s": 246.561,
+   "e": 249.941,
+   "shown": "From now on, I'll use my big paws to help!",
+   "spoken": "From now on, I'll use my big paws to help!",
+   "words": [
+    {
+     "shown": "From",
+     "spoken": "From",
+     "s": 246.591,
+     "e": 246.923
+    },
+    {
+     "shown": "now",
+     "spoken": "now",
+     "s": 246.923,
+     "e": 247.255
+    },
+    {
+     "shown": "on,",
+     "spoken": "on,",
+     "s": 247.255,
+     "e": 247.587
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 247.587,
+     "e": 247.919
+    },
+    {
+     "shown": "use",
+     "spoken": "use",
+     "s": 247.919,
+     "e": 248.251
+    },
+    {
+     "shown": "my",
+     "spoken": "my",
+     "s": 248.251,
+     "e": 248.583
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 248.583,
+     "e": 248.915
+    },
+    {
+     "shown": "paws",
+     "spoken": "paws",
+     "s": 248.915,
+     "e": 249.247
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 249.247,
+     "e": 249.579
+    },
+    {
+     "shown": "help!",
+     "spoken": "help!",
+     "s": 249.579,
+     "e": 249.911
+    }
+   ]
+  },
+  {
+   "i": 67,
+   "speaker": "narrator",
+   "s": 250.241,
+   "e": 253.311,
+   "shown": "And he did! He dug a brand new carrot patch for Pip.",
+   "spoken": "And he did! He dug a brand new carrot patch for Pip.",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 250.271,
+     "e": 250.507
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 250.507,
+     "e": 250.743
+    },
+    {
+     "shown": "did!",
+     "spoken": "did!",
+     "s": 250.743,
+     "e": 250.979
+    },
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 250.979,
+     "e": 251.216
+    },
+    {
+     "shown": "dug",
+     "spoken": "dug",
+     "s": 251.216,
+     "e": 251.452
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 251.452,
+     "e": 251.688
+    },
+    {
+     "shown": "brand",
+     "spoken": "brand",
+     "s": 251.688,
+     "e": 251.924
+    },
+    {
+     "shown": "new",
+     "spoken": "new",
+     "s": 251.924,
+     "e": 252.161
+    },
+    {
+     "shown": "carrot",
+     "spoken": "carrot",
+     "s": 252.161,
+     "e": 252.572
+    },
+    {
+     "shown": "patch",
+     "spoken": "patch",
+     "s": 252.572,
+     "e": 252.808
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 252.808,
+     "e": 253.044
+    },
+    {
+     "shown": "Pip.",
+     "spoken": "Pip.",
+     "s": 253.044,
+     "e": 253.281
+    }
+   ]
+  },
+  {
+   "i": 68,
+   "speaker": "narrator",
+   "s": 253.611,
+   "e": 257.611,
+   "shown": "And he used his big voice to call everyone for lunch. Lunch time!",
+   "spoken": "And he used his big voice to call everyone for lunch. Lunch time!",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 253.641,
+     "e": 253.837
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "s": 253.837,
+     "e": 254.034
+    },
+    {
+     "shown": "used",
+     "spoken": "used",
+     "s": 254.034,
+     "e": 254.376
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 254.376,
+     "e": 254.573
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 254.573,
+     "e": 254.77
+    },
+    {
+     "shown": "voice",
+     "spoken": "voice",
+     "s": 254.77,
+     "e": 254.966
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 254.966,
+     "e": 255.163
+    },
+    {
+     "shown": "call",
+     "spoken": "call",
+     "s": 255.163,
+     "e": 255.359
+    },
+    {
+     "shown": "everyone",
+     "spoken": "everyone",
+     "s": 255.359,
+     "e": 255.847
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 255.847,
+     "e": 256.044
+    },
+    {
+     "shown": "lunch.",
+     "spoken": "lunch.",
+     "s": 256.044,
+     "e": 256.241
+    },
+    {
+     "shown": "Lunch",
+     "spoken": "Lunch",
+     "s": 256.701,
+     "e": 257.141
+    },
+    {
+     "shown": "time!",
+     "spoken": "time!",
+     "s": 257.141,
+     "e": 257.581
+    }
+   ]
+  },
+  {
+   "i": 69,
+   "speaker": "narrator",
+   "s": 257.911,
+   "e": 261.561,
+   "shown": "They all had a picnic, and Garju said thank you for every bite.",
+   "spoken": "They all had a picnic, and Garju said thank you for every bite.",
+   "words": [
+    {
+     "shown": "They",
+     "spoken": "They",
+     "s": 257.941,
+     "e": 258.141
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 258.141,
+     "e": 258.341
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 258.341,
+     "e": 258.542
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 258.542,
+     "e": 258.742
+    },
+    {
+     "shown": "picnic,",
+     "spoken": "picnic,",
+     "s": 258.742,
+     "e": 259.091
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 259.451,
+     "e": 259.654
+    },
+    {
+     "shown": "Garju",
+     "spoken": "Garju",
+     "s": 259.654,
+     "e": 260.008
+    },
+    {
+     "shown": "said",
+     "spoken": "said",
+     "s": 260.008,
+     "e": 260.212
+    },
+    {
+     "shown": "thank",
+     "spoken": "thank",
+     "s": 260.212,
+     "e": 260.415
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 260.415,
+     "e": 260.619
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 260.619,
+     "e": 260.822
+    },
+    {
+     "shown": "every",
+     "spoken": "every",
+     "s": 260.822,
+     "e": 261.327
+    },
+    {
+     "shown": "bite.",
+     "spoken": "bite.",
+     "s": 261.327,
+     "e": 261.531
+    }
+   ]
+  },
+  {
+   "i": 70,
+   "speaker": "bobo",
+   "s": 261.861,
+   "e": 264.939,
+   "shown": "Rocky, how did you know your idea would work?",
+   "spoken": "Rocky, how did you know your idea would work?",
+   "words": [
+    {
+     "shown": "Rocky,",
+     "spoken": "Rocky,",
+     "s": 261.891,
+     "e": 262.397
+    },
+    {
+     "shown": "how",
+     "spoken": "how",
+     "s": 262.397,
+     "e": 262.688
+    },
+    {
+     "shown": "did",
+     "spoken": "did",
+     "s": 262.688,
+     "e": 262.979
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 262.979,
+     "e": 263.27
+    },
+    {
+     "shown": "know",
+     "spoken": "know",
+     "s": 263.27,
+     "e": 263.56
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "s": 263.56,
+     "e": 263.851
+    },
+    {
+     "shown": "idea",
+     "spoken": "idea",
+     "s": 263.851,
+     "e": 264.358
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 264.358,
+     "e": 264.649
+    },
+    {
+     "shown": "work?",
+     "spoken": "work?",
+     "s": 264.649,
+     "e": 264.939
+    }
+   ]
+  },
+  {
+   "i": 71,
+   "speaker": "rocky",
+   "s": 265.239,
+   "e": 269.599,
+   "shown": "I said a lion was at Echo Pond. I never said which lion!",
+   "spoken": "I said a lion was at Echo Pond. I never said which lion!",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 265.259,
+     "e": 265.557
+    },
+    {
+     "shown": "said",
+     "spoken": "said",
+     "s": 265.557,
+     "e": 265.855
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 265.855,
+     "e": 266.152
+    },
+    {
+     "shown": "lion",
+     "spoken": "lion",
+     "s": 266.152,
+     "e": 266.45
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 266.45,
+     "e": 266.748
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 266.748,
+     "e": 267.045
+    },
+    {
+     "shown": "Echo",
+     "spoken": "Echo",
+     "s": 267.045,
+     "e": 267.563
+    },
+    {
+     "shown": "Pond.",
+     "spoken": "Pond.",
+     "s": 267.563,
+     "e": 267.861
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 267.861,
+     "e": 268.158
+    },
+    {
+     "shown": "never",
+     "spoken": "never",
+     "s": 268.158,
+     "e": 268.677
+    },
+    {
+     "shown": "said",
+     "spoken": "said",
+     "s": 268.677,
+     "e": 268.974
+    },
+    {
+     "shown": "which",
+     "spoken": "which",
+     "s": 268.974,
+     "e": 269.272
+    },
+    {
+     "shown": "lion!",
+     "spoken": "lion!",
+     "s": 269.272,
+     "e": 269.569
+    }
+   ]
+  },
+  {
+   "i": 72,
+   "speaker": "bobo",
+   "s": 269.899,
+   "e": 274.269,
+   "shown": "Being big and loud doesn't make you a king. Being kind does!",
+   "spoken": "Being big and loud doesn't make you a king. Being kind does!",
+   "words": [
+    {
+     "shown": "Being",
+     "spoken": "Being",
+     "s": 269.929,
+     "e": 270.193
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 270.193,
+     "e": 270.456
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 270.456,
+     "e": 270.719
+    },
+    {
+     "shown": "loud",
+     "spoken": "loud",
+     "s": 270.719,
+     "e": 270.983
+    },
+    {
+     "shown": "doesn't",
+     "spoken": "doesn't",
+     "s": 270.983,
+     "e": 271.246
+    },
+    {
+     "shown": "make",
+     "spoken": "make",
+     "s": 271.246,
+     "e": 271.509
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 271.509,
+     "e": 271.773
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 271.773,
+     "e": 272.036
+    },
+    {
+     "shown": "king.",
+     "spoken": "king.",
+     "s": 272.036,
+     "e": 272.299
+    },
+    {
+     "shown": "Being",
+     "spoken": "Being",
+     "s": 272.929,
+     "e": 273.366
+    },
+    {
+     "shown": "kind",
+     "spoken": "kind",
+     "s": 273.366,
+     "e": 273.803
+    },
+    {
+     "shown": "does!",
+     "spoken": "does!",
+     "s": 273.803,
+     "e": 274.239
+    }
+   ]
+  },
+  {
+   "i": 73,
+   "speaker": "bobo",
+   "s": 274.569,
+   "e": 278.769,
+   "shown": "And a calm, clever idea is stronger than the biggest roar.",
+   "spoken": "And a calm, clever idea is stronger than the biggest roar.",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 274.599,
+     "e": 275.199
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 275.199,
+     "e": 275.799
+    },
+    {
+     "shown": "calm,",
+     "spoken": "calm,",
+     "s": 275.799,
+     "e": 276.399
+    },
+    {
+     "shown": "clever",
+     "spoken": "clever",
+     "s": 276.789,
+     "e": 277.099
+    },
+    {
+     "shown": "idea",
+     "spoken": "idea",
+     "s": 277.099,
+     "e": 277.409
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 277.409,
+     "e": 277.587
+    },
+    {
+     "shown": "stronger",
+     "spoken": "stronger",
+     "s": 277.587,
+     "e": 277.896
+    },
+    {
+     "shown": "than",
+     "spoken": "than",
+     "s": 277.896,
+     "e": 278.074
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 278.074,
+     "e": 278.252
+    },
+    {
+     "shown": "biggest",
+     "spoken": "biggest",
+     "s": 278.252,
+     "e": 278.562
+    },
+    {
+     "shown": "roar.",
+     "spoken": "roar.",
+     "s": 278.562,
+     "e": 278.739
+    }
+   ]
+  },
+  {
+   "i": 74,
+   "speaker": "bobo",
+   "s": 279.069,
+   "e": 285.179,
+   "shown": "So, little explorers... what makes a real king: a big roar, or a kind heart?",
+   "spoken": "So, little explorers... what makes a real king: a big roar, or a kind heart?",
+   "words": [
+    {
+     "shown": "So,",
+     "spoken": "So,",
+     "s": 279.099,
+     "e": 279.451
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 279.451,
+     "e": 279.802
+    },
+    {
+     "shown": "explorers...",
+     "spoken": "explorers...",
+     "s": 279.802,
+     "e": 280.674
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 280.674,
+     "e": 281.025
+    },
+    {
+     "shown": "makes",
+     "spoken": "makes",
+     "s": 281.025,
+     "e": 281.637
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 281.637,
+     "e": 281.988
+    },
+    {
+     "shown": "real",
+     "spoken": "real",
+     "s": 281.988,
+     "e": 282.339
+    },
+    {
+     "shown": "king:",
+     "spoken": "king:",
+     "s": 282.339,
+     "e": 282.69
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 282.69,
+     "e": 283.042
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 283.042,
+     "e": 283.393
+    },
+    {
+     "shown": "roar,",
+     "spoken": "roar,",
+     "s": 283.393,
+     "e": 283.744
+    },
+    {
+     "shown": "or",
+     "spoken": "or",
+     "s": 283.744,
+     "e": 284.096
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 284.096,
+     "e": 284.447
+    },
+    {
+     "shown": "kind",
+     "spoken": "kind",
+     "s": 284.447,
+     "e": 284.798
+    },
+    {
+     "shown": "heart?",
+     "spoken": "heart?",
+     "s": 284.798,
+     "e": 285.149
+    }
+   ]
+  },
+  {
+   "i": 75,
+   "speaker": "bobo",
+   "s": 285.479,
+   "e": 289.349,
+   "shown": "Bye-bye, little explorers! See you in the next story!",
+   "spoken": "Bye-bye, little explorers! See you in the next story!",
+   "words": [
+    {
+     "shown": "Bye-bye,",
+     "spoken": "Bye-bye,",
+     "s": 285.509,
+     "e": 286.064
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 286.064,
+     "e": 286.382
+    },
+    {
+     "shown": "explorers!",
+     "spoken": "explorers!",
+     "s": 286.382,
+     "e": 287.173
+    },
+    {
+     "shown": "See",
+     "spoken": "See",
+     "s": 287.173,
+     "e": 287.491
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 287.491,
+     "e": 287.81
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 287.81,
+     "e": 288.128
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 288.128,
+     "e": 288.447
+    },
+    {
+     "shown": "next",
+     "spoken": "next",
+     "s": 288.447,
+     "e": 288.765
+    },
+    {
+     "shown": "story!",
+     "spoken": "story!",
+     "s": 288.765,
+     "e": 289.319
+    }
+   ]
+  }
+ ]
+}

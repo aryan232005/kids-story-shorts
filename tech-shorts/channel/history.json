@@ -576,5 +576,35 @@
   "music": "playful",
   "format": "9:16, 1080x1920",
   "long": "x12"
+ },
+ {
+  "episode": "e29",
+  "date": "2026-12-28",
+  "series": "Panchatantra",
+  "tale": "The Lion and the Hare (the clever hare who led the bossy lion to see 'another lion' in the water; Panchatantra Book 1)",
+  "title": "Rocky and the Roaring Lion",
+  "lesson": "a kind heart is stronger than the loudest roar (being big and loud doesn't make you the boss)",
+  "cast": [
+   "rocky",
+   "garju",
+   "bobo",
+   "pip",
+   "mimi",
+   "tula",
+   "deer"
+  ],
+  "new_characters": [
+   "garju (big golden lion with a fluffy orange mane and the loudest roar; bossy at first, learns to be a kind king)"
+  ],
+  "hook": "Question: Does the loudest roar really make you the boss?",
+  "places": [
+   "Echo Pond under the tall grey cliff at sunny NOON (the still pond mirrors Garju, the cliff roars back, splash into knee-deep water)",
+   "the top of Pebble Hill on a bright MORNING (Garju on his boulder: 'Bring me your food!', heavy baskets)",
+   "the meadow picnic under the oak in the golden afternoon"
+  ],
+  "style": "storybook chapters",
+  "music": "upbeat",
+  "format": "9:16, 1080x1920",
+  "long": "x13"
  }
 ]

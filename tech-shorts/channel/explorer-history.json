@@ -348,5 +348,39 @@
   "music": "curious",
   "short": "e28",
   "script": "daily run"
+ },
+ {
+  "episode": "x13",
+  "date": "2026-12-28",
+  "series": "Bobo the Story Explorer",
+  "tale_series": "Panchatantra",
+  "tale": "The Lion and the Hare (the clever hare who led the bossy lion to see 'another lion' in the water; Panchatantra Book 1)",
+  "format": "16:9, 4:50",
+  "title": "Rocky and the Roaring Lion | Panchatantra Full Story",
+  "lesson": "being big and loud doesn't make you a king, being kind does; a calm, clever idea is stronger than the biggest roar",
+  "cast": [
+   "bobo",
+   "rocky",
+   "garju",
+   "pip",
+   "mimi",
+   "tula",
+   "deer"
+  ],
+  "new_characters": [
+   "garju"
+  ],
+  "hook": "Question: Little explorers, does the biggest, loudest roar really make you a king?",
+  "places": [
+   "Hoppleberry Hill meadow on a bright MORNING (Pip's burrow and carrot patch, the old oak shakes at the roar, birds fly up)",
+   "the top of Pebble Hill (Garju's boulder; baskets of carrots, honey, lettuce and berries; Rocky arrives late with one tiny carrot at NOON)",
+   "the old oak in the golden AFTERNOON (the friends meet; Tula: a calm, clever idea)",
+   "the daisy path through the tall grass (Rocky doesn't hurry: daisies, a butterfly; the Echo Pond signpost)",
+   "Echo Pond under the tall grey cliff at sunny NOON (mirror-still water, 'King here!' echo, ROAR comes back, splash, the wet droopy reflection, towel)",
+   "the new carrot patch and the oak picnic in the golden afternoon ('Lunch time!', thank you for every bite, leafy crown)"
+  ],
+  "music": "adventure",
+  "short": "e29",
+  "script": "daily run"
  }
 ]
