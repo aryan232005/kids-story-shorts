@@ -66,8 +66,8 @@ const S2 = () => { const { at, frame } = useLine(); const [mx, my] = mouthOf(BOU
 // 3  "The animals carried him heavy baskets. Grumble went their tummies."
 const S3 = () => { const { at, frame, dur } = useLine(); const p = ease(frame, 0, dur); const px = mix(260, 620, p), bx = mix(40, 400, p); const lift = Math.sin(frame / 7) * 6; return <>
   <Wide cx={900} s={1.0} sy={1270} top="#7cc8f5" low="#8fd37a"><PebbleTop t="morning">
-    <Character id="bobo" x={bx} y={GY} size={0.52} mood="sad" pose="cheer" walk look={[1, -0.3]} /><Basket x={bx} y={GY - 395 * 0.52 + lift} s={0.7} kind="honey" n={3} />
-    <Character id="pip" x={px} y={GY} size={0.5} mood="sad" pose="cheer" walk look={[1, -0.3]} /><Basket x={px} y={GY - 395 * 0.5 + lift} s={0.7} kind="carrot" n={4} />
+    <Character id="bobo" x={bx} y={GY} size={0.52} mood="sad" pose="cheer" walk look={[1, -0.3]} /><Basket x={bx} y={GY - 590 * 0.52 + lift} s={0.7} kind="honey" n={3} />
+    <Character id="pip" x={px} y={GY} size={0.5} mood="sad" pose="cheer" walk look={[1, -0.3]} /><Basket x={px} y={GY - 590 * 0.5 + lift} s={0.7} kind="carrot" n={4} />
     <Garju x={1300} size={0.66} mood="happy" look={[-1, 0.3]} />
   </PebbleTop></Wide>
   <Pop at={at("heavy")}><T x={540} y={300} size={96} bg="#92400e" rotate={-2}>Heavy baskets!</T></Pop>

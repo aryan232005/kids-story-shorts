@@ -465,7 +465,7 @@ const S12 = () => { const { at, frame } = useLine(); const dp = ease(frame, at("
 
 // 13  "So the next morning, Pip carried up a basket of crunchy carrots."
 const S13 = () => { const { at, frame, dur } = useLine(); const p = ease(frame, 0, dur); const px = mix(300, 900, p), py = mix(GY + 140, GY, p); return <>
-  <PebbleTop t="morning"><Character id="pip" x={px} y={py} size={0.52} mood="worried" pose="cheer" walk look={[1, -0.3]} /><Basket x={px} y={py - 395 * 0.52 + Math.sin(frame / 7) * 6} s={0.7} kind="carrot" n={5} /><Garju x={1400} mood="happy" look={[-1, 0.2]} /></PebbleTop>
+  <PebbleTop t="morning"><Character id="pip" x={px} y={py} size={0.52} mood="worried" pose="cheer" walk look={[1, -0.3]} /><Basket x={px} y={py - 590 * 0.52 + Math.sin(frame / 7) * 6} s={0.7} kind="carrot" n={5} /><Garju x={1400} mood="happy" look={[-1, 0.2]} /></PebbleTop>
   <Pop at={at("morning")}><T x={560} y={120} size={80} bg="#f59e0b" rotate={-2}>The next morning...</T></Pop>
   <Pop at={at("carrots")}><T x={560} y={260} size={84} color="#fdba74" stroke rotate={2}>Crunchy carrots!</T></Pop>
 </>; };
