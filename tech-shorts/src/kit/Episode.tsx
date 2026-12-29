@@ -32,6 +32,7 @@ export type ThumbDef = {
   sub?: string;            // optional small sticker, e.g. "Can you spot her?"
   side?: "left" | "right"; // wide thumbs: which side the title sits on (put the characters on the other side)
   color?: string;          // title colour (default: the episode accent)
+  poster?: import("./poster").PosterDef; // the rich poster thumbnail (AI art in public/thumbart + wooden sign + hook burst); wins over frame/art
 };
 /** Frame size of an episode: 1080x1920 Short, or 1920x1080 when wide. */
 export const dims = (def: { wide?: boolean }) => (def.wide ? { width: 1920, height: 1080 } : { width: 1080, height: 1920 });

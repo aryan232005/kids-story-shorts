@@ -7,6 +7,7 @@ import { AbsoluteFill } from "remotion";
 import { EpisodeBody, EpisodeDef, dims, useFonts } from "./Episode";
 import { FONT, LookContext, col, makeLook } from "./theme";
 import { C } from "./theme";
+import { PosterThumb } from "./poster";
 
 const Pill: React.FC<{ size: number }> = ({ size }) => (
   <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: size, color: "white", background: "#7c3aed", borderRadius: 999, padding: `${size * 0.18}px ${size * 0.7}px`, border: `${Math.round(size * 0.12)}px solid white`, boxShadow: "0 8px 24px rgba(30,27,75,0.35)", whiteSpace: "nowrap" }}>Hoppleberry Hill</div>
@@ -24,6 +25,7 @@ const Sub: React.FC<{ text: string; size: number }> = ({ text, size }) => (
 export const Thumbnail: React.FC<{ def: EpisodeDef }> = ({ def }) => {
   useFonts();
   const th = def.thumb ?? { title: def.id, frame: 0 };
+  if (th.poster) return <PosterThumb p={th.poster} wide={!!def.wide} />;
   const { width: W } = dims(def);
   const accent = th.color ?? def.accent ?? C.yellow;
   const look = makeLook(false, accent);

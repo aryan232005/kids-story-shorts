@@ -136,18 +136,41 @@ Register, `npx tsc --noEmit`, `node scripts/sheet.mjs eNN 36`, check every cell,
 When `out/render-xNN.log` shows `render:` (check with `tail -c 300 out/render-xNN.log`), render the Short:
 `node scripts/render.mjs eNN` (~10 min). Don't run both renders at once (2 cores).
 
-## 6. Thumbnails (one per video, each different)
-Add `thumb: { ... }` to both episodes (see `src/kit/thumb.tsx`):
-- Best: `art` = a small component drawn just for the thumbnail: the main character BIG (size 1.1-1.5) with a strong,
-  clear emotion, the story's hero prop, the scenery behind, NO stickers or text in the art. Or `frame` = a clean video frame.
-- `title` = the moral question, 2-6 big words ending in "?" (see the hook rule; not the full video title), `sub` sticker (2-4 words) teasing the story,
-  `side` (wide only) = the side the title sits on, so characters are on the other side.
-- The long thumbnail and the Short cover must use different pictures and different words.
-```bash
-node scripts/thumb.mjs xNN    # -> out/thumbs/xNN-thumb.jpg  1280x720 (YouTube, < 2 MB)
-node scripts/thumb.mjs eNN    # -> out/thumbs/eNN-thumb.jpg  1080x1920 (Shorts / Reels cover)
-```
-Open both images and fix anything hidden, cut off or hard to read at phone size (the long thumb is often seen ~300 px wide).
+## 6. Thumbnails (one per video, each different): POSTER STYLE (Aryan's standing request, from 2026-12-29)
+Aryan wants every daily thumbnail in the quality of his reference (rich, cinematic 3D-cartoon picture, title on a carved
+wooden sign, a small "A Panchatantra Tale" plaque, the HOOK question in a yellow brush-stroke burst with the last word big
+and red), with a UNIQUE hook caption every day. Example: `src/ep/x14.tsx` / `src/ep/e30.tsx` `thumb.poster`, drawn by
+`src/kit/poster.tsx`. The picture comes from an image model; the words are always drawn by our code (crisp, spelled right).
+1. Picture, with the Figma connector (paid Figma AI credits, 2 images a day). The file "Hoppleberry Hill thumbnails" already
+   exists: fileKey `ddgpdb1ptCi72vsdUOhWiu` (plan `team::1708365409841667458`). Call `create_session` on it first, then
+   `generate_image` twice (default model):
+   - long `xNN`: width 1792, height 1024; Short `eNN`: width 1024, height 1792; different pictures (e.g. long = the cast and
+     the hero prop at the big moment; Short = a close-up of the main character's strong emotion with the prop behind).
+   - Prompt pattern: "Original 3D animated children's storybook illustration, soft cute rounded characters, warm cinematic
+     lighting, vibrant saturated colors, YouTube kids thumbnail quality. Absolutely NO text, no letters, no words, no logos,
+     no signs." + the place and time of day + each character described like OUR cast (Bobo = cute baby brown bear in a blue
+     hoodie and yellow backpack; Pip = small pink bunny; Mimi = small yellow kitten; Rocky = small grey rabbit; Tula = green
+     turtle; Little Deer = spotted fawn; Jaggu = tan jackal cub with very big pink-lined pointy ears and a bushy tail; Granny =
+     grandma bear with round glasses and a pink shawl; new characters as in cast.json) + the hero prop + "Keep the top third
+     of the image (and, for 16:9, the upper right) as soft blurry background with no characters, so text can be placed there
+     later. Friendly, not scary, for kids aged 6-10."
+   - Download: curl to figma.com is BLOCKED here. Instead call `get_screenshot` with the returned nodeId, maxDimension 1920,
+     enableBase64Response true, _save_result_to_file true: the full-size PNG is saved and its path is printed
+     (".../tool-results/mcp-Figma-blob-....png"). Copy it to `public/thumbart/xNN.png` / `public/thumbart/eNN.png`.
+   - Look at it: no text or letters, nothing scary, no famous/licensed character look-alikes, characters recognisable as
+     ours. If not, generate again (max 2 more tries).
+2. Words: `thumb: { title, sub, ..., poster: { img: "thumbart/xNN.png", sign: "<Name> & the|<Title words> *<KEY WORD>*",
+   hook: "<hook question in 2-3 short lines>|...|*<LAST WORD?>*", tag: "A Panchatantra|Tale" } }` ("|" = new line, "*word*" =
+   red). The hook is a curiosity question (THE QUESTION HOOK rules), 2-6 words, NEW wording every day, and different on the
+   long thumb and the Short cover (e.g. long "What's hiding|in the|*WOODS?*", Short "Would YOU|*PEEK?*"). Never give away the
+   ending. Optional nudges: signX/signY/hookX/hookY (frame px); hookSide "left" when the picture's free space is on the left.
+3. `node scripts/thumb.mjs xNN` (1280x720) and `node scripts/thumb.mjs eNN` (1080x1920). Open both: nothing cut off at the
+   edges, words not covering faces or the hero prop, readable at ~300 px wide. Fix with the nudges and re-render.
+- Fallback (Figma not connected, out of credits, or the image fails twice): keep the code-drawn thumbnail (`art` = a small
+  component drawn for the thumbnail: main character BIG with a strong emotion, the hero prop, no text in the art; `title` =
+  the hook question, `sub` = a teaser, `side` for wide) and tell Aryan in the delivery message that the poster picture
+  could not be made today and why.
+- Commit the two PNGs in `public/thumbart/` with the episode. In the delivery message, mention that Figma AI credits were used.
 
 ## 7. Captions (YouTube + Instagram, unique for each video)
 Write `channel/metadata/eNN.txt` (Short) and `channel/metadata/xNN.txt` (long) in this format, following
