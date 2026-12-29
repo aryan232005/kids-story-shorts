@@ -382,5 +382,36 @@
   "music": "adventure",
   "short": "e29",
   "script": "daily run"
+ },
+ {
+  "episode": "x14",
+  "date": "2026-12-29",
+  "series": "Bobo the Story Explorer",
+  "tale_series": "Panchatantra",
+  "tale": "The Jackal and the Drum (Gomaya the jackal is frightened by a booming sound in the forest, bravely goes to look, and finds a drum struck by a branch in the wind; Panchatantra Book 1)",
+  "format": "16:9, 4:49",
+  "title": "Jaggu and the Mystery Boom | Panchatantra Full Story",
+  "lesson": "don't be scared of what you don't know yet; take a brave little look (with friends and a grown-up close by) and find out",
+  "cast": [
+   "bobo",
+   "jaggu",
+   "pip",
+   "mimi",
+   "rocky",
+   "granny",
+   "dholu"
+  ],
+  "new_characters": [],
+  "hook": "Question: Little explorers, what would YOU do if you heard a mystery BOOM in the woods?",
+  "places": [
+   "the windy SUNSET lane past the Whispering Woods",
+   "the meadow at sunset with Granny's cottage and porch",
+   "inside the Whispering Woods at DUSK (long wiggly shadows, the old oak, the long branch, the festival drum)",
+   "a summer-fair memory on the sunny hill",
+   "the village hill at NIGHT with lanterns and first stars (drum song, Dholu sings along)"
+  ],
+  "music": "curious",
+  "short": "e30",
+  "script": "daily run"
  }
 ]

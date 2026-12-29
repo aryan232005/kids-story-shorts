@@ -606,5 +606,33 @@
   "music": "upbeat",
   "format": "9:16, 1080x1920",
   "long": "x13"
+ },
+ {
+  "episode": "e30",
+  "date": "2026-12-29",
+  "series": "Panchatantra",
+  "tale": "The Jackal and the Drum (Gomaya the jackal is frightened by a booming sound in the forest, bravely goes to look, and finds a drum struck by a branch in the wind; Panchatantra Book 1)",
+  "title": "Jaggu and the Mystery Boom",
+  "lesson": "when something seems scary, take a brave little look and find out (don't be scared of what you don't know yet)",
+  "cast": [
+   "jaggu",
+   "bobo",
+   "pip",
+   "mimi",
+   "rocky",
+   "granny"
+  ],
+  "new_characters": [],
+  "hook": "Question: Would YOU dare to peek at a mystery BOOM?",
+  "places": [
+   "the lane past the Whispering Woods on a windy pink-and-gold SUNSET (orange leaves, BOOM from the trees)",
+   "the meadow picnic at sunset (Granny's porch)",
+   "inside the Whispering Woods at DUSK (long shadows, the old oak, the long branch, the red festival drum)",
+   "the village hill at NIGHT (first stars, string of lanterns, drum song)"
+  ],
+  "style": "storybook pastel",
+  "music": "curious",
+  "format": "9:16, 1080x1920",
+  "long": "x14"
  }
 ]

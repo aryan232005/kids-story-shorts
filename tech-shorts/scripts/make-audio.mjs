@@ -48,6 +48,8 @@ export const MOODS = {
   x12: { mood: "curious", seed: 5077 }, // classic Indian tale, the two cats and the monkey judge (16:9, ~5 min): Granny's afternoon kitchen, the banyan tree on the windy hill, nom nom scale, lamplit banana cake
   e28: { mood: "playful", seed: 5209 }, // two cats and the monkey judge Short: crack, the scale, nom nom, two crumbs, share fairly
   x13: { mood: "adventure", seed: 5347 }, // Panchatantra #8, the lion and the hare (16:9, ~5 min): bright morning Pebble Hill, ROAR, Echo Pond under the grey cliff, splash, the kind king picnic
+  x14: { mood: "curious", seed: 5621 }, // Panchatantra #9, the jackal and the drum (16:9, ~5 min): windy sunset lane, mystery BOOM in the Whispering Woods, brave steps, the lost festival drum, night drum party
+  e30: { mood: "curious", seed: 5759 }, // jackal and drum Short: mystery BOOM, brave peek, it's a DRUM, drum song under the stars
   e29: { mood: "upbeat", seed: 5483 }, // lion and hare Short: ROAR, Echo Pond reflection, splash, sorry, kind king
 };
 
