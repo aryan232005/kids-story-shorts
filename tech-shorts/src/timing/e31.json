@@ -1,0 +1,1056 @@
+{
+ "episode": "e31",
+ "fps": 60,
+ "total": 52.695,
+ "voice": "voice/e31.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "bobo",
+   "s": 0,
+   "e": 3.97,
+   "shown": "Would YOU touch something that isn't yours... if nobody was looking?",
+   "spoken": "Would YOU touch something that isn't yours... if nobody was looking?",
+   "words": [
+    {
+     "shown": "Would",
+     "spoken": "Would",
+     "s": 0.03,
+     "e": 0.296
+    },
+    {
+     "shown": "YOU",
+     "spoken": "YOU",
+     "s": 0.296,
+     "e": 0.562
+    },
+    {
+     "shown": "touch",
+     "spoken": "touch",
+     "s": 0.562,
+     "e": 0.828
+    },
+    {
+     "shown": "something",
+     "spoken": "something",
+     "s": 0.828,
+     "e": 1.488
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 1.488,
+     "e": 1.754
+    },
+    {
+     "shown": "isn't",
+     "spoken": "isn't",
+     "s": 1.754,
+     "e": 2.019
+    },
+    {
+     "shown": "yours...",
+     "spoken": "yours...",
+     "s": 2.019,
+     "e": 2.285
+    },
+    {
+     "shown": "if",
+     "spoken": "if",
+     "s": 2.285,
+     "e": 2.551
+    },
+    {
+     "shown": "nobody",
+     "spoken": "nobody",
+     "s": 2.551,
+     "e": 3.211
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 3.211,
+     "e": 3.477
+    },
+    {
+     "shown": "looking?",
+     "spoken": "looking?",
+     "s": 3.477,
+     "e": 3.94
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "bobo",
+   "s": 4.27,
+   "e": 8.3,
+   "shown": "A Panchatantra tale: a curious monkey and a wooden wedge!",
+   "spoken": "A Panchatantra tale: a curious monkey and a wooden wedge!",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 4.3,
+     "e": 4.551
+    },
+    {
+     "shown": "Panchatantra",
+     "spoken": "Panchatantra",
+     "s": 4.551,
+     "e": 5.359
+    },
+    {
+     "shown": "tale:",
+     "spoken": "tale:",
+     "s": 5.359,
+     "e": 5.61
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 6.04,
+     "e": 6.282
+    },
+    {
+     "shown": "curious",
+     "spoken": "curious",
+     "s": 6.282,
+     "e": 6.703
+    },
+    {
+     "shown": "monkey",
+     "spoken": "monkey",
+     "s": 6.703,
+     "e": 7.124
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 7.124,
+     "e": 7.365
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 7.365,
+     "e": 7.607
+    },
+    {
+     "shown": "wooden",
+     "spoken": "wooden",
+     "s": 7.607,
+     "e": 8.028
+    },
+    {
+     "shown": "wedge!",
+     "spoken": "wedge!",
+     "s": 8.028,
+     "e": 8.27
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 8.6,
+   "e": 11.24,
+   "shown": "Uncle Thoku the beaver was building a seesaw.",
+   "spoken": "Uncle Thoku the beaver was building a seesaw.",
+   "words": [
+    {
+     "shown": "Uncle",
+     "spoken": "Uncle",
+     "s": 8.63,
+     "e": 8.865
+    },
+    {
+     "shown": "Thoku",
+     "spoken": "Thoku",
+     "s": 8.865,
+     "e": 9.275
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 9.275,
+     "e": 9.51
+    },
+    {
+     "shown": "beaver",
+     "spoken": "beaver",
+     "s": 9.51,
+     "e": 9.92
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 9.92,
+     "e": 10.155
+    },
+    {
+     "shown": "building",
+     "spoken": "building",
+     "s": 10.155,
+     "e": 10.565
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 10.565,
+     "e": 10.8
+    },
+    {
+     "shown": "seesaw.",
+     "spoken": "seesaw.",
+     "s": 10.8,
+     "e": 11.21
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 11.54,
+   "e": 14.45,
+   "shown": "He tapped a wedge into a log, to keep the crack open.",
+   "spoken": "He tapped a wedge into a log, to keep the crack open.",
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 11.57,
+     "e": 11.752
+    },
+    {
+     "shown": "tapped",
+     "spoken": "tapped",
+     "s": 11.752,
+     "e": 12.068
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 12.068,
+     "e": 12.249
+    },
+    {
+     "shown": "wedge",
+     "spoken": "wedge",
+     "s": 12.249,
+     "e": 12.431
+    },
+    {
+     "shown": "into",
+     "spoken": "into",
+     "s": 12.431,
+     "e": 12.747
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 12.747,
+     "e": 12.928
+    },
+    {
+     "shown": "log,",
+     "spoken": "log,",
+     "s": 12.928,
+     "e": 13.11
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 13.38,
+     "e": 13.561
+    },
+    {
+     "shown": "keep",
+     "spoken": "keep",
+     "s": 13.561,
+     "e": 13.742
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 13.742,
+     "e": 13.923
+    },
+    {
+     "shown": "crack",
+     "spoken": "crack",
+     "s": 13.923,
+     "e": 14.105
+    },
+    {
+     "shown": "open.",
+     "spoken": "open.",
+     "s": 14.105,
+     "e": 14.42
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "thoku",
+   "s": 14.75,
+   "e": 18.15,
+   "shown": "Bandu, I'm going for lunch. Please don't touch anything!",
+   "spoken": "Bandu, I'm going for lunch. Please don't touch anything!",
+   "words": [
+    {
+     "shown": "Bandu,",
+     "spoken": "Bandu,",
+     "s": 14.78,
+     "e": 15.298
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 15.298,
+     "e": 15.596
+    },
+    {
+     "shown": "going",
+     "spoken": "going",
+     "s": 15.596,
+     "e": 15.893
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 15.893,
+     "e": 16.191
+    },
+    {
+     "shown": "lunch.",
+     "spoken": "lunch.",
+     "s": 16.191,
+     "e": 16.489
+    },
+    {
+     "shown": "Please",
+     "spoken": "Please",
+     "s": 16.489,
+     "e": 16.786
+    },
+    {
+     "shown": "don't",
+     "spoken": "don't",
+     "s": 16.786,
+     "e": 17.084
+    },
+    {
+     "shown": "touch",
+     "spoken": "touch",
+     "s": 17.084,
+     "e": 17.381
+    },
+    {
+     "shown": "anything!",
+     "spoken": "anything!",
+     "s": 17.381,
+     "e": 18.12
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "narrator",
+   "s": 18.45,
+   "e": 20.89,
+   "shown": "But Bandu the monkey loved touching everything.",
+   "spoken": "But Bandu the monkey loved touching everything.",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 18.48,
+     "e": 18.675
+    },
+    {
+     "shown": "Bandu",
+     "spoken": "Bandu",
+     "s": 18.675,
+     "e": 19.015
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 19.015,
+     "e": 19.211
+    },
+    {
+     "shown": "monkey",
+     "spoken": "monkey",
+     "s": 19.211,
+     "e": 19.551
+    },
+    {
+     "shown": "loved",
+     "spoken": "loved",
+     "s": 19.551,
+     "e": 19.891
+    },
+    {
+     "shown": "touching",
+     "spoken": "touching",
+     "s": 19.891,
+     "e": 20.231
+    },
+    {
+     "shown": "everything.",
+     "spoken": "everything.",
+     "s": 20.231,
+     "e": 20.86
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "bandu",
+   "s": 21.19,
+   "e": 23.47,
+   "shown": "Just one little touch. Nobody will know!",
+   "spoken": "Just one little touch. Nobody will know!",
+   "words": [
+    {
+     "shown": "Just",
+     "spoken": "Just",
+     "s": 21.22,
+     "e": 21.505
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 21.505,
+     "e": 21.79
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 21.79,
+     "e": 22.075
+    },
+    {
+     "shown": "touch.",
+     "spoken": "touch.",
+     "s": 22.075,
+     "e": 22.36
+    },
+    {
+     "shown": "Nobody",
+     "spoken": "Nobody",
+     "s": 22.46,
+     "e": 23.003
+    },
+    {
+     "shown": "will",
+     "spoken": "will",
+     "s": 23.003,
+     "e": 23.221
+    },
+    {
+     "shown": "know!",
+     "spoken": "know!",
+     "s": 23.221,
+     "e": 23.44
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 23.77,
+   "e": 27.19,
+   "shown": "Plop! Blue paint on his nose! Crash! Blocks everywhere!",
+   "spoken": "Plop! Blue paint on his nose! Crash! Blocks everywhere!",
+   "words": [
+    {
+     "shown": "Plop!",
+     "spoken": "Plop!",
+     "s": 23.8,
+     "e": 24.07
+    },
+    {
+     "shown": "Blue",
+     "spoken": "Blue",
+     "s": 24.21,
+     "e": 24.444
+    },
+    {
+     "shown": "paint",
+     "spoken": "paint",
+     "s": 24.444,
+     "e": 24.678
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 24.678,
+     "e": 24.912
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 24.912,
+     "e": 25.146
+    },
+    {
+     "shown": "nose!",
+     "spoken": "nose!",
+     "s": 25.146,
+     "e": 25.38
+    },
+    {
+     "shown": "Crash!",
+     "spoken": "Crash!",
+     "s": 25.66,
+     "e": 26.16
+    },
+    {
+     "shown": "Blocks",
+     "spoken": "Blocks",
+     "s": 26.27,
+     "e": 26.481
+    },
+    {
+     "shown": "everywhere!",
+     "spoken": "everywhere!",
+     "s": 26.481,
+     "e": 27.16
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 27.49,
+   "e": 30.16,
+   "shown": "He sat on the log and wiggled the wedge. POP!",
+   "spoken": "He sat on the log and wiggled the wedge. POP!",
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 27.52,
+     "e": 27.709
+    },
+    {
+     "shown": "sat",
+     "spoken": "sat",
+     "s": 27.709,
+     "e": 27.898
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 27.898,
+     "e": 28.087
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 28.087,
+     "e": 28.276
+    },
+    {
+     "shown": "log",
+     "spoken": "log",
+     "s": 28.276,
+     "e": 28.464
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 28.464,
+     "e": 28.653
+    },
+    {
+     "shown": "wiggled",
+     "spoken": "wiggled",
+     "s": 28.653,
+     "e": 28.982
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 28.982,
+     "e": 29.171
+    },
+    {
+     "shown": "wedge.",
+     "spoken": "wedge.",
+     "s": 29.171,
+     "e": 29.36
+    },
+    {
+     "shown": "POP!",
+     "spoken": "POP!",
+     "s": 29.75,
+     "e": 30.13
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 30.46,
+   "e": 33.72,
+   "shown": "CLACK! The log snapped shut, right on his tail. Stuck!",
+   "spoken": "CLACK! The log snapped shut, right on his tail. Stuck!",
+   "words": [
+    {
+     "shown": "CLACK!",
+     "spoken": "CLACK!",
+     "s": 30.49,
+     "e": 30.788
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 30.788,
+     "e": 31.086
+    },
+    {
+     "shown": "log",
+     "spoken": "log",
+     "s": 31.086,
+     "e": 31.384
+    },
+    {
+     "shown": "snapped",
+     "spoken": "snapped",
+     "s": 31.384,
+     "e": 31.902
+    },
+    {
+     "shown": "shut,",
+     "spoken": "shut,",
+     "s": 31.902,
+     "e": 32.2
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 32.2,
+     "e": 32.498
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 32.498,
+     "e": 32.796
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "s": 32.796,
+     "e": 33.094
+    },
+    {
+     "shown": "tail.",
+     "spoken": "tail.",
+     "s": 33.094,
+     "e": 33.392
+    },
+    {
+     "shown": "Stuck!",
+     "spoken": "Stuck!",
+     "s": 33.392,
+     "e": 33.69
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 34.02,
+   "e": 37.16,
+   "shown": "It didn't hurt one bit! Bobo ran for Uncle Thoku.",
+   "spoken": "It didn't hurt one bit! Bobo ran for Uncle Thoku.",
+   "words": [
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 34.05,
+     "e": 34.274
+    },
+    {
+     "shown": "didn't",
+     "spoken": "didn't",
+     "s": 34.274,
+     "e": 34.498
+    },
+    {
+     "shown": "hurt",
+     "spoken": "hurt",
+     "s": 34.498,
+     "e": 34.722
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "s": 34.722,
+     "e": 34.946
+    },
+    {
+     "shown": "bit!",
+     "spoken": "bit!",
+     "s": 34.946,
+     "e": 35.17
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 35.49,
+     "e": 35.93
+    },
+    {
+     "shown": "ran",
+     "spoken": "ran",
+     "s": 35.93,
+     "e": 36.183
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 36.183,
+     "e": 36.437
+    },
+    {
+     "shown": "Uncle",
+     "spoken": "Uncle",
+     "s": 36.437,
+     "e": 36.69
+    },
+    {
+     "shown": "Thoku.",
+     "spoken": "Thoku.",
+     "s": 36.69,
+     "e": 37.13
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "narrator",
+   "s": 37.46,
+   "e": 41.06,
+   "shown": "Uncle Thoku tapped in a new wedge. Out slipped Bandu's tail!",
+   "spoken": "Uncle Thoku tapped in a new wedge. Out slipped Bandu's tail!",
+   "words": [
+    {
+     "shown": "Uncle",
+     "spoken": "Uncle",
+     "s": 37.49,
+     "e": 37.696
+    },
+    {
+     "shown": "Thoku",
+     "spoken": "Thoku",
+     "s": 37.696,
+     "e": 38.056
+    },
+    {
+     "shown": "tapped",
+     "spoken": "tapped",
+     "s": 38.056,
+     "e": 38.415
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 38.415,
+     "e": 38.621
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 38.621,
+     "e": 38.827
+    },
+    {
+     "shown": "new",
+     "spoken": "new",
+     "s": 38.827,
+     "e": 39.034
+    },
+    {
+     "shown": "wedge.",
+     "spoken": "wedge.",
+     "s": 39.034,
+     "e": 39.24
+    },
+    {
+     "shown": "Out",
+     "spoken": "Out",
+     "s": 39.64,
+     "e": 39.894
+    },
+    {
+     "shown": "slipped",
+     "spoken": "slipped",
+     "s": 39.894,
+     "e": 40.335
+    },
+    {
+     "shown": "Bandu's",
+     "spoken": "Bandu's",
+     "s": 40.335,
+     "e": 40.776
+    },
+    {
+     "shown": "tail!",
+     "spoken": "tail!",
+     "s": 40.776,
+     "e": 41.03
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "bandu",
+   "s": 41.36,
+   "e": 43.45,
+   "shown": "I'm sorry. Next time, I'll ask first!",
+   "spoken": "I'm sorry. Next time, I'll ask first!",
+   "words": [
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 41.39,
+     "e": 41.652
+    },
+    {
+     "shown": "sorry.",
+     "spoken": "sorry.",
+     "s": 41.652,
+     "e": 42.109
+    },
+    {
+     "shown": "Next",
+     "spoken": "Next",
+     "s": 42.109,
+     "e": 42.371
+    },
+    {
+     "shown": "time,",
+     "spoken": "time,",
+     "s": 42.371,
+     "e": 42.633
+    },
+    {
+     "shown": "I'll",
+     "spoken": "I'll",
+     "s": 42.633,
+     "e": 42.896
+    },
+    {
+     "shown": "ask",
+     "spoken": "ask",
+     "s": 42.896,
+     "e": 43.158
+    },
+    {
+     "shown": "first!",
+     "spoken": "first!",
+     "s": 43.158,
+     "e": 43.42
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "thoku",
+   "s": 43.75,
+   "e": 46.995,
+   "shown": "Thank you for being honest. Come and see how it works!",
+   "spoken": "Thank you for being honest. Come and see how it works!",
+   "words": [
+    {
+     "shown": "Thank",
+     "spoken": "Thank",
+     "s": 43.78,
+     "e": 43.993
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 43.993,
+     "e": 44.205
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 44.205,
+     "e": 44.418
+    },
+    {
+     "shown": "being",
+     "spoken": "being",
+     "s": 44.418,
+     "e": 44.63
+    },
+    {
+     "shown": "honest.",
+     "spoken": "honest.",
+     "s": 44.63,
+     "e": 45
+    },
+    {
+     "shown": "Come",
+     "spoken": "Come",
+     "s": 45.48,
+     "e": 45.732
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 45.732,
+     "e": 45.985
+    },
+    {
+     "shown": "see",
+     "spoken": "see",
+     "s": 45.985,
+     "e": 46.237
+    },
+    {
+     "shown": "how",
+     "spoken": "how",
+     "s": 46.237,
+     "e": 46.49
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 46.49,
+     "e": 46.742
+    },
+    {
+     "shown": "works!",
+     "spoken": "works!",
+     "s": 46.742,
+     "e": 46.995
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "bobo",
+   "s": 47.295,
+   "e": 49.825,
+   "shown": "If it isn't yours, ask before you touch!",
+   "spoken": "If it isn't yours, ask before you touch!",
+   "words": [
+    {
+     "shown": "If",
+     "spoken": "If",
+     "s": 47.325,
+     "e": 47.587
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "s": 47.587,
+     "e": 47.85
+    },
+    {
+     "shown": "isn't",
+     "spoken": "isn't",
+     "s": 47.85,
+     "e": 48.112
+    },
+    {
+     "shown": "yours,",
+     "spoken": "yours,",
+     "s": 48.112,
+     "e": 48.375
+    },
+    {
+     "shown": "ask",
+     "spoken": "ask",
+     "s": 48.545,
+     "e": 48.809
+    },
+    {
+     "shown": "before",
+     "spoken": "before",
+     "s": 48.809,
+     "e": 49.268
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 49.268,
+     "e": 49.531
+    },
+    {
+     "shown": "touch!",
+     "spoken": "touch!",
+     "s": 49.531,
+     "e": 49.795
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "speaker": "bobo",
+   "s": 50.125,
+   "e": 52.695,
+   "shown": "So... would YOU touch something that isn't yours?",
+   "spoken": "So... would YOU touch something that isn't yours?",
+   "words": [
+    {
+     "shown": "So...",
+     "spoken": "So...",
+     "s": 50.155,
+     "e": 50.605
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 50.705,
+     "e": 50.936
+    },
+    {
+     "shown": "YOU",
+     "spoken": "YOU",
+     "s": 50.936,
+     "e": 51.167
+    },
+    {
+     "shown": "touch",
+     "spoken": "touch",
+     "s": 51.167,
+     "e": 51.398
+    },
+    {
+     "shown": "something",
+     "spoken": "something",
+     "s": 51.398,
+     "e": 51.972
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "s": 51.972,
+     "e": 52.203
+    },
+    {
+     "shown": "isn't",
+     "spoken": "isn't",
+     "s": 52.203,
+     "e": 52.434
+    },
+    {
+     "shown": "yours?",
+     "spoken": "yours?",
+     "s": 52.434,
+     "e": 52.665
+    }
+   ]
+  }
+ ]
+}

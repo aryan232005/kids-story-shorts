@@ -294,7 +294,7 @@ export const Bang: React.FC<{ at: number; x: number; y: number; size?: number; r
   <Pop at={at}><Shake at={at} amount={14}><T x={x} y={y} size={size} color={color} stroke rotate={rot}>{children}</T></Shake></Pop>
 );
 /** Woodshop two-shot: Bandu (left, x 1080) and Uncle Thoku (right, x 1730) in front of the log. */
-const Two: React.FC<{ b?: Who | false; t?: Who | false; shop?: ShopP; children?: React.ReactNode }> = ({ b = {}, t = {}, shop = {}, children }) => (
+export const Two: React.FC<{ b?: Who | false; t?: Who | false; shop?: ShopP; children?: React.ReactNode }> = ({ b = {}, t = {}, shop = {}, children }) => (
   <Shop {...shop}>
     {b && <Bandu x={1080} look={[1, -0.1]} {...b} />}
     {t && <Thoku look={[-1, 0]} {...t} />}
@@ -302,7 +302,7 @@ const Two: React.FC<{ b?: Who | false; t?: Who | false; shop?: ShopP; children?:
   </Shop>
 );
 /** Bandu sitting on the log (legs hidden), his tail in the crack. */
-const OnLog: React.FC<{ b?: Who; shop?: ShopP; tail?: boolean; tip?: P; pull?: number; extra?: React.ReactNode; children?: React.ReactNode }> = ({ b = {}, shop = {}, tail = true, tip, pull = 0, extra, children }) => (
+export const OnLog: React.FC<{ b?: Who; shop?: ShopP; tail?: boolean; tip?: P; pull?: number; extra?: React.ReactNode; children?: React.ReactNode }> = ({ b = {}, shop = {}, tail = true, tip, pull = 0, extra, children }) => (
   <Shop {...shop} front={<>{extra}</>}>
     {tail && <TailIn tip={tip} pull={pull} />}
     <Bandu x={SIT[0]} y={SIT[1]} size={0.5} noTail={tail} paint={BLUE} look={[1, 0.3]} {...b} />
@@ -311,7 +311,7 @@ const OnLog: React.FC<{ b?: Who; shop?: ShopP; tail?: boolean; tip?: P; pull?: n
   </Shop>
 );
 /** Uncle Thoku holding the mallet in his right hand (facing left, at the log's right end). */
-const ThokuMallet: React.FC<Who & { tap?: number[] }> = ({ tap = [], ...p }) => { const f = useCurrentFrame(); const x = p.x ?? 1720, s = p.size ?? 0.6; const hit = tap.reduce((a, t) => a + (f >= t - 8 && f < t + 4 ? (f < t ? (f - t + 8) / 8 : 1 - (f - t) / 4) : 0), 0);
+export const ThokuMallet: React.FC<Who & { tap?: number[] }> = ({ tap = [], ...p }) => { const f = useCurrentFrame(); const x = p.x ?? 1720, s = p.size ?? 0.6; const hit = tap.reduce((a, t) => a + (f >= t - 8 && f < t + 4 ? (f < t ? (f - t + 8) / 8 : 1 - (f - t) / 4) : 0), 0);
   const ang = 150 - hit * 40; const [hx, hy] = handOf(x, GY, s, ang, "left");
   return <><Thoku {...p} arms={[16, ang]} /><Mallet x={hx} y={hy} rot={-60 + hit * 50} s={0.8} /></>; };
 
@@ -383,7 +383,7 @@ const S6 = () => { const { at, frame } = useLine(); return <>
 </>; };
 
 // 7  "Uncle Thoku was making something special for the playground."
-const PlayThumb: React.FC<{ ang?: number; riders?: boolean }> = ({ ang = 0, riders = false }) => <Playground>{riders ? <Ride ang={ang} /> : <SVG><SeesawG ang={ang} col="#94a3b8" /></SVG>}</Playground>;
+export const PlayThumb: React.FC<{ ang?: number; riders?: boolean }> = ({ ang = 0, riders = false }) => <Playground>{riders ? <Ride ang={ang} /> : <SVG><SeesawG ang={ang} col="#94a3b8" /></SVG>}</Playground>;
 const S7 = () => { const { at, frame } = useLine(); return <>
   <Shop><Thoku x={760} face="right" mood="thinking" pose="think" look={[1, -0.6]} /></Shop>
   <Thought x={1300} y={330} w={560} h={360} at={at("special") - 4} tail={[900, 400]}><Mini w={560} cy={560}><Playground>{frame >= at("playground") && <Icon name="question" x={960} y={560} size={260} color="#a855f7" rotate={Math.sin(frame / 8) * 10} />}</Playground></Mini></Thought>
@@ -812,7 +812,7 @@ const S60 = () => { const { at, frame, dur } = useLine(); const p = ease(frame, 
 </>; };
 
 // 61  Thoku: "Stay nice and still, Bandu. I'll fix this."
-const Fix: React.FC<{ t?: Who & { tap?: number[] }; b?: Who; shop?: ShopP; tip?: P; tail?: boolean; children?: React.ReactNode }> = ({ t = {}, b = {}, shop = {}, tip, tail = true, children }) => (
+export const Fix: React.FC<{ t?: Who & { tap?: number[] }; b?: Who; shop?: ShopP; tip?: P; tail?: boolean; children?: React.ReactNode }> = ({ t = {}, b = {}, shop = {}, tip, tail = true, children }) => (
   <OnLog tail={tail} tip={tip} shop={{ sawUp: true, fall: 1, open: 0, wedge: 0, ...shop }} b={{ mood: "worried", look: [1, 0.2], ...b }}
     extra={<ThokuMallet look={[-1, 0.3]} mood="happy" {...t} />}>
     <C id="pip" x={760} size={0.44} look={[1, -0.2]} mood="neutral" />
@@ -855,7 +855,7 @@ const S64 = () => { const { at, frame } = useLine(); const j = at("free"); const
 </>; };
 
 // 65  "Then Bandu looked down at his toes."
-const Talk: React.FC<{ b?: Who; t?: Who; kids?: boolean; children?: React.ReactNode }> = ({ b = {}, t = {}, kids = true, children }) => (
+export const Talk: React.FC<{ b?: Who; t?: Who; kids?: boolean; children?: React.ReactNode }> = ({ b = {}, t = {}, kids = true, children }) => (
   <Shop sawUp fall={1}>
     {kids && <><C id="pip" x={480} size={0.44} look={[1, -0.1]} mood="happy" /><C id="bobo" x={700} size={0.48} look={[1, -0.2]} mood="happy" /></>}
     <Bandu x={1150} size={0.5} paint={BLUE} look={[1, -0.1]} {...b} />
@@ -1010,7 +1010,7 @@ export default episode({
   accent: "#3b82f6",
   flags: {},
   thumb: { art: ThumbArt, title: "Would YOU pull it?", sub: "What happens next?", side: "left", color: "#fde047",
-    poster: { img: "thumbart/x15.png", sign: "Bandu & the|Wooden *WEDGE*", hook: "Should he|*TOUCH IT?*", tag: "A Panchatantra|Tale" } },
+    poster: { img: "thumbart/x15.png", sign: "Bandu & the|Wooden *WEDGE*", hook: "Should he|*TOUCH IT?*", tag: "A Panchatantra|Tale", signY: 172 } },
   scenes: [S0, S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29,
     S30, S31, S32, S33, S34, S35, S36, S37, S38, S39, S40, S41, S42, S43, S44, S45, S46, S47, S48, S49, S50, S51, S52, S53, S54, S55, S56, S57, S58, S59,
     S60, S61, S62, S63, S64, S65, S66, S67, S68, S69, S70, S71, S72, S73, S74, S75, S76, S77, S78, S79],

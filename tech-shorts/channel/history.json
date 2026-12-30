@@ -634,5 +634,31 @@
   "music": "curious",
   "format": "9:16, 1080x1920",
   "long": "x14"
+ },
+ {
+  "episode": "e31",
+  "date": "2026-12-30",
+  "series": "Panchatantra",
+  "tale": "The Monkey and the Wedge (a curious monkey pulls the wedge out of a half-sawn log and gets caught when the crack snaps shut; Panchatantra Book 1)",
+  "title": "Bandu and the Wooden Wedge",
+  "lesson": "if it isn't yours, ask before you touch (and tell the truth when you make a mistake)",
+  "cast": [
+   "bandu",
+   "thoku",
+   "bobo"
+  ],
+  "new_characters": [
+   "thoku (Uncle Thoku, beaver carpenter; new 'beaver' species drawing)"
+  ],
+  "hook": "Question: Would YOU touch something that isn't yours... if nobody was looking?",
+  "places": [
+   "Uncle Thoku's woodshop by the river on a bright MORNING (paint pots, tower of blocks, the half-sawn log with the wedge: plop, crash, POP, CLACK)",
+   "the riverside path to Uncle Thoku's lodge (Bobo runs for help)",
+   "the playground on a sunny AFTERNOON (the new blue seesaw)"
+  ],
+  "style": "storybook bright",
+  "music": "playful",
+  "format": "9:16, 1080x1920",
+  "long": "x15"
  }
 ]
