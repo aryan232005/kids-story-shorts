@@ -157,7 +157,7 @@ const S13 = () => { const { at, frame } = useLine(); return <>
 
 // 14  Bobo: "If it isn't yours, ask before you touch!"
 const S14 = () => { const { at, frame } = useLine(); const ang = Math.sin(frame / 16) * 10; return <>
-  <Wide cx={860} s={1.0} sy={1330} top={AFT_TOP} low={AFT_LOW}><Playground><Ride ang={ang} x={1150} len={760} l={{ size: 0.36 }} r={{ size: 0.38 }} /><Character id="bobo" x={560} y={GY} size={0.6} mood="excited" pose={frame >= at("ask") ? "cheer" : "open"} look={[0.4, -0.2]} /></Playground></Wide>
+  <Wide cx={920} s={0.9} sy={1330} top={AFT_TOP} low={AFT_LOW}><Playground><Ride ang={ang} x={1080} len={680} l={{ size: 0.36 }} r={{ size: 0.38 }} /><Character id="bobo" x={520} y={GY} size={0.6} mood="excited" pose={frame >= at("ask") ? "cheer" : "open"} look={[0.4, -0.2]} /></Playground></Wide>
   <Pop at={at("isn't")}><T x={540} y={250} size={84} bg="#475569" rotate={-2}>Not yours?</T></Pop>
   <Pop at={at("ask")}><T x={540} y={420} size={110} bg="#db2777" rotate={2}>Ask before you touch!</T></Pop>
   {frame >= at("ask") && <Sparkles x={540} y={420} at={at("ask")} spread={360} color="#fde047" count={10} />}
