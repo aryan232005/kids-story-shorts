@@ -258,5 +258,15 @@
   "pitch": 0.9,
   "speed": 0.95,
   "personality": "big golden lion with a fluffy orange mane and the loudest roar on Hoppleberry Hill; bossy at first ('I'll be the king here!'), learns from Echo Pond that a real king is kind and helps (x13/e29, The Lion and the Hare)"
+ },
+ "thoku": {
+  "name": "Uncle Thoku",
+  "species": "beaver",
+  "color": "#a0673c",
+  "accent": "#92400e",
+  "voice": "bm_lewis",
+  "pitch": 0.97,
+  "speed": 0.95,
+  "personality": "kind, cheerful beaver carpenter with big front teeth, a flat paddle tail and a tool belt; builds things for Hoppleberry Hill in his woodshop by the river; patient, loves good questions (Panchatantra, The Monkey and the Wedge, x15/e31)"
  }
 }

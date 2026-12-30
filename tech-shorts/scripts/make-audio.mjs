@@ -50,6 +50,8 @@ export const MOODS = {
   x13: { mood: "adventure", seed: 5347 }, // Panchatantra #8, the lion and the hare (16:9, ~5 min): bright morning Pebble Hill, ROAR, Echo Pond under the grey cliff, splash, the kind king picnic
   x14: { mood: "curious", seed: 5621 }, // Panchatantra #9, the jackal and the drum (16:9, ~5 min): windy sunset lane, mystery BOOM in the Whispering Woods, brave steps, the lost festival drum, night drum party
   e30: { mood: "curious", seed: 5759 }, // jackal and drum Short: mystery BOOM, brave peek, it's a DRUM, drum song under the stars
+  x15: { mood: "playful", seed: 6143 }, // Panchatantra #10, the monkey and the wedge (16:9, ~5 min): sunny woodshop by the river, blue paint nose, crashing blocks, POP CLACK stuck tail, a new wedge, blue seesaw
+  e31: { mood: "playful", seed: 6271 }, // monkey and wedge Short: just one little touch, POP, CLACK, stuck tail, sorry, ask first
   e29: { mood: "upbeat", seed: 5483 }, // lion and hare Short: ROAR, Echo Pond reflection, splash, sorry, kind king
 };
 
