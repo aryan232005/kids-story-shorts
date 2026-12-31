@@ -208,3 +208,38 @@ The Short and the long captions must be written separately (different hook, word
   "Watch both fully before uploading. Set Audience: Made for kids on YouTube."
 - If anything failed and you could not finish, still push what you have, deliver whatever is finished (e.g. the Short
   with its thumbnail and captions), and tell him exactly which step stopped and why.
+
+## Running locally in Claude Code (Aryan's Windows PC)
+The same steps 0-8 apply; these are the differences from the cloud run (started with `/daily-story` or `run-daily-story.bat`,
+see `MASTER-PROMPT.md`):
+- The repo is the current folder: `git pull` first. Shell = Git Bash, so the bash commands in this runbook work as written.
+  Python is `python` (not `python3`); `make-voice.mjs --engine py` already picks the right one.
+- Step 0: `npm ci` and the Kokoro model only once (skip them when `tech-shorts/node_modules` and `tech-shorts/models/*.onnx`
+  already exist). Use `pip install --user kokoro-onnx soundfile` (no `--break-system-packages` on Windows). Leave
+  `REMOTION_BROWSER` unset: Remotion downloads its own headless Chrome on the first render. ffmpeg and ffprobe must be on PATH
+  (render.mjs uses them to add the intro).
+- Step 4/5 renders: start the long render with `nohup node scripts/render.mjs xNN > out/render-xNN.log 2>&1 &` and poll
+  `tail -c 300 out/render-xNN.log` every ~10 minutes with `sleep 540` (a single command must stay under the Bash timeout).
+- Step 6 thumbnails: Figma is the `figma` MCP server connected in Claude Code. If its tools are missing or not signed in,
+  use the code-drawn fallback thumbnail and say so in the README. The `get_screenshot` file path trick works the same;
+  on the PC a direct download of the image URL also works.
+- Step 8 delivery: there is no SendUserFile. Copy both MP4s, both thumbnails and both metadata files into
+  `tech-shorts/out/daily/<YYYY-MM-DD>/` and write `README.txt` there with the summary (title, hook questions, tale, lesson,
+  cast/new character, which file is the Short and which the long video, Figma credits used or not, "Watch both fully
+  before uploading. Set Audience: Made for kids on YouTube."). Also print that summary as the final answer.
+- Never upload, never force-push. If a command is refused by the permission settings, don't look for another way to run
+  it: finish what you can, push, and name the refused step in the README.
+
+## Lessons from earlier runs (read every time)
+- Pronunciation: check new or odd names with `node scripts/phonemes.mjs "Name"` before the voice. Tula must be written
+  `[Toola|Tula]` in narration lines (otherwise Kokoro says "chuh-la"); the speaker label `Tula:` stays as it is.
+- Long voice length: the default speed gave ~269 s for 761 words; `--speed 0.86` gave 284 s. Aim for 270-330 s.
+- Make shots big: in wide scenes the characters (size 0.3-0.6) look tiny with lots of empty sky. Use a gentle camera zoom
+  (Focus to ~1.3 around the action) for group shots and 1.6-2.2 for close-ups, and check that nothing is cut at the edges.
+- In 9:16 shots framed from the wide world (the `<Wide>` helper): lowering `cx` moves the picture RIGHT. Keep text away
+  from faces: hook/sound words go in the sky (y 280-650), never on top of characters, and below the chapter label (y > 220).
+- A character drawn dark (the crow) needs a light rim at night (`filter: drop-shadow(...)`) to read on a dark sky.
+- AI poster pictures: reject look-alikes of famous movie characters (e.g. a big-eyed spotted fawn that looks like a
+  famous movie deer). Ask for an original "chubby round plush-toy style" design instead. Then check that the sign, plaque and hook
+  burst cover no character (nudge signX/signY/hookX/hookY or split the sign into 3 lines).
+- The Short's cover hook must match its picture (e.g. picture of the turtle flip -> "Can they flip her OVER?").
