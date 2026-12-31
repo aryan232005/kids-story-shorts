@@ -73,8 +73,8 @@ export const Stage: React.FC = () => {
 };
 
 /** Word-by-word captions in chunks of ~3 words, current word highlighted. Lives at y 1400-1600. */
-export const Captions: React.FC<{ t: Timing; accent: string; wide?: boolean }> = ({ t, accent, wide }) => {
-  const f = useCurrentFrame(); const { fps } = useVideoConfig(); const now = f / fps; const look = useLook(); // works at any frame rate (the 3D films run at 30)
+export const Captions: React.FC<{ t: Timing; accent: string; wide?: boolean; frame?: number; labelTop?: number }> = ({ t, accent, wide, frame, labelTop }) => {
+  const cf = useCurrentFrame(); const { fps } = useVideoConfig(); const now = (frame ?? cf) / fps; const look = useLook(); // any frame rate (3D films: 24)
   const li = Math.max(0, t.lines.findIndex((l, i) => now < (t.lines[i + 1]?.s ?? Infinity)));
   const line = t.lines[li]; if (!line) return null;
   const chunks: typeof line.words[] = []; let cur: typeof line.words = [];
@@ -91,7 +91,7 @@ export const Captions: React.FC<{ t: Timing; accent: string; wide?: boolean }> =
   const who = line.speaker && line.speaker !== "narrator" ? CAST[line.speaker] : undefined;
   return (
     <>
-    {who && <div style={{ position: "absolute", top: wide ? 846 : 1372, left: 0, width: wide ? 1920 : 1080, display: "flex", justifyContent: "center" }}>
+    {who && <div style={{ position: "absolute", top: labelTop ?? (wide ? 846 : 1372), left: 0, width: wide ? 1920 : 1080, display: "flex", justifyContent: "center" }}>
       <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: wide ? 38 : 46, color: "white", background: who.color, border: "6px solid #0f172a", borderRadius: 40, padding: "4px 30px",
         WebkitTextStroke: "8px #0f172a", paintOrder: "stroke fill" }}>{who.name}</div>
     </div>}

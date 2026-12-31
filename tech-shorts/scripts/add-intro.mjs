@@ -18,6 +18,7 @@ if (!existsSync(main)) { console.error(`intro: ${main} not found (render it firs
 const probe = (f, args) => execFileSync("ffprobe", ["-v", "error", ...args, "-of", "default=nw=1:nk=1", f]).toString().trim();
 if (probe(main, ["-show_entries", "format_tags=comment"]).includes("hoppleberry-intro")) { console.log("intro: already added"); process.exit(0); }
 const [fa, fb] = probe(main, ["-select_streams", "v:0", "-show_entries", "stream=r_frame_rate"]).split("/").map(Number), FPS = Math.round(fa / (fb || 1)); // same frame rate as the episode (2D 60, 3D 24)
+const TB = probe(main, ["-select_streams", "v:0", "-show_entries", "stream=time_base"]).split("/")[1]; // same clock as the episode, or the join breaks
 const hasAudio = probe(src, ["-select_streams", "a", "-show_entries", "stream=index"]) !== "";
 const dur = parseFloat(probe(src, ["-show_entries", "format=duration"])) || 5;
 
@@ -32,7 +33,7 @@ const fit = ready ? `[0:v]fps=${FPS},format=yuvj420p[v]` : `[0:v]fps=${FPS},spli
 execFileSync("ffmpeg", ["-v", "error", "-y", ...(src.endsWith(".gif") ? ["-ignore_loop", "1"] : []), "-i", src,
   ...(hasAudio ? [] : ["-f", "lavfi", "-t", String(dur), "-i", "anullsrc=r=48000:cl=stereo"]),
   "-filter_complex", fit, "-map", "[v]", "-map", hasAudio ? "0:a:0" : "1:a", "-t", String(dur),
-  "-c:v", "libx264", "-profile:v", "high", "-preset", "veryfast", "-crf", "18", "-r", String(FPS), "-video_track_timescale", "90000",
+  "-c:v", "libx264", "-profile:v", "high", "-preset", "veryfast", "-crf", "18", "-r", String(FPS), "-video_track_timescale", TB,
   "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", intro]);
 
 const list = join(ROOT, "out", `${ep}-concat.txt`), tmp = join(ROOT, "out", `${ep}-with-intro.mp4`);
