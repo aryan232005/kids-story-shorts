@@ -52,6 +52,8 @@ export const MOODS = {
   e30: { mood: "curious", seed: 5759 }, // jackal and drum Short: mystery BOOM, brave peek, it's a DRUM, drum song under the stars
   x15: { mood: "playful", seed: 6143 }, // Panchatantra #10, the monkey and the wedge (16:9, ~5 min): sunny woodshop by the river, blue paint nose, crashing blocks, POP CLACK stuck tail, a new wedge, blue seesaw
   e31: { mood: "playful", seed: 6271 }, // monkey and wedge Short: just one little touch, POP, CLACK, stuck tail, sorry, ask first
+  x16: { mood: "adventure", seed: 3161 }, // Panchatantra #11, the four friends (16:9, ~5 min): Lotus Lake at purple twilight and moonlit night, crow lookout, mouse nibbles the net, upside-down turtle, flip together, fireflies
+  e32: { mood: "adventure", seed: 4273 }, // four friends Short: tangled in a net, ride on the crow, nibble snip, plop in the mud, one two three flip
   e29: { mood: "upbeat", seed: 5483 }, // lion and hare Short: ROAR, Echo Pond reflection, splash, sorry, kind king
 };
 

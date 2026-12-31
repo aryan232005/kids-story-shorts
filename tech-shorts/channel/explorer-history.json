@@ -443,5 +443,35 @@
   "music": "playful",
   "short": "e31",
   "script": "daily run"
+ },
+ {
+  "episode": "x16",
+  "date": "2026-12-31",
+  "series": "Bobo the Story Explorer",
+  "tale_series": "Panchatantra",
+  "tale": "The Four Friends (the crow, the mouse, the tortoise and the deer: the mouse gnaws the deer free of a net, the friends rescue the slow tortoise together; Panchatantra Book 2, Mitra Samprapti)",
+  "format": "16:9, 4:51",
+  "title": "Little Deer and the Four Friends | Panchatantra Full Story",
+  "lesson": "real friends help each other; together, friends can do what none of them could do alone",
+  "cast": [
+   "bobo",
+   "deer",
+   "kaalu",
+   "chutki",
+   "tula"
+  ],
+  "new_characters": [
+   "kaalu (Kaalu the crow, cheerful lookout in the big tree by Lotus Lake)"
+  ],
+  "hook": "Question: Little explorers, if your friend got stuck, how would YOU help?",
+  "places": [
+   "Lotus Lake past Hoppleberry Hill at purple TWILIGHT (first star, pink lotus flowers, the big tree, Chutki's hole, the big flat rock)",
+   "Lotus Lake under the full moon with fireflies",
+   "the berry bushes in the moonlit meadow (the old berry net blown in by the wind, the muddy bank)",
+   "the night sky over the treetops"
+  ],
+  "music": "adventure",
+  "short": "e32",
+  "script": "daily run"
  }
 ]

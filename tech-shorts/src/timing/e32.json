@@ -1,0 +1,986 @@
+{
+ "episode": "e32",
+ "fps": 60,
+ "total": 53.295,
+ "voice": "voice/e32.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "bobo",
+   "s": 0,
+   "e": 4.04,
+   "shown": "Can a crow, a mouse and a slow turtle save a stuck deer?",
+   "spoken": "Can a crow, a mouse and a slow turtle save a stuck deer?",
+   "words": [
+    {
+     "shown": "Can",
+     "spoken": "Can",
+     "s": 0.03,
+     "e": 0.307
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 0.307,
+     "e": 0.583
+    },
+    {
+     "shown": "crow,",
+     "spoken": "crow,",
+     "s": 0.583,
+     "e": 0.86
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 1.19,
+     "e": 1.472
+    },
+    {
+     "shown": "mouse",
+     "spoken": "mouse",
+     "s": 1.472,
+     "e": 1.754
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 1.754,
+     "e": 2.036
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 2.036,
+     "e": 2.318
+    },
+    {
+     "shown": "slow",
+     "spoken": "slow",
+     "s": 2.318,
+     "e": 2.6
+    },
+    {
+     "shown": "turtle",
+     "spoken": "turtle",
+     "s": 2.6,
+     "e": 2.882
+    },
+    {
+     "shown": "save",
+     "spoken": "save",
+     "s": 2.882,
+     "e": 3.164
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 3.164,
+     "e": 3.446
+    },
+    {
+     "shown": "stuck",
+     "spoken": "stuck",
+     "s": 3.446,
+     "e": 3.728
+    },
+    {
+     "shown": "deer?",
+     "spoken": "deer?",
+     "s": 3.728,
+     "e": 4.01
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "bobo",
+   "s": 4.34,
+   "e": 8.36,
+   "shown": "A Panchatantra tale: four friends at Lotus Lake!",
+   "spoken": "A Panchatantra tale: four friends at Lotus Lake!",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 4.37,
+     "e": 4.731
+    },
+    {
+     "shown": "Panchatantra",
+     "spoken": "Panchatantra",
+     "s": 4.731,
+     "e": 5.895
+    },
+    {
+     "shown": "tale:",
+     "spoken": "tale:",
+     "s": 5.895,
+     "e": 6.256
+    },
+    {
+     "shown": "four",
+     "spoken": "four",
+     "s": 6.256,
+     "e": 6.618
+    },
+    {
+     "shown": "friends",
+     "spoken": "friends",
+     "s": 6.618,
+     "e": 6.979
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "s": 6.979,
+     "e": 7.34
+    },
+    {
+     "shown": "Lotus",
+     "spoken": "Lotus",
+     "s": 7.34,
+     "e": 7.969
+    },
+    {
+     "shown": "Lake!",
+     "spoken": "Lake!",
+     "s": 7.969,
+     "e": 8.33
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 8.66,
+   "e": 12.777,
+   "shown": "Kaalu the crow, Chutki the mouse and Tula the turtle met every night.",
+   "spoken": "Kaalu the crow, Chutki the mouse and Toola the turtle met every night.",
+   "words": [
+    {
+     "shown": "Kaalu",
+     "spoken": "Kaalu",
+     "s": 8.68,
+     "e": 9.094
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 9.094,
+     "e": 9.332
+    },
+    {
+     "shown": "crow,",
+     "spoken": "crow,",
+     "s": 9.332,
+     "e": 9.57
+    },
+    {
+     "shown": "Chutki",
+     "spoken": "Chutki",
+     "s": 9.92,
+     "e": 10.304
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 10.304,
+     "e": 10.524
+    },
+    {
+     "shown": "mouse",
+     "spoken": "mouse",
+     "s": 10.524,
+     "e": 10.745
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 10.745,
+     "e": 10.965
+    },
+    {
+     "shown": "Tula",
+     "spoken": "Toola",
+     "s": 10.965,
+     "e": 11.349
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 11.349,
+     "e": 11.569
+    },
+    {
+     "shown": "turtle",
+     "spoken": "turtle",
+     "s": 11.569,
+     "e": 11.79
+    },
+    {
+     "shown": "met",
+     "spoken": "met",
+     "s": 11.79,
+     "e": 12.01
+    },
+    {
+     "shown": "every",
+     "spoken": "every",
+     "s": 12.01,
+     "e": 12.557
+    },
+    {
+     "shown": "night.",
+     "spoken": "night.",
+     "s": 12.557,
+     "e": 12.777
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 13.077,
+   "e": 15.617,
+   "shown": "One night, their new friend Little Deer didn't come.",
+   "spoken": "One night, their new friend Little Deer didn't come.",
+   "words": [
+    {
+     "shown": "One",
+     "spoken": "One",
+     "s": 13.107,
+     "e": 13.447
+    },
+    {
+     "shown": "night,",
+     "spoken": "night,",
+     "s": 13.447,
+     "e": 13.787
+    },
+    {
+     "shown": "their",
+     "spoken": "their",
+     "s": 13.987,
+     "e": 14.216
+    },
+    {
+     "shown": "new",
+     "spoken": "new",
+     "s": 14.216,
+     "e": 14.444
+    },
+    {
+     "shown": "friend",
+     "spoken": "friend",
+     "s": 14.444,
+     "e": 14.673
+    },
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 14.673,
+     "e": 14.902
+    },
+    {
+     "shown": "Deer",
+     "spoken": "Deer",
+     "s": 14.902,
+     "e": 15.13
+    },
+    {
+     "shown": "didn't",
+     "spoken": "didn't",
+     "s": 15.13,
+     "e": 15.359
+    },
+    {
+     "shown": "come.",
+     "spoken": "come.",
+     "s": 15.359,
+     "e": 15.587
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "narrator",
+   "s": 15.917,
+   "e": 19.367,
+   "shown": "Kaalu flew up high. Caw! He spotted her by the bushes.",
+   "spoken": "Kaalu flew up high. Caw! He spotted her by the bushes.",
+   "words": [
+    {
+     "shown": "Kaalu",
+     "spoken": "Kaalu",
+     "s": 15.947,
+     "e": 16.351
+    },
+    {
+     "shown": "flew",
+     "spoken": "flew",
+     "s": 16.351,
+     "e": 16.583
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "s": 16.583,
+     "e": 16.815
+    },
+    {
+     "shown": "high.",
+     "spoken": "high.",
+     "s": 16.815,
+     "e": 17.047
+    },
+    {
+     "shown": "Caw!",
+     "spoken": "Caw!",
+     "s": 17.417,
+     "e": 17.787
+    },
+    {
+     "shown": "He",
+     "spoken": "He",
+     "s": 17.947,
+     "e": 18.133
+    },
+    {
+     "shown": "spotted",
+     "spoken": "spotted",
+     "s": 18.133,
+     "e": 18.457
+    },
+    {
+     "shown": "her",
+     "spoken": "her",
+     "s": 18.457,
+     "e": 18.642
+    },
+    {
+     "shown": "by",
+     "spoken": "by",
+     "s": 18.642,
+     "e": 18.828
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 18.828,
+     "e": 19.014
+    },
+    {
+     "shown": "bushes.",
+     "spoken": "bushes.",
+     "s": 19.014,
+     "e": 19.337
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "deer",
+   "s": 19.667,
+   "e": 22.153,
+   "shown": "Help! I'm all tangled in this old net!",
+   "spoken": "Help! I'm all tangled in this old net!",
+   "words": [
+    {
+     "shown": "Help!",
+     "spoken": "Help!",
+     "s": 19.687,
+     "e": 20.067
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 20.377,
+     "e": 20.607
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 20.607,
+     "e": 20.836
+    },
+    {
+     "shown": "tangled",
+     "spoken": "tangled",
+     "s": 20.836,
+     "e": 21.235
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 21.235,
+     "e": 21.465
+    },
+    {
+     "shown": "this",
+     "spoken": "this",
+     "s": 21.465,
+     "e": 21.694
+    },
+    {
+     "shown": "old",
+     "spoken": "old",
+     "s": 21.694,
+     "e": 21.924
+    },
+    {
+     "shown": "net!",
+     "spoken": "net!",
+     "s": 21.924,
+     "e": 22.153
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 22.453,
+   "e": 24.863,
+   "shown": "Chutki rode on Kaalu's back. Whoosh!",
+   "spoken": "Chutki rode on Kaalu's back. Whoosh!",
+   "words": [
+    {
+     "shown": "Chutki",
+     "spoken": "Chutki",
+     "s": 22.483,
+     "e": 22.891
+    },
+    {
+     "shown": "rode",
+     "spoken": "rode",
+     "s": 22.891,
+     "e": 23.126
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 23.126,
+     "e": 23.36
+    },
+    {
+     "shown": "Kaalu's",
+     "spoken": "Kaalu's",
+     "s": 23.36,
+     "e": 23.769
+    },
+    {
+     "shown": "back.",
+     "spoken": "back.",
+     "s": 23.769,
+     "e": 24.003
+    },
+    {
+     "shown": "Whoosh!",
+     "spoken": "Whoosh!",
+     "s": 24.313,
+     "e": 24.833
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 25.163,
+   "e": 27.763,
+   "shown": "Nibble, nibble, snip! Little Deer was free!",
+   "spoken": "Nibble, nibble, snip! Little Deer was free!",
+   "words": [
+    {
+     "shown": "Nibble,",
+     "spoken": "Nibble,",
+     "s": 25.193,
+     "e": 25.556
+    },
+    {
+     "shown": "nibble,",
+     "spoken": "nibble,",
+     "s": 25.556,
+     "e": 25.919
+    },
+    {
+     "shown": "snip!",
+     "spoken": "snip!",
+     "s": 25.919,
+     "e": 26.282
+    },
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 26.282,
+     "e": 26.645
+    },
+    {
+     "shown": "Deer",
+     "spoken": "Deer",
+     "s": 26.645,
+     "e": 27.007
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 27.007,
+     "e": 27.37
+    },
+    {
+     "shown": "free!",
+     "spoken": "free!",
+     "s": 27.37,
+     "e": 27.733
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 28.063,
+   "e": 32.085,
+   "shown": "Then slow Tula arrived. Step... by... step. Squelch!",
+   "spoken": "Then slow Toola arrived. Step... by... step. Squelch!",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 28.093,
+     "e": 28.484
+    },
+    {
+     "shown": "slow",
+     "spoken": "slow",
+     "s": 28.484,
+     "e": 28.874
+    },
+    {
+     "shown": "Tula",
+     "spoken": "Toola",
+     "s": 28.874,
+     "e": 29.554
+    },
+    {
+     "shown": "arrived.",
+     "spoken": "arrived.",
+     "s": 29.554,
+     "e": 30.523
+    },
+    {
+     "shown": "Step...",
+     "spoken": "Step...",
+     "s": 30.523,
+     "e": 30.914
+    },
+    {
+     "shown": "by...",
+     "spoken": "by...",
+     "s": 30.914,
+     "e": 31.304
+    },
+    {
+     "shown": "step.",
+     "spoken": "step.",
+     "s": 31.304,
+     "e": 31.695
+    },
+    {
+     "shown": "Squelch!",
+     "spoken": "Squelch!",
+     "s": 31.695,
+     "e": 32.085
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 32.385,
+   "e": 36.105,
+   "shown": "She slipped in the soft mud, and landed on her back. Plop!",
+   "spoken": "She slipped in the soft mud, and landed on her back. Plop!",
+   "words": [
+    {
+     "shown": "She",
+     "spoken": "She",
+     "s": 32.415,
+     "e": 32.687
+    },
+    {
+     "shown": "slipped",
+     "spoken": "slipped",
+     "s": 32.687,
+     "e": 33.159
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 33.159,
+     "e": 33.431
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 33.431,
+     "e": 33.702
+    },
+    {
+     "shown": "soft",
+     "spoken": "soft",
+     "s": 33.702,
+     "e": 33.974
+    },
+    {
+     "shown": "mud,",
+     "spoken": "mud,",
+     "s": 33.974,
+     "e": 34.245
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 34.245,
+     "e": 34.517
+    },
+    {
+     "shown": "landed",
+     "spoken": "landed",
+     "s": 34.517,
+     "e": 34.989
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "s": 34.989,
+     "e": 35.261
+    },
+    {
+     "shown": "her",
+     "spoken": "her",
+     "s": 35.261,
+     "e": 35.532
+    },
+    {
+     "shown": "back.",
+     "spoken": "back.",
+     "s": 35.532,
+     "e": 35.804
+    },
+    {
+     "shown": "Plop!",
+     "spoken": "Plop!",
+     "s": 35.804,
+     "e": 36.075
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "tula",
+   "s": 36.405,
+   "e": 38.765,
+   "shown": "Oh dear! I can't turn over!",
+   "spoken": "Oh dear! I can't turn over!",
+   "words": [
+    {
+     "shown": "Oh",
+     "spoken": "Oh",
+     "s": 36.435,
+     "e": 36.776
+    },
+    {
+     "shown": "dear!",
+     "spoken": "dear!",
+     "s": 36.776,
+     "e": 37.118
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 37.118,
+     "e": 37.459
+    },
+    {
+     "shown": "can't",
+     "spoken": "can't",
+     "s": 37.459,
+     "e": 37.8
+    },
+    {
+     "shown": "turn",
+     "spoken": "turn",
+     "s": 37.8,
+     "e": 38.141
+    },
+    {
+     "shown": "over!",
+     "spoken": "over!",
+     "s": 38.141,
+     "e": 38.735
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "deer",
+   "s": 39.065,
+   "e": 41.755,
+   "shown": "I can help! Everybody, push with me!",
+   "spoken": "I can help! Everybody, push with me!",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 39.085,
+     "e": 39.353
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 39.353,
+     "e": 39.621
+    },
+    {
+     "shown": "help!",
+     "spoken": "help!",
+     "s": 39.621,
+     "e": 39.889
+    },
+    {
+     "shown": "Everybody,",
+     "spoken": "Everybody,",
+     "s": 39.889,
+     "e": 40.951
+    },
+    {
+     "shown": "push",
+     "spoken": "push",
+     "s": 40.951,
+     "e": 41.219
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "s": 41.219,
+     "e": 41.487
+    },
+    {
+     "shown": "me!",
+     "spoken": "me!",
+     "s": 41.487,
+     "e": 41.755
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "narrator",
+   "s": 42.055,
+   "e": 45.235,
+   "shown": "One, two, three... flip! Tula was the right way up!",
+   "spoken": "One, two, three... flip! Toola was the right way up!",
+   "words": [
+    {
+     "shown": "One,",
+     "spoken": "One,",
+     "s": 42.085,
+     "e": 42.375
+    },
+    {
+     "shown": "two,",
+     "spoken": "two,",
+     "s": 42.375,
+     "e": 42.666
+    },
+    {
+     "shown": "three...",
+     "spoken": "three...",
+     "s": 42.666,
+     "e": 42.956
+    },
+    {
+     "shown": "flip!",
+     "spoken": "flip!",
+     "s": 42.956,
+     "e": 43.247
+    },
+    {
+     "shown": "Tula",
+     "spoken": "Toola",
+     "s": 43.247,
+     "e": 43.753
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 43.753,
+     "e": 44.043
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 44.043,
+     "e": 44.334
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 44.334,
+     "e": 44.624
+    },
+    {
+     "shown": "way",
+     "spoken": "way",
+     "s": 44.624,
+     "e": 44.914
+    },
+    {
+     "shown": "up!",
+     "spoken": "up!",
+     "s": 44.914,
+     "e": 45.205
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "bobo",
+   "s": 45.535,
+   "e": 49.875,
+   "shown": "Real friends help each other. Together, we can do anything!",
+   "spoken": "Real friends help each other. Together, we can do anything!",
+   "words": [
+    {
+     "shown": "Real",
+     "spoken": "Real",
+     "s": 45.565,
+     "e": 45.885
+    },
+    {
+     "shown": "friends",
+     "spoken": "friends",
+     "s": 45.885,
+     "e": 46.206
+    },
+    {
+     "shown": "help",
+     "spoken": "help",
+     "s": 46.206,
+     "e": 46.527
+    },
+    {
+     "shown": "each",
+     "spoken": "each",
+     "s": 46.527,
+     "e": 46.847
+    },
+    {
+     "shown": "other.",
+     "spoken": "other.",
+     "s": 46.847,
+     "e": 47.405
+    },
+    {
+     "shown": "Together,",
+     "spoken": "Together,",
+     "s": 47.855,
+     "e": 48.425
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "s": 48.675,
+     "e": 48.888
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 48.888,
+     "e": 49.102
+    },
+    {
+     "shown": "do",
+     "spoken": "do",
+     "s": 49.102,
+     "e": 49.315
+    },
+    {
+     "shown": "anything!",
+     "spoken": "anything!",
+     "s": 49.315,
+     "e": 49.845
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "bobo",
+   "s": 50.175,
+   "e": 53.295,
+   "shown": "So... if YOUR friend got stuck, how would you help?",
+   "spoken": "So... if YOUR friend got stuck, how would you help?",
+   "words": [
+    {
+     "shown": "So...",
+     "spoken": "So...",
+     "s": 50.205,
+     "e": 52.075
+    },
+    {
+     "shown": "if",
+     "spoken": "if",
+     "s": 52.345,
+     "e": 52.507
+    },
+    {
+     "shown": "YOUR",
+     "spoken": "YOUR",
+     "s": 52.507,
+     "e": 52.669
+    },
+    {
+     "shown": "friend",
+     "spoken": "friend",
+     "s": 52.669,
+     "e": 52.831
+    },
+    {
+     "shown": "got",
+     "spoken": "got",
+     "s": 52.831,
+     "e": 52.993
+    },
+    {
+     "shown": "stuck,",
+     "spoken": "stuck,",
+     "s": 52.993,
+     "e": 53.155
+    },
+    {
+     "shown": "how",
+     "spoken": "how",
+     "s": 53.255,
+     "e": 53.257
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "s": 53.257,
+     "e": 53.26
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 53.26,
+     "e": 53.262
+    },
+    {
+     "shown": "help?",
+     "spoken": "help?",
+     "s": 53.262,
+     "e": 53.265
+    }
+   ]
+  }
+ ]
+}

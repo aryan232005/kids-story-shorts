@@ -268,5 +268,15 @@
   "pitch": 0.97,
   "speed": 0.95,
   "personality": "kind, cheerful beaver carpenter with big front teeth, a flat paddle tail and a tool belt; builds things for Hoppleberry Hill in his woodshop by the river; patient, loves good questions (Panchatantra, The Monkey and the Wedge, x15/e31)"
+ },
+ "kaalu": {
+  "name": "Kaalu",
+  "species": "crow",
+  "color": "#4b5568",
+  "accent": "#f59e0b",
+  "voice": "am_puck",
+  "pitch": 1.14,
+  "speed": 1.02,
+  "personality": "cheerful, quick little black crow with a shiny blue-black shine and an orange beak who lives high in the big tree by Lotus Lake; the lookout who sees everything from the sky ('Caw, caw!'); gives Chutki a ride on his back (Panchatantra, The Four Friends, x16/e32)"
  }
 }

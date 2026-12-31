@@ -660,5 +660,33 @@
   "music": "playful",
   "format": "9:16, 1080x1920",
   "long": "x15"
+ },
+ {
+  "episode": "e32",
+  "date": "2026-12-31",
+  "series": "Panchatantra",
+  "tale": "The Four Friends (the crow, the mouse, the tortoise and the deer: the mouse gnaws the deer free of a net, the friends rescue the slow tortoise together; Panchatantra Book 2, Mitra Samprapti)",
+  "title": "Little Deer and the Four Friends",
+  "lesson": "real friends help each other; together we can do anything",
+  "cast": [
+   "deer",
+   "kaalu",
+   "chutki",
+   "tula",
+   "bobo"
+  ],
+  "new_characters": [
+   "kaalu (Kaalu the crow, lookout of Lotus Lake; new 'crow' species drawing)"
+  ],
+  "hook": "Question: Can a crow, a mouse and a slow turtle save a stuck deer?",
+  "places": [
+   "Lotus Lake past Hoppleberry Hill at purple TWILIGHT and under the full moon (the big tree, Chutki's hole under the roots, the big flat rock, pink lotus flowers)",
+   "the berry bushes in the moonlit meadow at NIGHT (the old berry net, the muddy bank)",
+   "the night sky over the treetops (Chutki rides on Kaalu's back)"
+  ],
+  "style": "storybook chapters",
+  "music": "adventure",
+  "format": "9:16, 1080x1920",
+  "long": "x16"
  }
 ]
