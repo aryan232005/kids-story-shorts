@@ -73,8 +73,8 @@ export const Stage: React.FC = () => {
 };
 
 /** Word-by-word captions in chunks of ~3 words, current word highlighted. Lives at y 1400-1600. */
-const Captions: React.FC<{ t: Timing; accent: string; wide?: boolean }> = ({ t, accent, wide }) => {
-  const f = useCurrentFrame(); const now = f / FPS; const look = useLook();
+export const Captions: React.FC<{ t: Timing; accent: string; wide?: boolean }> = ({ t, accent, wide }) => {
+  const f = useCurrentFrame(); const { fps } = useVideoConfig(); const now = f / fps; const look = useLook(); // works at any frame rate (the 3D films run at 30)
   const li = Math.max(0, t.lines.findIndex((l, i) => now < (t.lines[i + 1]?.s ?? Infinity)));
   const line = t.lines[li]; if (!line) return null;
   const chunks: typeof line.words[] = []; let cur: typeof line.words = [];

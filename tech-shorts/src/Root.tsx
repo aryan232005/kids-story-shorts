@@ -5,11 +5,14 @@ import scriptsJson from "./scripts.json";
 import { EpisodeVideo, VerticalVideo, Sheet, dims, durationOf, sheetSize } from "./kit/Episode";
 import { Logo, Banner } from "./brand/Brand";
 import { Thumbnail } from "./kit/thumb";
+import { movies } from "./ep3d";
+import { MovieVideo, movieFrames, FPS3D } from "./kit3d/Video";
 import { Intro, INTRO_FRAMES } from "./brand/Intro";
 
 // Props must stay JSON (Remotion serializes them), so compositions get the episode id and look it up here.
 const Video: React.FC<{ ep: string }> = ({ ep }) => <EpisodeVideo def={episodes[ep]} />;
 const Vertical: React.FC<{ ep: string }> = ({ ep }) => <VerticalVideo def={episodes[ep]} title={(scriptsJson as Record<string, { title: string }>)[ep]?.title ?? ep} />;
+const Film3D: React.FC<{ ep: string; captions: boolean; at: number[]; res: number }> = ({ ep, captions, at, res }) => <MovieVideo def={movies[ep]} captions={captions} at={at} res={res} />;
 const ThumbOf: React.FC<{ ep: string; frame: number }> = ({ ep }) => <Thumbnail def={episodes[ep]} />;
 const SheetOf: React.FC<{ ep: string; count: number }> = ({ ep, count }) => <Sheet def={episodes[ep]} count={count} />;
 
@@ -22,6 +25,11 @@ export const Root: React.FC = () => (
     <Composition id="brand-logo" component={Logo} durationInFrames={1} fps={60} width={800} height={800} />
     <Composition id="brand-intro" component={Intro} durationInFrames={INTRO_FRAMES} fps={60} width={1920} height={1080} />
     <Composition id="brand-banner" component={Banner} durationInFrames={1} fps={60} width={2560} height={1440} />
+    {/* 3D films (src/ep3d): "<ep>-3d". `at` = list of seconds, for contact sheets (scripts/sheet3d.mjs). */}
+    {Object.values(movies).map((m) => (
+      <Composition key={m.id} id={`${m.id}-3d`} component={Film3D} durationInFrames={movieFrames(m)} fps={FPS3D} {...dims(m)} defaultProps={{ ep: m.id, captions: true, at: [] as number[], res: 1 }}
+        calculateMetadata={({ props }) => (props.at.length ? { durationInFrames: props.at.length } : {})} />
+    ))}
     {Object.values(episodes).map((def) => (
       <React.Fragment key={def.id}>
         <Composition id={`${def.id}-${slugify(scripts[def.id]?.slug ?? "untitled")}`} component={Video}
