@@ -21,6 +21,20 @@ This repo is the whole studio. Work in `tech-shorts/` (paths below are relative 
 the animator and the editor. Quality bar: something a parent would happily show their kid, and that doesn't look like
 yesterday's videos. The whole run takes about 3-4 hours (the long render alone is ~50 min on this 2-core machine), so keep moving.
 
+## THE 3D LOOK (Aryan's standing request, from 2026-12-31: applies to EVERY video)
+Aryan wants the daily videos in full 3D-cartoon quality with real movement (soft rounded characters, walking, blinking,
+talking mouths, light and shadow, moving camera, blurred background), with **the same characters as before**. So the picture
+of both videos is made with the 3D kit: read `tech-shorts/HOW-TO-3D.md` first, and `src/ep3d/e32.ts` as the example.
+What changes in the steps below (everything else, script, voice, music, thumbnails, captions, history, stays the same):
+- Step 0 (cloud): also `apt-get install -y libegl1 libegl-mesa0 libgl1-mesa-dri` (faster 3D drawing).
+- Steps 4 and 5: write `src/ep3d/xNN.ts` (`wide: true`) and `src/ep3d/eNN.ts` instead of the flat scenes, and register them in
+  `src/ep3d/index.ts`. Both films can share one world and props. In `src/ep/` keep only a small `eNN.tsx` / `xNN.tsx` with the
+  `thumb` (the thumbnail tool reads it).
+- Contact sheets: `scripts/sheet3d.mjs`. Renders: `scripts/render3d.mjs` (24 fps, output ends in `-3d.mp4`; the long one adds
+  the channel intro itself). One render at a time.
+- New animals: add them to `src/cast.json` AND to `src/kit3d/toon.ts`.
+- If the 3D film can't be finished in time, make the video the flat way described below and say so in the delivery message.
+
 ## THE QUESTION HOOK (Aryan's standing rule, from 2026-12-23: applies to EVERY video)
 EVERY video (Short AND long) starts with a hook: its very first line is a **question** asked straight to the viewer, so they
 stop scrolling and want to see what happens. Best: a question about the story's moral value or a "what would YOU do...?"

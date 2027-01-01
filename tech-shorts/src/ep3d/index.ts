@@ -1,0 +1,5 @@
+// 3D films, one per episode id. Add a new one here (see src/kit3d and HOW-TO-3D.md).
+import type { Movie3D } from "../kit3d/movie";
+import e32 from "./e32";
+
+export const movies: Record<string, Movie3D> = { e32 };

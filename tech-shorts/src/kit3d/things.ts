@@ -1,0 +1,37 @@
+// Ready-made story props for a film's set(): houses, baskets, pots, logs, signs, tables, boats, fruit, a ball, a bed, a wooden floor and walls.
+//   set: (scene, w) => { const h = house("#fde68a", "#dc2626"); h.position.set(4, w.h(4, -3), -3); scene.add(h); return (b) => { h.visible = b.gt < 20; }; }
+// Need something else? Build it the same way: sculpt([...soft shapes], paint(...)) for clay shapes, gloss() for shiny ones. Front = +z, standing on y 0.
+import * as THREE from "three";
+import { shade } from "../kit/theme";
+import { plush, gloss } from "./materials";
+import { ell, cap, box, cut, paint, sculpt, type Paint, type Patch, type Prim, type V3 } from "./sdf";
+
+const clay = (ps: Prim[], color: Paint | string, res = 44, mat = plush({ fuzz: 0.35, rough: 0.75 })) => { const m = new THREE.Mesh(sculpt(ps, color, res), mat); m.castShadow = m.receiveShadow = true; return m; };
+const ball = (r: V3, color: string, at: V3, rough = 0.35) => { const m = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 18), gloss(color, rough)); m.scale.set(...r); m.position.set(...at); m.castShadow = m.receiveShadow = true; return m; };
+const group = (...o: THREE.Object3D[]) => { const g = new THREE.Group(); g.add(...o); return g; };
+const planks = (n: number, w: number, y0: number, h: number, z: number, line: string): Patch[] => Array.from({ length: n }, (_, i) => ({ c: [0, y0 + (h * (i + 0.5)) / n, z] as V3, r: [w, 0.012, 0.5] as V3, color: line, soft: 0.5 }));
+
+/** Round little cottage, about 3.4 tall, warm window. */
+export const house = (wall = "#fde8c0", roof = "#dc5b3f") => {
+  const g = group(clay([box([0, 0.95, 0], [1.15, 0.95, 0.95], 0.2)], wall, 40), clay([cap([0, 1.95, 0], [0, 3.05, 0], 1.62, 0.12, 0.1), cut(box([0, 0.55, 0], [3, 1.35, 3], 0.02, 0.06))], paint(roof, [0, 1, 2, 3].map((i) => ({ c: [0, 2.05 + i * 0.27, 0] as V3, r: [3, 0.025, 3] as V3, color: shade(roof, -0.25), soft: 0.5 }))), 60));
+  const door = clay([box([0, 0.62, 0.97], [0.36, 0.62, 0.07], 0.06), cap([0, 1.2, 0.97], [0, 1.201, 0.97], 0.3, 0.3, 0.05)], paint("#8a5427", planks(5, 0.5, 0, 1.4, 1, "#5d3516")), 40); door.position.x = -0.4; g.add(door, ball([0.05, 0.05, 0.05], "#facc15", [-0.16, 0.65, 1.07]));
+  const win = new THREE.Mesh(new THREE.CircleGeometry(0.27, 32), new THREE.MeshStandardMaterial({ color: "#ffe9a3", emissive: "#ffc94d", emissiveIntensity: 0.7 })); win.position.set(0.56, 1.15, 0.965); const fr = new THREE.Mesh(new THREE.TorusGeometry(0.28, 0.05, 10, 36), gloss("#8a5427", 0.6)); fr.position.copy(win.position); const bar = (rz: number) => { const m = new THREE.Mesh(new THREE.CapsuleGeometry(0.02, 0.5, 4, 8), gloss("#8a5427", 0.6)); m.position.copy(win.position); m.rotation.z = rz; return m; }; g.add(win, fr, bar(0), bar(Math.PI / 2)); return g;
+};
+/** Woven basket, r 0.45. fill = colours of the fruit inside. */
+export const basket = (fill: string[] = [], color = "#c98b4b") => { const g = group(clay([cap([0, 0.12, 0], [0, 0.45, 0], 0.36, 0.45, 0.02), cut(cap([0, 0.32, 0], [0, 0.9, 0], 0.3, 0.42, 0.03)), cut(box([0, 0.95, 0], [1, 0.4, 1], 0.01, 0.03))], paint(color, [0, 1, 2, 3].map((i) => ({ c: [0, 0.08 + i * 0.13, 0] as V3, r: [1, 0.018, 1] as V3, color: shade(color, -0.3), soft: 0.5 }))), 44)); fill.forEach((c, i) => { const a = i * 2.4, r = 0.3 * Math.sqrt((i + 0.4) / Math.max(1, fill.length)); g.add(ball([0.12, 0.12, 0.12], c, [Math.cos(a) * r, 0.5 + (0.3 - r) * 0.35, Math.sin(a) * r])); }); return g; };
+/** Clay pot, 0.9 tall. */
+export const pot = (color = "#c2683a") => clay([ell([0, 0.36, 0], [0.42, 0.36, 0.42], 0.02), cap([0, 0.6, 0], [0, 0.78, 0], 0.24, 0.2, 0.06), ell([0, 0.84, 0], [0.31, 0.07, 0.31], 0.04), cut(cap([0, 0.75, 0], [0, 1.1, 0], 0.17, 0.2, 0.03))], paint(color, [{ c: [0, 0.4, 0], r: [1, 0.05, 1], color: "#fde8c0", soft: 0.1 }]), 46);
+/** Fallen log to sit on, length L along x. */
+export const log = (L = 2.2) => clay([cap([-L / 2, 0.3, 0], [L / 2, 0.3, 0], 0.3, 0.27, 0.02), cut(box([-L / 2 - 0.42, 0.3, 0], [0.4, 0.6, 0.6], 0.01, 0.03)), cut(box([L / 2 + 0.42, 0.3, 0], [0.4, 0.6, 0.6], 0.01, 0.03)), cap([L * 0.2, 0.5, 0.05], [L * 0.27, 0.78, 0.1], 0.09, 0.06, 0.06)], paint("#80552f", [-1, 1].flatMap((s) => [0.24, 0.17, 0.1, 0.05].map((r, i) => ({ c: [(s * L) / 2, 0.3, 0] as V3, r: [0.05, r, r] as V3, color: i % 2 ? "#e8c48e" : "#c9965a", soft: 0.2 })))), 60);
+/** Wooden table, top at y 0.95. */
+export const table = (w = 1.7, color = "#b77a41") => clay([box([0, 0.88, 0], [w / 2, 0.07, 0.5], 0.05), ...[-1, 1].flatMap((s) => [-1, 1].map((q) => cap([s * (w / 2 - 0.15), 0.05, q * 0.34], [s * (w / 2 - 0.2), 0.85, q * 0.32], 0.06, 0.07, 0.03)))], paint(color, [-0.25, 0, 0.25].map((z) => ({ c: [0, 0.95, z] as V3, r: [3, 0.1, 0.012] as V3, color: shade(color, -0.3), soft: 0.5 }))), 56);
+/** Wooden signpost. The words are drawn by titles, never on the board. */
+export const sign = (color = "#c08a4f") => clay([cap([0, 0, 0], [0, 1.1, 0], 0.07, 0.06, 0.02), box([0, 1.25, 0.06], [0.62, 0.3, 0.05], 0.06, 0.02)], paint(color, planks(3, 0.7, 0.95, 0.6, 0.1, shade(color, -0.3))), 48);
+/** Little wooden boat, length 2.4 along x, floating with its waterline at y 0. */
+export const boat = (color = "#b45f3a") => clay([ell([0, 0.12, 0], [1.25, 0.42, 0.62], 0.02), cut(ell([0, 0.32, 0], [1.08, 0.42, 0.48], 0.03)), cut(box([0, 0.85, 0], [2, 0.5, 1], 0.01, 0.03)), box([0.25, 0.22, 0], [0.12, 0.03, 0.5], 0.02, 0.02)], paint(color, [{ c: [0, 0.3, 0], r: [2, 0.05, 2], color: "#fde8c0", soft: 0.1 }]), 60);
+/** Any fruit, berry, pebble or ball. */
+export const fruit = (color = "#ef4444", r = 0.16, leaf = true) => { const g = group(ball([r, r * 0.94, r], color, [0, r * 0.94, 0], 0.28)); if (leaf) { const l = ball([r * 0.42, r * 0.1, r * 0.2], "#3f9b3a", [r * 0.32, r * 1.95, 0], 0.6); l.rotation.z = 0.4; const s = new THREE.Mesh(new THREE.CapsuleGeometry(r * 0.07, r * 0.4, 4, 8), gloss("#6b4327", 0.7)); s.position.set(0, r * 1.95, 0); g.add(l, s); } return g; };
+/** Round layered cake, r 0.5. */
+export const cake = (color = "#f5b942", cream = "#fff3d6") => clay([cap([0, 0.12, 0], [0, 0.42, 0], 0.5, 0.5, 0.01), cut(box([0, -0.5, 0], [1, 0.5, 1], 0.01, 0.03)), cut(box([0, 1.05, 0], [1, 0.5, 1], 0.01, 0.06))], paint(color, [{ c: [0, 0.27, 0], r: [2, 0.045, 2], color: cream, soft: 0.15 }, { c: [0, 0.58, 0], r: [0.44, 0.07, 0.44], color: shade(color, 0.35), soft: 0.12 }]), 50);
+/** Inside a cosy room: wooden floor and three walls, w wide, open to the camera. Put the characters at y 0.02. */
+export const room = (w = 9, wall = "#ffe3b8", floor = "#b9824c") => { const f = new THREE.Mesh(new THREE.BoxGeometry(w, 0.1, 11), plush({ vertex: false, color: floor, fuzz: 0.4, scale: 0.35 })); f.position.set(0, -0.03, 2); const g = group(f); for (let i = -Math.floor(w); i <= w; i++) { const l = new THREE.Mesh(new THREE.BoxGeometry(0.02, 0.012, 11), gloss(shade(floor, -0.35), 0.9)); l.position.set(i * 0.5, 0.022, 2); if (Math.abs(i * 0.5) < w / 2) g.add(l); } const W = (sx: number, sz: number, x: number, z: number) => { const m = new THREE.Mesh(new THREE.BoxGeometry(sx, 4.6, sz), plush({ vertex: false, color: wall, fuzz: 0.2, scale: 0.3 })); m.position.set(x, 2.3, z); const b = new THREE.Mesh(new THREE.BoxGeometry(sx + 0.06, 0.28, sz + 0.06), gloss(shade(wall, -0.3), 0.7)); b.position.set(x, 0.14, z); g.add(m, b); }; W(w, 0.2, 0, -3.4); W(0.2, 11, -w / 2, 2); W(0.2, 11, w / 2, 2); g.traverse((o) => { if ((o as THREE.Mesh).isMesh) { o.receiveShadow = true; o.castShadow = false; } }); return g; };

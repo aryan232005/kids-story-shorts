@@ -98,6 +98,8 @@ section in DAILY-RUN.md.
 3. Before writing anything, check tech-shorts/channel/history.json and channel/explorer-history.json (Asia/Kolkata date):
    if both today's Short and today's long video already exist, do not make more; just say which ones they are and stop.
    If only one exists, make the missing one for the same story.
+   Every video is a 3D cartoon (from 2026-12-31): follow "THE 3D LOOK" in DAILY-RUN.md and tech-shorts/HOW-TO-3D.md.
+   The characters stay exactly the same; only the picture quality and the movement are new.
 4. Quality matters more than speed: the story must not look or feel like the previous days (different lesson, main
    character, setting/time of day and hook question wording than the last two). Check the contact sheets and thumbnails
    properly and fix problems before rendering. Never use famous or licensed characters (or look-alikes in AI pictures),

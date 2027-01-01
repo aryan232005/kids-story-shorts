@@ -40,6 +40,8 @@ giving away the ending. Follow "THE QUESTION HOOK" in `DAILY-RUN.md`.
    frame checks, renders (the long render runs in the background, ~50-70 min, and adds the intro), poster thumbnails
    (`scripts/thumb.mjs`), captions, history, commit + push. Read its section "Running locally in Claude Code" too when you
    run on Aryan's PC, and "Lessons from earlier runs".
+   **Every video is a 3D cartoon** (from 2026-12-31): follow "THE 3D LOOK" in `DAILY-RUN.md` and `tech-shorts/HOW-TO-3D.md`.
+   The characters stay exactly the same; only the picture quality and the movement are new.
 4. **Quality matters more than speed.** The story must not look or feel like the previous days: a different lesson, main
    character, setting or time of day, and hook wording than the last two days. Look at every cell of the contact sheets and
    at the thumbnails, and fix problems before rendering. Never use famous or licensed characters (or look-alikes in AI

@@ -10,6 +10,8 @@ thumbnails and two caption files. The story series is the **Panchatantra series*
   Code", "Lessons from earlier runs"). Follow it exactly.
 - **The engine:** `tech-shorts/` (Remotion + Kokoro TTS). Rules for scenes: `tech-shorts/HOW-THE-VIDEOS-ARE-MADE.txt`.
   Cast: `tech-shorts/src/cast.json`. Scripts: `tech-shorts/src/scripts.json`. Episodes: `tech-shorts/src/ep/`.
+- **The look (from 2026-12-31):** both daily videos are 3D cartoons made with `tech-shorts/src/kit3d` (guide:
+  `tech-shorts/HOW-TO-3D.md`, example: `tech-shorts/src/ep3d/e32.ts`). Same cast, colours and outfits as always.
 - **History (check before writing anything):** `tech-shorts/channel/history.json` (Shorts) and
   `tech-shorts/channel/explorer-history.json` (long videos). Dates are Asia/Kolkata.
 - Never use famous or licensed characters (or look-alikes in AI pictures), brands or real people. Nothing scary, nobody hurt.
