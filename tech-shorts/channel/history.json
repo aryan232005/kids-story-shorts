@@ -688,5 +688,39 @@
   "music": "adventure",
   "format": "9:16, 1080x1920",
   "long": "x16"
+ },
+ {
+  "episode": "e33",
+  "date": "2027-01-01",
+  "series": "Panchatantra",
+  "tale": "The Mouse Maiden (a sage seeks 'the mightiest of all' for his little mouse daughter: the Sun says the Cloud is mightier, the Cloud the Wind, the Wind the Mountain, and the Mountain says the mouse who digs holes in him; Panchatantra Book 3, Kakolukiyam)",
+  "title": "Pip and the Strongest of All",
+  "lesson": "everyone is strong in their own special way (be proud of being you)",
+  "cast": [
+   "pip",
+   "bobo",
+   "sun",
+   "cloud",
+   "wind",
+   "mountain",
+   "rocky",
+   "granny"
+  ],
+  "new_characters": [
+   "sun (Mister Sun, smiling sun)",
+   "cloud (Miss Cloud, giggly cloud who sneezes sprinkles)",
+   "wind (Mister Wind, swirly breeze)",
+   "mountain (Old Mountain, the Big Blue Mountain with bunny burrows at his feet); all four drawn as scene props in x17, with Kokoro voices in cast.json"
+  ],
+  "hook": "Question: Who's the strongest in the whole world? Can you guess?",
+  "places": [
+   "Granny's garden on Hoppleberry Hill on a spring MORNING (the big shovel: oof!) and at pink SUNSET (dig, dig, dig!)",
+   "the sunny hilltop (Mister Sun, grey when Miss Cloud covers him, windy when Mister Wind blows her away)",
+   "the trail and the Big Blue Mountain in the golden AFTERNOON (Rocky pops out of his burrow)"
+  ],
+  "style": "storybook pastel",
+  "music": "upbeat",
+  "format": "9:16, 1080x1920",
+  "long": "x17"
  }
 ]

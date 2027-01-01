@@ -278,5 +278,41 @@
   "pitch": 1.14,
   "speed": 1.02,
   "personality": "cheerful, quick little black crow with a shiny blue-black shine and an orange beak who lives high in the big tree by Lotus Lake; the lookout who sees everything from the sky ('Caw, caw!'); gives Chutki a ride on his back (Panchatantra, The Four Friends, x16/e32)"
+ },
+ "sun": {
+  "name": "Sun",
+  "species": "sky",
+  "color": "#facc15",
+  "voice": "am_adam",
+  "pitch": 1.0,
+  "speed": 0.95,
+  "personality": "Mister Sun: big, warm, cheerful sun with a smiling face and rosy cheeks; drawn as a scene prop in x17 (not a Character species)"
+ },
+ "cloud": {
+  "name": "Cloud",
+  "species": "sky",
+  "color": "#f1f5f9",
+  "voice": "af_river",
+  "pitch": 1.08,
+  "speed": 0.95,
+  "personality": "Miss Cloud: soft, fluffy, giggly white cloud who sneezes little rain sprinkles; drawn as a scene prop in x17"
+ },
+ "wind": {
+  "name": "Wind",
+  "species": "sky",
+  "color": "#bae6fd",
+  "voice": "bm_fable",
+  "pitch": 1.12,
+  "speed": 1.06,
+  "personality": "Mister Wind: playful, whooshy swirl of air with a puffed-cheek face and leaves spinning around him; drawn as a scene prop in x17"
+ },
+ "mountain": {
+  "name": "Old Mountain",
+  "species": "sky",
+  "color": "#6d8fc7",
+  "voice": "am_onyx",
+  "pitch": 0.86,
+  "speed": 0.86,
+  "personality": "Old Mountain: the Big Blue Mountain past Hoppleberry Hill, a huge, calm, kind mountain with a sleepy wise face, mossy eyebrows and bunny burrows at his feet; drawn as a scene prop in x17"
  }
 }

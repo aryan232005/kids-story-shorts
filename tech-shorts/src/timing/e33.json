@@ -1,0 +1,974 @@
+{
+ "episode": "e33",
+ "fps": 60,
+ "total": 49.159,
+ "voice": "voice/e33.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "pip",
+   "s": 0,
+   "e": 3.24,
+   "shown": "Who's the strongest in the whole world? Can you guess?",
+   "spoken": "Who's the strongest in the whole world? Can you guess?",
+   "words": [
+    {
+     "shown": "Who's",
+     "spoken": "Who's",
+     "s": 0.03,
+     "e": 0.308
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 0.308,
+     "e": 0.586
+    },
+    {
+     "shown": "strongest",
+     "spoken": "strongest",
+     "s": 0.586,
+     "e": 1.069
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 1.069,
+     "e": 1.347
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 1.347,
+     "e": 1.624
+    },
+    {
+     "shown": "whole",
+     "spoken": "whole",
+     "s": 1.624,
+     "e": 1.902
+    },
+    {
+     "shown": "world?",
+     "spoken": "world?",
+     "s": 1.902,
+     "e": 2.18
+    },
+    {
+     "shown": "Can",
+     "spoken": "Can",
+     "s": 2.41,
+     "e": 2.677
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 2.677,
+     "e": 2.943
+    },
+    {
+     "shown": "guess?",
+     "spoken": "guess?",
+     "s": 2.943,
+     "e": 3.21
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "bobo",
+   "s": 3.54,
+   "e": 6.689,
+   "shown": "A Panchatantra tale: Pip's big search!",
+   "spoken": "A Panchatantra tale: Pip's big search!",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 3.57,
+     "e": 3.865
+    },
+    {
+     "shown": "Panchatantra",
+     "spoken": "Panchatantra",
+     "s": 3.865,
+     "e": 4.815
+    },
+    {
+     "shown": "tale:",
+     "spoken": "tale:",
+     "s": 4.815,
+     "e": 5.11
+    },
+    {
+     "shown": "Pip's",
+     "spoken": "Pip's",
+     "s": 5.4,
+     "e": 5.83
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 5.83,
+     "e": 6.26
+    },
+    {
+     "shown": "search!",
+     "spoken": "search!",
+     "s": 6.26,
+     "e": 6.689
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 6.989,
+   "e": 10.499,
+   "shown": "Pip tried to lift Granny's big shovel. Oof! Too heavy.",
+   "spoken": "Pip tried to lift Granny's big shovel. Oof! Too heavy.",
+   "words": [
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 7.019,
+     "e": 7.252
+    },
+    {
+     "shown": "tried",
+     "spoken": "tried",
+     "s": 7.252,
+     "e": 7.484
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 7.484,
+     "e": 7.716
+    },
+    {
+     "shown": "lift",
+     "spoken": "lift",
+     "s": 7.716,
+     "e": 7.948
+    },
+    {
+     "shown": "Granny's",
+     "spoken": "Granny's",
+     "s": 7.948,
+     "e": 8.353
+    },
+    {
+     "shown": "big",
+     "spoken": "big",
+     "s": 8.353,
+     "e": 8.585
+    },
+    {
+     "shown": "shovel.",
+     "spoken": "shovel.",
+     "s": 8.585,
+     "e": 8.989
+    },
+    {
+     "shown": "Oof!",
+     "spoken": "Oof!",
+     "s": 9.419,
+     "e": 9.769
+    },
+    {
+     "shown": "Too",
+     "spoken": "Too",
+     "s": 9.859,
+     "e": 10.082
+    },
+    {
+     "shown": "heavy.",
+     "spoken": "heavy.",
+     "s": 10.082,
+     "e": 10.469
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "pip",
+   "s": 10.799,
+   "e": 13.549,
+   "shown": "I wish I was the strongest in the whole world!",
+   "spoken": "I wish I was the strongest in the whole world!",
+   "words": [
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 10.829,
+     "e": 11.08
+    },
+    {
+     "shown": "wish",
+     "spoken": "wish",
+     "s": 11.08,
+     "e": 11.33
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 11.33,
+     "e": 11.581
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 11.581,
+     "e": 11.831
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 11.831,
+     "e": 12.082
+    },
+    {
+     "shown": "strongest",
+     "spoken": "strongest",
+     "s": 12.082,
+     "e": 12.518
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 12.518,
+     "e": 12.768
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 12.768,
+     "e": 13.018
+    },
+    {
+     "shown": "whole",
+     "spoken": "whole",
+     "s": 13.018,
+     "e": 13.269
+    },
+    {
+     "shown": "world!",
+     "spoken": "world!",
+     "s": 13.269,
+     "e": 13.519
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "narrator",
+   "s": 13.849,
+   "e": 17.239,
+   "shown": "So Pip and Bobo climbed the sunny hill, and asked the sun.",
+   "spoken": "So Pip and Bobo climbed the sunny hill, and asked the sun.",
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "s": 13.869,
+     "e": 14.071
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 14.071,
+     "e": 14.272
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 14.272,
+     "e": 14.474
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 14.474,
+     "e": 14.825
+    },
+    {
+     "shown": "climbed",
+     "spoken": "climbed",
+     "s": 14.825,
+     "e": 15.176
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 15.176,
+     "e": 15.377
+    },
+    {
+     "shown": "sunny",
+     "spoken": "sunny",
+     "s": 15.377,
+     "e": 15.728
+    },
+    {
+     "shown": "hill,",
+     "spoken": "hill,",
+     "s": 15.728,
+     "e": 15.929
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 16.249,
+     "e": 16.452
+    },
+    {
+     "shown": "asked",
+     "spoken": "asked",
+     "s": 16.452,
+     "e": 16.804
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 16.804,
+     "e": 17.007
+    },
+    {
+     "shown": "sun.",
+     "spoken": "sun.",
+     "s": 17.007,
+     "e": 17.209
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "sun",
+   "s": 17.539,
+   "e": 19.759,
+   "shown": "I'm strong! But Cloud can cover me up.",
+   "spoken": "I'm strong! But Cloud can cover me up.",
+   "words": [
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 17.569,
+     "e": 17.816
+    },
+    {
+     "shown": "strong!",
+     "spoken": "strong!",
+     "s": 17.816,
+     "e": 18.064
+    },
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 18.064,
+     "e": 18.311
+    },
+    {
+     "shown": "Cloud",
+     "spoken": "Cloud",
+     "s": 18.311,
+     "e": 18.558
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "s": 18.558,
+     "e": 18.805
+    },
+    {
+     "shown": "cover",
+     "spoken": "cover",
+     "s": 18.805,
+     "e": 19.235
+    },
+    {
+     "shown": "me",
+     "spoken": "me",
+     "s": 19.235,
+     "e": 19.482
+    },
+    {
+     "shown": "up.",
+     "spoken": "up.",
+     "s": 19.482,
+     "e": 19.729
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "cloud",
+   "s": 20.059,
+   "e": 23.089,
+   "shown": "I'm strong! But Wind blows me away. Whoosh!",
+   "spoken": "I'm strong! But Wind blows me away. Whoosh!",
+   "words": [
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 20.089,
+     "e": 20.429
+    },
+    {
+     "shown": "strong!",
+     "spoken": "strong!",
+     "s": 20.429,
+     "e": 20.769
+    },
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 20.769,
+     "e": 21.109
+    },
+    {
+     "shown": "Wind",
+     "spoken": "Wind",
+     "s": 21.109,
+     "e": 21.449
+    },
+    {
+     "shown": "blows",
+     "spoken": "blows",
+     "s": 21.449,
+     "e": 21.788
+    },
+    {
+     "shown": "me",
+     "spoken": "me",
+     "s": 21.788,
+     "e": 22.128
+    },
+    {
+     "shown": "away.",
+     "spoken": "away.",
+     "s": 22.128,
+     "e": 22.72
+    },
+    {
+     "shown": "Whoosh!",
+     "spoken": "Whoosh!",
+     "s": 22.72,
+     "e": 23.059
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "wind",
+   "s": 23.389,
+   "e": 26.159,
+   "shown": "I'm strong! But I can't move Old Mountain.",
+   "spoken": "I'm strong! But I can't move Old Mountain.",
+   "words": [
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 23.419,
+     "e": 23.729
+    },
+    {
+     "shown": "strong!",
+     "spoken": "strong!",
+     "s": 23.729,
+     "e": 24.039
+    },
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 24.039,
+     "e": 24.35
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 24.35,
+     "e": 24.66
+    },
+    {
+     "shown": "can't",
+     "spoken": "can't",
+     "s": 24.66,
+     "e": 24.97
+    },
+    {
+     "shown": "move",
+     "spoken": "move",
+     "s": 24.97,
+     "e": 25.28
+    },
+    {
+     "shown": "Old",
+     "spoken": "Old",
+     "s": 25.28,
+     "e": 25.59
+    },
+    {
+     "shown": "Mountain.",
+     "spoken": "Mountain.",
+     "s": 25.59,
+     "e": 26.129
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 26.459,
+   "e": 28.909,
+   "shown": "So off they went, to the Big Blue Mountain.",
+   "spoken": "So off they went, to the Big Blue Mountain.",
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "s": 26.489,
+     "e": 26.734
+    },
+    {
+     "shown": "off",
+     "spoken": "off",
+     "s": 26.734,
+     "e": 26.979
+    },
+    {
+     "shown": "they",
+     "spoken": "they",
+     "s": 26.979,
+     "e": 27.224
+    },
+    {
+     "shown": "went,",
+     "spoken": "went,",
+     "s": 27.224,
+     "e": 27.469
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 27.699,
+     "e": 27.905
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 27.905,
+     "e": 28.11
+    },
+    {
+     "shown": "Big",
+     "spoken": "Big",
+     "s": 28.11,
+     "e": 28.316
+    },
+    {
+     "shown": "Blue",
+     "spoken": "Blue",
+     "s": 28.316,
+     "e": 28.522
+    },
+    {
+     "shown": "Mountain.",
+     "spoken": "Mountain.",
+     "s": 28.522,
+     "e": 28.879
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "mountain",
+   "s": 29.209,
+   "e": 32.499,
+   "shown": "I'm strong! But tiny diggers dig right into me.",
+   "spoken": "I'm strong! But tiny diggers dig right into me.",
+   "words": [
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 29.239,
+     "e": 30.214
+    },
+    {
+     "shown": "strong!",
+     "spoken": "strong!",
+     "s": 30.214,
+     "e": 31.189
+    },
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 31.329,
+     "e": 31.453
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "s": 31.453,
+     "e": 31.668
+    },
+    {
+     "shown": "diggers",
+     "spoken": "diggers",
+     "s": 31.668,
+     "e": 31.883
+    },
+    {
+     "shown": "dig",
+     "spoken": "dig",
+     "s": 31.883,
+     "e": 32.007
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "s": 32.007,
+     "e": 32.131
+    },
+    {
+     "shown": "into",
+     "spoken": "into",
+     "s": 32.131,
+     "e": 32.346
+    },
+    {
+     "shown": "me.",
+     "spoken": "me.",
+     "s": 32.346,
+     "e": 32.469
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 32.799,
+   "e": 35.589,
+   "shown": "Out of a tunnel popped a bunny. It was Rocky!",
+   "spoken": "Out of a tunnel popped a bunny. It was Rocky!",
+   "words": [
+    {
+     "shown": "Out",
+     "spoken": "Out",
+     "s": 32.829,
+     "e": 32.991
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "s": 32.991,
+     "e": 33.153
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 33.153,
+     "e": 33.314
+    },
+    {
+     "shown": "tunnel",
+     "spoken": "tunnel",
+     "s": 33.314,
+     "e": 33.595
+    },
+    {
+     "shown": "popped",
+     "spoken": "popped",
+     "s": 33.595,
+     "e": 33.877
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 33.877,
+     "e": 34.038
+    },
+    {
+     "shown": "bunny.",
+     "spoken": "bunny.",
+     "s": 34.038,
+     "e": 34.319
+    },
+    {
+     "shown": "It",
+     "spoken": "It",
+     "s": 34.689,
+     "e": 34.922
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 34.922,
+     "e": 35.155
+    },
+    {
+     "shown": "Rocky!",
+     "spoken": "Rocky!",
+     "s": 35.155,
+     "e": 35.559
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "pip",
+   "s": 35.889,
+   "e": 39.089,
+   "shown": "Bunnies are the diggers? I'm a bunny! I'm strong too!",
+   "spoken": "Bunnies are the diggers? I'm a bunny! I'm strong too!",
+   "words": [
+    {
+     "shown": "Bunnies",
+     "spoken": "Bunnies",
+     "s": 35.919,
+     "e": 36.367
+    },
+    {
+     "shown": "are",
+     "spoken": "are",
+     "s": 36.367,
+     "e": 36.623
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 36.623,
+     "e": 36.88
+    },
+    {
+     "shown": "diggers?",
+     "spoken": "diggers?",
+     "s": 36.88,
+     "e": 37.328
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 37.328,
+     "e": 37.585
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 37.585,
+     "e": 37.841
+    },
+    {
+     "shown": "bunny!",
+     "spoken": "bunny!",
+     "s": 37.841,
+     "e": 38.289
+    },
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 38.289,
+     "e": 38.546
+    },
+    {
+     "shown": "strong",
+     "spoken": "strong",
+     "s": 38.546,
+     "e": 38.802
+    },
+    {
+     "shown": "too!",
+     "spoken": "too!",
+     "s": 38.802,
+     "e": 39.059
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "narrator",
+   "s": 39.389,
+   "e": 43.779,
+   "shown": "Back home, Pip dug a hole for Granny's apple tree. Dig, dig, dig!",
+   "spoken": "Back home, Pip dug a hole for Granny's apple tree. Dig, dig, dig!",
+   "words": [
+    {
+     "shown": "Back",
+     "spoken": "Back",
+     "s": 39.419,
+     "e": 39.734
+    },
+    {
+     "shown": "home,",
+     "spoken": "home,",
+     "s": 39.734,
+     "e": 40.05
+    },
+    {
+     "shown": "Pip",
+     "spoken": "Pip",
+     "s": 40.05,
+     "e": 40.365
+    },
+    {
+     "shown": "dug",
+     "spoken": "dug",
+     "s": 40.365,
+     "e": 40.68
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 40.68,
+     "e": 40.995
+    },
+    {
+     "shown": "hole",
+     "spoken": "hole",
+     "s": 40.995,
+     "e": 41.31
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "s": 41.31,
+     "e": 41.625
+    },
+    {
+     "shown": "Granny's",
+     "spoken": "Granny's",
+     "s": 41.625,
+     "e": 42.174
+    },
+    {
+     "shown": "apple",
+     "spoken": "apple",
+     "s": 42.174,
+     "e": 42.489
+    },
+    {
+     "shown": "tree.",
+     "spoken": "tree.",
+     "s": 42.489,
+     "e": 42.804
+    },
+    {
+     "shown": "Dig,",
+     "spoken": "Dig,",
+     "s": 42.804,
+     "e": 43.119
+    },
+    {
+     "shown": "dig,",
+     "spoken": "dig,",
+     "s": 43.119,
+     "e": 43.434
+    },
+    {
+     "shown": "dig!",
+     "spoken": "dig!",
+     "s": 43.434,
+     "e": 43.749
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "bobo",
+   "s": 44.079,
+   "e": 46.859,
+   "shown": "Everyone is strong in their own special way!",
+   "spoken": "Everyone is strong in their own special way!",
+   "words": [
+    {
+     "shown": "Everyone",
+     "spoken": "Everyone",
+     "s": 44.109,
+     "e": 44.77
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "s": 44.77,
+     "e": 45.036
+    },
+    {
+     "shown": "strong",
+     "spoken": "strong",
+     "s": 45.036,
+     "e": 45.302
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "s": 45.302,
+     "e": 45.568
+    },
+    {
+     "shown": "their",
+     "spoken": "their",
+     "s": 45.568,
+     "e": 45.834
+    },
+    {
+     "shown": "own",
+     "spoken": "own",
+     "s": 45.834,
+     "e": 46.1
+    },
+    {
+     "shown": "special",
+     "spoken": "special",
+     "s": 46.1,
+     "e": 46.563
+    },
+    {
+     "shown": "way!",
+     "spoken": "way!",
+     "s": 46.563,
+     "e": 46.829
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "bobo",
+   "s": 47.159,
+   "e": 49.159,
+   "shown": "So... what's YOUR special strength?",
+   "spoken": "So... what's YOUR special strength?",
+   "words": [
+    {
+     "shown": "So...",
+     "spoken": "So...",
+     "s": 47.189,
+     "e": 47.527
+    },
+    {
+     "shown": "what's",
+     "spoken": "what's",
+     "s": 47.527,
+     "e": 47.865
+    },
+    {
+     "shown": "YOUR",
+     "spoken": "YOUR",
+     "s": 47.865,
+     "e": 48.203
+    },
+    {
+     "shown": "special",
+     "spoken": "special",
+     "s": 48.203,
+     "e": 48.791
+    },
+    {
+     "shown": "strength?",
+     "spoken": "strength?",
+     "s": 48.791,
+     "e": 49.129
+    }
+   ]
+  }
+ ]
+}

@@ -54,6 +54,8 @@ export const MOODS = {
   e31: { mood: "playful", seed: 6271 }, // monkey and wedge Short: just one little touch, POP, CLACK, stuck tail, sorry, ask first
   x16: { mood: "adventure", seed: 3161 }, // Panchatantra #11, the four friends (16:9, ~5 min): Lotus Lake at purple twilight and moonlit night, crow lookout, mouse nibbles the net, upside-down turtle, flip together, fireflies
   e32: { mood: "adventure", seed: 4273 }, // four friends Short: tangled in a net, ride on the crow, nibble snip, plop in the mud, one two three flip
+  x17: { mood: "upbeat", seed: 4391 }, // Panchatantra #12, the mouse maiden as "Pip and the Strongest of All" (16:9, ~5 min): spring garden morning, sunny hilltop with Sun, Cloud and Wind, the Big Blue Mountain in golden afternoon, digging at sunset
+  e33: { mood: "upbeat", seed: 4517 }, // strongest-of-all Short: quick chain of asks (sun, cloud, wind, mountain), pop goes Rocky, dig dig dig
   e29: { mood: "upbeat", seed: 5483 }, // lion and hare Short: ROAR, Echo Pond reflection, splash, sorry, kind king
 };
 

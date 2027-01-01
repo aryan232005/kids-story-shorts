@@ -473,5 +473,40 @@
   "music": "adventure",
   "short": "e32",
   "script": "daily run"
+ },
+ {
+  "episode": "x17",
+  "date": "2027-01-01",
+  "series": "Bobo the Story Explorer",
+  "tale_series": "Panchatantra",
+  "tale": "The Mouse Maiden (a sage seeks 'the mightiest of all' for his little mouse daughter: the Sun says the Cloud is mightier, the Cloud the Wind, the Wind the Mountain, and the Mountain says the mouse who digs holes in him; Panchatantra Book 3, Kakolukiyam)",
+  "format": "16:9, 4:53",
+  "title": "Pip and the Strongest of All | Panchatantra Full Story",
+  "lesson": "everyone is strong in their own special way; you don't have to be the biggest, so be proud of being you",
+  "cast": [
+   "bobo",
+   "pip",
+   "granny",
+   "sun",
+   "cloud",
+   "wind",
+   "mountain",
+   "rocky"
+  ],
+  "new_characters": [
+   "sun",
+   "cloud",
+   "wind",
+   "mountain"
+  ],
+  "hook": "Question: Little explorers, have you ever felt too small to be strong?",
+  "places": [
+   "Granny's garden on a spring MORNING and at pink SUNSET",
+   "the sunny hilltop (grey under the cloud, then windy)",
+   "the trail and the Big Blue Mountain in the golden AFTERNOON"
+  ],
+  "music": "upbeat",
+  "short": "e33",
+  "script": "daily run"
  }
 ]
