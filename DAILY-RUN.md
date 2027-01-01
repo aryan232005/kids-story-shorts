@@ -32,6 +32,8 @@ What changes in the steps below (everything else, script, voice, music, thumbnai
   `thumb` (the thumbnail tool reads it).
 - Contact sheets: `scripts/sheet3d.mjs`. Renders: `scripts/render3d.mjs` (24 fps, output ends in `-3d.mp4`; the long one adds
   the channel intro itself). One render at a time.
+  Full size takes about 67 min for the long one and 10 min for the Short (4-core cloud machine). Then make the lighter copy with
+  matched volume, see HOW-TO-3D.md, and send that one.
 - New animals: add them to `src/cast.json` AND to `src/kit3d/toon.ts`.
 - If the 3D film can't be finished in time, make the video the flat way described below and say so in the delivery message.
 

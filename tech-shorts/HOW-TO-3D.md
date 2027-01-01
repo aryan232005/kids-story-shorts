@@ -24,6 +24,12 @@ node scripts/sheet3d.mjs eNN --at=8.0,8.2,8.4,8.6    # check one movement step b
 nohup node scripts/render3d.mjs eNN > out/render-eNN.log 2>&1 &       # out/eNN-<slug>-3d.mp4, 24 fps
 nohup node scripts/render3d.mjs xNN --res=0.75 > out/render-xNN.log 2>&1 &   # long video; adds the channel intro itself
 ```
+Measured on a 4-core cloud machine at full size: a 50 s Short takes about 10 minutes, a 5 min long video about 67 minutes (100 MB per
+minute). Give the background command a 2 h limit. `--res=0.75` is the quicker choice when time is short.
+Before sending: the 3D story comes out about 3 dB quieter than the channel intro, so make a lighter copy with matched volume
+(Short: `-af "volume=2.7dB,alimiter=limit=0.84:level=false"`; long video, leaves the 7 s intro as it is:
+`-af "volume='1+0.445*clip((t-6.8)/0.4,0,1)':eval=frame,alimiter=limit=0.84:level=false"`) and `-c:v libx264 -crf 22 -maxrate 8M
+-bufsize 16M -c:a aac -b:a 192k -movflags +faststart`. Measure it with `-af ebur128=peak=true`: aim for about -15.3 LUFS.
 Graphics: on a PC the graphics card is used. In the cloud run `apt-get install -y libegl1 libegl-mesa0 libgl1-mesa-dri` first
 (about twice as fast as without). `REMOTION_GL=angle|angle-egl|swangle` overrides the choice.
 
