@@ -17,11 +17,13 @@ export type ToonState = {
   face?: Face; body?: Pose; look?: [number, number]; head?: V3;
   phase?: number; stepAmt?: number; stride?: number;       // from walk()
   talk?: { open: number; wide: number; amt: number }; flap?: number; squash?: number; kick?: number; blink?: boolean; spin?: number; sit?: number;
+  /** ears: 0 = up, 1 = hanging down sad. gust: 0..1 = ears streaming in the wind (towards +x, or -x when negative). */
+  ears?: number; gust?: number;
 };
 type Member = { species?: string; color: string; accent?: string; stripes?: string; shell?: string; outfit?: string; accessory?: string };
 const CAST = castJson as unknown as Record<string, Member>;
 /** Heights of the cast next to each other (1 = Bobo). */
-export const SIZE: Record<string, number> = { chutki: 0.5, tinku: 0.5, kaalu: 0.72, tula: 0.86, kachu: 0.7, mimi: 0.88, billu: 0.9, squirrel: 0.75, granny: 1.18, hansa: 0.95, neela: 0.95, garju: 1.35, gajra: 1.7, auntie: 1.6, gullu: 1.15, magru: 1.2, dholu: 1.15, thoku: 1.05 };
+export const SIZE: Record<string, number> = { chutki: 0.5, tinku: 0.5, kaalu: 0.72, tula: 0.86, kachu: 0.7, mimi: 0.88, billu: 0.9, squirrel: 0.75, granny: 1.18, hansa: 0.95, neela: 0.95, garju: 1.35, gajra: 1.7, auntie: 1.6, gullu: 1.15, magru: 1.2, dholu: 1.15, thoku: 1.05, pip: 0.88, rocky: 0.86 };
 
 const HIP = 0.5, NECK = 1.12, HR = 0.56, ARM = 0.56, SH: V3 = [0.33, 0.97, 0.03];
 const v = (a: V3) => new THREE.Vector3(...a);
@@ -66,6 +68,7 @@ type Recipe = {
   head: Prim[]; headPaint: Paint; headRes?: number; eye: { x: number; y: number; r: V3; iris?: string }; mouth?: { y: number; w: number; h?: number }; brow?: string; browY?: number;
   parts?: Part[]; ears?: Ear[]; torso: Prim[]; torsoPaint: Paint; torsoParts?: Part[];
   arm: { r: number; r2: number; col: (t: number) => string; hand: string }; leg: { r: number; col: string; foot: string }; bird?: boolean; tail?: Part & { sway: number }; tube?: { pts: V3[]; r: number; color: string; tuft?: string };
+  /** Only a face, no body: sun, cloud, wind, mountain. still = hardly sways. */ only?: boolean; still?: boolean; headMat?: THREE.Material; browK?: number; spin?: Part[];
   beak?: { up: THREE.BufferGeometry; low: THREE.BufferGeometry; at: V3; mat: THREE.Material };
 };
 const HEAD_BASE = (r = HR): Prim[] => [ell([0, 0.02, 0], [r * 1.03, r * 0.95, r * 0.93], 0.1), ...mirror((s) => ell([s * 0.25, -0.17, 0.2], [0.26, 0.23, 0.24], 0.16))];
@@ -83,8 +86,32 @@ const shellPaint = (base: string, plate: string): Paint => { const a = new THREE
   return ([x, y]) => { let best = 9, second = 9; for (let j = -3; j <= 3; j++) for (let i = -3; i <= 3; i++) { const cx = (i + (j & 1) / 2) * S * 1.732 * 0.75, cy = 0.8 + j * S * 1.125; const l = Math.hypot(x - cx, y - cy); if (l < best) { second = best; best = l; } else if (l < second) second = l; }
     const e = second - best; const g = clamp((e - 0.014) / 0.02), r = clamp((e - 0.045) / 0.05); return o.copy(a).lerp(d, g * g * (3 - 2 * g)).lerp(b, r * r * (3 - 2 * r) * 0.85); }; };
 
+/** Lit from inside a little, so the sky friends stay bright and soft. */
+const glowy = (e: string, k: number, fuzz = 0.25, rough = 0.85) => { const m = plush({ fuzz, rough }); m.emissive.set(e); m.emissiveIntensity = k; return m; };
+const halo = (color: string, size: number, k: number) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(size, size), new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { c: { value: new THREE.Color(color) }, k: { value: k } }, vertexShader: "varying vec2 u; void main(){u=uv*2.-1.; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}", fragmentShader: "varying vec2 u; uniform vec3 c; uniform float k; void main(){ float d=max(0.,1.-length(u)); gl_FragColor=vec4(c*d*d*k,1.); }" })); m.userData.noShadow = true; return m; };
+/** Mister Sun, Miss Cloud, Mister Wind and Old Mountain: a face without a body. Their y is the middle of the face (Old Mountain: 0.95 x scale above the ground). */
+function skyRecipe(id: string): Recipe | null {
+  const none = { torso: [] as Prim[], torsoPaint: paint("#fff"), arm: { r: 0.1, r2: 0.1, col: () => "#fff", hand: "#fff" }, leg: { r: 0.1, col: "#fff", foot: "#fff" }, only: true }; const eye = { x: 0.2, y: 0.05, r: [0.125, 0.155, 0.1] as V3 };
+  if (id === "sun") { const ray = sculpt([cap([0, 0, 0], [0, 0.26, 0], 0.115, 0.02, 0.02)], paint("#ff9d1c", [{ c: [0, 0.3, 0], r: [0.2, 0.2, 0.2], color: "#ffc53a", soft: 0.9 }]), 26, 0), rm = glowy("#ff8a00", 0.35, 0.1); const ring = new THREE.Group(); for (let i = 0; i < 12; i++) { const a = (i / 12) * 6.2832, m = new THREE.Mesh(ray, rm); m.position.set(Math.sin(a) * 0.69, Math.cos(a) * 0.69, 0); m.rotation.z = -a; m.scale.setScalar(i % 2 ? 0.8 : 1.05); ring.add(m); }
+    return { ...none, head: [ell([0, 0, 0], [0.57, 0.56, 0.46], 0.1), ...mirror((s) => ell([s * 0.28, -0.14, 0.2], [0.2, 0.17, 0.2], 0.16))], headPaint: paint("#ffd027", [{ c: [-0.15, 0.3, 0.3], r: [0.3, 0.2, 0.3], color: "#ffe873", soft: 0.9 }, ...BLUSH(-0.13, 0.35, "#ff6a3d")]), headMat: glowy("#ffb400", 0.38, 0.12), eye: { ...eye, iris: "#6b3410" }, mouth: { y: -0.17, w: 0.19 }, brow: "#d97706", parts: [{ child: halo("#ffc94d", 3.4, 0.75), at: [0, 0, -0.5] }], spin: [{ child: ring, at: [0, 0, -0.08] }] }; }
+  if (id === "cloud") return { ...none, head: [ell([0, -0.02, 0], [0.55, 0.47, 0.42], 0.1), ell([-0.56, -0.06, -0.04], [0.4, 0.37, 0.34], 0.09), ell([0.58, -0.04, -0.04], [0.42, 0.39, 0.34], 0.09), ell([-0.3, 0.33, -0.1], [0.34, 0.31, 0.28], 0.08), ell([0.24, 0.42, -0.1], [0.38, 0.34, 0.3], 0.08), ell([-0.96, -0.16, -0.06], [0.29, 0.27, 0.25], 0.08), ell([1.0, -0.15, -0.06], [0.3, 0.28, 0.25], 0.08), ell([0, -0.3, 0], [0.9, 0.17, 0.32], 0.14)], headPaint: paint("#f7fbff", [{ c: [0, -0.5, 0], r: [1.6, 0.17, 1], color: "#c9dcf2", soft: 0.9 }, ...BLUSH(-0.12, 0.35, "#ff7fa6")]), headMat: glowy("#a9c6e6", 0.3, 0.35), headRes: 84, eye, mouth: { y: -0.17, w: 0.17 }, brow: "#8fa6c4" };
+  if (id === "wind") { const swirl = (pts: V3[], r: number) => curveTube(pts, r, 0.012, "#b4e4ff"); const streams = new THREE.Group(); streams.add(swirl([[-0.3, 0.2, -0.12], [-0.8, 0.34, -0.2], [-1.25, 0.2, -0.16], [-1.6, 0.34, -0.1], [-1.75, 0.55, -0.1], [-1.55, 0.66, -0.1], [-1.45, 0.52, -0.1]], 0.13), swirl([[-0.35, -0.05, -0.1], [-0.9, -0.02, -0.14], [-1.5, -0.14, -0.1], [-2.05, 0.02, -0.06], [-2.2, 0.22, -0.06], [-2.02, 0.3, -0.06]], 0.15), swirl([[-0.25, -0.3, -0.1], [-0.75, -0.36, -0.14], [-1.2, -0.46, -0.1], [-1.55, -0.4, -0.08], [-1.68, -0.24, -0.08], [-1.5, -0.2, -0.08]], 0.11)); streams.traverse((o) => { const m = (o as THREE.Mesh).material as THREE.MeshStandardMaterial | undefined; if (m) { m.emissive.set("#7cc8f0"); m.emissiveIntensity = 0.35; } });
+    return { ...none, head: [ell([0, 0, 0], [0.5, 0.5, 0.44], 0.1), ...mirror((s) => ell([s * 0.3, -0.17, 0.2], [0.25, 0.22, 0.24], 0.1)), cap([0.0, 0.42, 0], [-0.16, 0.62, 0], 0.16, 0.12, 0.1), cap([-0.16, 0.62, 0], [-0.4, 0.66, 0], 0.12, 0.08, 0.08), cap([-0.4, 0.66, 0], [-0.5, 0.52, 0], 0.08, 0.04, 0.05), cap([0.12, 0.42, 0], [0.16, 0.6, 0], 0.11, 0.04, 0.08)], headPaint: paint("#9ed8fb", [{ c: [0, 0.62, 0], r: [0.8, 0.22, 0.6], color: "#eefaff", soft: 0.8 }, ...BLUSH(-0.15, 0.36, "#6fb7f5")]), headMat: glowy("#5db4ea", 0.16, 0.2), headRes: 64, eye: { ...eye, iris: "#1d4a7a" }, mouth: { y: -0.2, w: 0.17 }, brow: "#5aa9dc", torsoParts: [], tail: { geo: new THREE.BufferGeometry(), at: [0, 0, 0], sway: 0 }, parts: [{ child: streams, at: [0, 0, 0] }] }; }
+  if (id === "mountain") {
+    const head: Prim[] = [cap([0, -0.95, 0], [0, 0.98, 0], 1.16, 0.1, 0.1), cap([0.62, -0.95, 0.35], [0.1, 0.72, 0.06], 0.5, 0.08, 0.2), cap([-0.66, -0.95, 0.3], [-0.12, 0.66, 0.06], 0.5, 0.08, 0.2), cap([1.05, -0.95, -0.25], [0.86, 0.12, -0.2], 0.52, 0.09, 0.14), cap([-1.1, -0.95, -0.2], [-0.92, -0.06, -0.2], 0.5, 0.09, 0.14), ell([0, -0.16, 0.5], [0.58, 0.48, 0.36], 0.34), ...mirror((s) => ell([s * 0.3, -0.32, 0.66], [0.2, 0.16, 0.18], 0.2)), cut(box([0, -1.97, 0], [4, 1, 4], 0.01, 0.03))];
+    const stone = new THREE.Color("#6d8fc7"), deep = new THREE.Color("#4c6ba6"), snow = new THREE.Color("#ffffff"), moss = new THREE.Color("#68a552"), out = new THREE.Color(); const sm = THREE.MathUtils.smoothstep;
+    const headPaint: Paint = ([x, y, z]) => { const a = Math.atan2(x, z), w = Math.sin(a * 5 + 1) * 0.07 + Math.sin(a * 11) * 0.045; const face = Math.hypot(x / 0.62, (y + 0.15) / 0.5) < 1 && z > 0; out.copy(stone).lerp(deep, face ? 0 : 0.55 * (0.5 + 0.5 * Math.sin(a * 9 + y * 5 + Math.sin(y * 9)))); out.lerp(snow, sm(y, 0.44 + w, 0.5 + w)); if (!face) out.lerp(moss, 1 - sm(y + Math.sin(a * 7) * 0.06, -0.86, -0.68)); const q = Math.min(Math.hypot((x - 0.37) / 0.13, (y + 0.24) / 0.085), Math.hypot((x + 0.37) / 0.13, (y + 0.24) / 0.085)); if (z > 0) out.lerp(new THREE.Color("#ff8fb0"), 0.42 * (1 - sm(q, 0.3, 1.2))); return out; };
+    const hf = field(head); const doors: Part[] = DOORS.map(([x, r]) => { const y = -0.95 + r * 0.86, z = frontZ(hf, x, y, 2.4)!; const n = normalAt(hf, x, y, z); const g = new THREE.Group(); const hole = new THREE.Mesh(new THREE.CircleGeometry(r, 40), new THREE.MeshBasicMaterial({ color: "#1d120c" })); hole.position.z = 0.012; const rim = new THREE.Mesh(new THREE.TorusGeometry(r, r * 0.17, 12, 44), plush({ vertex: false, color: "#a8713f", fuzz: 0.8, scale: 1.4 })); rim.position.z = 0.0; g.add(hole, rim); return { child: g, at: [x + n[0] * 0.02, y, z + 0.035], rot: [0, Math.atan2(n[0], n[2]) * 0.9, 0] as V3 }; });
+    return { ...none, head, headPaint, headMat: plush({ fuzz: 0.55, scale: 0.32, rough: 0.95 }), headRes: 150, still: true, eye: { x: 0.2, y: -0.06, r: [0.115, 0.14, 0.1], iris: "#22406e" }, mouth: { y: -0.31, w: 0.18 }, brow: "#4f9a45", browK: 1.7, browY: 0.215, parts: doors };
+  }
+  return null;
+}
+/** Old Mountain's burrows: [x, radius] in face units (times his scale = world units). */
+export const DOORS: [number, number][] = [[-0.98, 0.13], [-0.56, 0.16], [0.56, 0.16], [0.98, 0.13]];
+
 function recipe(id: string): Recipe {
-  const c = CAST[id], sp = c.species ?? "bunny", col = c.color, dark = shade(col, -0.35), light = shade(col, 0.62), pink = "#f9a8b8";
+  const sky = skyRecipe(id); if (sky) return sky;
+  const c = CAST[id], sp = c.species ?? "bunny", col = id === "rocky" ? "#a3a8b8" : c.color, /* Rocky: his pale grey washes out to white in warm light */ dark = shade(col, -0.35), light = shade(col, 0.62), pink = "#f9a8b8";
   const eye = { x: 0.205, y: 0.03, r: [0.152, 0.182, 0.1] as V3 };
   const limb = { arm: { r: 0.115, r2: 0.095, col: () => col, hand: col }, leg: { r: 0.135, col, foot: dark } };
   const nose = (y: number, z: number, r: V3, color: string): Part => ({ child: ballMesh(r, color, 0.22), at: [0, y, z] });
@@ -230,14 +257,14 @@ export class Toon {
   root = new THREE.Group(); private tilt = new THREE.Group(); private hips = new THREE.Group(); torso = new THREE.Group(); headPivot = new THREE.Group(); head = new THREE.Group();
   private arms: { limb: Limb; hand: THREE.Group; s: number }[] = []; private legs: { limb: Limb; foot: THREE.Group; s: number }[] = []; private wings: THREE.Object3D[] = [];
   private eyes: { g: THREE.Group; up: THREE.Object3D; low: THREE.Object3D }[] = []; private eyeU; private mouth?: ReturnType<typeof mouthMaterial>; private brows: { m: THREE.Object3D; y: number; s: number }[] = [];
-  private ears: { g: THREE.Group; e: Ear }[] = []; private tail?: { g: THREE.Object3D; sway: number; rx: number }; private low?: THREE.Object3D; private seed: number; readonly bird: boolean; size: number;
+  private ears: { g: THREE.Group; e: Ear }[] = []; private tail?: { g: THREE.Object3D; sway: number; rx: number }; private low?: THREE.Object3D; private only = false; private still = false; private spins: THREE.Object3D[] = []; private eyeZ: number; private seed: number; readonly bird: boolean; size: number;
   constructor(public id: string) {
-    const r = recipe(id); const fur = plush({ fuzz: 0.75 }); this.seed = [...id].reduce((a, ch) => a + ch.charCodeAt(0), 0); this.bird = !!r.bird; this.size = SIZE[id] ?? 1;
-    const add = (p: THREE.Object3D, q: Part) => { const o = q.child ?? new THREE.Mesh(q.geo!, q.mat ?? fur); o.position.set(...q.at); if (q.rot) o.rotation.set(...q.rot); o.traverse((m) => { if ((m as THREE.Mesh).isMesh) { m.castShadow = true; m.receiveShadow = true; } }); p.add(o); return o; };
+    const r = recipe(id); this.only = !!r.only; this.still = !!r.still; this.eyeZ = r.eye.r[2]; const fur = plush({ fuzz: 0.75 }); this.seed = [...id].reduce((a, ch) => a + ch.charCodeAt(0), 0); this.bird = !!r.bird; this.size = SIZE[id] ?? 1;
+    const add = (p: THREE.Object3D, q: Part) => { const o = q.child ?? new THREE.Mesh(q.geo!, q.mat ?? fur); o.position.set(...q.at); if (q.rot) o.rotation.set(...q.rot); o.traverse((m) => { if ((m as THREE.Mesh).isMesh) { m.castShadow = m.receiveShadow = !m.userData.noShadow; } }); p.add(o); return o; };
     this.root.add(this.tilt); this.tilt.add(this.hips); this.hips.position.y = HIP; this.hips.add(this.torso); this.torso.add(this.headPivot); this.headPivot.position.y = NECK - HIP; this.headPivot.add(this.head); this.head.position.y = 0.43;
     const T = new THREE.Group(); T.position.y = -HIP; this.torso.add(T);
-    add(T, { geo: sculpt(r.torso, r.torsoPaint, 52), at: [0, 0, 0] }); (r.torsoParts ?? []).forEach((p) => { const o = add(T, p); if (r.bird) this.wings.push(o); }); if (SCARF[id]) add(T, { child: scarf(SCARF[id]), at: [0, 0, 0] });
-    add(this.head, { geo: sculpt(r.head, r.headPaint, r.headRes ?? 56), at: [0, 0, 0] }); (r.parts ?? []).forEach((p) => add(this.head, p));
+    if (!r.only) add(T, { geo: sculpt(r.torso, r.torsoPaint, 52), at: [0, 0, 0] }); (r.torsoParts ?? []).forEach((p) => { const o = add(T, p); if (r.bird) this.wings.push(o); }); if (SCARF[id]) add(T, { child: scarf(SCARF[id]), at: [0, 0, 0] });
+    add(this.head, { geo: sculpt(r.head, r.headPaint, r.headRes ?? 56), mat: r.headMat, at: [0, 0, 0] }); (r.spin ?? []).forEach((p) => this.spins.push(add(this.head, p))); (r.parts ?? []).forEach((p) => add(this.head, p));
     for (const e of r.ears ?? []) { const g = new THREE.Group(); g.position.set(...e.at); const q = new THREE.Group(); q.rotation.set(...(e.rot ?? [0, 0, 0])); add(q, { ...e, at: [0, 0, 0], rot: undefined }); g.add(q); this.head.add(g); this.ears.push({ g, e }); }
     const hf = field(r.head); const headCol = r.headPaint;
     // eyes: glossy ball, eyelids with a soft lash line, brow
@@ -247,7 +274,7 @@ export class Toon {
       const b = new THREE.Mesh(sph, em.m); g.add(b); const lc = headCol([ex, r.eye.y + 0.17, z], [0, 0, 1]).clone().multiplyScalar(0.93); const lm = new THREE.MeshStandardMaterial({ color: lc, roughness: 0.8, side: THREE.DoubleSide });
       const up = new THREE.Group(), low = new THREE.Group(); up.add(new THREE.Mesh(lidG, lm)); const L = new THREE.Mesh(lash, gloss("#2a1a14", 0.7)); L.rotation.x = Math.PI / 2; up.add(L); const lo = new THREE.Mesh(lidG, lm); lo.rotation.x = Math.PI; low.add(lo); g.add(up, low);
       this.head.add(g); this.eyes.push({ g, up, low });
-      const by = r.eye.y + (r.browY ?? r.eye.r[1] + 0.095), bz = frontZ(hf, ex * 1.02, by) ?? 0.4; const br = new THREE.Mesh(sculpt([cap([-0.07, -0.012, 0], [-0.03, 0.006, 0.004], 0.013, 0.018, 0.03), cap([-0.03, 0.006, 0.004], [0.03, 0.006, 0.004], 0.018, 0.018, 0.03), cap([0.03, 0.006, 0.004], [0.07, -0.012, 0], 0.018, 0.013, 0.03)], r.brow ?? "#4a3728", 26, 0), plush({ fuzz: 0.3 })); const bg = new THREE.Group(); bg.position.set(ex * 1.03, by, bz + 0.006); const bn = normalAt(hf, ex, by, bz); bg.rotation.set(-Math.asin(clamp(bn[1], -1, 1)), Math.atan2(bn[0], bn[2]), 0, "YXZ"); const bq = new THREE.Group(); bq.add(br); bg.add(bq); this.head.add(bg); this.brows.push({ m: bq, y: 0, s });
+      const by = r.eye.y + (r.browY ?? r.eye.r[1] + 0.095), bz = frontZ(hf, ex * 1.02, by) ?? 0.4; const br = new THREE.Mesh(sculpt([cap([-0.07, -0.012, 0], [-0.03, 0.006, 0.004], 0.013, 0.018, 0.03), cap([-0.03, 0.006, 0.004], [0.03, 0.006, 0.004], 0.018, 0.018, 0.03), cap([0.03, 0.006, 0.004], [0.07, -0.012, 0], 0.018, 0.013, 0.03)], r.brow ?? "#4a3728", 26, 0), plush({ fuzz: 0.3 })); const bg = new THREE.Group(); bg.position.set(ex * 1.03, by, bz + 0.006); const bn = normalAt(hf, ex, by, bz); bg.rotation.set(-Math.asin(clamp(bn[1], -1, 1)), Math.atan2(bn[0], bn[2]), 0, "YXZ"); const bq = new THREE.Group(); br.scale.setScalar(r.browK ?? 1); bq.add(br); bg.add(bq); this.head.add(bg); this.brows.push({ m: bq, y: 0, s });
     }
     if (r.mouth) { // a patch that hugs the face
       const { y, w, h = 0.15 } = r.mouth, A = 34, B = 22; const pos: number[] = [], nor: number[] = [], muv: number[] = [], idx: number[] = [];
@@ -258,6 +285,7 @@ export class Toon {
     }
     if (r.beak) { const b = new THREE.Group(); b.position.set(...r.beak.at); const mk = (g: THREE.BufferGeometry) => { const m = new THREE.Mesh(g, r.beak!.mat); m.castShadow = true; return m; }; b.add(mk(r.beak.up)); this.low = mk(r.beak.low); b.add(this.low); this.head.add(b); }
     const C = (s: string) => new THREE.Color(s); const handG = r.bird ? null : sculpt([ell([0, -0.02, 0], [0.115, 0.125, 0.095], 0.05), cap([-0.05, 0.0, 0.05], [-0.075, -0.045, 0.075], 0.042, 0.036, 0.05)], r.arm.hand, 24);
+    if (r.only) { this.head.position.y = 0; this.headPivot.position.y = 0; return; }
     for (const s of [-1, 1]) {
       if (!r.bird) { const limb = new Limb(fur, (t) => lerp(r.arm.r, r.arm.r2, t), (t) => C(r.arm.col(t))); const hand = new THREE.Group(); add(hand, { geo: s > 0 ? handG! : flipX(handG!), at: [0, 0, 0] }); T.add(limb.mesh, hand); this.arms.push({ limb, hand, s }); }
       const leg = new Limb(fur, (t) => lerp(r.leg.r * 1.08, r.leg.r * 0.92, t), () => C(r.leg.col)); const foot = new THREE.Group();
@@ -280,12 +308,14 @@ export class Toon {
     // face
     const cyc = (t + (sd % 13) * 0.37) % (2.7 + (sd % 5) * 0.25); const bl = s.blink === false ? 0 : cyc < 0.17 ? Math.sin((cyc / 0.17) * Math.PI) : 0; const lid = clamp(Math.max(f.lid, bl), -0.2, 1);
     const [lx, ly] = s.look ?? [Math.sin(t * 0.8 + sd) * 0.12, 0]; this.eyeU.look.value.set(clamp(lx, -1, 1), clamp(ly, -1, 1)); this.eyeU.pupil.value = f.pupil;
-    for (const e of this.eyes) { e.g.scale.z = 0.1 * (1 - 0.5 * clamp(lid));  e.up.rotation.x = lerp(-0.86, 1.12, lid); e.low.rotation.x = lerp(1.05, 0.82, clamp(lid) ** 2); }
+    const shut = lerp(0.42, -0.4, clamp((f.smile - 0.7) / 0.2) * clamp((f.lid - 0.5) / 0.5)); // closed eyes: a soft line, or happy arches when laughing
+    for (const e of this.eyes) { e.g.scale.z = this.eyeZ * (1 - 0.5 * clamp(lid));  e.up.rotation.x = lerp(-0.86, shut, lid); e.low.rotation.x = lerp(1.05, shut - 0.03, clamp(lid) ** 2); }
     for (const w of this.brows) { w.m.position.y = f.brow * 0.05 + op * 0.012 - bl * 0.012; w.m.rotation.z = w.s * f.tilt * 0.62; }
     if (this.mouth) { const u = this.mouth.u, o = lerp(f.open, Math.max(op, f.open * 0.3), talk); u.open.value = o; u.smile.value = f.smile * (1 - 0.35 * o); u.wide.value = lerp(f.wide, s.talk?.wide ?? 1, talk * 0.8); }
     if (this.low) this.low.rotation.x = 0.03 + 0.55 * Math.max(op, f.open * 0.6 * (1 - talk));
+    if (this.only) { const q = this.still ? 0.06 : 1, h = this.headPivot.rotation; h.set(h.x * q, h.y * q, h.z * q, "YXZ"); this.hips.position.set(0, this.still ? 0 : Math.sin(t * 1.1 + sd) * 0.03, 0); this.torso.rotation.set(0, 0, 0); if (this.still) this.torso.scale.set(1, 1 + br * 0.004 + op * 0.006, 1); this.spins.forEach((o) => (o.rotation.z = t * 0.22)); return; }
     // ears and tail follow through a moment later
-    for (const { g, e } of this.ears) { const q = Math.sin(t * 1.7 + sd + e.side) * 0.35 + Math.cos(ph * 2 - 0.9) * st + op * 0.3; const droop = Math.max(0, -f.smile) * 0.9 - f.brow * 0.25; g.rotation.set(-q * e.sway[0], q * e.sway[1] * e.side, -e.side * (q * e.sway[2] + droop * 0.28)); }
+    for (const { g, e } of this.ears) { const q = Math.sin(t * 1.7 + sd + e.side) * 0.35 + Math.cos(ph * 2 - 0.9) * st + op * 0.3; const droop = Math.max(0, -f.smile) * 0.9 - f.brow * 0.25; g.rotation.set(-q * e.sway[0], q * e.sway[1] * e.side, -e.side * (q * e.sway[2] + droop * 0.28)); const dr = s.ears ?? 0, gu = s.gust ?? 0; if (dr) { g.rotation.z -= e.side * dr * 1.75; g.rotation.x += dr * 0.25; } if (gu) g.rotation.z = lerp(g.rotation.z, -Math.sign(gu) * (1.0 + 0.22 * Math.sin(t * 19 + e.side)) , Math.abs(gu)); }
     if (this.tail) { this.tail.g.rotation.y = Math.sin(t * (f.smile > 0.7 ? 7 : 2.4) + sd) * this.tail.sway * (0.6 + 0.4 * f.smile) + Math.sin(ph) * 0.15 * st; }
     // arms (inside the torso)
     for (const { limb, hand, s: sg } of this.arms) {
