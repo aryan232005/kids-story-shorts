@@ -722,5 +722,31 @@
   "music": "upbeat",
   "format": "9:16, 1080x1920",
   "long": "x17"
+ },
+ {
+  "episode": "e34",
+  "date": "2027-01-02",
+  "series": "Panchatantra",
+  "tale": "The Loyal Mongoose (a mongoose guards the baby and is blamed too quickly when it comes out with red on its mouth; Panchatantra Book 5, Aparikshitakarakam; here the red is strawberry jam, and nobody is hurt)",
+  "title": "Munnu and the Jam Mystery",
+  "lesson": "ask first, before you blame a friend",
+  "cast": [
+   "bobo",
+   "munnu",
+   "gosling"
+  ],
+  "new_characters": [
+   "munnu (little golden mongoose, cream face, small round ears, long fluffy tail with a dark brown tip, soft green scarf)",
+   "gosling (Hansa's baby, a fluffy yellow gosling who pops out of the egg; no lines)"
+  ],
+  "hook": "Question: Who made this big, jammy mess? Can you guess?",
+  "places": [
+   "Granny's kitchen on a windy, rainy EVENING (lamplight, round stove, high shelf with the jam pot, window that blows open)",
+   "the garden by Granny's cottage at pink SUNSET (windy washing line) and in the soft evening RAIN (Munnu under the apple tree)"
+  ],
+  "style": "3D cartoon (kit3d)",
+  "music": "curious",
+  "format": "9:16, 1080x1920",
+  "long": "x18"
  }
 ]

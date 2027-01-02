@@ -56,6 +56,8 @@ export const MOODS = {
   e32: { mood: "adventure", seed: 4273 }, // four friends Short: tangled in a net, ride on the crow, nibble snip, plop in the mud, one two three flip
   x17: { mood: "upbeat", seed: 4391 }, // Panchatantra #12, the mouse maiden as "Pip and the Strongest of All" (16:9, ~5 min): spring garden morning, sunny hilltop with Sun, Cloud and Wind, the Big Blue Mountain in golden afternoon, digging at sunset
   e33: { mood: "upbeat", seed: 4517 }, // strongest-of-all Short: quick chain of asks (sun, cloud, wind, mountain), pop goes Rocky, dig dig dig
+  x18: { mood: "curious", seed: 5683 }, // Panchatantra #13, the loyal mongoose as "Munnu and the Jam Mystery" (16:9, ~5 min): windy evening, lamplit kitchen, jam pot falls, paw-print detective, sorry in the rain, the egg hatches
+  e34: { mood: "curious", seed: 5791 }, // jam-mystery Short: who made the mess, little red paw prints, egg in the woolly hat, peep!
   e29: { mood: "upbeat", seed: 5483 }, // lion and hare Short: ROAR, Echo Pond reflection, splash, sorry, kind king
 };
 

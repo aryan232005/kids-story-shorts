@@ -1,6 +1,6 @@
 // Shared helpers for the scripts/ tools.
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
-import { dirname, join, resolve } from "node:path";
+import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync } from "node:fs";
+import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -57,6 +57,9 @@ export async function bundleProject() {
   const { bundle } = await import("@remotion/bundler");
   process.stdout.write("bundling... ");
   const url = await bundle({ entryPoint: join(ROOT, "src/index.ts"), onProgress: () => {} });
+  // the bundle is a full copy of public/ (over 1 GB): always remove it when the script ends, or a day of previews fills the disk
+  process.on("exit", () => { try { if (basename(url).startsWith("remotion-webpack-bundle")) rmSync(url, { recursive: true, force: true }); } catch {} });
+  for (const sig of ["SIGINT", "SIGTERM"]) process.on(sig, () => process.exit(1));
   console.log("done");
   return url;
 }

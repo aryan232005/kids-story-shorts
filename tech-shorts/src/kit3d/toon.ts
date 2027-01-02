@@ -19,11 +19,12 @@ export type ToonState = {
   talk?: { open: number; wide: number; amt: number }; flap?: number; squash?: number; kick?: number; blink?: boolean; spin?: number; sit?: number;
   /** ears: 0 = up, 1 = hanging down sad. gust: 0..1 = ears streaming in the wind (towards +x, or -x when negative). */
   ears?: number; gust?: number;
+  /** jam 1 = sticky red jam on nose, cheeks, paws and tummy. bare = the scarf is off. */ jam?: number; bare?: boolean;
 };
 type Member = { species?: string; color: string; accent?: string; stripes?: string; shell?: string; outfit?: string; accessory?: string };
 const CAST = castJson as unknown as Record<string, Member>;
 /** Heights of the cast next to each other (1 = Bobo). */
-export const SIZE: Record<string, number> = { chutki: 0.5, tinku: 0.5, kaalu: 0.72, tula: 0.86, kachu: 0.7, mimi: 0.88, billu: 0.9, squirrel: 0.75, granny: 1.18, hansa: 0.95, neela: 0.95, garju: 1.35, gajra: 1.7, auntie: 1.6, gullu: 1.15, magru: 1.2, dholu: 1.15, thoku: 1.05, pip: 0.88, rocky: 0.86 };
+export const SIZE: Record<string, number> = { chutki: 0.5, tinku: 0.5, kaalu: 0.72, tula: 0.86, kachu: 0.7, mimi: 0.88, billu: 0.9, squirrel: 0.75, granny: 1.18, hansa: 0.95, neela: 0.95, garju: 1.35, gajra: 1.7, auntie: 1.6, gullu: 1.15, magru: 1.2, dholu: 1.15, thoku: 1.05, pip: 0.88, rocky: 0.86, munnu: 0.82, gosling: 0.4 };
 
 const HIP = 0.5, NECK = 1.12, HR = 0.56, ARM = 0.56, SH: V3 = [0.33, 0.97, 0.03];
 const v = (a: V3) => new THREE.Vector3(...a);
@@ -201,6 +202,12 @@ function recipe(id: string): Recipe {
         mouth: { y: -0.225, w: 0.16, h: 0.12 }, parts: [nose(-0.105, sp === "fox" || sp === "jackal" ? 0.645 : 0.575, [0.048, 0.036, 0.034], sp === "cat" ? "#f472b6" : "#2b1a14"), { child: wh, at: [0, 0, 0] }], ears: [-1, 1].map((s) => ear(eg, [s * 0.31, 0.37, -0.02], [-0.05, s * 0.2, -s * 0.36], s, [0.06, 0, 0.05])),
         torsoPaint: paint(col, [BELLY(white)]), ...(sp === "cat" ? { tube: { pts: tailP, r: 0.065, color: st ?? shade(col, -0.18) } } : { tail: { geo: sculpt(sp === "squirrel" ? [cap([0, 0, 0], [0, 0.35, -0.24], 0.1, 0.2, 0.1), ell([0, 0.66, -0.2], [0.2, 0.28, 0.2], 0.14), ell([0, 0.88, -0.02], 0.13, 0.12)] : [cap([0, 0, 0], [0, 0.05, -0.3], 0.07, 0.17, 0.08), cap([0, 0.05, -0.3], [0, 0.42, -0.52], 0.17, 0.04, 0.1)], paint(col, [{ c: [0, 0.42, -0.52], r: [0.2, 0.17, 0.2], color: sp === "fox" ? "#ffffff" : light, soft: 0.2 }]), 38), at: [0, 0.52, -0.3], sway: 0.25 } }) };
     }
+    case "mongoose": {
+      const tip = c.accent ?? dark, cream = "#fff1d8"; const eg = sculpt([ell([0, 0.05, 0], [0.175, 0.155, 0.075])], paint(col, [{ c: [0, 0.05, 0.085], r: [0.11, 0.095, 0.065], color: pink, soft: 0.12 }]), 28);
+      return { ...base, head: [...HEAD_BASE(0.555), ell([0, -0.155, 0.43], [0.165, 0.118, 0.22], 0.12), cap([0, 0.48, 0.1], [-0.07, 0.62, 0.15], 0.055, 0.012, 0.05), cap([0, 0.48, 0.1], [0.05, 0.64, 0.12], 0.055, 0.012, 0.05)], headPaint: paint(col, [{ c: [0, -0.23, 0.5], r: [0.42, 0.21, 0.36], color: cream, soft: 0.13 }, { c: [0, 0.5, 0.1], r: [0.14, 0.42, 0.5], color: shade(col, -0.28), soft: 0.55 }, ...BLUSH()]),
+        mouth: { y: -0.225, w: 0.16, h: 0.12 }, parts: [nose(-0.1, 0.645, [0.056, 0.042, 0.038], "#4a2618")], ears: [-1, 1].map((s) => ear(eg, [s * 0.42, 0.33, -0.03], [0, s * 0.3, -s * 0.72], s, [0.05, 0, 0.05])), torsoPaint: paint(col, [BELLY(cream)]), leg: { r: 0.13, col, foot: tip },
+        tail: { geo: sculpt([cap([0, 0, 0], [0.24, -0.06, -0.3], 0.08, 0.13, 0.08), cap([0.24, -0.06, -0.3], [0.6, 0.1, -0.42], 0.13, 0.17, 0.1), cap([0.6, 0.1, -0.42], [0.82, 0.6, -0.34], 0.17, 0.05, 0.1)], paint(col, [{ c: [0.81, 0.6, -0.34], r: [0.3, 0.3, 0.3], color: tip, soft: 0.25 }]), 46), at: [0, 0.5, -0.26], sway: 0.25 } };
+    }
     case "elephant": {
       const eg = sculpt([ell([0.27, 0, 0], [0.33, 0.37, 0.08], 0.05), cap([0, 0.05, 0], [0.1, 0.05, 0], 0.09, 0.09, 0.08)], paint(col, [{ c: [0.29, -0.01, 0.09], r: [0.23, 0.27, 0.07], color: pink, soft: 0.14 }]), 48);
       const rings: Patch[] = [[-0.2, 0.6], [-0.3, 0.64], [-0.4, 0.65], [-0.5, 0.67]].map(([y, z]) => ({ c: [0, y, z + 0.06] as V3, r: [0.16, 0.012, 0.2] as V3, color: shade(col, -0.2), soft: 0.6 }));
@@ -251,19 +258,20 @@ const flipX = (g: THREE.BufferGeometry) => { const m = g.clone().scale(-1, 1, 1)
 
 /** A soft scarf around the neck. */
 const scarf = (color: string) => { const g = new THREE.Group(); const m = new THREE.Mesh(new THREE.TorusGeometry(0.24, 0.075, 12, 40), plush({ vertex: false, color, fuzz: 0.6 })); m.rotation.x = Math.PI / 2 - 0.12; m.scale.set(1, 1, 1.05); m.position.set(0, 1.1, 0.02); const e = new THREE.Mesh(new THREE.CapsuleGeometry(0.06, 0.2, 6, 12), plush({ vertex: false, color, fuzz: 0.6 })); e.scale.z = 0.5; e.position.set(0.12, 0.93, 0.31); e.rotation.set(-0.12, 0, 0.18); g.add(m, e); return g; };
-const SCARF: Record<string, string> = { moti: "#f472b6", neela: "#60a5fa" };
+const SCARF: Record<string, string> = { moti: "#f472b6", neela: "#60a5fa", munnu: "#1fa564" };
 
 export class Toon {
   root = new THREE.Group(); private tilt = new THREE.Group(); private hips = new THREE.Group(); torso = new THREE.Group(); headPivot = new THREE.Group(); head = new THREE.Group();
   private arms: { limb: Limb; hand: THREE.Group; s: number }[] = []; private legs: { limb: Limb; foot: THREE.Group; s: number }[] = []; private wings: THREE.Object3D[] = [];
   private eyes: { g: THREE.Group; up: THREE.Object3D; low: THREE.Object3D }[] = []; private eyeU; private mouth?: ReturnType<typeof mouthMaterial>; private brows: { m: THREE.Object3D; y: number; s: number }[] = [];
+  private wrap?: THREE.Object3D; private jam: THREE.Object3D[] = [];
   private ears: { g: THREE.Group; e: Ear }[] = []; private tail?: { g: THREE.Object3D; sway: number; rx: number }; private low?: THREE.Object3D; private only = false; private still = false; private spins: THREE.Object3D[] = []; private eyeZ: number; private seed: number; readonly bird: boolean; size: number;
   constructor(public id: string) {
     const r = recipe(id); this.only = !!r.only; this.still = !!r.still; this.eyeZ = r.eye.r[2]; const fur = plush({ fuzz: 0.75 }); this.seed = [...id].reduce((a, ch) => a + ch.charCodeAt(0), 0); this.bird = !!r.bird; this.size = SIZE[id] ?? 1;
     const add = (p: THREE.Object3D, q: Part) => { const o = q.child ?? new THREE.Mesh(q.geo!, q.mat ?? fur); o.position.set(...q.at); if (q.rot) o.rotation.set(...q.rot); o.traverse((m) => { if ((m as THREE.Mesh).isMesh) { m.castShadow = m.receiveShadow = !m.userData.noShadow; } }); p.add(o); return o; };
     this.root.add(this.tilt); this.tilt.add(this.hips); this.hips.position.y = HIP; this.hips.add(this.torso); this.torso.add(this.headPivot); this.headPivot.position.y = NECK - HIP; this.headPivot.add(this.head); this.head.position.y = 0.43;
     const T = new THREE.Group(); T.position.y = -HIP; this.torso.add(T);
-    if (!r.only) add(T, { geo: sculpt(r.torso, r.torsoPaint, 52), at: [0, 0, 0] }); (r.torsoParts ?? []).forEach((p) => { const o = add(T, p); if (r.bird) this.wings.push(o); }); if (SCARF[id]) add(T, { child: scarf(SCARF[id]), at: [0, 0, 0] });
+    if (!r.only) add(T, { geo: sculpt(r.torso, r.torsoPaint, 52), at: [0, 0, 0] }); (r.torsoParts ?? []).forEach((p) => { const o = add(T, p); if (r.bird) this.wings.push(o); }); if (SCARF[id]) this.wrap = add(T, { child: scarf(SCARF[id]), at: [0, 0, 0] });
     add(this.head, { geo: sculpt(r.head, r.headPaint, r.headRes ?? 56), mat: r.headMat, at: [0, 0, 0] }); (r.spin ?? []).forEach((p) => this.spins.push(add(this.head, p))); (r.parts ?? []).forEach((p) => add(this.head, p));
     for (const e of r.ears ?? []) { const g = new THREE.Group(); g.position.set(...e.at); const q = new THREE.Group(); q.rotation.set(...(e.rot ?? [0, 0, 0])); add(q, { ...e, at: [0, 0, 0], rot: undefined }); g.add(q); this.head.add(g); this.ears.push({ g, e }); }
     const hf = field(r.head); const headCol = r.headPaint;
@@ -292,6 +300,7 @@ export class Toon {
       add(foot, { geo: r.bird ? sculpt([cap([0, 0, -0.02], [0, -0.03, 0.17], 0.035, 0.026, 0.03), cap([0, 0, 0], [0.1, -0.03, 0.13], 0.035, 0.024, 0.03), cap([0, 0, 0], [-0.1, -0.03, 0.13], 0.035, 0.024, 0.03), cap([0, 0, 0], [0, -0.03, -0.1], 0.03, 0.022, 0.03)], r.leg.foot, 26) : sculpt([ell([0, 0, 0.055], [0.145, 0.105, 0.2], 0.05), cut(box([0, -0.29, 0], [0.5, 0.2, 0.5], 0.01, 0.03))], r.leg.foot, 26), at: [0, 0, 0] });
       this.tilt.add(leg.mesh, foot); this.legs.push({ limb: leg, foot, s });
     }
+    if (id === "munnu") { const blob = (o: THREE.Object3D, at: V3, r0: V3) => { const m = ballMesh(r0, "#e8275f", 0.12); m.position.set(...at); o.add(m); this.jam.push(m); }; for (const [x, y, k] of [[0.27, -0.16, 1], [-0.3, -0.09, 0.75], [0.19, -0.27, 0.6]] as V3[]) blob(this.head, [x, y, frontZ(hf, x, y)! - 0.004], [0.085 * k, 0.07 * k, 0.026]); blob(this.head, [0.01, -0.07, 0.655], [0.062, 0.04, 0.034]); const tf = field(r.torso); for (const [x, y, k] of [[-0.1, 0.72, 1.1], [0.07, 0.6, 0.7]] as V3[]) blob(T, [x, y, frontZ(tf, x, y)! - 0.004], [0.085 * k, 0.075 * k, 0.024]); for (const { hand } of this.arms) blob(hand, [0, -0.035, 0.015], [0.12, 0.118, 0.1]); }
     if (r.tail) { const g = new THREE.Group(); add(g, { geo: r.tail.geo, at: [0, 0, 0] }); g.position.set(...r.tail.at); if (r.tail.rot) g.rotation.set(...r.tail.rot); T.add(g); this.tail = { g, sway: r.tail.sway, rx: r.tail.rot?.[0] ?? 0 }; }
     if (r.tube) { const g = new THREE.Group(); g.add(curveTube(r.tube.pts, r.tube.r, r.tube.r * 0.45, r.tube.color)); if (r.tube.tuft) { const e = r.tube.pts[r.tube.pts.length - 1], m = ballMesh([0.075, 0.1, 0.075], r.tube.tuft, 0.8); m.position.set(...e); g.add(m); } T.add(g); this.tail = { g, sway: 0.09, rx: 0 }; }
   }
@@ -299,6 +308,7 @@ export class Toon {
   pose(t: number, s: ToonState) {
     const f = s.face ?? FACES.happy, b = s.body ?? POSES.idle, sd = this.seed; const k = (s.scale ?? 1) * this.size; const st = s.stepAmt ?? 0, ph = s.phase ?? 0;
     this.root.position.set(s.x ?? 0, s.y ?? 0, s.z ?? 0); this.root.rotation.set(0, s.yaw ?? 0, 0); this.root.scale.setScalar(k);
+    if (this.wrap) this.wrap.visible = !s.bare; for (const m of this.jam) m.visible = !!s.jam;
     this.tilt.rotation.set(s.pitch ?? 0, s.spin ?? 0, s.roll ?? 0); const sit = s.sit ?? 0;
     const br = Math.sin(t * 2.1 + sd), sq = 1 + (s.squash ?? 0) + br * 0.009; const bob = st * (0.045 * Math.abs(Math.cos(ph)) - 0.02), sway = Math.sin(t * 0.9 + sd) * 0.018;
     this.hips.position.set(Math.sin(ph) * 0.03 * st, HIP + bob - b.crouch - 0.012 - sit * 0.3, 0); this.torso.scale.set(1 / Math.sqrt(sq), sq, 1 / Math.sqrt(sq));

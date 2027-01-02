@@ -314,5 +314,24 @@
   "pitch": 0.86,
   "speed": 0.86,
   "personality": "Old Mountain: the Big Blue Mountain past Hoppleberry Hill, a huge, calm, kind mountain with a sleepy wise face, mossy eyebrows and bunny burrows at his feet; drawn as a scene prop in x17"
+ },
+ "munnu": {
+  "name": "Munnu",
+  "species": "mongoose",
+  "color": "#d8a45c",
+  "accent": "#7a4a2b",
+  "voice": "am_eric",
+  "pitch": 1.24,
+  "speed": 1.0,
+  "personality": "little golden mongoose with small round ears, a cream face and a long fluffy tail with a dark brown tip; wears a soft green scarf; gentle, brave, keeps his promises; from the Panchatantra tale of the loyal mongoose (x18/e34)"
+ },
+ "gosling": {
+  "name": "Baby Gosling",
+  "species": "goose",
+  "color": "#fde047",
+  "voice": "af_sky",
+  "pitch": 1.3,
+  "speed": 1.0,
+  "personality": "Hansa's fluffy yellow baby gosling, hatches in Granny's woolly hat; only says 'Peep!' (no lines; x18/e34)"
  }
 }

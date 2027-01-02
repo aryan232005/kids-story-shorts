@@ -508,5 +508,35 @@
   "music": "upbeat",
   "short": "e33",
   "script": "daily run"
+ },
+ {
+  "episode": "x18",
+  "date": "2027-01-02",
+  "series": "Bobo the Story Explorer",
+  "tale_series": "Panchatantra",
+  "tale": "The Loyal Mongoose (a mongoose guards the baby and is blamed too quickly when it comes out with red on its mouth; Panchatantra Book 5, Aparikshitakarakam; here the red is strawberry jam, and nobody is hurt)",
+  "format": "16:9, 4:40",
+  "title": "Munnu and the Jam Mystery | Panchatantra Full Story",
+  "lesson": "when something goes wrong, ask first and listen; don't be quick to blame",
+  "cast": [
+   "bobo",
+   "munnu",
+   "granny",
+   "hansa",
+   "gosling"
+  ],
+  "new_characters": [
+   "munnu",
+   "gosling"
+  ],
+  "hook": "Question: Little explorers, have you ever been blamed for something you didn't do?",
+  "places": [
+   "Granny's kitchen on a windy, rainy EVENING (lamplight, round stove, high shelf with the jam pot, window that blows open)",
+   "the garden by Granny's cottage at pink SUNSET (windy washing line) and in the soft evening RAIN (Munnu under the apple tree)"
+  ],
+  "style": "3D cartoon (kit3d)",
+  "music": "curious",
+  "short": "e34",
+  "script": "daily run"
  }
 ]

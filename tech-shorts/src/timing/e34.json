@@ -1,0 +1,974 @@
+{
+ "episode": "e34",
+ "fps": 60,
+ "total": 48.545,
+ "voice": "voice/e34.wav",
+ "lines": [
+  {
+   "i": 0,
+   "speaker": "bobo",
+   "s": 0,
+   "e": 3.13,
+   "shown": "Who made this big, jammy mess? Can you guess?",
+   "spoken": "Who made this big, jammy mess? Can you guess?",
+   "words": [
+    {
+     "shown": "Who",
+     "spoken": "Who",
+     "s": 0.03,
+     "e": 0.345
+    },
+    {
+     "shown": "made",
+     "spoken": "made",
+     "s": 0.345,
+     "e": 0.66
+    },
+    {
+     "shown": "this",
+     "spoken": "this",
+     "s": 0.66,
+     "e": 0.976
+    },
+    {
+     "shown": "big,",
+     "spoken": "big,",
+     "s": 0.976,
+     "e": 1.291
+    },
+    {
+     "shown": "jammy",
+     "spoken": "jammy",
+     "s": 1.291,
+     "e": 1.839
+    },
+    {
+     "shown": "mess?",
+     "spoken": "mess?",
+     "s": 1.839,
+     "e": 2.154
+    },
+    {
+     "shown": "Can",
+     "spoken": "Can",
+     "s": 2.154,
+     "e": 2.47
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 2.47,
+     "e": 2.785
+    },
+    {
+     "shown": "guess?",
+     "spoken": "guess?",
+     "s": 2.785,
+     "e": 3.1
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "speaker": "bobo",
+   "s": 3.43,
+   "e": 6.53,
+   "shown": "A Panchatantra tale: the jam mystery!",
+   "spoken": "A Panchatantra tale: the jam mystery!",
+   "words": [
+    {
+     "shown": "A",
+     "spoken": "A",
+     "s": 3.46,
+     "e": 3.768
+    },
+    {
+     "shown": "Panchatantra",
+     "spoken": "Panchatantra",
+     "s": 3.768,
+     "e": 4.762
+    },
+    {
+     "shown": "tale:",
+     "spoken": "tale:",
+     "s": 4.762,
+     "e": 5.07
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 5.37,
+     "e": 5.622
+    },
+    {
+     "shown": "jam",
+     "spoken": "jam",
+     "s": 5.622,
+     "e": 5.874
+    },
+    {
+     "shown": "mystery!",
+     "spoken": "mystery!",
+     "s": 5.874,
+     "e": 6.5
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "speaker": "narrator",
+   "s": 6.83,
+   "e": 9.51,
+   "shown": "Little Munnu had promised to guard a goose's egg.",
+   "spoken": "Little Moonoo had promised to guard a goose's egg.",
+   "words": [
+    {
+     "shown": "Little",
+     "spoken": "Little",
+     "s": 6.86,
+     "e": 7.079
+    },
+    {
+     "shown": "Munnu",
+     "spoken": "Moonoo",
+     "s": 7.079,
+     "e": 7.46
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 7.46,
+     "e": 7.679
+    },
+    {
+     "shown": "promised",
+     "spoken": "promised",
+     "s": 7.679,
+     "e": 8.223
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 8.223,
+     "e": 8.442
+    },
+    {
+     "shown": "guard",
+     "spoken": "guard",
+     "s": 8.442,
+     "e": 8.661
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 8.661,
+     "e": 8.88
+    },
+    {
+     "shown": "goose's",
+     "spoken": "goose's",
+     "s": 8.88,
+     "e": 9.261
+    },
+    {
+     "shown": "egg.",
+     "spoken": "egg.",
+     "s": 9.261,
+     "e": 9.48
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "speaker": "narrator",
+   "s": 9.81,
+   "e": 12.74,
+   "shown": "But when Bobo came back, the basket was empty!",
+   "spoken": "But when Bobo came back, the basket was empty!",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 9.84,
+     "e": 10.073
+    },
+    {
+     "shown": "when",
+     "spoken": "when",
+     "s": 10.073,
+     "e": 10.307
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 10.307,
+     "e": 10.713
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "s": 10.713,
+     "e": 10.947
+    },
+    {
+     "shown": "back,",
+     "spoken": "back,",
+     "s": 10.947,
+     "e": 11.18
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 11.46,
+     "e": 11.688
+    },
+    {
+     "shown": "basket",
+     "spoken": "basket",
+     "s": 11.688,
+     "e": 12.085
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 12.085,
+     "e": 12.313
+    },
+    {
+     "shown": "empty!",
+     "spoken": "empty!",
+     "s": 12.313,
+     "e": 12.71
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "speaker": "bobo",
+   "s": 13.04,
+   "e": 15.71,
+   "shown": "Munnu! You ate the jam, and lost the egg!",
+   "spoken": "Moonoo! You ate the jam, and lost the egg!",
+   "words": [
+    {
+     "shown": "Munnu!",
+     "spoken": "Moonoo!",
+     "s": 13.07,
+     "e": 13.536
+    },
+    {
+     "shown": "You",
+     "spoken": "You",
+     "s": 13.536,
+     "e": 13.804
+    },
+    {
+     "shown": "ate",
+     "spoken": "ate",
+     "s": 13.804,
+     "e": 14.072
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 14.072,
+     "e": 14.34
+    },
+    {
+     "shown": "jam,",
+     "spoken": "jam,",
+     "s": 14.34,
+     "e": 14.608
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 14.608,
+     "e": 14.876
+    },
+    {
+     "shown": "lost",
+     "spoken": "lost",
+     "s": 14.876,
+     "e": 15.144
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 15.144,
+     "e": 15.412
+    },
+    {
+     "shown": "egg!",
+     "spoken": "egg!",
+     "s": 15.412,
+     "e": 15.68
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "speaker": "munnu",
+   "s": 16.01,
+   "e": 17.45,
+   "shown": "No, Bobo! I...",
+   "spoken": "No, Bobo! I...",
+   "words": [
+    {
+     "shown": "No,",
+     "spoken": "No,",
+     "s": 16.04,
+     "e": 16.409
+    },
+    {
+     "shown": "Bobo!",
+     "spoken": "Bobo!",
+     "s": 16.409,
+     "e": 17.051
+    },
+    {
+     "shown": "I...",
+     "spoken": "I...",
+     "s": 17.051,
+     "e": 17.42
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "speaker": "narrator",
+   "s": 17.75,
+   "e": 21.37,
+   "shown": "But Bobo didn't listen. So Munnu walked away, very sad.",
+   "spoken": "But Bobo didn't listen. So Moonoo walked away, very sad.",
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "s": 17.78,
+     "e": 17.993
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 17.993,
+     "e": 18.365
+    },
+    {
+     "shown": "didn't",
+     "spoken": "didn't",
+     "s": 18.365,
+     "e": 18.578
+    },
+    {
+     "shown": "listen.",
+     "spoken": "listen.",
+     "s": 18.578,
+     "e": 18.95
+    },
+    {
+     "shown": "So",
+     "spoken": "So",
+     "s": 19.37,
+     "e": 19.56
+    },
+    {
+     "shown": "Munnu",
+     "spoken": "Moonoo",
+     "s": 19.56,
+     "e": 19.89
+    },
+    {
+     "shown": "walked",
+     "spoken": "walked",
+     "s": 19.89,
+     "e": 20.22
+    },
+    {
+     "shown": "away,",
+     "spoken": "away,",
+     "s": 20.22,
+     "e": 20.55
+    },
+    {
+     "shown": "very",
+     "spoken": "very",
+     "s": 20.67,
+     "e": 21.096
+    },
+    {
+     "shown": "sad.",
+     "spoken": "sad.",
+     "s": 21.096,
+     "e": 21.34
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "speaker": "narrator",
+   "s": 21.67,
+   "e": 24.092,
+   "shown": "Then Bobo saw some little red paw prints.",
+   "spoken": "Then Bobo saw some little red paw prints.",
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "s": 21.7,
+     "e": 21.974
+    },
+    {
+     "shown": "Bobo",
+     "spoken": "Bobo",
+     "s": 21.974,
+     "e": 22.45
+    },
+    {
+     "shown": "saw",
+     "spoken": "saw",
+     "s": 22.45,
+     "e": 22.724
+    },
+    {
+     "shown": "some",
+     "spoken": "some",
+     "s": 22.724,
+     "e": 22.997
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "s": 22.997,
+     "e": 23.271
+    },
+    {
+     "shown": "red",
+     "spoken": "red",
+     "s": 23.271,
+     "e": 23.545
+    },
+    {
+     "shown": "paw",
+     "spoken": "paw",
+     "s": 23.545,
+     "e": 23.818
+    },
+    {
+     "shown": "prints.",
+     "spoken": "prints.",
+     "s": 23.818,
+     "e": 24.092
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "speaker": "narrator",
+   "s": 24.392,
+   "e": 27.485,
+   "shown": "Pat, pat, pat, all the way to Granny's woolly hat.",
+   "spoken": "Pat, pat, pat, all the way to Granny's woolly hat.",
+   "words": [
+    {
+     "shown": "Pat,",
+     "spoken": "Pat,",
+     "s": 24.412,
+     "e": 24.68
+    },
+    {
+     "shown": "pat,",
+     "spoken": "pat,",
+     "s": 24.68,
+     "e": 24.947
+    },
+    {
+     "shown": "pat,",
+     "spoken": "pat,",
+     "s": 24.947,
+     "e": 25.215
+    },
+    {
+     "shown": "all",
+     "spoken": "all",
+     "s": 25.215,
+     "e": 25.483
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 25.483,
+     "e": 25.75
+    },
+    {
+     "shown": "way",
+     "spoken": "way",
+     "s": 25.75,
+     "e": 26.018
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "s": 26.018,
+     "e": 26.286
+    },
+    {
+     "shown": "Granny's",
+     "spoken": "Granny's",
+     "s": 26.286,
+     "e": 26.752
+    },
+    {
+     "shown": "woolly",
+     "spoken": "woolly",
+     "s": 26.752,
+     "e": 27.218
+    },
+    {
+     "shown": "hat.",
+     "spoken": "hat.",
+     "s": 27.218,
+     "e": 27.485
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "speaker": "narrator",
+   "s": 27.785,
+   "e": 30.615,
+   "shown": "And inside the hat was the egg, safe and warm!",
+   "spoken": "And inside the hat was the egg, safe and warm!",
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 27.815,
+     "e": 28.014
+    },
+    {
+     "shown": "inside",
+     "spoken": "inside",
+     "s": 28.014,
+     "e": 28.361
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 28.361,
+     "e": 28.56
+    },
+    {
+     "shown": "hat",
+     "spoken": "hat",
+     "s": 28.56,
+     "e": 28.758
+    },
+    {
+     "shown": "was",
+     "spoken": "was",
+     "s": 28.758,
+     "e": 28.957
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 28.957,
+     "e": 29.156
+    },
+    {
+     "shown": "egg,",
+     "spoken": "egg,",
+     "s": 29.156,
+     "e": 29.355
+    },
+    {
+     "shown": "safe",
+     "spoken": "safe",
+     "s": 29.645,
+     "e": 29.959
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 29.959,
+     "e": 30.272
+    },
+    {
+     "shown": "warm!",
+     "spoken": "warm!",
+     "s": 30.272,
+     "e": 30.585
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "speaker": "narrator",
+   "s": 30.915,
+   "e": 34.835,
+   "shown": "The wind had knocked the jam pot down, and Munnu had saved the egg!",
+   "spoken": "The wind had knocked the jam pot down, and Moonoo had saved the egg!",
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "s": 30.945,
+     "e": 31.184
+    },
+    {
+     "shown": "wind",
+     "spoken": "wind",
+     "s": 31.184,
+     "e": 31.424
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 31.424,
+     "e": 31.663
+    },
+    {
+     "shown": "knocked",
+     "spoken": "knocked",
+     "s": 31.663,
+     "e": 32.079
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 32.079,
+     "e": 32.318
+    },
+    {
+     "shown": "jam",
+     "spoken": "jam",
+     "s": 32.318,
+     "e": 32.557
+    },
+    {
+     "shown": "pot",
+     "spoken": "pot",
+     "s": 32.557,
+     "e": 32.796
+    },
+    {
+     "shown": "down,",
+     "spoken": "down,",
+     "s": 32.796,
+     "e": 33.035
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 33.415,
+     "e": 33.601
+    },
+    {
+     "shown": "Munnu",
+     "spoken": "Moonoo",
+     "s": 33.601,
+     "e": 33.925
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "s": 33.925,
+     "e": 34.11
+    },
+    {
+     "shown": "saved",
+     "spoken": "saved",
+     "s": 34.11,
+     "e": 34.434
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 34.434,
+     "e": 34.62
+    },
+    {
+     "shown": "egg!",
+     "spoken": "egg!",
+     "s": 34.62,
+     "e": 34.805
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "speaker": "bobo",
+   "s": 35.135,
+   "e": 38.645,
+   "shown": "I'm so sorry, Munnu. I should have asked you first.",
+   "spoken": "I'm so sorry, Moonoo. I should have asked you first.",
+   "words": [
+    {
+     "shown": "I'm",
+     "spoken": "I'm",
+     "s": 35.165,
+     "e": 35.448
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "s": 35.448,
+     "e": 35.73
+    },
+    {
+     "shown": "sorry,",
+     "spoken": "sorry,",
+     "s": 35.73,
+     "e": 36.221
+    },
+    {
+     "shown": "Munnu.",
+     "spoken": "Moonoo.",
+     "s": 36.221,
+     "e": 36.713
+    },
+    {
+     "shown": "I",
+     "spoken": "I",
+     "s": 36.713,
+     "e": 36.995
+    },
+    {
+     "shown": "should",
+     "spoken": "should",
+     "s": 36.995,
+     "e": 37.277
+    },
+    {
+     "shown": "have",
+     "spoken": "have",
+     "s": 37.277,
+     "e": 37.559
+    },
+    {
+     "shown": "asked",
+     "spoken": "asked",
+     "s": 37.559,
+     "e": 38.051
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 38.051,
+     "e": 38.333
+    },
+    {
+     "shown": "first.",
+     "spoken": "first.",
+     "s": 38.333,
+     "e": 38.615
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "speaker": "narrator",
+   "s": 38.945,
+   "e": 41.925,
+   "shown": "Crack! Peep, peep! And guess who got the first cuddle?",
+   "spoken": "Crack! Peep, peep! And guess who got the first cuddle?",
+   "words": [
+    {
+     "shown": "Crack!",
+     "spoken": "Crack!",
+     "s": 38.975,
+     "e": 39.267
+    },
+    {
+     "shown": "Peep,",
+     "spoken": "Peep,",
+     "s": 39.267,
+     "e": 39.559
+    },
+    {
+     "shown": "peep!",
+     "spoken": "peep!",
+     "s": 39.559,
+     "e": 39.851
+    },
+    {
+     "shown": "And",
+     "spoken": "And",
+     "s": 39.851,
+     "e": 40.143
+    },
+    {
+     "shown": "guess",
+     "spoken": "guess",
+     "s": 40.143,
+     "e": 40.435
+    },
+    {
+     "shown": "who",
+     "spoken": "who",
+     "s": 40.435,
+     "e": 40.727
+    },
+    {
+     "shown": "got",
+     "spoken": "got",
+     "s": 40.727,
+     "e": 41.019
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "s": 41.019,
+     "e": 41.311
+    },
+    {
+     "shown": "first",
+     "spoken": "first",
+     "s": 41.311,
+     "e": 41.603
+    },
+    {
+     "shown": "cuddle?",
+     "spoken": "cuddle?",
+     "s": 41.603,
+     "e": 41.895
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "speaker": "bobo",
+   "s": 42.225,
+   "e": 44.985,
+   "shown": "Before you blame a friend, stop and ask.",
+   "spoken": "Before you blame a friend, stop and ask.",
+   "words": [
+    {
+     "shown": "Before",
+     "spoken": "Before",
+     "s": 42.255,
+     "e": 42.662
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 42.662,
+     "e": 42.895
+    },
+    {
+     "shown": "blame",
+     "spoken": "blame",
+     "s": 42.895,
+     "e": 43.128
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 43.128,
+     "e": 43.362
+    },
+    {
+     "shown": "friend,",
+     "spoken": "friend,",
+     "s": 43.362,
+     "e": 43.595
+    },
+    {
+     "shown": "stop",
+     "spoken": "stop",
+     "s": 43.805,
+     "e": 44.189
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "s": 44.189,
+     "e": 44.572
+    },
+    {
+     "shown": "ask.",
+     "spoken": "ask.",
+     "s": 44.572,
+     "e": 44.955
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "speaker": "bobo",
+   "s": 45.285,
+   "e": 48.545,
+   "shown": "So, next time you see a mess... what will YOU ask?",
+   "spoken": "So, next time you see a mess... what will YOU ask?",
+   "words": [
+    {
+     "shown": "So,",
+     "spoken": "So,",
+     "s": 45.315,
+     "e": 45.606
+    },
+    {
+     "shown": "next",
+     "spoken": "next",
+     "s": 45.606,
+     "e": 45.897
+    },
+    {
+     "shown": "time",
+     "spoken": "time",
+     "s": 45.897,
+     "e": 46.188
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "s": 46.188,
+     "e": 46.479
+    },
+    {
+     "shown": "see",
+     "spoken": "see",
+     "s": 46.479,
+     "e": 46.77
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "s": 46.77,
+     "e": 47.061
+    },
+    {
+     "shown": "mess...",
+     "spoken": "mess...",
+     "s": 47.061,
+     "e": 47.352
+    },
+    {
+     "shown": "what",
+     "spoken": "what",
+     "s": 47.352,
+     "e": 47.643
+    },
+    {
+     "shown": "will",
+     "spoken": "will",
+     "s": 47.643,
+     "e": 47.934
+    },
+    {
+     "shown": "YOU",
+     "spoken": "YOU",
+     "s": 47.934,
+     "e": 48.224
+    },
+    {
+     "shown": "ask?",
+     "spoken": "ask?",
+     "s": 48.224,
+     "e": 48.515
+    }
+   ]
+  }
+ ]
+}

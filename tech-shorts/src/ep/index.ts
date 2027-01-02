@@ -50,5 +50,7 @@ import x16 from "./x16";
 import e32 from "./e32";
 import x17 from "./x17";
 import e33 from "./e33";
+import x18 from "./x18";
+import e34 from "./e34";
 
-export const episodes: Record<string, EpisodeDef> = { e01, e02, e03, e04, e05, e06, e07, e08, e09, e10, e11, e12, e13, e14, e15, e16, e17, e18, e19, e20, e21, x01, x02, x03, x04, x05, e22, x06, x07, e23, x08, e24, x09, e25, x10, e26, x11, e27, x12, e28, x13, e29, x14, e30, x15, e31, x16, e32, x17, e33 };
+export const episodes: Record<string, EpisodeDef> = { e01, e02, e03, e04, e05, e06, e07, e08, e09, e10, e11, e12, e13, e14, e15, e16, e17, e18, e19, e20, e21, x01, x02, x03, x04, x05, e22, x06, x07, e23, x08, e24, x09, e25, x10, e26, x11, e27, x12, e28, x13, e29, x14, e30, x15, e31, x16, e32, x17, e33, x18, e34 };

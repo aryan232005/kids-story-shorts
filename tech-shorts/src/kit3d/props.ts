@@ -6,13 +6,13 @@ import type { V3 } from "./sdf";
 const rnd = (i: number, k: number) => { const q = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return q - Math.floor(q); };
 export type Burst = { at: V3; n?: number; color?: string | string[]; speed?: number; up?: number; g?: number; size?: number; life?: number; spread?: number; kind?: "ball" | "star" | "heart"; seed?: number; glow?: number };
 export class Props {
-  group = new THREE.Group(); private rope?: THREE.InstancedMesh; private air?: THREE.InstancedMesh; private leaf?: THREE.InstancedMesh; private pools: Record<string, THREE.InstancedMesh> = {}; private n: Record<string, number> = {}; private M = new THREE.Matrix4(); private q = new THREE.Quaternion(); private e = new THREE.Euler(); private p = new THREE.Vector3(); private s = new THREE.Vector3(); private c = new THREE.Color();
+  group = new THREE.Group(); private rope?: THREE.InstancedMesh; private air?: THREE.InstancedMesh; private leaf?: THREE.InstancedMesh; private drops?: THREE.InstancedMesh; private pools: Record<string, THREE.InstancedMesh> = {}; private n: Record<string, number> = {}; private M = new THREE.Matrix4(); private q = new THREE.Quaternion(); private e = new THREE.Euler(); private p = new THREE.Vector3(); private s = new THREE.Vector3(); private c = new THREE.Color();
   constructor(scene: THREE.Scene) {
     scene.add(this.group); const star = new THREE.Shape(); for (let i = 0; i < 10; i++) { const a = (i / 10) * 6.2832 + Math.PI / 2, r = i % 2 ? 0.42 : 1; i ? star.lineTo(Math.cos(a) * r, Math.sin(a) * r) : star.moveTo(Math.cos(a) * r, Math.sin(a) * r); } const heart = new THREE.Shape(); heart.moveTo(0, -0.9); heart.bezierCurveTo(-1.5, 0.1, -0.8, 1.1, 0, 0.42); heart.bezierCurveTo(0.8, 1.1, 1.5, 0.1, 0, -0.9);
     const ex = { depth: 0.3, bevelEnabled: true, bevelSize: 0.12, bevelThickness: 0.12, bevelSegments: 3 }; const G: Record<string, THREE.BufferGeometry> = { ball: new THREE.SphereGeometry(1, 10, 8), star: new THREE.ExtrudeGeometry(star, ex), heart: new THREE.ExtrudeGeometry(heart, ex) };
     for (const k in G) { const m = new THREE.InstancedMesh(G[k], new THREE.MeshStandardMaterial({ roughness: 0.4 }), 260); m.setColorAt(0, new THREE.Color()); m.frustumCulled = false; m.castShadow = k === "ball"; this.pools[k] = m; this.group.add(m); }
   }
-  begin() { for (const k in this.pools) this.n[k] = 0; for (const m of [this.rope, this.air, this.leaf]) if (m) m.visible = false; }
+  begin() { for (const k in this.pools) this.n[k] = 0; for (const m of [this.rope, this.air, this.leaf, this.drops]) if (m) m.visible = false; }
   end() { for (const k in this.pools) { const m = this.pools[k]; m.count = this.n[k]; m.visible = m.count > 0; m.instanceMatrix.needsUpdate = true; m.instanceColor!.needsUpdate = true; } }
   /** A puff of drops / stars / hearts that started t seconds ago. */
   burst(t: number, o: Burst) {
@@ -28,6 +28,11 @@ export class Props {
     for (let i = 0; i < n; i++) { const q = wrap(rnd(i, 3) + (t * speed * (0.8 + 0.5 * rnd(i, 4))) / w); const e = Math.sin(q * Math.PI) * k; const y = (rnd(i, 5) - 0.5) * h + Math.sin(q * 6 + i) * 0.16; this.e.set(0, 0, dir * Math.cos(q * 6 + i) * 0.1); this.M.compose(this.p.set(at[0] + dir * (q - 0.5) * w, at[1] + y, at[2] + (rnd(i, 6) - 0.5) * 2), this.q.setFromEuler(this.e), this.s.set((0.5 + 0.5 * rnd(i, 7)) * e, 0.016 * e + 0.0001, 0.016 * e + 0.0001)); air.setMatrixAt(i, this.M); }
     for (let i = 0; i < leaves; i++) { const q = wrap(rnd(i, 13) + (t * speed * 0.62 * (0.8 + 0.5 * rnd(i, 14))) / w); const e = Math.min(1, Math.sin(q * Math.PI) * 3) * k * (0.09 + 0.05 * rnd(i, 18)); this.e.set(t * 5 + i, t * 3.4 + i * 2, i); this.M.compose(this.p.set(at[0] + dir * (q - 0.5) * w, at[1] + (rnd(i, 15) - 0.5) * h + Math.sin(t * 3 + i * 1.7) * 0.3, at[2] + (rnd(i, 16) - 0.3) * 2.4), this.q.setFromEuler(this.e), this.s.setScalar(e + 0.0001)); leaf.setMatrixAt(i, this.M); leaf.setColorAt(i, this.c.set(cols[i % 4])); }
     air.instanceMatrix.needsUpdate = leaf.instanceMatrix.needsUpdate = leaf.instanceColor!.needsUpdate = true;
+  }
+  /** Soft falling rain in a box of w x h x d standing on y = at[1]; k = how strong 0..1, slant = wind. */
+  rain(t: number, o: { at: V3; w?: number; h?: number; d?: number; n?: number; slant?: number; k?: number }) {
+    const { at, w = 14, h = 6.5, d = 7, n = 230, slant = 0.14, k = 1 } = o; if (k <= 0) return; if (!this.drops) { this.drops = new THREE.InstancedMesh(new THREE.SphereGeometry(1, 6, 6), new THREE.MeshBasicMaterial({ color: "#d6ecff", transparent: true, opacity: 0.62, depthWrite: false }), 400); this.drops.frustumCulled = false; this.group.add(this.drops); }
+    const m = this.drops; m.visible = true; m.count = Math.round(n * k); this.q.setFromEuler(this.e.set(0, 0, slant)); for (let i = 0; i < m.count; i++) { const q0 = rnd(i, 21) + (t * (5.6 + 1.6 * rnd(i, 22))) / h, q = q0 - Math.floor(q0), y = h * (1 - q); m.setMatrixAt(i, this.M.compose(this.p.set(at[0] + (rnd(i, 23) - 0.5) * w - slant * (h - y) * -1, at[1] + y, at[2] + (rnd(i, 24) - 0.5) * d), this.q, this.s.set(0.011, 0.13 + 0.06 * rnd(i, 25), 0.011))); } m.instanceMatrix.needsUpdate = true;
   }
   /** An old rope net thrown over somebody. cut 0 = whole, 1 = fallen open on the ground. */
   net(at: V3, t: number, o: { R?: number; H?: number; cut?: number; wob?: number } = {}) {

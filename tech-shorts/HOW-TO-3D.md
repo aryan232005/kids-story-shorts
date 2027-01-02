@@ -9,9 +9,10 @@ blinking, talking mouths, light and shadow, a moving camera and a softly blurred
 |---|---|
 | `src/kit3d/toon.ts` | the whole cast in 3D, built from `src/cast.json` (every species drawn so far) |
 | `src/kit3d/anim.ts` | faces, poses, `walk`, `jump`, `hops`, easing |
-| `src/kit3d/world.ts` | ground, grass, trees, bushes, lake, mud, path, rocks, fence, sky; times: day, gold (late afternoon), sunset, eve, night, dream; `hills`, `bare` earth |
+| `src/kit3d/world.ts` | ground, grass, trees, bushes, lake, mud, path, rocks, fence, sky; times: day, gold (late afternoon), sunset, eve, night, dream, lamp (indoors on a dark evening); `hills`, `bare` earth |
 | `src/kit3d/things.ts` | props: house, basket, pot, log, table, sign, boat, fruit, cake, room (indoors), shovel, watering can, potted tree, sapling, rocks, hole, mound, flower, windmill |
-| `src/kit3d/props.ts` | effects: star / heart / drop bursts, the rope net, wind with flying leaves (`gust`) |
+| `src/kit3d/kitchen.ts` | Granny's lamplit kitchen (floor at y 40 in `src/ep3d/jam.ts`): window that blows open, door, shelf, stove, chair, jam pot, jam splash, paw prints, woolly hat, egg that hatches, magnifying glass, washing line |
+| `src/kit3d/props.ts` | effects: star / heart / drop bursts, the rope net, wind with flying leaves (`gust`), soft rain (`rain`) |
 | `src/kit3d/movie.ts` | shots: camera + acting for every script line, automatic lip-sync |
 | `src/kit3d/Video.tsx` | titles, word captions, voice, music |
 | `src/ep3d/<ep>.ts` | one film (add it to `src/ep3d/index.ts`) |
@@ -48,6 +49,9 @@ Graphics: on a PC the graphics card is used. In the cloud run `apt-get install -
 - Bunny ears: `ears` 0..1 droop when sad, `gust` -1..1 blow in the wind.
 - 16:9: captions start at 78 % of the height, so keep faces above that. A face in the background is either whole in the picture or not there.
 - Long-video voice: `make-voice.mjs xNN --speed 0.86` (about 5 minutes for 750 words).
+- Spilled food must look like food: bright pink-red jam with whole strawberries in it, never plain dark red smears (they can look like a hurt).
+- Two characters in 9:16: camera 9 to 11 units away, or one is cut off at the side.
+- Side walls of a room must not cast shadows (`castShadow = false`), or anyone near them turns grey.
 - New species: add a `case` in `recipe()` (copy the nearest one), check it from the front and from the side before using it.
 
 ## Quality check (every film)
