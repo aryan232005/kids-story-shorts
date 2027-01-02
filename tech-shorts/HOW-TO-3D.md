@@ -30,7 +30,7 @@ minute). Give the background command a 2 h limit. `--res=0.75` is the quicker ch
 Before sending: the 3D story comes out about 3 dB quieter than the channel intro, so make a lighter copy with matched volume
 (Short: `-af "volume=2.7dB,aresample=192000,alimiter=limit=0.75:attack=5:release=80:level=false,aresample=48000"`; long video, leaves the 7 s intro as it is:
 `-af "volume='1+0.445*clip((t-6.8)/0.4,0,1)':eval=frame,aresample=192000,alimiter=limit=0.75:attack=5:release=80:level=false,aresample=48000"`) and `-c:v libx264 -crf 22 -maxrate 8M
--bufsize 16M -c:a aac -b:a 192k -movflags +faststart`. Measure it with `-af ebur128=peak=true`: aim for about -15.3 LUFS and a peak below -1 dBFS.
+-bufsize 16M -c:a aac -b:a 192k -movflags +faststart`. Measure it with `-af ebur128=peak=true`: aim for about -15.3 LUFS and a peak below -1 dBFS. The right amount differs per story (x18 needed 0.2 in place of 0.445, e34 1.1 dB in place of 2.7): measure, then redo only the audio with `-c:v copy`.
 Graphics: on a PC the graphics card is used. In the cloud run `apt-get install -y libegl1 libegl-mesa0 libgl1-mesa-dri` first
 (about twice as fast as without). `REMOTION_GL=angle|angle-egl|swangle` overrides the choice.
 
